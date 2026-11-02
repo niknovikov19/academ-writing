@@ -1,6 +1,8 @@
 # Workflow planning
 
-Status: initial planning and author interview. The design direction below comes from the user; the work sequence is provisional. No implementation has started.
+Status: main-agent specification and implementation/testing planning, 2026-11-02. The architectural choices below come from the author. Detailed mechanisms are proposed in the design drafts; runtime implementation has not started.
+
+Current deliverables: [main-agent specification](docs/main-agent-spec.md), [implementation plan](docs/main-agent-implementation-plan.md), and [testing plan](docs/main-agent-test-plan.md).
 
 ## Design direction
 
@@ -139,6 +141,14 @@ The author accepted the recommended lifecycle recorded above: retain a writer wi
 
 **Answered:** if revisions stop making progress and a fresh writer also fails, return the best candidate with unresolved problems and wait for author direction. Such operational parameters should be tunable, for example through a JSON file. Detailed scoring thresholds, iteration and reset limits, and defaults remain development work.
 
-### Next planning decision: development order
+### Development order
 
-The main architectural choices are established. Decide whether the first development work should address orchestration and context handoffs, the writing guides and evaluation inventory, or a small integrated example that informs both.
+**Answered:** proceed with the main agent first. Write its detailed specification with implementation and testing plans before implementation. Use the newly supplied `_old/paper/` and `_old/work_notes/` to develop representative test fixtures. The substantive evaluation inventory remains separate development work.
+
+### Specification interview: retrieval, output, and context settings
+
+- **Retrieval:** workers may read supplied excerpts and explicitly listed sources; further retrieval goes through the main agent.
+- **Output placement:** follow the author's request; default to a separate candidate when unspecified.
+- **Context-size enforcement:** leave strict-limit versus target policy open until representative trials.
+
+These decisions are incorporated in the draft specification. Detailed management mechanisms and test cases are proposals for review, not additional interview decisions silently treated as settled.

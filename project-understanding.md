@@ -66,6 +66,8 @@ Candidates returned for author review should include a brief account of substant
 
 The initial implementation will consist of instructions and role prompts followed by an existing agent. The main agent manages execution and delegation; programmatic orchestration is not the selected initial implementation.
 
+Sub-agents may read supplied excerpts and explicitly listed sources. Additional retrieval goes through the main agent. Candidate placement follows the author's request; when unspecified, preserve the designated input and create a separate candidate. Whether context-size settings should be strict limits or targets remains open until representative trials.
+
 If internal revisions stop making progress and a fresh writer also fails to produce a satisfactory candidate, the main agent returns the best candidate with unresolved problems and waits for author direction. Operational parameters, such as iteration and reset limits, should be tunable through configuration, potentially a JSON file. Exact parameters and defaults remain to be developed. Configuration is compatible with the instruction-based implementation and does not itself require programmatic orchestration. Author authority over task scope and development-level transitions remains unchanged.
 
 Designing the evaluation inventory is deferred to a substantial development phase. That work includes revising the criteria and their grouping, defining minimally sufficient context for each evaluation, and specifying when each evaluation is appropriate. The groups suggested during the interview have not been accepted as the inventory.
@@ -74,7 +76,9 @@ Delegation and scored evaluation are intended design choices. Their detailed imp
 
 ## Current scope and open questions
 
-The user has now requested an interview and an initial plan for future work. The earlier deferral of planning no longer applies. The immediate work is to clarify requirements and record a provisional plan; implementation details remain open.
+The initial interview has established the main architectural choices. The author has now requested a detailed main-agent specification, implementation plan, and testing plan. Drafts are available in [the main-agent specification](docs/main-agent-spec.md), [implementation plan](docs/main-agent-implementation-plan.md), and [testing plan](docs/main-agent-test-plan.md). They are design documents for review, not activated runtime instructions.
+
+The author supplied `_old/paper/` and `_old/work_notes/` for developing the new testing setup. Selected manuscript sources, intermediate results, terminology, extracts, and review records have been inspected to ground the test plan. They remain historical fixtures, not accepted specifications or gold-standard writing outputs.
 
 The overall author interaction cycle is established. Internal iterations do not require author review at every step; a candidate is returned for review after the agent's iterative work. Internal evaluation does not itself constitute author acceptance. The conditions for asking a question during a cycle remain open.
 
