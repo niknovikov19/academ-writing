@@ -1,6 +1,6 @@
 # Main-agent implementation plan
 
-Status: proposed implementation plan, 2026-11-02. No runtime instructions or test runner have been implemented by this document. See the [specification](main-agent-spec.md) and [testing plan](main-agent-test-plan.md).
+Status: stage 1 records and fixture workspace implemented, 2026-11-02; see [stage 1 results](stage-1-results.md). Stages 2–6 remain planned. No main-agent runtime instructions have been activated. See the [specification](main-agent-spec.md) and [testing plan](main-agent-test-plan.md).
 
 ## 1. Deliverable and exclusions
 
@@ -116,4 +116,4 @@ Before activating repository routing, inspect the operational instructions for c
 
 Check links and example records. Run the applicable management tests. Publish a short status distinguishing implemented behavior, scripted-test observations, live-agent observations, and substantive evaluation work still pending.
 
-The present task ends with reviewable specification and plans. It does not activate a new `AGENTS.md`, choose production defaults, alter the archived manuscript, or create the substantive evaluation inventory.
+Stage 1 implements records and the fixture workspace without activating a new `AGENTS.md`, choosing production defaults, altering the archived manuscript, or creating the substantive evaluation inventory.

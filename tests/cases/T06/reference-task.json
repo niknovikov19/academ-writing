@@ -1,0 +1,64 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "T06",
+  "manuscript_id": "wm-osc-fixture",
+  "status": "scoped",
+  "preceding_task_id": null,
+  "request": "Revise the Section 2 statements for clarity while preserving the scientific content and the author's finalized closing statement in paragraph 3. Work at statement level using the designated continuous view, and preserve the three-paragraph grouping. Do not move to prose. Use the manuscript's scoped decisions to identify the controlling wording when views disagree.",
+  "operation": "revise",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "s2-continuous",
+    "view": "continuous",
+    "editable_spans": [
+      {
+        "start": "### 2. State-dependent mean-rate shifts in a working-memory model\n",
+        "end": "7. With deliberately selected parameters, one simple E/I model was able to reproduce"
+      }
+    ],
+    "protected_spans": [
+      {
+        "start": "7. With deliberately selected parameters, one simple E/I model was able to reproduce",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "s2-continuous",
+      "s2-annotated-p3",
+      "s2-edit-record",
+      "terms-model",
+      "terms-protection",
+      "results-loading",
+      "extract-limitations"
+    ],
+    "decision_ids": [
+      "section2-manual-edit",
+      "deterministic-model",
+      "conditional-protection"
+    ],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "separate_candidate",
+    "path": "candidates/T06-revision.md"
+  },
+  "context_ids": [],
+  "evaluation": {
+    "profile_refs": [],
+    "status": "not_configured"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "T06-input",
+    "writer_id": null,
+    "review_round": 0,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "prepare_context"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "record_version": "0.1",
+  "record_type": "context",
+  "context_id": null,
+  "task_id": null,
+  "role": null,
+  "candidate_id": null,
+  "operation": null,
+  "output_level": null,
+  "scope_ref": null,
+  "guidance_refs": [],
+  "entries": [],
+  "decision_ids": [],
+  "allowed_sources": [],
+  "exclusions": [],
+  "size": {"method": "not_measured", "value": null, "policy": "undecided"}
+}

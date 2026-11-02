@@ -1,1 +1,7 @@
 *.[pP][dD][fF]
+
+# Full historical manuscript archive stays local; curated excerpts live in tests.
+/_old/paper/
+/_old/work_notes/
+/tests/.workspaces/
+/tests/__pycache__/

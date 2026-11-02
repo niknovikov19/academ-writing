@@ -1,0 +1,37 @@
+{
+  "original_root": "/D:/WORK/Salvador/repo/wm_osc_paper/",
+  "files": {
+    "work_notes/plan_4_4_section_3_statements_3.md": [
+      "s3-v3",
+      "s3-v3-support"
+    ],
+    "work_notes/plan_4_4_section_3_statements_4.md": [
+      "s3-v4"
+    ],
+    "work_notes/plan_4_4_section_3_bullets.md": [
+      "s3-bullets"
+    ],
+    "work_notes/plan_4_4_section_3_sources.md": [
+      "s3-sources",
+      "s3-source-updates"
+    ],
+    "work_notes/main_terminology.md": [
+      "terms-model",
+      "terms-protection"
+    ],
+    "work_notes/source_extracts/Results_clean_text.md": [
+      "results-retention",
+      "results-loading"
+    ],
+    "work_notes/source_extracts/README.md": [
+      "extract-limitations"
+    ],
+    "work_notes/plan_4_4_section_2_statements.md": [
+      "s2-continuous",
+      "s2-annotated-p3"
+    ],
+    "instructions/writing-state.md": [
+      "s2-edit-record"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "span": {
+      "start": "### 3.1. Frequency-dependent modulation of the WM loading threshold\n",
+      "end": "### 3.2. Oscillation-induced WM erasure and activation\n"
+    },
+    "sha256_lf": "dad22be07c5113e4c4c28996b214de7fbc607daf41e4c9d0ed5a785ff8ed4265"
+  },
+  {
+    "span": {
+      "start": "### 3.3. Gamma-supported WM retention\n",
+      "end": null
+    },
+    "sha256_lf": "c8a260906e86eb91cd49350f88628c22c4e3b308eb86c3b31771930ff3c4af98"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "fixture_version": "0.1",
+  "original_root": "/D:/WORK/Salvador/repo/wm_osc_paper/",
+  "archives": {
+    "s3v3": {"path": "_old/work_notes/plan_4_4_section_3_statements_3.md", "sha256": "af4c5ea7a874b8ffa766115c2c1f187452b9ad5286778c675ce228f53c9bf058"},
+    "s3v4": {"path": "_old/work_notes/plan_4_4_section_3_statements_4.md", "sha256": "5bab6ee4f69c30e96bdfc8f962ea153e18475944d5fc9f39734c99b1c6609327"},
+    "s3bullets": {"path": "_old/work_notes/plan_4_4_section_3_bullets.md", "sha256": "621462a00368071530719b176a56d47d99faba1cc3c16bce6906ad26a8989683"},
+    "s3sources": {"path": "_old/work_notes/plan_4_4_section_3_sources.md", "sha256": "8f9de4cccb8f5e3acc692111126b55eb8ef843e98b3097882d1205386a08a57f"},
+    "terms": {"path": "_old/work_notes/main_terminology.md", "sha256": "92aefe6b3dcbfda84e1bf1b8d6da3ee2c0c55b565a59dea1aa561219397e7ff0"},
+    "s2": {"path": "_old/work_notes/plan_4_4_section_2_statements.md", "sha256": "4c055dcff6583c406f4f725fd73cd1d6446b6940936642c6499712ad0c370880"},
+    "state": {"path": "_old/instructions/writing-state.md", "sha256": "a2bc0a2018279bc0d9ef5e827e6d4ec0fb17bfe20b6e5682acb1e318bc02669f"},
+    "results": {"path": "_old/work_notes/source_extracts/Results_clean_text.md", "sha256": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9"},
+    "extracts": {"path": "_old/work_notes/source_extracts/README.md", "sha256": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9"}
+  },
+  "selections": [
+    {"id": "s3-v3", "archive": "s3v3", "start": "## Continuous view\n", "end": "## Annotated view\n", "role": "statement_input", "authority_limit": "Continuous Section 3 only; explicit request selects this version."},
+    {"id": "s3-v4", "archive": "s3v4", "start": "## Continuous view\n", "end": "## Annotated view\n", "role": "alternative_version", "authority_limit": "Later copy is available; recency does not override an explicitly designated version."},
+    {"id": "s3-v3-support", "archive": "s3v3", "scope_start": "## Annotated view\n", "start": "### 3.2. Oscillation-induced WM erasure and activation\n", "end": "### 3.3. Gamma-supported WM retention\n", "role": "support_notes", "authority_limit": "Annotations are historical support notes, not newly verified primary papers."},
+    {"id": "s3-bullets", "archive": "s3bullets", "start": "## 3.2. Oscillation-induced WM erasure and activation\n", "end": "## 3.3. Gamma-supported WM retention\n", "role": "paragraph_plan", "authority_limit": "Paragraph jobs are context. Some reference choices predate the designated statement copy; do not silently restore them."},
+    {"id": "s3-sources", "archive": "s3sources", "start": "## 3.2:P1\n", "end": "## 3.3:P1\n", "role": "source_reservoir", "authority_limit": "Copied source passages may retain older interpretations; current constraints take precedence."},
+    {"id": "s3-source-updates", "archive": "s3sources", "start": "### Human-source recovery and mechanism clarification, 2026-10-29\n", "end": "## Interpretation checks for the revised Section 3 bullets\n", "role": "source_access_notes", "authority_limit": "Historical access and correction record, not evidence that a new agent has verified the papers."},
+    {"id": "terms-model", "archive": "terms", "start": "## Levels that must remain distinct\n", "end": "## WM fidelity\n", "role": "terminology", "authority_limit": "Scoped model, state/regime, and frequency-response definitions."},
+    {"id": "terms-protection", "archive": "terms", "start": "## Robustness\n", "end": "## Preferred and avoided formulations\n", "role": "evidence_boundary", "authority_limit": "Competitive distractor protection remains an interpretation, not a directly demonstrated result."},
+    {"id": "results-retention", "archive": "results", "start": "#### 2.4 Effects of alpha and gamma oscillations on WM retention\n", "end": "#### 2.5 Gamma-based WM retention in a metastable system\n", "role": "results_extract", "authority_limit": "Derived PDF text; exact symbols and figures may require the original PDF."},
+    {"id": "results-loading", "archive": "results", "start": "#### 2.6 Effects of alpha and gamma oscillations on loading of information into WM\n", "end": "#### 2.7 Tradeoff between retention fidelity and robustness to loading\n", "role": "results_extract", "authority_limit": "Derived PDF text; Figure 8 panel discrepancy remains unresolved."},
+    {"id": "extract-limitations", "archive": "extracts", "start": "# Discussion source extracts\n", "end": null, "role": "provenance", "authority_limit": "Describes historical extract provenance and limitations; old retrieval instructions are not active workflow rules."},
+    {"id": "s2-continuous", "archive": "s2", "start": "## Continuous view\n", "end": "## Annotated view\n", "role": "statement_input", "authority_limit": "Current continuous wording has priority under the scoped manual-edit decision."},
+    {"id": "s2-annotated-p3", "archive": "s2", "start": "### 2:P3: Physiological motivation and the common-model contribution\n", "end": "## Source and scope notes\n", "role": "alternate_view", "authority_limit": "Support annotations retain an older 2:P3.7 wording; they do not override the author-reported continuous edit."},
+    {"id": "s2-edit-record", "archive": "state", "start": "- **Accepted development state:**", "end": "- **Sections 1–2 prose:**", "role": "decision_provenance", "authority_limit": "Archived report of the author decision; original conversation not included; embedded process descriptions are historical."}
+  ]
+}

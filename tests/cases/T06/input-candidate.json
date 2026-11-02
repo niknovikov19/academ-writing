@@ -1,0 +1,16 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "T06-input",
+  "task_id": "T06",
+  "origin": "input_snapshot",
+  "parent_candidate_id": null,
+  "source_id": "s2-continuous",
+  "path": "manuscript/sources/s2-continuous.md",
+  "content_sha256_lf": "fe39b4592b14dc0f3438653bcf9d224f032eed0b201da655b8b11d019d1f1e19",
+  "level": "statements",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [],
+  "unresolved_issues": []
+}

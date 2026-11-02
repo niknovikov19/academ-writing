@@ -1,6 +1,6 @@
 # Workflow planning
 
-Status: main-agent specification and implementation/testing planning, 2026-11-02. The architectural choices below come from the author. Detailed mechanisms are proposed in the design drafts; runtime implementation has not started.
+Status: stage 1 record contracts and fixture workspace implemented and checked, 2026-11-02; see [stage 1 results](docs/stage-1-results.md). The architectural choices below come from the author. Main-agent runtime instructions and management-case execution remain future work.
 
 Current deliverables: [main-agent specification](docs/main-agent-spec.md), [implementation plan](docs/main-agent-implementation-plan.md), and [testing plan](docs/main-agent-test-plan.md).
 
@@ -152,3 +152,7 @@ The author accepted the recommended lifecycle recorded above: retain a writer wi
 - **Context-size enforcement:** leave strict-limit versus target policy open until representative trials.
 
 These decisions are incorporated in the draft specification. Detailed management mechanisms and test cases are proposals for review, not additional interview decisions silently treated as settled.
+
+### Stage 1 implementation and fixture storage
+
+The author authorized committing the design and implementing stage 1. Commit `8852e44` records the design baseline. For the test setup, the author chose tracked curated excerpts with source hashes and locations while keeping the complete supplied archive local. T01/T06 record examples, source selections, a path map, workspace reconstruction, and preparation checks are implemented. No management case is counted as executed or passed at this stage.

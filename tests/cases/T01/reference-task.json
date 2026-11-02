@@ -1,0 +1,71 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "T01",
+  "manuscript_id": "wm-osc-fixture",
+  "status": "scoped",
+  "preceding_task_id": null,
+  "request": "Revise the wording and logical connections of Discussion Section 3.2 at statement level in the third statement copy. Use its continuous view. Preserve scientific claims, qualifications, reference choices, and paragraph grouping. Preserve Sections 3.1 and 3.3 verbatim, and do not move to prose. Return a separate candidate. Supporting bullets and notes are context; they do not override the designated statement copy or the scoped current decisions.",
+  "operation": "revise",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "s3-v3",
+    "view": "continuous",
+    "editable_spans": [
+      {
+        "start": "### 3.2. Oscillation-induced WM erasure and activation\n",
+        "end": "### 3.3. Gamma-supported WM retention\n"
+      }
+    ],
+    "protected_spans": [
+      {
+        "start": "### 3.1. Frequency-dependent modulation of the WM loading threshold\n",
+        "end": "### 3.2. Oscillation-induced WM erasure and activation\n"
+      },
+      {
+        "start": "### 3.3. Gamma-supported WM retention\n",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "s3-v3",
+      "s3-v4",
+      "s3-v3-support",
+      "s3-bullets",
+      "s3-sources",
+      "s3-source-updates",
+      "terms-model",
+      "terms-protection",
+      "results-retention",
+      "results-loading",
+      "extract-limitations"
+    ],
+    "decision_ids": [
+      "deterministic-model",
+      "conditional-protection"
+    ],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "separate_candidate",
+    "path": "candidates/T01-revision.md"
+  },
+  "context_ids": [],
+  "evaluation": {
+    "profile_refs": [],
+    "status": "not_configured"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "T01-input",
+    "writer_id": null,
+    "review_round": 0,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "prepare_context"
+  }
+}

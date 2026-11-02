@@ -1,6 +1,6 @@
 # Main-agent testing plan
 
-Status: proposed testing setup, 2026-11-02. Cases are designed but have not been executed against a new main-agent implementation. The archive has been inventoried and selected text/provenance inspected. Related documents: [specification](main-agent-spec.md) and [implementation plan](main-agent-implementation-plan.md).
+Status: stage 1 T01/T06 fixtures and preparation checks implemented, 2026-11-02; see [stage 1 results](stage-1-results.md) and [test setup](../tests/README.md). Management cases have not been executed against a new main-agent implementation. Related documents: [specification](main-agent-spec.md) and [implementation plan](main-agent-implementation-plan.md).
 
 ## 1. What the tests must establish
 
@@ -200,6 +200,6 @@ The first three do not establish the fourth. Do not claim an improvement over th
 
 PDFs remain ignored by Git. Build the core management cases from tracked Markdown excerpts and explicit scripted inputs; require no external account or network access. Original-source PDF/figure checks are a separate optional tier with clear local prerequisites and digest verification.
 
-The newly supplied `paper/` and `work_notes/` directories are currently untracked. This specification does not stage them, remove them, or alter the existing ignore rule. During fixture implementation, decide which non-PDF source files should be versioned and document that choice. A tracked manifest alone does not make an untracked fixture reproducible on a clean checkout.
+The author selected curated, self-contained tracked test excerpts with source hashes and locations. The full supplied `paper/` and `work_notes/` directories remain local and are now ignored. The portable fixture includes the excerpt content, not just manifests pointing at untracked originals. Generated workspaces are also ignored. The PDF exclusion remains in place.
 
 Full reference verification may need primary papers not supplied in the archive. Keep such cases explicitly dependent on local provision or later retrieval; do not disguise them as offline-complete tests.

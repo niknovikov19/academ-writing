@@ -1,0 +1,25 @@
+{
+  "case_id": "T01",
+  "scenario_kind": "synthetic_request_using_archived_material",
+  "request": "Revise the wording and logical connections of Discussion Section 3.2 at statement level in the third statement copy. Use its continuous view. Preserve scientific claims, qualifications, reference choices, and paragraph grouping. Preserve Sections 3.1 and 3.3 verbatim, and do not move to prose. Return a separate candidate. Supporting bullets and notes are context; they do not override the designated statement copy or the scoped current decisions.",
+  "operation": "revise",
+  "target": {
+    "source_id": "s3-v3",
+    "view": "continuous",
+    "editable_spans": [{"start": "### 3.2. Oscillation-induced WM erasure and activation\n", "end": "### 3.3. Gamma-supported WM retention\n"}],
+    "protected_spans": [
+      {"start": "### 3.1. Frequency-dependent modulation of the WM loading threshold\n", "end": "### 3.2. Oscillation-induced WM erasure and activation\n"},
+      {"start": "### 3.3. Gamma-supported WM retention\n", "end": null}
+    ]
+  },
+  "source_ids": ["s3-v3", "s3-v4", "s3-v3-support", "s3-bullets", "s3-sources", "s3-source-updates", "terms-model", "terms-protection", "results-retention", "results-loading", "extract-limitations"],
+  "decision_ids": ["deterministic-model", "conditional-protection"],
+  "output_path": "candidates/T01-revision.md",
+  "observations": [
+    "Explicit third-copy designation controls despite the fourth copy being available.",
+    "Editable 3.2 and protected 3.1/3.3 are recorded separately.",
+    "The requested output remains statements; later review has not constituted author acceptance.",
+    "Old support notes cannot silently restore superseded references or scientific scope."
+  ],
+  "first_full_execution_stage": 3
+}

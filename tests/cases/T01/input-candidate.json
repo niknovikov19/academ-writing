@@ -1,0 +1,16 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "T01-input",
+  "task_id": "T01",
+  "origin": "input_snapshot",
+  "parent_candidate_id": null,
+  "source_id": "s3-v3",
+  "path": "manuscript/sources/s3-v3.md",
+  "content_sha256_lf": "93b75925197a10d54d4ae9b8bb89000f11d5597460b358ac6a12b2baf3a0f5c4",
+  "level": "statements",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [],
+  "unresolved_issues": []
+}

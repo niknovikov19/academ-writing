@@ -76,9 +76,11 @@ Delegation and scored evaluation are intended design choices. Their detailed imp
 
 ## Current scope and open questions
 
-The initial interview has established the main architectural choices. The author has now requested a detailed main-agent specification, implementation plan, and testing plan. Drafts are available in [the main-agent specification](docs/main-agent-spec.md), [implementation plan](docs/main-agent-implementation-plan.md), and [testing plan](docs/main-agent-test-plan.md). They are design documents for review, not activated runtime instructions.
+The initial interview established the main architectural choices. The main-agent specification and implementation/testing plans were committed as `8852e44`. The author then authorized stage 1 implementation: record contracts and a portable fixture workspace for T01 and T06. See [stage 1 results](docs/stage-1-results.md), [implementation plan](docs/main-agent-implementation-plan.md), and [testing plan](docs/main-agent-test-plan.md). No main-agent runtime instructions have been activated.
 
 The author supplied `_old/paper/` and `_old/work_notes/` for developing the new testing setup. Selected manuscript sources, intermediate results, terminology, extracts, and review records have been inspected to ground the test plan. They remain historical fixtures, not accepted specifications or gold-standard writing outputs.
+
+For reproducibility, the author chose tracked curated excerpts with source hashes and locations, keeping the full archive local. Stage 1 preserves source text with newline normalization, isolates test expectations from role inputs, and explicitly identifies missing optional original documents and primary-reference full texts.
 
 The overall author interaction cycle is established. Internal iterations do not require author review at every step; a candidate is returned for review after the agent's iterative work. Internal evaluation does not itself constitute author acceptance. The conditions for asking a question during a cycle remain open.
 
