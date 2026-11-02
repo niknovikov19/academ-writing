@@ -16,7 +16,19 @@ The workflow should help develop the scientific argument as well as its expressi
 
 Reliability includes preserving scientific meaning, evidence boundaries, and consequential author decisions; following the current task; and applying instructions at the appropriate scope. A correction to one passage should not silently become a rule for unrelated passages. Useful context should remain available across sustained work without allowing obsolete decisions or incidental conversation to dominate later writing.
 
-The broader intent is a workflow that can be used beyond the original paper. Which elements should be general, field-specific, manuscript-specific, or task-specific remains to be decided.
+The workflow is intended to be reusable across manuscripts, always within academic writing. Section functions, academic style, and most writing guides form a shared foundation. Manuscript-specific context and decisions remain separate from that reusable guidance. The initial design is not confined to one paper or scientific field; the precise boundary between shared instructions and task-specific context will be developed.
+
+## Writing-task scope
+
+The main work is revision, refinement, evaluation, and progression through development levels: outline, bullet points, statements, and final prose. The author directs us to infer their definitions and expected materials from this scope and the old instructions. The archived definitions therefore serve as the baseline: outlines specify purposes and progression; bullets hold flexible content and evidence; statements express an ordered, grammatically explicit argument; prose supplies publication-oriented expression.
+
+Discussing scientific ideas is outside scope. Building an outline is a possible supporting task, for example constructing a Discussion outline from the Results.
+
+The author initiates movement between development levels. Each request confines the agent's job: it may ask for revision at the same level, modification, evaluation, expansion, or progression to the next level. The agent must determine the applicable development level and requested operation before working, then keep its work within that scope. Judging material ready does not itself authorize progression. The development levels are not an automatic sequence that every request must traverse.
+
+Returning to an earlier development level should be rare and is usually initiated by the author. If the agent determines that such a return is necessary, it must explain the necessity to the author and wait for further instructions rather than perform the repair autonomously.
+
+Required materials will typically be available. Depending on the task, these include the current outline, bullets, statements or prose; relevant Results and figures; reference sources; and accepted author decisions. Availability does not require every agent to load all of that material. Selecting sufficient, relevant context for each operation remains central to the design.
 
 ## What the archive currently suggests
 
@@ -31,8 +43,41 @@ These are working hypotheses from an initial review, not established explanation
 
 The archive also contains principles worth examining further, including source verification, evidence-matched claims, paragraph-level argument, and preservation of author decisions. Their presence does not establish that the old workflow successfully implemented them.
 
+## User-proposed design direction
+
+The user identifies excessive accumulated context and concentration of operations in one agent as a likely major contributor to the old workflow's failures. The same agent fetched guidelines, evaluated text against multiple criteria, wrote and revised text, maintained logs, sometimes read other papers, and explored work history, including failed rounds. Both the volume and the mixture of material are concerns. This is a working causal hypothesis, not a demonstrated explanation.
+
+The user proposes the following direction for the new workflow:
+
+- Bring order to the different operations and instructions, with explicit responsibilities.
+- Have the main agent delegate writing and evaluation to sub-agents.
+- Supply each sub-agent with minimally sufficient context for its task.
+- Formalize evaluation into several criteria groups with explicit scoring.
+- Allow different evaluations to run in parallel for efficiency.
+- Keep the author in the loop: the author makes a request, the agent determines its scope and works iteratively, then presents a candidate for author review. The author's response guides subsequent work.
+
+The main agent should initially perform all management itself, including preparing context for delegated work. Separate manager sub-agents are not part of the initial design, but may be introduced if experience reveals a good reason for them. Writing and evaluation remain delegated responsibilities.
+
+The agreed starting lifecycle keeps the same writer within a bounded task and uses fresh evaluators for each evaluation round. A distinct task normally starts a fresh writer; an author's reply may continue the same task. Writer context includes relevant instructions, sources, current text, author decisions, and actionable review findings, without unrelated history or research logs. Evaluators receive the current candidate, assigned criteria, and sufficient supporting context, initially without earlier scores or verdicts. The main agent reconciles findings, preserves decisions and unresolved issues, and replaces the writer if revision becomes repetitive or accumulated context becomes excessive. This is an initial design to assess during development.
+
+When evaluators disagree, the main agent presents the disagreement to the author for a decision. Its role in reconciling findings does not authorize choosing between conflicting recommendations. It waits for author instructions before directing revisions that depend on that choice.
+
+Candidates returned for author review should include a brief account of substantive changes, evaluation results, and unresolved issues, with detailed reports available separately. The author considers this a minor reporting choice; further interviewing should prioritize consequential workflow decisions.
+
+The initial implementation will consist of instructions and role prompts followed by an existing agent. The main agent manages execution and delegation; programmatic orchestration is not the selected initial implementation.
+
+If internal revisions stop making progress and a fresh writer also fails to produce a satisfactory candidate, the main agent returns the best candidate with unresolved problems and waits for author direction. Operational parameters, such as iteration and reset limits, should be tunable through configuration, potentially a JSON file. Exact parameters and defaults remain to be developed. Configuration is compatible with the instruction-based implementation and does not itself require programmatic orchestration. Author authority over task scope and development-level transitions remains unchanged.
+
+Designing the evaluation inventory is deferred to a substantial development phase. That work includes revising the criteria and their grouping, defining minimally sufficient context for each evaluation, and specifying when each evaluation is appropriate. The groups suggested during the interview have not been accepted as the inventory.
+
+Delegation and scored evaluation are intended design choices. Their detailed implementation, context boundaries, and effectiveness remain to be established. The earlier concern about unreliable self-assessment still applies: explicit scoring must be designed to make judgments inspectable rather than merely produce numbers.
+
 ## Current scope and open questions
 
-The current task is to establish a shared understanding of the project. Development steps are deferred at the user's request. No replacement workflow, evaluation method, instruction architecture, or implementation has been agreed.
+The user has now requested an interview and an initial plan for future work. The earlier deferral of planning no longer applies. The immediate work is to clarify requirements and record a provisional plan; implementation details remain open.
 
-Open questions include the intended range of academic fields and document types, the balance between author interaction and autonomous work, how project knowledge should persist, and how writing quality and reliability should be assessed. The reasons for the reported quality difference between the earlier workflow and ChatGPT in chat mode also remain unresolved.
+The overall author interaction cycle is established. Internal iterations do not require author review at every step; a candidate is returned for review after the agent's iterative work. Internal evaluation does not itself constitute author acceptance. The conditions for asking a question during a cycle remain open.
+
+Open questions include typical text units, the details of context selection and persistence, evaluation groups and scoring, how review disagreements are presented to the author, and the precise stopping rules and configuration defaults. The fallback after unsuccessful revision and writer renewal is agreed: return the best candidate with unresolved problems and await author direction. The workflow is reusable within academic writing, and management initially belongs to the main agent. The reasons for the reported quality difference between the earlier workflow and ChatGPT in chat mode also remain unresolved.
+
+See `workflow-plan.md` for the evolving plan and interview record. This document records project understanding; that plan records unresolved design choices and future work.
