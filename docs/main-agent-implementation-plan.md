@@ -1,6 +1,6 @@
 # Main-agent implementation plan
 
-Status: stage 1 records and fixture workspace implemented, 2026-11-02; see [stage 1 results](stage-1-results.md). Stages 2–6 remain planned. No main-agent runtime instructions have been activated. See the [specification](main-agent-spec.md) and [testing plan](main-agent-test-plan.md).
+Status: stage 1 records and fixture workspace implemented and fixture-checked; stage 2 preparation instructions written but untested at the author's request. See [stage 1 results](stage-1-results.md) and [stage 2 implementation](stage-2-implementation.md). Stage 2 exit conditions remain unverified; stages 3–6 remain planned. Repository-wide routing is inactive. See the [specification](main-agent-spec.md) and [testing plan](main-agent-test-plan.md).
 
 ## 1. Deliverable and exclusions
 
@@ -12,7 +12,7 @@ The substantive evaluation inventory and final writing guidance are separate dev
 
 ## 2. Proposed file responsibilities
 
-These paths describe future implementation, not files already present:
+This table describes responsibilities across the intended implementation. Stage 2 supplies `instructions/` and preparation templates; later-stage paths remain proposals:
 
 | Artifact | Responsibility |
 | --- | --- |
@@ -46,6 +46,8 @@ Exit condition: one concrete request can be represented without ambiguity about 
 Testing: prepare fixtures for T01 and T06 and validate their records and provenance. No management case is counted as passed before its required behavior is implemented and observed.
 
 ### Stage 2: implement the manager's task and context preparation
+
+Implementation written, testing deferred by the author. The [manual entry point](../instructions/README.md) invokes preparation without activating repository-wide routing. See [implementation details and limitations](stage-2-implementation.md).
 
 Write routing and manager instructions for task interpretation, source selection, current-state recovery, and context assembly. Implement the agreed explicit-source retrieval rule. Add a context-request procedure rather than granting broad project search to every worker.
 

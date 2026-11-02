@@ -156,3 +156,9 @@ These decisions are incorporated in the draft specification. Detailed management
 ### Stage 1 implementation and fixture storage
 
 The author authorized committing the design and implementing stage 1. Commit `8852e44` records the design baseline. For the test setup, the author chose tracked curated excerpts with source hashes and locations while keeping the complete supplied archive local. T01/T06 record examples, source selections, a path map, workspace reconstruction, and preparation checks are implemented. No management case is counted as executed or passed at this stage.
+
+### Stage 2 implementation; testing deferred
+
+Stage 1 was committed as `1f7f48d`. The author authorized implementing stage 2 and explicitly instructed: "don't test yet. ask me if needed". The implementation supplies a manual preparation entry point, manager/source-selection instructions, shared level and retrieval-boundary modules, and assignment/preparation/context-request templates. It selects complete applicable instruction modules and coherent source excerpts with provenance. Repository-wide routing remains inactive. No tests or agent trials were run during this implementation; stage exit conditions remain unverified.
+
+For later stage 2 testing, the discussed baseline is eight scenarios: four full context cases (T06, T07, T22, T23), four partial probes (T01, T02, T03, T17), and affected reruns after corrections. Review the first two completed examples with the author, including actual packets and the operator's assessment. Seek author input on consequential interpretation, scientific-context sufficiency, and unsettled policies rather than routine mechanical checks. See [stage 2 implementation](docs/stage-2-implementation.md).

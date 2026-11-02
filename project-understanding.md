@@ -76,7 +76,7 @@ Delegation and scored evaluation are intended design choices. Their detailed imp
 
 ## Current scope and open questions
 
-The initial interview established the main architectural choices. The main-agent specification and implementation/testing plans were committed as `8852e44`. The author then authorized stage 1 implementation: record contracts and a portable fixture workspace for T01 and T06. See [stage 1 results](docs/stage-1-results.md), [implementation plan](docs/main-agent-implementation-plan.md), and [testing plan](docs/main-agent-test-plan.md). No main-agent runtime instructions have been activated.
+The initial interview established the main architectural choices. The main-agent specification and implementation/testing plans were committed as `8852e44`, and stage 1 records/fixtures as `1f7f48d`. The author then authorized stage 2 implementation while explicitly deferring testing. Preparation instructions and supporting templates are now written; their behavior and stage exit conditions remain unverified. See [stage 1 results](docs/stage-1-results.md), [stage 2 implementation](docs/stage-2-implementation.md), [implementation plan](docs/main-agent-implementation-plan.md), and [testing plan](docs/main-agent-test-plan.md). Repository-wide routing remains inactive; preparation has a manual entry point.
 
 The author supplied `_old/paper/` and `_old/work_notes/` for developing the new testing setup. Selected manuscript sources, intermediate results, terminology, extracts, and review records have been inspected to ground the test plan. They remain historical fixtures, not accepted specifications or gold-standard writing outputs.
 

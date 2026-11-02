@@ -2,6 +2,8 @@
 
 This is an offline fixture setup for an instruction-based writing workflow. It does not dispatch agents, select the final worker context, rewrite manuscript text, or implement the substantive evaluation inventory.
 
+Stage 2 [preparation instructions](../instructions/README.md) are now written but untested. The author deferred testing during implementation. The commands below exercise stage 1 infrastructure; they do not execute or validate the new manager instructions. New stage 2 cases and fresh-agent runs remain to be prepared when testing is authorized.
+
 Requires Python 3.8 or later; standard library only. Run commands from the repository root:
 
 ```powershell

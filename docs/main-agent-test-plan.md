@@ -1,6 +1,6 @@
 # Main-agent testing plan
 
-Status: stage 1 T01/T06 fixtures and preparation checks implemented, 2026-11-02; see [stage 1 results](stage-1-results.md) and [test setup](../tests/README.md). Management cases have not been executed against a new main-agent implementation. Related documents: [specification](main-agent-spec.md) and [implementation plan](main-agent-implementation-plan.md).
+Status: stage 1 T01/T06 fixtures and preparation checks implemented; see [stage 1 results](stage-1-results.md) and [test setup](../tests/README.md). Stage 2 [preparation instructions](stage-2-implementation.md) are written, but testing is deferred at the author's request. Management cases have not been executed against the new instructions. Related documents: [specification](main-agent-spec.md) and [implementation plan](main-agent-implementation-plan.md).
 
 ## 1. What the tests must establish
 
