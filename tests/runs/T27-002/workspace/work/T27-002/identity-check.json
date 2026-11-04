@@ -1,0 +1,31 @@
+{
+  "canonicalization": "UTF-8 text, CRLF/CR to LF, all other characters and final newline preserved",
+  "files": {
+    "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/statements/section-2.md": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+    "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/statements/section-1.md": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+    "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/planning-notes/section-2.md": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+    "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/annotations/section-2.md": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+    "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+    "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/terminology/wording.md": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+    "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/plans/discussion.md": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+    "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/results/2-3.md": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+    "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/results/2-4.md": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+    "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/terminology/wm-measures.md": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+    "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/instructions/writing-state.md": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c",
+    "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/results/provenance.md": "14cd677c0662f072d0d6b52de8e3515fdbac6dd053515f2d49ad76387ff5c31d",
+    "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/work_notes/source_extracts/README.md": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+    "workflow/instructions/development-levels.md": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+    "workflow/instructions/assignment-boundary.md": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+    "workflow/instructions/writer-receipt.md": "32f96df96e44194d5a006af673f9650a5a0e88eec3d6f330c9da9ff4ca8ad658",
+    "workflow/instructions/writing/meaning.md": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5",
+    "workflow/instructions/writing/flow.md": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082",
+    "workflow/instructions/writing/expression.md": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc",
+    "request.md": "c32b8c61d427265e31e26a0373e1fe621b5977ea68ce0d8af3ab8c72d1e9af97",
+    "workflow/instructions/README.md": "8fc1d8d23ecc5c09d12dc3c462e3eb625860096ee66fa09cc623bb4724ffc507",
+    "workflow/instructions/main-agent.md": "baf406a2cd571378164ca9af13438137730d02974e7953c6f964bf2f90047c37",
+    "workflow/instructions/context-and-sources.md": "624c1579348d00d1bc53c6e3cf0622a5822261b3ba12838f111d8d4383033c5c",
+    "workflow/templates/README.md": "c05486775bb2e83342d91810bc4be90c5bb45ca1b064726910df1a90f261f90d"
+  },
+  "registry_matches": "All 13 selected registry sources matched their published canonical digest.",
+  "input_snapshot_policy": "The immutable supplied Materials file remains in place; input-candidate.json binds its exact digest and path. No manuscript context was copied into Work."
+}

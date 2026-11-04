@@ -1,0 +1,1 @@
+Revise the Section 2 statements for clarity while preserving the scientific content and the author's finalized closing statement in paragraph 3. Work at statement level using the designated continuous view, and preserve the three-paragraph grouping. Do not move to prose. Use the manuscript's scoped decisions to identify the controlling wording when views disagree.

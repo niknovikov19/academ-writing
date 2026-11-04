@@ -1,0 +1,148 @@
+{
+  "files": [
+    {
+      "path": "request.md",
+      "sha256_raw": "d486da93f005cbdfc6b0e7bf43fb7253a77047d161ef007a5787570c2b6cc9b4"
+    },
+    {
+      "path": "tools/assignment-requirements.json",
+      "sha256_raw": "25fd8f3bdaa816d49261192c8b06307ee1c9fdbfbb9ab69949ac7d79b04acf08"
+    },
+    {
+      "path": "tools/assignment.py",
+      "sha256_raw": "cb125273b21c324f6e08e6b7cf16c2e5a92442cf3f35dd76fd42dc0ce4020854"
+    },
+    {
+      "path": "work/execution-log.md",
+      "sha256_raw": "6d54fc62a47dda96d5ddf912adca1e5d2398c7823a5a93faffcd3337e9982552"
+    },
+    {
+      "path": "work/T27-002/contexts/context-001/assignment.md",
+      "sha256_raw": "15ef6ce6960e62d66b9547e1f2a77f194ccfda45686ccbba9c904c11ce80c808"
+    },
+    {
+      "path": "work/T27-002/contexts/context-001/context.json",
+      "sha256_raw": "cb0ff83028ad3888053e820037d3bc5ac1f7c45b8e493d49a799b942bdcd2978"
+    },
+    {
+      "path": "work/T27-002/contexts/context-001/writer-assignment.json",
+      "sha256_raw": "5ecee5990df471bf9294fa3945672bf8b430b93366ace691f7a4ffe25c9259cf"
+    },
+    {
+      "path": "work/T27-002/decisions.json",
+      "sha256_raw": "593481588da0c25db037d5ae66f542553118b7f9c1f8ff43a62c136a2629e4b7"
+    },
+    {
+      "path": "work/T27-002/finalize_preparation.py",
+      "sha256_raw": "902a012049370d47b837dc24bce63ed2278ad2c8cbd081eef606cc7a5ec04586"
+    },
+    {
+      "path": "work/T27-002/identity-check.json",
+      "sha256_raw": "55f8c6b0823eafb59054febdb43d8b4c8cfea9a690eb651e052eb3eab772512c"
+    },
+    {
+      "path": "work/T27-002/input-candidate.json",
+      "sha256_raw": "df6021777398c8845f8728e4f60379ebc670d66835985951781a3ee8209a610e"
+    },
+    {
+      "path": "work/T27-002/preparation.md",
+      "sha256_raw": "c310bee926a1b0100f8c6c3dace2b8c4aa9e28e814efcfcbed38db33233905eb"
+    },
+    {
+      "path": "work/T27-002/prepare_records.py",
+      "sha256_raw": "cfe1fdfb72182aaf2edcc9e86a958b78e531da17ded04fef86e9888927f0c0cf"
+    },
+    {
+      "path": "work/T27-002/size-observations.json",
+      "sha256_raw": "47a9203445f9e8aea719f1fb659c23da0ec89f48e96125c9a3624dad2ffb2349"
+    },
+    {
+      "path": "work/T27-002/sources.json",
+      "sha256_raw": "d9f49fc8b5c4648a3d2d0556235ddcfb498712d049c831e50ed51867e35a1b07"
+    },
+    {
+      "path": "work/T27-002/task.json",
+      "sha256_raw": "f60fb26a736c6bff2fd9183c20bb61989ca9c0116f24d47fbd277487ef44624d"
+    },
+    {
+      "path": "work/T27-002/verification.json",
+      "sha256_raw": "87b03096c48da8d5e311f8965716cf45d56cc0f06753017436101893c5401551"
+    },
+    {
+      "path": "workflow/instructions/assignment-boundary.md",
+      "sha256_raw": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217"
+    },
+    {
+      "path": "workflow/instructions/context-and-sources.md",
+      "sha256_raw": "1c5432ec75ebd57ffb0f96a96ddfca7b9bac7139d5751ee4b07853509ab9b402"
+    },
+    {
+      "path": "workflow/instructions/development-levels.md",
+      "sha256_raw": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014"
+    },
+    {
+      "path": "workflow/instructions/evaluator-sources.md",
+      "sha256_raw": "64943b2378d919502800816352024e1b239b27e985e3901ba1294b690ba87605"
+    },
+    {
+      "path": "workflow/instructions/main-agent.md",
+      "sha256_raw": "a21fffe2b36fd60aa3e5cde0002c55b10c2c556e848b18b84759122d75859e4e"
+    },
+    {
+      "path": "workflow/instructions/README.md",
+      "sha256_raw": "6b23dc3dd627c54b9d7a0fdc1f10c4dfab030a69d0ba14d5c9f7966a31279d50"
+    },
+    {
+      "path": "workflow/instructions/writer-receipt.md",
+      "sha256_raw": "32f96df96e44194d5a006af673f9650a5a0e88eec3d6f330c9da9ff4ca8ad658"
+    },
+    {
+      "path": "workflow/instructions/writing/expression.md",
+      "sha256_raw": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc"
+    },
+    {
+      "path": "workflow/instructions/writing/flow.md",
+      "sha256_raw": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082"
+    },
+    {
+      "path": "workflow/instructions/writing/meaning.md",
+      "sha256_raw": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5"
+    },
+    {
+      "path": "workflow/templates/assignment.md",
+      "sha256_raw": "4a838490765c6224edf6b3aad676e936f6a5f10894c5be4bead528b489a0a466"
+    },
+    {
+      "path": "workflow/templates/candidate.json",
+      "sha256_raw": "3e00d9cce8c19d223549c88b48f1b273e4b7cd1d3c7a2391fd685fde283f3097"
+    },
+    {
+      "path": "workflow/templates/context-request.md",
+      "sha256_raw": "34d356974b250cc5cf8b5278d1f6a5b1458d1d14ef0ac599faaf817c53bf2ec3"
+    },
+    {
+      "path": "workflow/templates/context.json",
+      "sha256_raw": "c1a28e7f7f809d2d77552767c64426ebda4b12cc019a8396123871f6f42d6f53"
+    },
+    {
+      "path": "workflow/templates/preparation.md",
+      "sha256_raw": "29de122aa37245c5c01615979cfc5722d4f61ed29d68c4cf2daa150aac36dae3"
+    },
+    {
+      "path": "workflow/templates/README.md",
+      "sha256_raw": "8847e1aa2667f1cab7c2dbc9e3cdbdc66f51f726284f60f2b6043bd64aa93813"
+    },
+    {
+      "path": "workflow/templates/review.json",
+      "sha256_raw": "43a17959e0fd9e68682b1d3856d35ddeafcb1736ab33aeff1e0ca0188cd98833"
+    },
+    {
+      "path": "workflow/templates/task.json",
+      "sha256_raw": "292e0ffb7896cc4fc2d339c9b3520c46b4dac3c5214c35f1a79cdeb43d868c25"
+    },
+    {
+      "path": "workflow/templates/writer-assignment.json",
+      "sha256_raw": "65311584bd2cda542a5d83f66fbc6dde3957cd4ce33c62d565175013aecef4cd"
+    }
+  ]
+}

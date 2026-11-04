@@ -1,0 +1,169 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "s2-writer-v1",
+  "task_id": "section-2-clarity",
+  "role": "writer",
+  "candidate_id": "s2-input-846636df57e4",
+  "operation": "revise",
+  "output_level": "statements",
+  "scope_ref": "work/section-2-clarity/task.json#/target",
+  "assignment_ref": "work/section-2-clarity/contexts/writer-v1/writer-assignment.json",
+  "guidance_refs": [
+    {
+      "module_id": "instructions-development-levels",
+      "version": "0.1",
+      "path": "workflow/instructions/development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "reason": "Mandatory shared writer instruction, linked whole."
+    },
+    {
+      "module_id": "instructions-assignment-boundary",
+      "version": "0.2",
+      "path": "workflow/instructions/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "reason": "Mandatory shared writer instruction, linked whole."
+    },
+    {
+      "module_id": "instructions-writer-receipt",
+      "version": "0.3",
+      "path": "workflow/instructions/writer-receipt.md",
+      "content_sha256_lf": "32f96df96e44194d5a006af673f9650a5a0e88eec3d6f330c9da9ff4ca8ad658",
+      "reason": "Mandatory shared writer instruction, linked whole."
+    },
+    {
+      "module_id": "instructions-writing-meaning",
+      "version": "0.2",
+      "path": "workflow/instructions/writing/meaning.md",
+      "content_sha256_lf": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5",
+      "reason": "Mandatory shared writer instruction, linked whole."
+    },
+    {
+      "module_id": "instructions-writing-flow",
+      "version": "0.2",
+      "path": "workflow/instructions/writing/flow.md",
+      "content_sha256_lf": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082",
+      "reason": "Mandatory shared writer instruction, linked whole."
+    },
+    {
+      "module_id": "instructions-writing-expression",
+      "version": "0.2",
+      "path": "workflow/instructions/writing/expression.md",
+      "content_sha256_lf": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc",
+      "reason": "Mandatory shared writer instruction, linked whole."
+    }
+  ],
+  "entries": [
+    {
+      "source_id": "section-2-statements",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/statements/section-2.md",
+      "location": "2. State-dependent mean-rate shifts in a working-memory model",
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "reason": "Designated revision input; final manual closing statement is protected."
+    },
+    {
+      "source_id": "section-1-statements",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/statements/section-1.md",
+      "location": "1.2. Harmonic balance of oscillatory and mean responses",
+      "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "reason": "Preceding same-level argument and Section 1-to-2 transition."
+    },
+    {
+      "source_id": "section-2-statements-notes",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/planning-notes/section-2.md",
+      "location": "Section contract",
+      "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+      "reason": "Focused paragraph contract and scoped structure."
+    },
+    {
+      "source_id": "section-2-statements-annotations",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/annotations/section-2.md",
+      "location": null,
+      "content_sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "reason": "Separate paragraph purposes and statement roles; not an alternative wording authority."
+    },
+    {
+      "source_id": "terminology-model-and-rate-shifts",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "location": null,
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "reason": "Terminology for states, regimes, mean-rate shifts and tuning."
+    },
+    {
+      "source_id": "discussion-plan",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/plans/discussion.md",
+      "location": "Governing paper-level logic",
+      "content_sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "reason": "Broader Discussion argument and destinations of detailed functional findings; old Section 2 structure excluded."
+    },
+    {
+      "source_id": "terminology-wm-measures",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/terminology/wm-measures.md",
+      "location": null,
+      "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "reason": "Evidence-proximal meanings of the measures mentioned in paragraph 2."
+    },
+    {
+      "source_id": "terminology-wording",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/terminology/wording.md",
+      "location": "Preferred and avoided formulations",
+      "content_sha256_lf": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+      "reason": "Established wording relevant to clarity revision."
+    },
+    {
+      "source_id": "results-2-1",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/results/2-1.md",
+      "location": "2.1 Estimation of oscillation-induced firing rate shift with harmonic balance method",
+      "content_sha256_lf": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319",
+      "reason": "Method and monostable sign-change context."
+    },
+    {
+      "source_id": "results-2-3",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/results/2-3.md",
+      "location": "2.3 Working memory model",
+      "content_sha256_lf": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "reason": "Current-circuit account supporting paragraph 1 and state-dependence illustration."
+    },
+    {
+      "source_id": "results-2-4",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/results/2-4.md",
+      "location": "2.4 Effects of alpha and gamma oscillations on WM retention",
+      "content_sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "reason": "Time-averaged geometry, state existence and critical tonic-input context."
+    }
+  ],
+  "decision_ids": [
+    "s2-current-request",
+    "s2-final-manual-closing",
+    "s2-three-paragraphs",
+    "s2-contribution-scope"
+  ],
+  "reading": {
+    "mode": "guided",
+    "allowed_sources": null
+  },
+  "exclusions": [
+    {
+      "category": "Historical task/evaluation records and Section 3 repair instructions",
+      "reason": "Not applicable to this Section 2 clarity preparation."
+    },
+    {
+      "category": "Prose artifacts and alternative/newer views",
+      "reason": "Current request designates continuous statements; no prose progression."
+    },
+    {
+      "category": "Source-administration inventories",
+      "reason": "Retained by management; specific limitations appear beside relevant Results links."
+    }
+  ],
+  "size": {
+    "method": "Canonical LF Unicode character counts and whitespace-split word counts of whole linked files; links do not establish whole-file writer reads.",
+    "value": {
+      "linked_manuscript_characters": 98031,
+      "linked_manuscript_words": 13299,
+      "linked_instruction_characters": 8495,
+      "linked_instruction_words": 1185
+    },
+    "policy": "undecided"
+  }
+}

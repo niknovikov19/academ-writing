@@ -1,0 +1,22 @@
+{
+  "method": "Python len(unicode text), LF normalized; words split on whitespace; full referenced files, deduplicated. These are potential linked material, not observed writer reads.",
+  "linked_material": {
+    "characters": 113506,
+    "whitespace_delimited_words": 15464,
+    "files": 19
+  },
+  "generated_brief": {
+    "characters": 4043,
+    "whitespace_delimited_words": 445,
+    "files": 1
+  },
+  "management_records": {
+    "characters": 38746,
+    "whitespace_delimited_words": 3344,
+    "files": 7
+  },
+  "actual_writer_reads": null,
+  "actual_manager_visible_total": null,
+  "exact_tokens": null,
+  "numeric_policy": "undecided"
+}

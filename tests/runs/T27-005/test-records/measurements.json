@@ -1,0 +1,28 @@
+{
+  "brief_words": 418,
+  "brief_characters": 3837,
+  "groups": {
+    "start_here": {
+      "files": 4,
+      "characters": 27761,
+      "paths": [
+        "manuscript/documents/annotations/section-2.md",
+        "manuscript/documents/planning-notes/section-2.md",
+        "manuscript/documents/statements/section-1.md",
+        "manuscript/documents/terminology/model-and-rate-shifts.md"
+      ]
+    },
+    "consult_as_needed": {
+      "files": 5,
+      "characters": 61588,
+      "paths": [
+        "manuscript/documents/plans/discussion.md",
+        "manuscript/documents/results/2-3.md",
+        "manuscript/documents/results/2-4.md",
+        "manuscript/documents/terminology/wm-measures.md",
+        "manuscript/documents/terminology/wording.md"
+      ]
+    }
+  },
+  "limits": "Full linked files, not actual reads or model context; manager log is self-report. No writer ran."
+}

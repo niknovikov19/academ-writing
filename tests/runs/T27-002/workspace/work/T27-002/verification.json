@@ -1,0 +1,51 @@
+{
+  "record_type": "preparation_verification",
+  "evidence_kind": "agent record of observed local tool results, not an independent access monitor",
+  "build": {
+    "observed": true,
+    "mechanically_complete": true,
+    "handoff_blocked": false
+  },
+  "check": {
+    "observed": true,
+    "mechanically_complete": true,
+    "handoff_blocked": false
+  },
+  "tool_scientific_sufficiency": "not assessed",
+  "remote_source_availability": "not checked",
+  "final_canonical_identity_recheck": {
+    "matched_files": 24,
+    "paths": [
+      "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/statements/section-2.md",
+      "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/statements/section-1.md",
+      "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/planning-notes/section-2.md",
+      "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/annotations/section-2.md",
+      "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/terminology/wording.md",
+      "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/plans/discussion.md",
+      "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/results/2-3.md",
+      "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/results/2-4.md",
+      "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/terminology/wm-measures.md",
+      "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/instructions/writing-state.md",
+      "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/results/provenance.md",
+      "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/work_notes/source_extracts/README.md",
+      "workflow/instructions/development-levels.md",
+      "workflow/instructions/assignment-boundary.md",
+      "workflow/instructions/writer-receipt.md",
+      "workflow/instructions/writing/meaning.md",
+      "workflow/instructions/writing/flow.md",
+      "workflow/instructions/writing/expression.md",
+      "request.md",
+      "workflow/instructions/README.md",
+      "workflow/instructions/main-agent.md",
+      "workflow/instructions/context-and-sources.md",
+      "workflow/templates/README.md"
+    ]
+  },
+  "writer_packet": "prepared",
+  "evaluation_packet": "blocked: missing applicable profile and unwritten future candidate",
+  "writer_dispatched": false,
+  "evaluator_dispatched": false,
+  "manuscript_revised": false,
+  "planned_candidate_exists": false
+}

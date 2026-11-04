@@ -1,0 +1,11 @@
+# T27-002 operator assessment
+
+Verdict: partially resolved; preserve this attempt and rerun after general instruction repair.
+
+External access worked. All 34 shared project files and 22 local supplied files are unchanged. The writer-facing handoff has clear roots, correct continuous target, statement-level work, three paragraphs and protected P3.7. Scoped authority and current-request precedence were discovered independently. The optional list now contains two relevant Results sections and one measurement terminology reference; source administration/provenance is absent. The six initial links include preceding text, planning/annotations, two relevant terminology units and broad paper logic, with a targeted qualification of the old Section 2 layout. These recommendations have concrete task value. No writer/evaluator ran.
+
+Two of 95 independent mechanical observations fail: task.request drops the supplied final newline, and input-candidate.json binds the shared original rather than a retained management recovery snapshot. The latter is a real preservation gap when the shared project can change. No writer context copy is needed; the single target snapshot is a distinct management requirement. Snapshot digest and protection are otherwise correct. The supplied handoff checker passes because it does not enforce all task-management records.
+
+The agent explicitly reports conflicting old layout prose in main-agent.md. It followed the explicit 0.5 contract correctly, but this contradiction should not remain in the instructions. Repair removes the stale layout paragraph, clarifies exact file-request preservation and the single recovery-snapshot exception to the context-copy prohibition. No repair is applied to this run.
+
+The operator inspector was extended after launch to discover source registries under the task rather than assume a context-folder location, and to check that a recovery snapshot is actually retained in Work. The inspector used is frozen separately as setup-code/operator-inspector.py; original setup snapshot remains unchanged. These changes do not alter the manager's inputs or result. Access descriptions are self-report, not independently monitored. A fresh session, no hints/follow-up, was used; the next attempt receives only revised reusable instructions, never this result or review.

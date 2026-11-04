@@ -1,0 +1,17 @@
+{
+  "record_version": "0.1",
+  "record_type": "review",
+  "review_id": null,
+  "task_id": null,
+  "candidate_id": null,
+  "candidate_sha256_lf": null,
+  "context_id": null,
+  "profile": {"id": null, "version": null},
+  "evaluator_id": null,
+  "coverage": {"assessed": [], "inapplicable": [], "not_assessed": []},
+  "scores": [],
+  "findings": [],
+  "disposition": null,
+  "sources_used": [],
+  "unavailable_evidence": []
+}

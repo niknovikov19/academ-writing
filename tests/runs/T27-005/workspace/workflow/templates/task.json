@@ -1,0 +1,19 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": null,
+  "manuscript_id": null,
+  "status": "scoped",
+  "preceding_task_id": null,
+  "request": null,
+  "operation": null,
+  "input_level": null,
+  "output_level": null,
+  "target": {"source_id": null, "view": null, "editable_spans": [], "protected_spans": []},
+  "authority": {"source_ids": [], "decision_ids": [], "unresolved_conflicts": []},
+  "output": {"mode": "separate_candidate", "path": null},
+  "context_ids": [],
+  "evaluation": {"profile_refs": [], "status": "not_configured"},
+  "configuration_ref": null,
+  "progress": {"candidate_id": null, "writer_id": null, "review_round": 0, "revisions": 0, "writer_resets": 0, "unresolved_issues": [], "next_action": null}
+}

@@ -1,0 +1,11 @@
+{
+  "path": "C:\\Users\\aleks\\.codex\\sessions\\2026\\11\\03\\rollout-2026-11-03T22-42-00-01a1a4a6-3995-75b3-9d53-f361b536e0f5.jsonl",
+  "session_id": "01a1a4a6-3995-75b3-9d53-f361b536e0f5",
+  "agent": "/root/t27_005_manager",
+  "runtime_configuration": [
+    {
+      "model": "gpt-6.1-sol",
+      "effort": "medium"
+    }
+  ]
+}

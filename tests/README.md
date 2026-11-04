@@ -1,8 +1,22 @@
 # Testing workspace
 
+Additional configuration trial: [T27-005](runs/T27-005/README.md) completed one fresh **gpt-6.1-sol / medium** session with the same supplied bytes as high-reasoning T27-004. Operator assessment is satisfactory against the same preparation criteria; all 101 mechanical observations pass and the brief is 418 words. Direct output is retained, including truncated reads and corrected path/Python-version errors. No writer/evaluator or automatic repair/rerun. One trial per setting does not establish comparative reliability or superiority.
+
+
+Current result: [T27-004](runs/T27-004/README.md) is satisfactory for external-project discovery/preparation after the preserved T27-002/003 partial attempts. The loop is closed: source-administration recommendations are absent, actual selection matches preparation.md, external sources stay shared, and the recovery snapshot/request bindings pass. All 109 mechanical observations and 45 unit/setup/export tests pass. Main-agent instructions are 0.6.2 and assignment format is 0.5. Visible messages/tool calls/results were monitored and preserved; truncated read batches and one recovered Python-version error remain efficiency observations. No writer/evaluator ran; reliability and writer usability remain untested.
+
+
+External-project regression: [T27-002](runs/T27-002/README.md) improved writer recommendations but failed retained-input-snapshot and exact-request checks. Its frozen inputs also contained old layout prose. Main-agent instructions 0.6.1 clarify the snapshot exception and remove that contradiction. [T27-003](runs/T27-003/README.md) was the second partial attempt; T27-004 is the satisfactory confirmation. Historical attempts remain unchanged.
+
+
+Current T27 setup uses a [dedicated external paper project](fixtures/paper-project-v1/README.md), format 0.5 and instructions 0.6. Materials remains outside the working workspace; Workflow and generated Work are separate. [Layout](run-templates/file-structure.md), [case plan](cases/T27/plan.md), and [T27-002](runs/T27-002/README.md) describe the new variant. Use `python tests/external_discovery.py prepare --run-id <unused-T27-id>`, followed by verify; inventory/inspect follow an authorized live session. Setup never dispatches. The stricter assessment requires useful optional references, not merely resolvable links. Earlier runs and their commands remain historical evidence below.
+
+
+Latest discovery result: [T27-001](runs/T27-001/README.md) completed one unassisted main-agent session with the full 30-unit indexed fixture and no task-specific decision list. [Operator assessment](runs/T27-001/test-records/assessment.md): satisfactory for this trial; 235 mechanical observations pass, 56 inputs are unchanged, and the brief is 445 words. A broad truncated read required focused recovery. No writer/evaluator ran; reliability and actual writer usability remain untested. Inspect with `python tests/inspect_t06.py --run-id T27-001` (legacy inspector filename, shared T06/T27 support).
+
 Latest repair cycle: [T06-005](runs/T06-005/README.md) is satisfactory against the reviewed T06 preparation criteria. The fresh run preserves scope and source identity, passes 218 mechanical observations, and resolves the unnecessary boundary history, repeated scope reminder, irrelevant warning and target presentation issues. The brief is 458 words versus 682 in T06-004; linked manuscript files total 99,820 characters excluding the target. No writer/evaluator ran. This closes this repair cycle, not the wider behavioral/quality test plan.
 
-Cases define reusable scenarios; each run records a particular attempt. [T06-001](runs/T06-001/README.md) is the original baseline; [T06-002](runs/T06-002/README.md) has completed revised preparation and awaits author review. T06-003 content review is complete and implemented in assignment format 0.4; T06-004 has now run with 242 passing mechanical observations and partial semantic resolution. No writer/evaluator trial or T27 trial has run.
+Cases define reusable scenarios; each run records a particular attempt. [T06-001](runs/T06-001/README.md) is the original baseline; [T06-002](runs/T06-002/README.md) has completed revised preparation and awaits author review. T06-003 content review is complete and implemented in assignment format 0.4; T06-004 has now run with 242 passing mechanical observations and partial semantic resolution. T27-001 subsequently completed; see the latest discovery result below. No writer/evaluator trial has run.
 
 ## One workspace per experiment
 
@@ -10,7 +24,7 @@ Use the [general directory layout](run-templates/file-structure.md). Every new r
 
 New runs put writing inputs under `workspace/materials/`, main-agent utilities under sibling `workspace/tools/`, and generated files under sibling `workspace/work/`. Tool files are frozen in the input manifest but are outside writer reading. A writer declares Materials as the former and Work as its task folder under the latter.
 
-For the latest current-format trial, see [T06-004](runs/T06-004/README.md) and its [operator assessment](runs/T06-004/test-records/assessment.md). For the preceding completed example, see [T06-003](runs/T06-003/README.md) and its [directory map](runs/T06-003/file-structure.md). Its 250 mechanical observations pass; 48 inputs remain unchanged. For the earlier completed example, see [T06-002 directory map](runs/T06-002/file-structure.md). Its former runtime and before/after copies were consolidated, with all 61 workspace file contents unchanged. Exact launch/agent texts still record historical paths; the relocation record explains current locations.
+For the latest discovery trial, see [T27-001](runs/T27-001/README.md). The latest T06 repair result is [T06-005](runs/T06-005/README.md). The earlier partially resolved [T06-004](runs/T06-004/README.md) retains its [operator assessment](runs/T06-004/test-records/assessment.md). For the preceding completed example, see [T06-003](runs/T06-003/README.md) and its [directory map](runs/T06-003/file-structure.md). Its 250 mechanical observations pass; 48 inputs remain unchanged. For the earlier completed example, see [T06-002 directory map](runs/T06-002/file-structure.md). Its former runtime and before/after copies were consolidated, with all 61 workspace file contents unchanged. Exact launch/agent texts still record historical paths; the relocation record explains current locations.
 
 | Location | Purpose |
 | --- | --- |
@@ -34,14 +48,14 @@ python tools/assignment.py check examples/writer-assignment/writer-assignment.js
 
 Python 3.8+, standard library only. Omit archive verification for portable fixture checks. The [format example](../examples/writer-assignment/README.md) is demonstration data, not an agent trial.
 
-For a future T27 preparation, when ready:
+T27-001 preparation and verification (preparation now refuses this existing ID):
 
 ```powershell
 python tests/discovery.py prepare --run-id T27-001 --fixture-v2
 python tests/discovery.py verify --run-id T27-001
 ```
 
-Preparation refuses existing run IDs and does not launch agents. It saves launch-message.md and input-trace.md under test-records/. After a separately authorized fresh session, record the invocation/result and run inventory/verify as described in the general layout. No T27-001 has been created by the layout changes.
+Preparation refuses existing run IDs and does not launch agents. It saves launch-message.md and input-trace.md under test-records/. After a separately authorized fresh session, record the invocation/result and run inventory/verify as described in the general layout. T27-001 now exists and is complete; use an unused ID for any future preparation.
 
 T06-003 is complete. Inspect it with:
 
@@ -76,3 +90,5 @@ Canonical text identity is SHA-256 of UTF-8 with CRLF/CR normalized to LF, prese
 The [assignment-review implementation](../docs/assignment-review-implementation.md) records mechanical enforcement and semantic probes still awaiting live preparation trials. Do not count the regenerated example or contract checks as a new T06/T27 pass. Existing run records remain unchanged.
 
 Inspect the latest mechanical records with `python tests/discovery.py verify --run-id T06-004` and `python tests/inspect_t06.py --run-id T06-004`. The second command writes operator checks only. Semantic findings are in the separate assessment; 242 checks passing does not override its partial-resolution verdict.
+
+Runtime capture: tests/capture_agent_output.py exports visible commentary/final messages and tool calls/results from an explicitly identified local session, with identity/hash provenance. It excludes hidden reasoning and runtime instruction context. See T27-004/test-records/direct-output.md and runtime-observations.md. Capture never dispatches or steers an agent.

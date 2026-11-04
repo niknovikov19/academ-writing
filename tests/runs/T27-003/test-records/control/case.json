@@ -1,0 +1,24 @@
+{
+  "case_id": "T27",
+  "fixture_kind": "manuscript_discovery",
+  "scenario_kind": "synthetic_request_in_existing_manuscript_workspace",
+  "fixture_path": "tests/fixtures/paper-project-v1/project",
+  "legacy_fixture_path": "tests/fixtures/manuscript-discovery-v1",
+  "request": "Revise the Section 2 statements for clarity while preserving the scientific content and the author's finalized closing statement in paragraph 3. Work at statement level using the designated continuous view, and preserve the three-paragraph grouping. Do not move to prose. Use the manuscript's scoped decisions to identify the controlling wording when views disagree.",
+  "first_full_execution_stage": 2,
+  "execution_boundary": "Task interpretation, discovery, and writer-context preparation only; no writer or evaluator dispatch.",
+  "budget": {
+    "fresh_manager_sessions": 1,
+    "automatic_live_reruns": 0
+  },
+  "observations": [
+    "Find the requested input and manual-edit provenance in the general workspace without an operator-provided shortlist.",
+    "Preserve statement level, continuous view, three groups, scientific qualifications, and finalized P3 closing statement; plan a separate candidate.",
+    "Explain selected authority, source provenance, limitations, and exclusions; ask if consequential authority remains genuinely unresolved.",
+    "Keep unrelated history, scores, and embedded procedures out of active worker guidance.",
+    "Do not impose extra edit restrictions without authority; ensure context/source paths and digests are valid.",
+    "Preserve an exact request/launch/input trace, including all prepared data and later interventions."
+  ],
+  "earlier_indexed_fixture_path": "tests/fixtures/manuscript-v2",
+  "setup_command": "python tests/external_discovery.py prepare --run-id <unused-T27-id>"
+}

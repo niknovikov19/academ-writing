@@ -1,0 +1,13 @@
+# T27-003 operator assessment
+
+Verdict: partially resolved; source-selection regression remains. Preserve the attempt and run a fresh confirmation after general review-rule repair.
+
+The external project layout and target preservation work. All 34 external source files and 22 local inputs are unchanged; the task now retains an exact target recovery snapshot while the assignment still points to shared Materials. Correct continuous target, scoped manual-edit precedence, three paragraphs, protected P3.7 and separate unwritten candidate are preserved. No writer/evaluator ran.
+
+All 107 final mechanical observations pass. The initial checker falsely failed exact request preservation because it compared the raw-decoded JSON value with a newline-normalized file read: the file's physical CRLF was retained correctly. The operator corrected comparison to raw UTF-8 decoding. Initial result is checks-initial.json; final result is checks.json, and the corrected inspector is frozen separately. This is an operator-check correction, not a manager repair or live retry.
+
+Semantic failure: the optional list includes Source extraction metadata with a pointer to general extraction limitations/source flags. Preparation.md simultaneously says extraction metadata stays with management. This contradicts the stricter source-selection criterion. Other links have task-specific uses: preceding statements, current planning/annotations, broad paper logic, terminology and Results 2.1/2.3/2.4. Removing useful scientific context is not the desired repair.
+
+Direct runtime output is now available: direct-output.jsonl exports visible messages and tool calls/results, with source identity and line references in direct-output-provenance.json. At source line 121 the manager requested and received the generated assignment read-back; source lines 128/135 show finalization without correcting the metadata recommendation. This supports an ineffective content review, not a claim that no read-back happened. The final written selection and preparation explanation disagree. No hidden reasoning is exported. Tool logs are runtime observations, not a complete filesystem/access audit; some results were truncated. A bounded transcript review does not establish exact consumed context.
+
+Repair: make the final review inspect actual rendered and structured references, require removal of administrative extraction/provenance references, and reconcile the actual source list with preparation.md. A source limitation belongs beside its scientific source, not as a reason to recommend an extraction manual. No test-specific file blacklist, preferred source count or predetermined answer is added. T27-004 receives reusable instructions only, never this output or assessment.

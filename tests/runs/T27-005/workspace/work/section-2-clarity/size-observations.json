@@ -1,0 +1,28 @@
+{
+  "method": "Unicode characters and whitespace-separated words in UTF-8 LF text; full linked file sizes, not actual read counts",
+  "categories": {
+    "linked_full_files": {
+      "files": 16,
+      "characters": 102267,
+      "words": 13836
+    },
+    "generated_brief": {
+      "files": 1,
+      "characters": 3837,
+      "words": 418
+    },
+    "management_metadata": {
+      "files": 7,
+      "characters": 42030,
+      "words": 3630
+    }
+  },
+  "actual_read_counts": null,
+  "tokens": null,
+  "policy": "undecided",
+  "identity_recheck": {
+    "linked_bindings": 16,
+    "all_match": true,
+    "input_snapshot_matches": true
+  }
+}

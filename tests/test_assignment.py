@@ -41,6 +41,31 @@ class AssignmentChecks(unittest.TestCase):
     def save(self):
         self.path.write_text(json.dumps(self.record), encoding="utf-8")
 
+    def test_external_materials_and_separate_workflow(self):
+        project = self.root / 'paper-project'
+        project.mkdir()
+        shutil.copyfile(self.root / 'text.md', project / 'text.md')
+        workspace = self.root / 'runtime'
+        (workspace / 'workflow').mkdir(parents=True)
+        shutil.copytree(self.root / 'instructions', workspace / 'workflow/instructions')
+        (workspace / 'work/task/context').mkdir(parents=True)
+        self.record['record_version'] = '0.5'
+        self.record['folders'] = {'materials': project.as_posix(), 'workflow': 'workflow', 'work': 'work/task'}
+        self.path = workspace / 'work/task/context/writer-assignment.json'
+        self.save()
+        assignment.process('build', self.path, workspace)
+        assignment.process('check', self.path, workspace)
+        brief = self.path.with_name('assignment.md').read_text(encoding='utf-8')
+        self.assertIn('Workflow: instructions/', brief)
+        self.assertIn('Materials: text.md', brief)
+        self.record['target']['path'] = '../text.md'
+        with self.assertRaisesRegex(assignment.AssignmentError, 'traversal'):
+            assignment.validate(self.record, workspace)
+        self.record['target']['path'] = 'text.md'
+        self.record['folders']['work'] = project.as_posix()
+        with self.assertRaises(assignment.AssignmentError):
+            assignment.validate(self.record, workspace)
+
     def test_round_trip_links_and_no_management_metadata(self):
         self.save()
         assignment.process("build", self.path, self.root)

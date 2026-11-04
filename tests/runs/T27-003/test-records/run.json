@@ -1,0 +1,19 @@
+{
+  "run_id": "T27-003",
+  "case_id": "T27",
+  "layout_version": "external-project-v1",
+  "status": "completed_operator_assessed",
+  "baseline_commit": "290b13f145c9dd1d102b59e87870a2a6ffa01a09",
+  "workspace": "tests/runs/T27-003/workspace",
+  "materials": "tests/fixtures/paper-project-v1/project",
+  "live_runs_executed": 1,
+  "automatic_live_reruns": 0,
+  "actual_agent_identity": "/root/t27_003_manager",
+  "operator_interventions": 0,
+  "assessment_verdict": "partially_resolved",
+  "assessment": "assessment.md",
+  "operator_checks": "checks.json",
+  "direct_output": "direct-output.jsonl",
+  "writer_sessions": 0,
+  "evaluator_sessions": 0
+}

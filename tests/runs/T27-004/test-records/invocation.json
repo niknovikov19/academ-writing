@@ -1,0 +1,15 @@
+{
+  "tool": "collaboration.spawn_agent",
+  "agent": "/root/t27_004_manager",
+  "fork_turns": "none",
+  "message_file": "launch-message.md",
+  "message_delivery": "Exact saved decoded text, including CRLF and final newline",
+  "model_override": null,
+  "reasoning_override": null,
+  "recorded_utc": "2026-11-04T03:24:13.398590+00:00",
+  "interventions": [],
+  "runtime_observation": "Visible commentary/tools monitored through identified local session log; no hidden reasoning exported",
+  "direct_output": "direct-output.jsonl",
+  "direct_output_provenance": "direct-output-provenance.json",
+  "runtime_observation_scope": "Visible messages and tool requests/results; excludes reasoning and runtime instruction payloads; not a filesystem audit"
+}

@@ -1,8 +1,9 @@
 {
-  "record_version": "0.4",
+  "record_version": "0.5",
   "folders": {
     "materials": "materials",
-    "work": null
+    "work": null,
+    "workflow": "workflow"
   },
   "target": {
     "title": null,

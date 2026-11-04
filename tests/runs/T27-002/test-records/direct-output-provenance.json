@@ -1,0 +1,10 @@
+{
+  "agent": "/root/t27_002_manager",
+  "session_id": "01a1a485-ab35-7de1-94ed-3877a2419525",
+  "source_path": "C:\\Users\\aleks\\.codex\\sessions\\2026\\11\\03\\rollout-2026-11-03T22-06-26-01a1a485-ab35-7de1-94ed-3877a2419525.jsonl",
+  "source_sha256_raw": "0c5ebc5a50d4952c9b5125c151a62be0449294c579c3c6914a74149f9ec07959",
+  "exported_events": 33,
+  "source_records": 125,
+  "scope": "Assistant commentary/final messages and tool calls/results only; no reasoning or system/developer context.",
+  "limitations": "Post-run export of locally recorded events, not a filesystem audit. Tool results can be truncated. Commands show requested reads, not exact consumed model context."
+}

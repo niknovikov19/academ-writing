@@ -1,5 +1,27 @@
 # Experiment directory layout
 
+Current external T27 layout (`external-project-v1`):
+
+```text
+tests/fixtures/paper-project-v1/
+  project/manuscript/              Existing shared manuscript; read in place
+  manifest.json                    Operator-only identity record
+
+tests/runs/<run-id>/
+  workspace/
+    request.md
+    workflow/instructions/        Frozen reusable instructions
+    workflow/templates/
+    tools/                        Main-agent utilities
+    work/<task-id>/               All generated task/context/candidate files
+  test-records/                   Launch, trace, controls, checks, assessment
+```
+
+Materials is the absolute shared project root, Workflow is workspace/workflow, and Work is workspace/work/<task-id>. Neither project nor workspace contains the other. The manuscript collection is not copied or symlinked into workspace. One exact revision-target snapshot is retained under task Work for management recovery; the writer still reads the shared target. Common links are Workflow-relative; manuscript links Materials-relative; output paths Work-relative. Test setup records both roots' initial identities, verifies both after execution and inventories generated work. Reuse unchanged shared fixture versions; changed scientific materials require a new version. Use tests/external_discovery.py prepare/verify/inventory/inspect for this variant, not the legacy discovery.py/run_layout.py commands. Access separation is procedural, not a sandbox. Each run freezes its active instructions/tools and has its own exact request/launch trace.
+
+## Earlier internal-materials layouts
+
+
 Each new experiment has **one workspace**, used by the tested agent and retained afterward, plus **operator-only records** beside it.
 
 ```text
@@ -71,3 +93,9 @@ The input manifest inventories every supplied workspace file, including files no
 ## Existing runs
 
 [T06-002](../runs/T06-002/file-structure.md) was relocated to the earlier single-workspace-v1 layout after execution. Its inputs remain directly under workspace/ and generated task files under workspace/tasks/. Do not move its internal files or rewrite historical artifacts to resemble a new run. T06-003 uses single-workspace-v2, with tools inside Materials; it remains unchanged. Future runs use single-workspace-v3, with tools beside Materials and Work as shown above. All three layout versions remain verifiable. T06-002's original launch/agent texts retain actual historical paths; relocation.json maps them to current paths and verifies unchanged bytes. T06-001 keeps its historical layout. Disposable unit-test/legacy fixture workspaces under tests/.workspaces/ are separate from the permanent directories used by new live experiments.
+
+## Direct runtime output
+
+For live trials, monitor observable assistant commentary and tool calls/results when runtime logs are available; assess them alongside generated files. Preserve a filtered direct-output.jsonl, readable direct-output.md and direct-output-provenance.json under test-records/. Record the identified session/agent, local source path/hash, source-line references, monitoring timing and any unavailable/truncated output. Use tests/capture_agent_output.py with an explicit session path, records directory and matching agent identity. It refuses overwriting and exports only visible commentary/final messages and tool calls/results, excluding hidden reasoning and system/developer context. Keep the runtime source read-only.
+
+Assess observable searches/reads, output truncation, command failures/retries, build/check results, final read-back and agreement between claims and files. Requested reads are observable tool actions, not a complete filesystem audit or proof of exact consumed context. Do not replace this evidence with an agent-authored log. If unavailable, record that limitation. Do not send operator observations back to an unassisted trial. Existing T27-002/003 visible output was recovered after their completion; T27-004 adds live monitoring. No new agent session is launched by capture.

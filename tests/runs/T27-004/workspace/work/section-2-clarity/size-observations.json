@@ -1,0 +1,11 @@
+{
+  "brief": {
+    "characters": 4456,
+    "words": 509
+  },
+  "management": {
+    "method": "Whole generated task, input-candidate, decisions, sources, context and structured-assignment JSON plus preparation Markdown before this validation addendum; excludes scripts, input snapshot, execution log and validation report.",
+    "characters": 40056,
+    "exact_tokens": null
+  }
+}

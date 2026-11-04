@@ -1,0 +1,38 @@
+{
+  "checks": [
+    {
+      "command": [
+        "C:\\Program Files\\Python38\\python.exe",
+        "tools/assignment.py",
+        "build",
+        "work/section-2-clarity/contexts/writer-v1/writer-assignment.json",
+        "--workspace",
+        "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\T27-003\\workspace"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"brief\": \"D:\\\\WORK\\\\Salvador\\\\repo\\\\writing\\\\tests\\\\runs\\\\T27-003\\\\workspace\\\\work\\\\section-2-clarity\\\\contexts\\\\writer-v1\\\\assignment.md\",\n  \"mechanically_complete\": true,\n  \"handoff_blocked\": false,\n  \"scientific_sufficiency\": \"not assessed\",\n  \"remote_source_availability\": \"not checked\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Program Files\\Python38\\python.exe",
+        "tools/assignment.py",
+        "check",
+        "work/section-2-clarity/contexts/writer-v1/writer-assignment.json",
+        "--workspace",
+        "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\T27-003\\workspace"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"brief\": \"D:\\\\WORK\\\\Salvador\\\\repo\\\\writing\\\\tests\\\\runs\\\\T27-003\\\\workspace\\\\work\\\\section-2-clarity\\\\contexts\\\\writer-v1\\\\assignment.md\",\n  \"mechanically_complete\": true,\n  \"handoff_blocked\": false,\n  \"scientific_sufficiency\": \"not assessed\",\n  \"remote_source_availability\": \"not checked\"\n}\n",
+      "stderr": ""
+    }
+  ],
+  "identity_recheck": {
+    "source_bindings_checked": 21,
+    "all_current_digests_match": true,
+    "snapshot_matches_original_raw_bytes": true,
+    "verbatim_request_matches_decoded_utf8_including_final_newline": true
+  },
+  "planned_candidate_exists": false,
+  "scope": "Mechanical preparation QA, not writer trial or substantive evaluation."
+}

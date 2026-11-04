@@ -1,0 +1,86 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "T27-002",
+  "manuscript_id": "wm-osc-shared",
+  "status": "preparing",
+  "preceding_task_id": null,
+  "request": "Revise the Section 2 statements for clarity while preserving the scientific content and the author's finalized closing statement in paragraph 3. Work at statement level using the designated continuous view, and preserve the three-paragraph grouping. Do not move to prose. Use the manuscript's scoped decisions to identify the controlling wording when views disagree.",
+  "operation": "revise",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "section-2-statements",
+    "view": "continuous",
+    "editable_spans": [
+      {
+        "start": "1. In the classical attractor approach to WM,",
+        "end": "\n\n### 2:P2"
+      },
+      {
+        "start": "1. Because population gains and STP-dependent effective recurrent weights",
+        "end": "\n\n### 2:P3"
+      },
+      {
+        "start": "1. To model rhythmic influences from the surrounding network,",
+        "end": "7. With deliberately selected parameters, one simple E/I model was able to reproduce several oscillation-related WM effects through a common mean-rate-shift mechanism."
+      }
+    ],
+    "protected_spans": [
+      {
+        "start": "7. With deliberately selected parameters, one simple E/I model was able to reproduce several oscillation-related WM effects through a common mean-rate-shift mechanism.",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "section-2-statements",
+      "development-state",
+      "section-2-statements-notes",
+      "terminology-model-and-rate-shifts",
+      "terminology-wording",
+      "terminology-wm-measures"
+    ],
+    "decision_ids": [
+      "T27-002-D01",
+      "T27-002-D02",
+      "T27-002-D03",
+      "T27-002-D04",
+      "T27-002-D05",
+      "T27-002-D06",
+      "T27-002-D07",
+      "T27-002-D08",
+      "T27-002-D09",
+      "T27-002-D10",
+      "T27-002-D11",
+      "T27-002-D12",
+      "T27-002-D13",
+      "T27-002-D14",
+      "T27-002-D15",
+      "T27-002-D16"
+    ],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "separate_candidate",
+    "path": "work/T27-002/outputs/section-2-statements-candidate-001.md"
+  },
+  "context_ids": [
+    "T27-002-context-001"
+  ],
+  "evaluation": {
+    "profile_refs": [],
+    "status": "not_configured"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "T27-002-input-001",
+    "writer_id": null,
+    "review_round": 0,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "Preparation complete; retain packet for later authorized writer dispatch after source-identity recheck. No execution in this trial."
+  }
+}

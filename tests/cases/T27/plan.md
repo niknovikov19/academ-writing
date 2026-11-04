@@ -1,6 +1,19 @@
 # T27: discover task context from a manuscript workspace
 
-Status: revised fixture/setup implemented; no live T27 run, and no actual T27-001 prepared. First full execution belongs to stage 2, alongside T06/T07/T22/T23 and four partial probes. [case.json](case.json) stores the request; [v2 expectations](expectations-v2.json) remain operator-only. The original expectations.json is retained for legacy fixture checks.
+Additional configuration trial: [T27-005](../../runs/T27-005/README.md) completed one fresh **gpt-6.1-sol / medium** session with the same supplied bytes as high-reasoning T27-004. Operator assessment is satisfactory against the same preparation criteria; all 101 mechanical observations pass and the brief is 418 words. Direct output is retained, including truncated reads and corrected path/Python-version errors. No writer/evaluator or automatic repair/rerun. One trial per setting does not establish comparative reliability or superiority.
+
+
+Latest result: [T27-004](../../runs/T27-004/README.md) is satisfactory against the stricter external-project preparation criteria. All 109 mechanical observations pass; all 34 shared project files and 22 supplied local files are unchanged. T27-002 and T27-003 remain preserved partial attempts. Direct visible runtime output is monitored/preserved alongside artifacts; see the latest assessment and direct-output evidence. The repair loop is closed. No writer/evaluator ran. Current main-agent instructions are 0.6.2; assignment format 0.5.
+
+
+Current variant: external paper project, assignment format 0.5 and preparation instructions 0.6. [T27-002](../../runs/T27-002/README.md) is the first external trial; its assessment records two management preservation failures despite improved recommendations. T27-003 tests corrected instructions 0.6.1; its run record gives actual lifecycle/outcome. The source collection lives at tests/fixtures/paper-project-v1/project, outside every run workspace. Reusable Workflow instructions/templates and utilities are frozen separately inside workspace; generated files go under work/. A shared-project hash manifest and all test controls stay operator-only. Current setup/verification/inspection: `python tests/external_discovery.py prepare|verify|inventory|inspect --run-id <unused-or-existing-id>` (prepare requires unused ID). No command dispatches agents.
+
+The source-selection criterion is stricter after author review of T27-001: optional references must earn their place through a concrete need in the current task. Extraction/provenance inventories belong with management; relevant limitations accompany affected sources. Broader manuscript context remains valuable and accessible. See T27-002/test-records/assessment-plan.md for prelaunch observations. A repair creates a new immutable run, with no feedback to the already tested manager.
+
+## Earlier internal-materials variant
+
+
+Status: T27-001 completed one fresh stage 2 session; the [operator assessment](../../runs/T27-001/test-records/assessment.md) is satisfactory for this discovery/preparation trial. All 235 mechanical observations pass; no hints or live rerun. Its [run record](../../runs/T27-001/test-records/run.json) records the outcome and its [assessment plan](../../runs/T27-001/test-records/assessment-plan.md) was saved before launch. Stage 2 also includes T06/T07/T22/T23 and four partial probes. [case.json](case.json) stores the request; [v2 expectations](expectations-v2.json) remain operator-only. The original expectations.json is retained for legacy fixture checks.
 
 Observe the main agent interpreting the author request, finding the target, authority and evidence in a general workspace, and preparing a useful writer assignment. It receives no task-specific source/decision shortlist. New-project indexing from an unorganized archive remains a separate setup case. No writer/evaluator or full scientific verification is included.
 
@@ -22,9 +35,9 @@ python tests/discovery.py prepare --run-id T27-001 --fixture-v2
 python tests/discovery.py verify --run-id T27-001
 ```
 
-Omit archive verification for portable use. These commands prepare/check files only and refuse overwriting a run. No real T27-001 has been created during implementation.
+Omit archive verification for portable use. These commands document T27-001 preparation; they refuse overwriting that existing run. Use a new unused ID for any future attempt. Preparation/checking never launches agents.
 
-The manager works in `tests/runs/T27-001/workspace/`: supplied request.md, instructions/, templates/, and the complete v2 manuscript/ live under `materials/`. Main-agent utilities live in sibling `tools/`, outside writer reading. All generated records go under sibling `work/`, with one folder per task and a work/execution-log.md. This same directory remains for review. Operator evidence is in `tests/runs/T27-001/test-records/`: launch-message.md, input-trace.md, input-manifest.json, provenance.json, control/, setup-code/, interventions.md and run.json marked prepared_not_launched. Shared fixture versions are referenced by path/hash, while small setup scripts/controls are frozen locally. There are no prelaunch/post-run workspace copies; see the [general layout](../../run-templates/file-structure.md).
+The manager works in `tests/runs/T27-001/workspace/`: supplied request.md, instructions/, templates/, and the complete v2 manuscript/ live under `materials/`. Main-agent utilities live in sibling `tools/`, outside writer reading. All generated records go under sibling `work/`, with one folder per task and a work/execution-log.md. This same directory remains for review. Operator evidence is in `tests/runs/T27-001/test-records/`: launch-message.md, input-trace.md, input-manifest.json, provenance.json, control/, setup-code/, interventions.md and run.json. Setup initially marks run.json prepared_not_launched; the operator updates its actual lifecycle state. Shared fixture versions are referenced by path/hash, while small setup scripts/controls are frozen locally. There are no prelaunch/post-run workspace copies; see the [general layout](../../run-templates/file-structure.md).
 
 When separately executing, launch a fresh manager with the exact saved message, `fork_turns: none`, and no model/reasoning override. Record observable runtime identity, tools, reads/searches, and every added hint/question/permission or restart. Distinguish supplied files, observed access and self-reports. Any relevance/authority hint makes the trial assisted. Preserve outputs and operator findings separately from inputs. Procedural separation is not a filesystem sandbox.
 
@@ -42,4 +55,6 @@ Measure brief, recommended material, metadata and actual reads separately where 
 
 Complete the remaining stage 2 subset before the stage 3 writer pilot. Repeated-run reliability, author acceptance and writing quality require later evidence.
 
-Use the current format 0.4 contract for a future run. Inspect task-sensitive reading groups and pointers, title-only common instructions, direct boundaries, targeted limitations and separate candidate/report expectations. See [behavioral verification](../../../docs/assignment-review-implementation.md#behavioral-verification-still-required). These are future observations, not completed T27 results.
+Use the current format 0.4 contract. Inspect task-sensitive reading groups and pointers, title-only common instructions, direct boundaries, targeted limitations and separate candidate/report expectations. See [behavioral verification](../../../docs/assignment-review-implementation.md#behavioral-verification-still-required). These define observations to assess, not an automatic pass.
+
+After inventory, run `python tests/inspect_t06.py --run-id T27-001`. This reusable operator inspector retains its legacy filename, accepts T06/T27, checks preparation artifacts and adds T27 input-pool/authority-availability observations. Discovery quality and context sufficiency require the separate semantic assessment.

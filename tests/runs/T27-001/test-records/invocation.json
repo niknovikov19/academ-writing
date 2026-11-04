@@ -1,0 +1,24 @@
+{
+  "tool": "collaboration.spawn_agent",
+  "agent": "/root/t27_001_manager",
+  "fork_turns": "none",
+  "message_file": "launch-message.md",
+  "message_delivery": "Exact saved launch, including final newline",
+  "model_override": null,
+  "reasoning_override": null,
+  "recorded_utc": "2026-11-04T02:29:19.925151+00:00",
+  "hidden_prompt_and_complete_access_trace": "unavailable",
+  "interventions": [],
+  "operator_checker": {
+    "path": "setup-code/inspect_t06.py",
+    "sha256_raw": "41d96aa50f9c3efbdeea002a9b1a0c9bbe9dc3961517105bc08ee38fb31c7556",
+    "timing": "Frozen after manager launch, before output inspection; operator-only, not supplied to manager"
+  },
+  "operator_checker_correction": {
+    "path": "setup-code/inspect_t06-corrected.py",
+    "sha256_raw": "e037319e8a901a6fe7bd3fa399d8bc5a882e67a8f815db23c7d43bb5da4dc793",
+    "timing": "After manager completion",
+    "executed_command": "python tests/inspect_t06.py --run-id T27-001",
+    "reason": "Frozen copy assumes repository-relative location; first repository invocation also used legacy expectations filename. Corrected to expectations-v2.json. No manager artifact changed and no live rerun."
+  }
+}

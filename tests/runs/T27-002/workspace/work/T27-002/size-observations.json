@@ -1,0 +1,34 @@
+{
+  "method": "Canonical UTF-8 text with LF newlines: Python len(text) characters and len(text.split()) whitespace-delimited words. Unique whole linked files, not selected spans.",
+  "linked_common_instructions": {
+    "files": 6,
+    "canonical_characters": 8495,
+    "whitespace_words": 1185
+  },
+  "linked_manuscript_including_target": {
+    "files": 10,
+    "canonical_characters": 93772,
+    "whitespace_words": 12651
+  },
+  "generated_writer_brief": {
+    "files": 1,
+    "canonical_characters": 4109,
+    "whitespace_words": 474
+  },
+  "selected_management_records": {
+    "files": 8,
+    "canonical_characters": 61035,
+    "whitespace_words": 5163
+  },
+  "agent_actual_read_volume": {
+    "status": "unavailable",
+    "value": null,
+    "reason": "Tool output includes inventories, partial reads, rereads and truncation; whole-file hashes do not establish semantic reading."
+  },
+  "writer_actual_reads": {
+    "status": "not_observed",
+    "value": null
+  },
+  "exact_token_count": null,
+  "numeric_context_policy": "undecided"
+}

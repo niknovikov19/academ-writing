@@ -1,0 +1,27 @@
+{
+  "task_id": "section-2-clarity",
+  "writer_packet": {
+    "status": "prepared",
+    "context_id": "section-2-clarity-writer-v1",
+    "scope_and_authority_resolved": true,
+    "blocking_issues": [],
+    "mechanical_checks": "build/check passed; identities rechecked",
+    "semantic_context_review": "Manager judged sufficient for same-level clarity revision with no new scientific claims; not an evaluation verdict."
+  },
+  "evaluator_packet": {
+    "status": "blocked",
+    "dependencies": [
+      "A fixed writer-output candidate",
+      "An applicable evaluation profile and its dependencies"
+    ],
+    "next_action": "Do not fabricate profile, criteria, or candidate; preparation-only stop remains in effect."
+  },
+  "execution": {
+    "writers_dispatched": 0,
+    "evaluators_dispatched": 0,
+    "manuscript_revisions": 0,
+    "evaluations_run": 0,
+    "configuration_ref": null
+  },
+  "author_questions": []
+}

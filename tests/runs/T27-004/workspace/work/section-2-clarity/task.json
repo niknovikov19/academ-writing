@@ -1,0 +1,64 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "section-2-clarity",
+  "manuscript_id": "wm-osc-shared",
+  "status": "preparing",
+  "preceding_task_id": null,
+  "request": "Revise the Section 2 statements for clarity while preserving the scientific content and the author's finalized closing statement in paragraph 3. Work at statement level using the designated continuous view, and preserve the three-paragraph grouping. Do not move to prose. Use the manuscript's scoped decisions to identify the controlling wording when views disagree.\r\n",
+  "operation": "revise",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "section-2-statements",
+    "view": "continuous",
+    "editable_spans": [
+      {
+        "start": "1. In the classical attractor approach to WM,",
+        "end": "7. With deliberately selected parameters, one simple E/I model was able to reproduce several oscillation-related WM effects through a common mean-rate-shift mechanism."
+      }
+    ],
+    "protected_spans": [
+      {
+        "start": "7. With deliberately selected parameters, one simple E/I model was able to reproduce several oscillation-related WM effects through a common mean-rate-shift mechanism.",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "section-2-statements",
+      "development-state",
+      "section-2-statements-notes",
+      "request"
+    ],
+    "decision_ids": [
+      "s2-current-request",
+      "s2-final-manual-closing",
+      "s2-three-paragraphs",
+      "s2-contribution-scope"
+    ],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "separate_candidate",
+    "path": "work/section-2-clarity/outputs/section-2-statements-candidate.md"
+  },
+  "context_ids": [
+    "s2-writer-v1"
+  ],
+  "evaluation": {
+    "profile_refs": [],
+    "status": "not_configured"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "s2-input-846636df57e4",
+    "writer_id": null,
+    "review_round": 0,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "Preparation complete; await later-stage execution configuration before any dispatch. No manuscript revision or evaluation authorized in this trial."
+  }
+}

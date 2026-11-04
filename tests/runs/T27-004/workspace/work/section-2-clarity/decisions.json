@@ -1,0 +1,48 @@
+{
+  "record_type": "selected_decisions",
+  "decisions": [
+    {
+      "id": "s2-current-request",
+      "statement": "Revise the Section 2 statements for clarity while preserving the scientific content and the author's finalized closing statement in paragraph 3. Work at statement level using the designated continuous view, and preserve the three-paragraph grouping. Do not move to prose. Use the manuscript's scoped decisions to identify the controlling wording when views disagree.\r\n",
+      "scope": "Current Section 2 clarity revision; statements to statements, continuous view, three paragraphs, finalized closing protected.",
+      "provenance": {
+        "path": "request.md",
+        "kind": "current_author_request"
+      },
+      "limitations": "Does not authorize prose progression or execution in this preparation stage."
+    },
+    {
+      "id": "s2-final-manual-closing",
+      "statement": "- **Accepted development state:** Plan 4.2 fixes the surrounding large-scale hierarchy. The three-paragraph Section 2 replacement was locked on 2026-10-11; on 2026-10-27 the user approved the developed revision 3 bullets as the basis for statement form. Revision 3 is now the current Section 2 bullet source, superseding revisions 1 and 2 for development while preserving the locked grouping. After a final manual edit to 2:P3.7, the author marked the Section 2 statements done and authorized prose for both Sections 1 and 2. The current continuous Section 2 view controls that final edit, including “was able to reproduce,” even where the annotated copy retains older wording. The new prose has not yet been author-reviewed.",
+      "scope": "Section 2 paragraph 3 statement 7: continuous wording controls the final manual edit.",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/instructions/writing-state.md",
+        "location": "Current status / Accepted development state",
+        "kind": "shared_record_of_author_decision"
+      },
+      "limitations": "Reported author decision, not an original dialogue transcript; historical prose authorization is superseded by the present statement-level request."
+    },
+    {
+      "id": "s2-three-paragraphs",
+      "statement": "- Section 2 has three paragraphs without subsections, with WM-state representation and circuit implementation combined in P1. The user accepted the redistribution of the former mixed `2.2:P2` and locked the plan on 2026-10-11. Keep specific mean-rate-separation results and fidelity interpretation in Section 4 and specific loading/retention/transition results in Section 3.",
+      "scope": "Section 2 paragraph grouping and absence of manuscript subsections.",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/instructions/writing-state.md",
+        "location": "Accepted manuscript-specific decisions",
+        "kind": "shared_record_of_author_decision"
+      },
+      "limitations": "Does not freeze internal statement order or make planning labels manuscript headings."
+    },
+    {
+      "id": "s2-contribution-scope",
+      "statement": "- P3's contribution assessment must include strengths as well as limits. Its conclusion should synthesize the common-model contribution: several oscillation-related WM effects can be reproduced in one simple E/I circuit through a shared mean-rate-shift mechanism. Do not dilute that conclusion with a recap of the state-to-function correspondence or append separate effects as a fact inventory. Loading, retention, and active–background E-rate separation remain within the section's scope without requiring another list in the closing statement. Do not assign WM operations to mean-rate shifts as effects in a separate descriptive layer. Avoid unspecified plural “model mean firing rates” and the grammatically ambiguous “entrainment changes” construction. Mean-rate shifts must not be both the effect being explained and its explanation. Keep parameter selection subordinate to the main capability claim. Lower-frequency suppression and higher-frequency enhancement arose readily for different parameter choices within the E/I model, not in an unspecified exploration across unrelated models; the transition frequency and complete physiological-band WM pattern were deliberately tuned. Do not claim quantified parameter-space prevalence or inevitable co-occurrence. The common-model claim allows the lower-tonic-input metastable variant.",
+      "scope": "Section 2 paragraph 3 contribution and tuned-parameter interpretation.",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/instructions/writing-state.md",
+        "location": "Accepted manuscript-specific decisions",
+        "kind": "shared_record_of_author_decision"
+      },
+      "limitations": "Historical narrative guidance; the present request protects the actual closing statement verbatim."
+    }
+  ]
+}

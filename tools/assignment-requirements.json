@@ -1,5 +1,5 @@
 {
-  "version": "0.4",
+  "version": "0.5",
   "required_parts": [
     "work",
     "target",
@@ -16,7 +16,10 @@
   ],
   "report": {
     "delivery": "return_to_main_agent",
-    "contents": ["consulted_sources", "consequential_notes"]
+    "contents": [
+      "consulted_sources",
+      "consequential_notes"
+    ]
   },
   "mandatory_instructions": [
     "instructions/development-levels.md",

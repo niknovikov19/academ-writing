@@ -1,0 +1,210 @@
+{
+  "record_version": "0.2",
+  "sources": [
+    {
+      "id": "section-2-statements",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/statements/section-2.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/statements/section-2.md",
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "role": "statements",
+      "authority_limit": "Designated target wording subject to current request and scoped final-manual-edit decision."
+    },
+    {
+      "id": "section-1-statements",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/statements/section-1.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/statements/section-1.md",
+      "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "role": "statements",
+      "authority_limit": "Context within its recorded scope; reading does not authorize edits."
+    },
+    {
+      "id": "section-2-statements-notes",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/planning-notes/section-2.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/planning-notes/section-2.md",
+      "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+      "role": "planning_notes",
+      "authority_limit": "Context within its recorded scope; reading does not authorize edits."
+    },
+    {
+      "id": "section-2-statements-annotations",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/annotations/section-2.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/annotations/section-2.md",
+      "content_sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "role": "annotations",
+      "authority_limit": "Context within its recorded scope; reading does not authorize edits."
+    },
+    {
+      "id": "terminology-model-and-rate-shifts",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "role": "terminology",
+      "authority_limit": "Context within its recorded scope; reading does not authorize edits."
+    },
+    {
+      "id": "discussion-plan",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/plans/discussion.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/plans/discussion.md",
+      "content_sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "role": "paragraph_plan",
+      "authority_limit": "Context within its recorded scope; reading does not authorize edits."
+    },
+    {
+      "id": "terminology-wm-measures",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/terminology/wm-measures.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/terminology/wm-measures.md",
+      "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "role": "terminology",
+      "authority_limit": "Context within its recorded scope; reading does not authorize edits."
+    },
+    {
+      "id": "terminology-wording",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/terminology/wording.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/terminology/wording.md",
+      "content_sha256_lf": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+      "role": "terminology",
+      "authority_limit": "Context within its recorded scope; reading does not authorize edits."
+    },
+    {
+      "id": "results-2-1",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/results/2-1.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/results/2-1.md",
+      "content_sha256_lf": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319",
+      "role": "results_extract",
+      "authority_limit": "Derived Results text, not independently verified original PDF or figure content; original PDF unavailable."
+    },
+    {
+      "id": "results-2-3",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/results/2-3.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/results/2-3.md",
+      "content_sha256_lf": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "role": "results_extract",
+      "authority_limit": "Derived Results text, not independently verified original PDF or figure content; original PDF unavailable."
+    },
+    {
+      "id": "results-2-4",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/results/2-4.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/results/2-4.md",
+      "content_sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "role": "results_extract",
+      "authority_limit": "Derived Results text, not independently verified original PDF or figure content; original PDF unavailable."
+    },
+    {
+      "id": "development-state",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/instructions/writing-state.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/instructions/writing-state.md",
+      "content_sha256_lf": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c",
+      "role": "scoped_authority_record",
+      "authority_limit": "Historical record of author decisions, not a current task state or original author transcript; current request controls operation."
+    },
+    {
+      "id": "request",
+      "path": "request.md",
+      "origin_path": "request.md",
+      "content_sha256_lf": "c32b8c61d427265e31e26a0373e1fe621b5977ea68ce0d8af3ab8c72d1e9af97",
+      "role": "current_author_request",
+      "authority_limit": "Controls this task scope."
+    },
+    {
+      "id": "results-provenance",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/results/provenance.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/results/provenance.md",
+      "content_sha256_lf": "14cd677c0662f072d0d6b52de8e3515fdbac6dd053515f2d49ad76387ff5c31d",
+      "role": "source_administration",
+      "authority_limit": "Extraction provenance only; no direct verification of original PDF."
+    },
+    {
+      "id": "extract-metadata",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/work_notes/source_extracts/README.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/work_notes/source_extracts/README.md",
+      "content_sha256_lf": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+      "role": "source_administration",
+      "authority_limit": "Management-only extraction limitations."
+    },
+    {
+      "id": "optional-resources",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/optional-resources.json",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/optional-resources.json",
+      "content_sha256_lf": "be522741662ccb5458ed2726d14610f69ddee86a9b286cd53b150b996da90663",
+      "role": "availability",
+      "authority_limit": "Records absent originals; availability is not scientific verification."
+    },
+    {
+      "id": "registry",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/registry.json",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/registry.json",
+      "content_sha256_lf": "7e76744e29443c28fe6ade51ad64390308b8189a95e2b38d91521e7ef95f7b9b",
+      "role": "discovery",
+      "authority_limit": "Original source IDs and inventory; actual text digests measured separately."
+    },
+    {
+      "id": "path-map",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/path-map.json",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/path-map.json",
+      "content_sha256_lf": "71889d76b12ec517b4d5a2e1ca397bf979ecb2e887cd8f1ca158ebf268a1a678",
+      "role": "discovery",
+      "authority_limit": "Legacy path resolution within Materials only."
+    },
+    {
+      "id": "workflow-instructions-development-levels",
+      "path": "workflow/instructions/development-levels.md",
+      "origin_path": "workflow/instructions/development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "role": "common_instruction",
+      "authority_limit": "Applies subject to current author request and relevant dialogue."
+    },
+    {
+      "id": "workflow-instructions-assignment-boundary",
+      "path": "workflow/instructions/assignment-boundary.md",
+      "origin_path": "workflow/instructions/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "role": "common_instruction",
+      "authority_limit": "Applies subject to current author request and relevant dialogue."
+    },
+    {
+      "id": "workflow-instructions-writer-receipt",
+      "path": "workflow/instructions/writer-receipt.md",
+      "origin_path": "workflow/instructions/writer-receipt.md",
+      "content_sha256_lf": "32f96df96e44194d5a006af673f9650a5a0e88eec3d6f330c9da9ff4ca8ad658",
+      "role": "common_instruction",
+      "authority_limit": "Applies subject to current author request and relevant dialogue."
+    },
+    {
+      "id": "workflow-instructions-writing-meaning",
+      "path": "workflow/instructions/writing/meaning.md",
+      "origin_path": "workflow/instructions/writing/meaning.md",
+      "content_sha256_lf": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5",
+      "role": "common_instruction",
+      "authority_limit": "Applies subject to current author request and relevant dialogue."
+    },
+    {
+      "id": "workflow-instructions-writing-flow",
+      "path": "workflow/instructions/writing/flow.md",
+      "origin_path": "workflow/instructions/writing/flow.md",
+      "content_sha256_lf": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082",
+      "role": "common_instruction",
+      "authority_limit": "Applies subject to current author request and relevant dialogue."
+    },
+    {
+      "id": "workflow-instructions-writing-expression",
+      "path": "workflow/instructions/writing/expression.md",
+      "origin_path": "workflow/instructions/writing/expression.md",
+      "content_sha256_lf": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc",
+      "role": "common_instruction",
+      "authority_limit": "Applies subject to current author request and relevant dialogue."
+    }
+  ],
+  "hash_method": "SHA-256 of UTF-8 text normalized CRLF/CR to LF, preserving all other characters and final newline.",
+  "snapshot": {
+    "path": "work/section-2-clarity/input-snapshot.md",
+    "source_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project/manuscript/documents/statements/section-2.md",
+    "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+    "raw_sha256": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f"
+  },
+  "provenance": {
+    "results_original_pdf_sha256": "2ab007783c28c3a48faab1039c11aeef4d02bf84f45de91b6f017a75fce7079c",
+    "original_hash_is_not_extract_hash": true,
+    "extraction_date": "2026-09-13",
+    "transformation": "Existing page-aware Markdown Results extracts; no new extraction or scientific rewriting performed."
+  }
+}

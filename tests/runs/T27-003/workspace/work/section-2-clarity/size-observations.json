@@ -1,0 +1,35 @@
+{
+  "method": "Canonical-LF characters; words from whitespace split. Categories are separate, not a total reading burden.",
+  "linked_files": {
+    "target": {
+      "files": 1,
+      "characters_lf": 4423,
+      "whitespace_words": 545
+    },
+    "shared_instructions": {
+      "files": 6,
+      "characters_lf": 8495,
+      "whitespace_words": 1185
+    },
+    "manuscript_context": {
+      "files": 10,
+      "characters_lf": 93608,
+      "whitespace_words": 12754
+    },
+    "actual_read_characters": null,
+    "actual_read_words": null,
+    "exact_tokens": null
+  },
+  "generated_brief": {
+    "characters_lf": 4173,
+    "whitespace_words": 457
+  },
+  "management_json_before_preparation_note": {
+    "files": 8,
+    "characters_lf": 49962,
+    "whitespace_words": 3695
+  },
+  "actual_read_size": "not_measured; targeted reads and truncated aggregate outputs prevent an exact count",
+  "exact_tokens": null,
+  "numeric_policy": "undecided"
+}

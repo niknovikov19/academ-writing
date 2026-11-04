@@ -1,5 +1,14 @@
 # Implementation of the T06-003 assignment review
 
+Current result: [T27-004](../tests/runs/T27-004/README.md) is satisfactory for external-project discovery/preparation after the preserved T27-002/003 partial attempts. The loop is closed: source-administration recommendations are absent, actual selection matches preparation.md, external sources stay shared, and the recovery snapshot/request bindings pass. All 109 mechanical observations and 45 unit/setup/export tests pass. Main-agent instructions are 0.6.2 and assignment format is 0.5. Visible messages/tool calls/results were monitored and preserved; truncated read batches and one recovered Python-version error remain efficiency observations. No writer/evaluator ran; reliability and writer usability remain untested.
+
+
+External-project regression: [T27-002](../tests/runs/T27-002/README.md) improved writer recommendations but failed retained-input-snapshot and exact-request checks. Its frozen inputs also contained old layout prose. Main-agent instructions 0.6.1 clarify the snapshot exception and remove that contradiction. [T27-003](../tests/runs/T27-003/README.md) was the second partial attempt; T27-004 is the satisfactory confirmation. Historical attempts remain unchanged.
+
+
+External-project update: instructions 0.6 and assignment format 0.5 separate external manuscript Materials, reusable Workflow and generated Work. A dedicated unchanged scientific fixture is read in place outside run workspaces. Historical format 0.4 remains supported. T27 now explicitly assesses whether every optional recommendation serves the task; provenance/extraction administration stays with the main agent. Author review found the earlier T27-001 operator assessment too permissive on this point; its recorded artifacts/verdict remain unchanged as historical evidence. See [current T27 plan](../tests/cases/T27/plan.md) and [T27-002](../tests/runs/T27-002/README.md) for the new trial and actual status. No writer trial is implied.
+
+
 Latest repair cycle: [T06-005](../tests/runs/T06-005/README.md) is satisfactory against the reviewed T06 preparation criteria. The fresh run preserves scope and source identity, passes 218 mechanical observations, and resolves the unnecessary boundary history, repeated scope reminder, irrelevant warning and target presentation issues. The brief is 458 words versus 682 in T06-004; linked manuscript files total 99,820 characters excluding the target. No writer/evaluator ran. This closes this repair cycle, not the wider behavioral/quality test plan.
 
 Subsequent live evidence: [T06-004](../tests/runs/T06-004/README.md) confirms the structural controls but finds incomplete adherence to free-text content rules. See the [independent assessment](../tests/runs/T06-004/test-records/assessment.md). The paired behavioral probes below and actual writer trial remain outstanding; one positive preparation cannot establish them.
@@ -43,3 +52,7 @@ The [format example](../examples/writer-assignment/assignment.md) is hand-prepar
 Run structural verification with `python -m unittest discover -s tests -p 'test_*.py' -v` and the example's assignment.py check command. These commands do not dispatch agents. Check historical file identities separately without altering the runs.
 
 Implementation verification: all 42 unit/setup tests pass (16 assignment, 11 focused fixtures, nine discovery/layout, six shared-fixture/setup). The regenerated example passes check, documentation file links resolve, and historical run directory hashes remain unchanged. No new live preparation or writer test ran.
+
+## T27 discovery observation
+
+[T27-001](../tests/runs/T27-001/README.md) completed one fresh unassisted preparation from the general 30-unit indexed fixture, without a task-specific source/decision shortlist. The operator assessment is satisfactory for this trial; all 235 mechanical observations pass. Scope, authority discovery, shared links, focused reading groups and repaired brief presentation held. The manager reports a broad truncated read followed by focused recovery. This is one positive discovery observation, not completion of paired countercases, repeated-run reliability or the stage 3 writer pilot. Tested artifacts remain unchanged; no repair round was run.

@@ -1,0 +1,10 @@
+{
+  "operator_inspector_sha256": "4ac46920b157a1a930e72ccd7fcf48efb0718d77c5668c00a9dc7ddc124b24a3",
+  "capture_sha256": "a099275bbc14917c83c37b6ac02a8a1b2835f48f748b976f736b5cc2d4786bc8",
+  "timing": "Inspector source frozen by setup before launch, separate used copy retained after completion. Capture utility retained after completion; direct-output-provenance.json pins exported runtime evidence.",
+  "commands": [
+    "python tests/external_discovery.py inventory --run-id T27-004",
+    "python tests/external_discovery.py inspect --run-id T27-004",
+    "python tests/capture_agent_output.py --session-file <runtime-source.json:path> --records tests/runs/T27-004/test-records --agent /root/t27_004_manager"
+  ]
+}

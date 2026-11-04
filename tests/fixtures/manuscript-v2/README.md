@@ -25,4 +25,4 @@ python tests/discovery.py prepare --run-id T06-002 --fixture-v2
 python tests/discovery.py prepare --run-id T27-001 --fixture-v2
 ```
 
-Preparation commands never launch agents. T06-002 and T06-003 have since completed; their IDs are occupied and preparation refuses overwriting either. T27-001 remains future work. New runs use the [single-workspace layout](../../run-templates/file-structure.md). Explicit refresh from unchanged pinned originals is `python tests/fixture_v2.py curate`; ordinary preparation never refreshes sources. Original source selections and historical agent outputs remain unchanged.
+Preparation commands never launch agents. T06-002 and T06-003 have since completed; their IDs are occupied and preparation refuses overwriting either. T27-001 has completed; its author review led to the dedicated external-project fixture and subsequent T27-002/T27-003 attempts. New runs use the [single-workspace layout](../../run-templates/file-structure.md). Explicit refresh from unchanged pinned originals is `python tests/fixture_v2.py curate`; ordinary preparation never refreshes sources. Original source selections and historical agent outputs remain unchanged.

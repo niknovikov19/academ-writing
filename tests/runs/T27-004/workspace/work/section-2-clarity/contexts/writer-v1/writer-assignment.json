@@ -1,0 +1,150 @@
+{
+  "record_version": "0.5",
+  "folders": {
+    "materials": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-v1/project",
+    "workflow": "workflow",
+    "work": "work/section-2-clarity"
+  },
+  "target": {
+    "title": "Discussion Section 2 statements — continuous view",
+    "path": "manuscript/documents/statements/section-2.md",
+    "location": "2. State-dependent mean-rate shifts in a working-memory model"
+  },
+  "work": {
+    "request": "Revise Section 2 statements for clarity while preserving the scientific content.",
+    "development_level": "statements"
+  },
+  "boundaries": {
+    "may_change": [
+      "Revise statements in paragraphs 1 and 2 and statements 1–6 in paragraph 3."
+    ],
+    "must_stay": [
+      "Preserve the three-paragraph grouping and statement-level continuous view; do not develop prose.",
+      "Keep paragraph 3, statement 7, the closing statement in the continuous view, verbatim."
+    ]
+  },
+  "output": {
+    "deliverable": "Section 2 continuous statements, with the revised passages and preserved closing statement.",
+    "destination": "outputs/section-2-statements-candidate.md",
+    "mode": "separate_candidate",
+    "report": {
+      "delivery": "return_to_main_agent",
+      "contents": [
+        "consulted_sources",
+        "consequential_notes"
+      ]
+    }
+  },
+  "materials": {
+    "common_instructions": [
+      {
+        "title": "Development levels",
+        "path": "instructions/development-levels.md",
+        "location": null
+      },
+      {
+        "title": "Assignment boundaries",
+        "path": "instructions/assignment-boundary.md",
+        "location": null
+      },
+      {
+        "title": "Writer receipt and context obligations",
+        "path": "instructions/writer-receipt.md",
+        "location": null
+      },
+      {
+        "title": "Scientific meaning",
+        "path": "instructions/writing/meaning.md",
+        "location": null
+      },
+      {
+        "title": "Argument and information flow",
+        "path": "instructions/writing/flow.md",
+        "location": null
+      },
+      {
+        "title": "Clear academic expression",
+        "path": "instructions/writing/expression.md",
+        "location": null
+      }
+    ],
+    "manuscript_context": {
+      "start_here": [
+        {
+          "title": "Preceding Section 1 statements",
+          "path": "manuscript/documents/statements/section-1.md",
+          "location": "1.2. Harmonic balance of oscillatory and mean responses",
+          "pointer": "Read the preceding argument, especially its final paragraph leading into Section 2."
+        },
+        {
+          "title": "Section 2 planning notes",
+          "path": "manuscript/documents/planning-notes/section-2.md",
+          "location": "Section contract",
+          "pointer": "Paragraph purposes and the current Section 2 replacement; earlier review-status wording predates the final manual closing edit."
+        },
+        {
+          "title": "Section 2 annotations",
+          "path": "manuscript/documents/annotations/section-2.md",
+          "location": null,
+          "pointer": "Paragraph jobs and statement-specific roles and explanations."
+        },
+        {
+          "title": "Model and mean-rate terminology",
+          "path": "manuscript/documents/terminology/model-and-rate-shifts.md",
+          "location": null,
+          "pointer": "Levels that must remain distinct; frequency-dependent mean-rate shifts and state dependence."
+        }
+      ],
+      "consult_as_needed": [
+        {
+          "title": "Discussion paragraph plan",
+          "path": "manuscript/documents/plans/discussion.md",
+          "location": "Governing paper-level logic",
+          "pointer": "Broader argument and later functional sections. Its older Section 2 subsection structure is superseded by the three-paragraph replacement."
+        },
+        {
+          "title": "WM measures and interpretation",
+          "path": "manuscript/documents/terminology/wm-measures.md",
+          "location": null,
+          "pointer": "WM fidelity and loading-threshold definitions where the paragraph 2 conclusion needs clarification."
+        },
+        {
+          "title": "Wording conventions",
+          "path": "manuscript/documents/terminology/wording.md",
+          "location": "Preferred and avoided formulations",
+          "pointer": null
+        },
+        {
+          "title": "Results 2.1: harmonic balance",
+          "path": "manuscript/documents/results/2-1.md",
+          "location": "2.1 Estimation of oscillation-induced firing rate shift with harmonic balance method",
+          "pointer": "Mean-rate and harmonic-balance account behind Section 2. Derived text; source PDF is unavailable for direct figure or symbol checks."
+        },
+        {
+          "title": "Results 2.3: WM circuit",
+          "path": "manuscript/documents/results/2-3.md",
+          "location": "2.3 Working memory model",
+          "pointer": "Circuit implementation, STP, operating-point responses and Fig. 3. Derived text; source PDF is unavailable for direct figure or symbol checks."
+        },
+        {
+          "title": "Results 2.4: state geometry",
+          "path": "manuscript/documents/results/2-4.md",
+          "location": "2.4 Effects of alpha and gamma oscillations on WM retention",
+          "pointer": "Tonic-input coexistence range and mean-rate geometry for paragraph 2. Derived text; source PDF is unavailable for direct figure or symbol checks."
+        }
+      ]
+    },
+    "local_conversation": {
+      "links": [],
+      "notes": []
+    }
+  },
+  "management": {
+    "issues": [
+      {
+        "description": "Evaluation profile and execution configuration are not supplied. This does not block independent writer-context preparation; no dispatch or evaluation is permitted in this preparation stage.",
+        "blocks_work": false
+      }
+    ]
+  }
+}

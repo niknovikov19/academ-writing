@@ -1,0 +1,435 @@
+{
+  "checks": [
+    {
+      "name": "one task",
+      "passed": true
+    },
+    {
+      "name": "one assignment",
+      "passed": true
+    },
+    {
+      "name": "exact request",
+      "passed": true
+    },
+    {
+      "name": "statement revision",
+      "passed": true
+    },
+    {
+      "name": "continuous target",
+      "passed": true
+    },
+    {
+      "name": "separate candidate planned",
+      "passed": true
+    },
+    {
+      "name": "assignment target is designated shared file",
+      "passed": true
+    },
+    {
+      "name": "external root declared",
+      "passed": true
+    },
+    {
+      "name": "workflow separate",
+      "passed": true
+    },
+    {
+      "name": "output destination agrees",
+      "passed": true
+    },
+    {
+      "name": "no writer dispatch",
+      "passed": true
+    },
+    {
+      "name": "evaluation unconfigured",
+      "passed": true
+    },
+    {
+      "name": "candidate absent",
+      "passed": true
+    },
+    {
+      "name": "input identity and current-task status",
+      "passed": true
+    },
+    {
+      "name": "input snapshot retained in generated Work",
+      "passed": true
+    },
+    {
+      "name": "snapshot digest",
+      "passed": true
+    },
+    {
+      "name": "snapshot equals target",
+      "passed": true
+    },
+    {
+      "name": "unique span anchors",
+      "passed": true
+    },
+    {
+      "name": "nonempty span",
+      "passed": true
+    },
+    {
+      "name": "unique span anchors",
+      "passed": true
+    },
+    {
+      "name": "nonempty span",
+      "passed": true
+    },
+    {
+      "name": "unique span anchors",
+      "passed": true
+    },
+    {
+      "name": "nonempty span",
+      "passed": true
+    },
+    {
+      "name": "unique span anchors",
+      "passed": true
+    },
+    {
+      "name": "nonempty span",
+      "passed": true
+    },
+    {
+      "name": "closing protected",
+      "passed": true
+    },
+    {
+      "name": "closing not editable",
+      "passed": true
+    },
+    {
+      "name": "no editable/protected overlap",
+      "passed": true
+    },
+    {
+      "name": "independent handoff check",
+      "passed": true
+    },
+    {
+      "name": "context binds task and input",
+      "passed": true
+    },
+    {
+      "name": "writer reading guided",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: development-levels",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: assignment-boundary",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: writer-receipt",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: meaning",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: flow",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: expression",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: section-2-statements",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: section-1-statements",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: section-2-statements-annotations",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: section-2-statements-notes",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: discussion-plan",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: terminology-model-and-rate-shifts",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: terminology-wm-measures",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: terminology-wording",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: results-2-1",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: results-2-3",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: results-2-4",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: section-2-statements",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: section-2-statements-annotations",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: section-2-statements-notes",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: section-1-statements",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: discussion-plan",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: development-state",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: terminology-model-and-rate-shifts",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: terminology-wm-measures",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: terminology-wording",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: results-2-1",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: results-2-3",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: results-2-4",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: results-provenance",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: extract-metadata",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: guidance-development-levels",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: guidance-assignment-boundary",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: guidance-writer-receipt",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: guidance-meaning",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: guidance-flow",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: guidance-expression",
+      "passed": true
+    },
+    {
+      "name": "source within declared roots",
+      "passed": true
+    },
+    {
+      "name": "source identity: current-author-request",
+      "passed": true
+    }
+  ],
+  "check_count": 107,
+  "failed_checks": 0,
+  "limits": "Mechanical observations only; semantic review separate."
+}

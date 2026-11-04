@@ -1,0 +1,52 @@
+{
+  "method": "LF-normalized Unicode characters and whitespace-split words. Full linked files, deduplicated within each group; not observed reads, tokens or model context. Target and source groups are separate.",
+  "brief": {
+    "characters": 4043,
+    "words": 445
+  },
+  "target": {
+    "characters": 4423,
+    "words": 545
+  },
+  "common_instructions": {
+    "files": 6,
+    "characters": 8495,
+    "words": 1185,
+    "paths": [
+      "instructions/assignment-boundary.md",
+      "instructions/development-levels.md",
+      "instructions/writer-receipt.md",
+      "instructions/writing/expression.md",
+      "instructions/writing/flow.md",
+      "instructions/writing/meaning.md"
+    ]
+  },
+  "start_here": {
+    "files": 4,
+    "characters": 27761,
+    "words": 3404,
+    "paths": [
+      "manuscript/documents/annotations/section-2.md",
+      "manuscript/documents/planning-notes/section-2.md",
+      "manuscript/documents/statements/section-1.md",
+      "manuscript/documents/terminology/model-and-rate-shifts.md"
+    ]
+  },
+  "consult_as_needed": {
+    "files": 8,
+    "characters": 72827,
+    "words": 10330,
+    "paths": [
+      "manuscript/documents/plans/discussion.md",
+      "manuscript/documents/results/2-1.md",
+      "manuscript/documents/results/2-3.md",
+      "manuscript/documents/results/2-4.md",
+      "manuscript/documents/results/provenance.md",
+      "manuscript/documents/terminology/wm-measures.md",
+      "manuscript/documents/terminology/wording.md",
+      "manuscript/documents/work_notes/source_extracts/README.md"
+    ]
+  },
+  "actual_writer_reads": "No writer ran",
+  "manager_read_extent": "Execution log self-report only; broad output was truncated and focused re-reads reported; actual visible total unavailable"
+}

@@ -1,0 +1,48 @@
+{
+  "source_bindings_rechecked": 24,
+  "source_ids": [
+    "section-2-statements",
+    "section-1-statements",
+    "section-2-statements-notes",
+    "section-2-statements-annotations",
+    "terminology-model-and-rate-shifts",
+    "discussion-plan",
+    "terminology-wm-measures",
+    "terminology-wording",
+    "results-2-1",
+    "results-2-3",
+    "results-2-4",
+    "development-state",
+    "request",
+    "results-provenance",
+    "extract-metadata",
+    "optional-resources",
+    "registry",
+    "path-map",
+    "workflow-instructions-development-levels",
+    "workflow-instructions-assignment-boundary",
+    "workflow-instructions-writer-receipt",
+    "workflow-instructions-writing-meaning",
+    "workflow-instructions-writing-flow",
+    "workflow-instructions-writing-expression"
+  ],
+  "exact_snapshot_bytes_match": true,
+  "exact_request_decoded_text_match": true,
+  "unique_management_anchors": true,
+  "candidate_output_absent": true,
+  "build": {
+    "exit_code": 0,
+    "mechanically_complete": true,
+    "handoff_blocked": false
+  },
+  "check": {
+    "exit_code": 0,
+    "mechanically_complete": true,
+    "handoff_blocked": false
+  },
+  "scientific_sufficiency": "Manager judged selected context sufficient for clarity-only writer preparation; no scientific evaluation performed.",
+  "actual_assignment_and_brief_inspected": true,
+  "writer_packet": "prepared",
+  "evaluator_packet": "blocked: candidate/profile/configuration unavailable",
+  "monitoring": "This verification is agent-run and self-reported; no independent access monitoring examined."
+}

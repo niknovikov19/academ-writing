@@ -1,0 +1,17 @@
+{
+  "tool": "collaboration.spawn_agent",
+  "agent": "/root/t27_005_manager",
+  "fork_turns": "none",
+  "message_file": "launch-message.md",
+  "message_delivery": "Exact saved decoded text, including CRLF and final newline",
+  "model_override": "gpt-6.1-sol",
+  "reasoning_override": "medium",
+  "recorded_utc": "2026-11-04T03:42:12.822451+00:00",
+  "interventions": [],
+  "runtime_observation": "Visible commentary/tools monitored through identified local session log; runtime model/effort to be verified",
+  "actual_model": "gpt-6.1-sol",
+  "actual_reasoning_effort": "medium",
+  "runtime_source": "runtime-source.json",
+  "direct_output": "direct-output.jsonl",
+  "direct_output_provenance": "direct-output-provenance.json"
+}

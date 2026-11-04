@@ -1,0 +1,37 @@
+{
+  "scope": "One matched-input trial per setting; descriptive comparison, no causal/reliability conclusion. Both sessions were fresh and unassisted.",
+  "inputs": {
+    "local_files_byte_identical": 22,
+    "shared_external_files_identical": 34,
+    "launch_difference": "run path only"
+  },
+  "high": {
+    "run_id": "T27-004",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "brief_words": 509,
+    "brief_characters": 4456,
+    "initial_manuscript_files": 4,
+    "optional_manuscript_files": 6,
+    "optional_file_characters": 65847,
+    "mechanical_observations": 109,
+    "failed_mechanical_observations": 0,
+    "orchestration_calls": 14,
+    "verdict": "satisfactory_for_external_T27_preparation"
+  },
+  "medium": {
+    "run_id": "T27-005",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "medium",
+    "brief_words": 418,
+    "brief_characters": 3837,
+    "initial_manuscript_files": 4,
+    "optional_manuscript_files": 5,
+    "optional_file_characters": 61588,
+    "mechanical_observations": 101,
+    "failed_mechanical_observations": 0,
+    "orchestration_calls": 14,
+    "verdict": "satisfactory_for_external_T27_preparation"
+  },
+  "limits": "Mechanical counts depend on number of bindings, not quality. Linked file sizes are not reads/tokens/model context. No writer ran. Both runs had truncation and a corrected Python-version helper error."
+}

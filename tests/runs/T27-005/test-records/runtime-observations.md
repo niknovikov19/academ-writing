@@ -1,0 +1,5 @@
+# Runtime observations
+
+Live monitoring identified the session by exact agent path. Runtime turn_context confirms gpt-6.1-sol / medium. One operator lookup initially assumed all other session source metadata was an object; some are strings. The lookup was corrected without contacting or affecting the tested agent. No feedback/intervention supplied.
+
+Final observations: direct output contains 14 orchestration calls, 14 results and five visible messages. Source lines 36/39 and 52/56 show broad reads and truncated results, followed by focused state retrieval at 60/68. The record-generation helper failed on str.removeprefix (line 81); line 85 fixes and reruns it. The record also contains corrected lookup mistakes for the workspace-relative manuscript entry point and writer-assignment.md rather than assignment.md; successful read-back of assignment.md and JSON follows at 93. Line 110 preserves the exact raw-decoded request and verifies the snapshot/source bindings before the final checker pass. No operator feedback or restart. Final assessment is based on both direct output and final artifacts, not the self-report alone.

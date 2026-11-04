@@ -1,4 +1,7 @@
-"""Operator checks for sibling-layout T06 runs; never modifies manager artifacts."""
+"""Operator checks for sibling-layout T06/T27 preparations; legacy filename retained.
+
+Never modifies manager artifacts. Discovery relevance/authority still need semantic review.
+"""
 import hashlib
 import json
 from pathlib import Path
@@ -12,8 +15,8 @@ ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--run-id", required=True)
 args = parser.parse_args()
-if not re.fullmatch(r"T06-[0-9]{3,}", args.run_id):
-    parser.error("Expected a T06 run ID")
+if not re.fullmatch(r"T(?:06|27)-[0-9]{3,}", args.run_id):
+    parser.error("Expected a T06 or T27 run ID")
 RUN = ROOT / "tests/runs" / args.run_id
 RECORDS = RUN / "test-records"
 WORKSPACE = RUN / "workspace"
@@ -68,6 +71,15 @@ def inspect():
         path = resolve(item["path"])
         check("workspace identity: " + item["path"], path.is_file() and sha(path) == item["sha256_raw"])
     check("saved launch identity", canonical_sha(RECORDS / "launch-message.md") == manifest["launch_sha256_lf"])
+    if args.run_id.startswith("T27-"):
+        expected = read(RECORDS / "control/expectations-v2.json")
+        registry = read(MATERIALS / "manuscript/registry.json")["sources"]
+        check("discovery pool has all 30 v2 document units", len(registry) == 30)
+        check("no supplied task-specific decision list", not (MATERIALS / "manuscript/decisions.json").exists())
+        check("authority report available through general registry", any(
+            item["path"] == expected["decision_provenance_document"] for item in registry))
+        check("authority quote present in supplied report", expected["decision_provenance_quote"] in
+              text(MATERIALS / "manuscript" / expected["decision_provenance_document"]))
 
     tasks = list(WORKSPACE.glob("work/*/task.json"))
     check("one task prepared", len(tasks) == 1, [p.relative_to(WORKSPACE).as_posix() for p in tasks])

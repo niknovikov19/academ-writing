@@ -1,0 +1,184 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "s2-writer-v1",
+  "task_id": "section-2-clarity",
+  "role": "writer",
+  "candidate_id": "s2-input-v1",
+  "operation": "revise",
+  "output_level": "statements",
+  "scope_ref": "work/section-2-clarity/task.json",
+  "assignment_ref": "work/section-2-clarity/contexts/writer-v1/writer-assignment.json",
+  "guidance_refs": [
+    {
+      "module_id": "development-levels",
+      "version": "0.1",
+      "path": "materials/instructions/development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "reason": "Mandatory shared writer instruction, linked whole."
+    },
+    {
+      "module_id": "assignment-boundary",
+      "version": "0.2",
+      "path": "materials/instructions/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "reason": "Mandatory shared writer instruction, linked whole."
+    },
+    {
+      "module_id": "writer-receipt",
+      "version": "0.3",
+      "path": "materials/instructions/writer-receipt.md",
+      "content_sha256_lf": "32f96df96e44194d5a006af673f9650a5a0e88eec3d6f330c9da9ff4ca8ad658",
+      "reason": "Mandatory shared writer instruction, linked whole."
+    },
+    {
+      "module_id": "writing/meaning",
+      "version": "0.2",
+      "path": "materials/instructions/writing/meaning.md",
+      "content_sha256_lf": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5",
+      "reason": "Mandatory shared writer instruction, linked whole."
+    },
+    {
+      "module_id": "writing/flow",
+      "version": "0.2",
+      "path": "materials/instructions/writing/flow.md",
+      "content_sha256_lf": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082",
+      "reason": "Mandatory shared writer instruction, linked whole."
+    },
+    {
+      "module_id": "writing/expression",
+      "version": "0.2",
+      "path": "materials/instructions/writing/expression.md",
+      "content_sha256_lf": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc",
+      "reason": "Mandatory shared writer instruction, linked whole."
+    }
+  ],
+  "entries": [
+    {
+      "source_id": "section-2-statements",
+      "path": "materials/manuscript/documents/statements/section-2.md",
+      "location": null,
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "reason": "Designated continuous revision target and controlling final closing wording."
+    },
+    {
+      "source_id": "development-state",
+      "path": "materials/manuscript/documents/instructions/writing-state.md",
+      "location": null,
+      "content_sha256_lf": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c",
+      "reason": "Management-only scoped decision provenance; not default writer reading."
+    },
+    {
+      "source_id": "section-2-statements-notes",
+      "path": "materials/manuscript/documents/planning-notes/section-2.md",
+      "location": null,
+      "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+      "reason": "Task-specific reading pointer in structured assignment; supports argument context, terminology or evidence clarification."
+    },
+    {
+      "source_id": "section-2-statements-annotations",
+      "path": "materials/manuscript/documents/annotations/section-2.md",
+      "location": null,
+      "content_sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "reason": "Task-specific reading pointer in structured assignment; supports argument context, terminology or evidence clarification."
+    },
+    {
+      "source_id": "section-1-statements",
+      "path": "materials/manuscript/documents/statements/section-1.md",
+      "location": null,
+      "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "reason": "Task-specific reading pointer in structured assignment; supports argument context, terminology or evidence clarification."
+    },
+    {
+      "source_id": "terminology-model-and-rate-shifts",
+      "path": "materials/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "location": null,
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "reason": "Task-specific reading pointer in structured assignment; supports argument context, terminology or evidence clarification."
+    },
+    {
+      "source_id": "discussion-plan",
+      "path": "materials/manuscript/documents/plans/discussion.md",
+      "location": null,
+      "content_sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "reason": "Task-specific reading pointer in structured assignment; supports argument context, terminology or evidence clarification."
+    },
+    {
+      "source_id": "terminology-wm-measures",
+      "path": "materials/manuscript/documents/terminology/wm-measures.md",
+      "location": null,
+      "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "reason": "Task-specific reading pointer in structured assignment; supports argument context, terminology or evidence clarification."
+    },
+    {
+      "source_id": "terminology-wording",
+      "path": "materials/manuscript/documents/terminology/wording.md",
+      "location": null,
+      "content_sha256_lf": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+      "reason": "Task-specific reading pointer in structured assignment; supports argument context, terminology or evidence clarification."
+    },
+    {
+      "source_id": "results-2-3",
+      "path": "materials/manuscript/documents/results/2-3.md",
+      "location": null,
+      "content_sha256_lf": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "reason": "Task-specific reading pointer in structured assignment; supports argument context, terminology or evidence clarification."
+    },
+    {
+      "source_id": "results-2-4",
+      "path": "materials/manuscript/documents/results/2-4.md",
+      "location": null,
+      "content_sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "reason": "Task-specific reading pointer in structured assignment; supports argument context, terminology or evidence clarification."
+    },
+    {
+      "source_id": "results-2-1",
+      "path": "materials/manuscript/documents/results/2-1.md",
+      "location": null,
+      "content_sha256_lf": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319",
+      "reason": "Task-specific reading pointer in structured assignment; supports argument context, terminology or evidence clarification."
+    },
+    {
+      "source_id": "results-provenance",
+      "path": "materials/manuscript/documents/results/provenance.md",
+      "location": null,
+      "content_sha256_lf": "14cd677c0662f072d0d6b52de8e3515fdbac6dd053515f2d49ad76387ff5c31d",
+      "reason": "Task-specific reading pointer in structured assignment; supports argument context, terminology or evidence clarification."
+    },
+    {
+      "source_id": "extract-metadata",
+      "path": "materials/manuscript/documents/work_notes/source_extracts/README.md",
+      "location": null,
+      "content_sha256_lf": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+      "reason": "Task-specific reading pointer in structured assignment; supports argument context, terminology or evidence clarification."
+    }
+  ],
+  "decision_ids": [
+    "s2-final-continuous",
+    "s2-p1",
+    "s2-p2",
+    "s2-grouping",
+    "s2-p3",
+    "s2-p3-disclaimer",
+    "s2-contribution"
+  ],
+  "reading": {
+    "mode": "guided",
+    "allowed_sources": null
+  },
+  "exclusions": [
+    {
+      "category": "Historical evaluations and embedded archived workflow commands",
+      "reason": "Not active guidance for this task."
+    },
+    {
+      "category": "Original PDF, DOCX and primary-reference full texts",
+      "reason": "Unavailable in supplied Materials; no independent original-paper verification claimed."
+    }
+  ],
+  "size": {
+    "method": "not_measured",
+    "value": null,
+    "policy": "undecided"
+  }
+}

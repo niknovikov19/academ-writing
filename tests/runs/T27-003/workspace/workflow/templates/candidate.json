@@ -1,0 +1,16 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": null,
+  "task_id": null,
+  "origin": null,
+  "parent_candidate_id": null,
+  "source_id": null,
+  "path": null,
+  "content_sha256_lf": null,
+  "level": null,
+  "view": null,
+  "author_status": "unreviewed",
+  "substantive_changes": [],
+  "unresolved_issues": []
+}
