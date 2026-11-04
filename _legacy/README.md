@@ -1,9 +1,27 @@
 # Historical archive
 
-This directory holds historical logs, previous test runs, failed attempts and superseded versions.
+This directory holds historical logs, previous test runs, superseded reports and versions, and the earlier test suite.
 
 **Do not read its contents during ordinary project work.** Open an archived file only for a historical investigation explicitly requested by the author. Archived outputs and expectations are not current instructions.
 
-Preserve original records. Record corrections separately and identify the record each correction replaces.
+Original file contents are preserved. The six corrected run verdicts have separate correction records; the [current assessment summary](../docs/stage-2-assessment-correction.md) identifies them. Recorded paths, timestamps and embedded links retain the layout in which the records were produced. Some historical links no longer resolve from the archived location. Use the table below to locate a record; do not rewrite old agent outputs to match the new layout.
 
-Useful deferred plans and specifications belong in [`_postpone/`](../_postpone/README.md). The active plans are linked from the [root README](../README.md). File relocation remains part of the repository cleanup.
+## Relocated paths
+
+| Earlier location | Location after cleanup |
+| --- | --- |
+| `tests/runs/`, `tests/cases/`, `tests/run-templates/` | Same subdirectories under `_legacy/tests/`. |
+| `tests/fixtures/` | `_legacy/tests/fixtures/`, except `paper-project-v1/`, which moved unchanged to `materials/paper-project-v1/`. |
+| Earlier test scripts and test README | `_legacy/tests/`; the current `tests/test_assignment.py` remains active. |
+| `examples/` | `_legacy/examples/` (format 0.4 demonstration). |
+| Earlier `docs/` reports and interview reviews | `_legacy/docs/`; the current assessment correction stays in `docs/`. |
+| Three large main-agent specifications/plans in `docs/` | `_postpone/docs/`. |
+| `workflow-plan.md` | `_legacy/workflow-plan.md`. |
+| `project-understanding.md` | `_postpone/project-understanding.md`. |
+| Reusable guides in `_old/instructions/` | `_postpone/writing-guides/instructions/`. |
+| `_old/writing_tips/` | `_postpone/writing-guides/writing_tips/` (local PDFs remain ignored). |
+| Remaining `_old/` files, including `paper/` and `work_notes/` | `_legacy/_old/`; full manuscript archives remain ignored. |
+
+The old test suite is historical code, not a supported runner in this layout. It retains its original path assumptions. For reproduction, use the recorded code version in a separate checkout and a new run destination. Commit `f88615f` contains the layout before cleanup and before the separate assessment corrections.
+
+Useful deferred designs belong in [_postpone/](../_postpone/README.md). Current files and plans are linked from the [root README](../README.md).

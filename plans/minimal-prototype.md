@@ -1,6 +1,6 @@
 # Complete minimal prototype
 
-First complete [Next steps](next-steps.md). Main-agent preparation exists. The writer role, evaluator role and revision loop still need implementation.
+[Assessment correction and cleanup](next-steps.md) are complete. Main-agent preparation exists. The writer role, evaluator role and revision loop still need implementation.
 
 1. **Choose the task and writing criteria.** Select one real passage, one development level and an explicit author request. Choose applicable units from the existing structured writing instructions: scientific meaning, argument flow and expression. Define evaluation questions and score meanings for the chosen units. Use these units for both writing and evaluation.
 

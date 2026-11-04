@@ -70,7 +70,3 @@ Candidate IDs are immutable bindings to a file's canonical text digest. Canonica
 A completed report binds a task, candidate digest, context, evaluator, and profile version. Dispositions are `satisfactory`, `repair_needed`, `insufficient_context`, or `unable_to_complete`. Scores follow the assigned profile and are never synthesized from missing data. An inapplicable criterion needs a reason and does not count as passed.
 
 Each finding identifies its location, issue, explanation/support, and proposed repair or author question. `sources_used` lists registered source IDs and spans actually read. Profile contents, score structures, and final applicability rules remain evaluation-development work.
-
-## Stage 1 examples
-
-`tests/cases/*/reference-task.json` and `input-candidate.json` are test-control examples of populated records. They are not outputs produced by the future main agent. Requests and available manuscript material are kept separate so later tests can observe the main agent making its own task interpretation and context selection.

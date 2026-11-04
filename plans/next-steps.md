@@ -1,11 +1,13 @@
 # Next steps
 
-Do these tasks before further live tests.
+The preparation review and repository cleanup are complete.
 
-1. **Correct the assessments.** Remove the sentence-preservation requirement from assessments of requests that did not contain that requirement. Review the remaining criteria against each run's exact request, relevant supplied dialogue and applicable instructions. Publish a short corrected result. Preserve the original inputs and outputs. Do not rerun agents for this correction.
+1. **Correct assessments: complete.** Six unsupported failure verdicts changed to satisfactory preparation. The other six verdicts stayed unchanged. The [correction](../docs/stage-2-assessment-correction.md) explains the results and limits. Original requests, outputs and assessments remain preserved; no agents were rerun.
 
-2. **Clean the repository.** Keep current instructions, required tools, these three plans and prototype materials active. Move historical logs, previous test runs, failed attempts and superseded versions into `_legacy/`. Move useful plans and specifications that exceed the prototype's scope into `_postpone/`. Classify material by its purpose; do not discard useful writing guides merely because they are old. Preserve original records and remove obsolete links from active documents.
+2. **Clean the repository: complete.** Current instructions, contracts, the assignment tool and its checks remain active. One existing manuscript fixture remains available under [materials/](../materials/README.md). Previous runs, superseded records and the old test suite moved to `_legacy/`. Useful larger plans, specifications and older writing guides moved to `_postpone/`.
 
-3. **Separate both directories from current work.** `_legacy/README.md` prohibits routine reading of historical material. `_postpone/README.md` identifies useful reference material and prohibits routine updates to its contents as development progresses. Keep the full local manuscript archive outside Git tracking.
+3. **Separate deferred and historical material: complete.** The [_legacy policy](../_legacy/README.md) prohibits routine reading. The [_postpone policy](../_postpone/README.md) prohibits routine progress updates. Full local manuscript archives and PDFs remain outside Git tracking.
 
-After cleanup, update the root README to identify the current files and the next prototype task.
+Cleanup checks passed: all 1,765 relocated or retained files match their pre-move bytes, current Markdown file links resolve, and all 20 active assignment checks pass. No live agents were run.
+
+Continue with step 1 of the [minimal prototype plan](minimal-prototype.md): select the task and writing criteria. No further preparation-test batch is required before that work.
