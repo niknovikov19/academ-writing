@@ -2,6 +2,8 @@
 
 Status: implemented and fixture-checked, 2026-11-02. Main-agent runtime instructions and management cases have not been executed. Design baseline commit: `8852e44`.
 
+This report preserves the stage 1 result and next steps as recorded then. Subsequent implementation and live preparation trials are tracked in the [current implementation plan](main-agent-implementation-plan.md#current-status).
+
 ## Deliverables
 
 - [Record contracts](../templates/README.md) and JSON skeletons for task, context, candidate, and review.

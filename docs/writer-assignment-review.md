@@ -1,10 +1,8 @@
 # Writer assignment review
 
-Latest repair cycle: [T06-005](../tests/runs/T06-005/README.md) is satisfactory against the reviewed T06 preparation criteria. The fresh run preserves scope and source identity, passes 218 mechanical observations, and resolves the unnecessary boundary history, repeated scope reminder, irrelevant warning and target presentation issues. The brief is 458 words versus 682 in T06-004; linked manuscript files total 99,820 characters excluding the target. No writer/evaluator ran. This closes this repair cycle, not the wider behavioral/quality test plan.
+The T06-001 and T06-003 author reviews and assignment-design interviews are complete. This document preserves the decisions, proposals and implementation state at the time of each entry; later entries may supersede earlier ones. It is not a current status log.
 
-Status: T06-001 author review and the bounded assignment-design interview are complete. Their implementation is now recorded in [stage 2 status](stage-2-implementation.md): instructions v0.2, structured assignment/generated brief, independent checks, initial writing core, and fixture v2. The original run/fixtures remain unchanged. Decision entries below preserve what was agreed and what had not yet been implemented at the time. Mechanical checks are not workflow or writer-performance evidence.
-
-Reviewed artifact: [T06-001 assignment](../tests/runs/T06-001/artifacts/tasks/s2-statement-clarity-001/contexts/s2-writer-context-001/assignment.md).
+See the [review-to-enforcement mapping](assignment-review-implementation.md) for implemented guardrails and remaining semantic variants, [stage 2 evidence](stage-2-implementation.md) for subsequent results, and the [implementation plan](main-agent-implementation-plan.md#current-status) for next steps. Historical run files remain unchanged; preparation checks do not establish actual writer behavior.
 
 ## Agreed decisions
 

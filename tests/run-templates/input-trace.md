@@ -3,9 +3,9 @@
 Status: <planned / frozen before launch / completed / reconstructed retrospectively>
 Case and stage: <IDs>; instructions baseline: <commit plus any uncommitted patch identity>
 
-Store this file at test-records/input-trace.md within the [single-workspace run layout](file-structure.md). The actual agent works in workspace/, containing sibling materials/ (writing inputs), tools/ (supplied main-agent utilities), and work/ (generated files), which is retained after the run. Pin initial identities in input-manifest.json; record outputs with a workspace inventory rather than copying the workspace. Shared fixture provenance is referenced by path/hash; small setup-code/control records can be retained under test-records/.
+Store this file at test-records/input-trace.md within the [run layout](file-structure.md). Current T06/T27 setup supplies independent external Materials and Workflow roots; workspace/ contains request.md and generated work/ and is retained after the run. Utilities live under Workflow/tools/. Pin all local and external input identities in input-manifest.json; record outputs with a workspace inventory rather than copying the workspace. Shared fixture/manifests are referenced by path/hash; small setup-code/control records can be retained under test-records/. Historical layouts retain their actual supplied paths.
 
-This trace records what was deliberately supplied or made available, not an assertion that every file was read. Store it outside the tested agent's permitted workspace unless it is explicitly an input. Preserve the agent's exact messages, not a paraphrase of their intent.
+This trace records what was deliberately supplied or made available, not an assertion that every file was read. Store it outside the tested agent's permitted roots unless it is explicitly an input. Preserve the agent's exact messages, not a paraphrase of their intent.
 
 ## Exact request and launch
 
@@ -13,7 +13,7 @@ This trace records what was deliberately supplied or made available, not an asse
 - Author request: <verbatim text and link to preserved request.md; if inline, identify its message>
 - Passed inline versus read from files: <explicit distinction>
 - Invocation: <agent task name/ID, inherited-history setting, explicit model/reasoning overrides or none; unavailable resolved values marked unavailable>
-- Permitted workspace, initial working directory if known, entry-point paths, and output path: <actual absolute paths and their repository-relative equivalents>
+- Permitted workspace and shared Materials/Workflow roots, initial working directory if known, entry-point paths, and task Work/output path: <actual absolute paths and their repository-relative equivalents; identify operator-only manifests outside supplied roots>
 
 ## Everything else supplied or made available
 

@@ -1,15 +1,15 @@
 # Case definitions
 
-Each implemented case directory has a readable `plan.md` plus `case.json` for structured setup. Fixture kinds may need different JSON fields; do not force discovery cases into a pre-solved target/source-list schema. Reference records and `expectations.json` are operator control material, not actual manager output or automatic agent input.
+Cases define reusable scenarios; runs record particular attempts. Each implemented case has a readable plan.md and structured case.json. Operator reference records and expectations are controls, not solved manager input. Different fixture kinds may need different JSON fields; discovery cases must not receive a preselected target/source/decision answer.
 
 | Case | Fixture kind | Implementation and execution status |
 | --- | --- | --- |
-| [T01](T01/plan.md) | `focused_excerpt` | Fixture implemented; stage 2 partial probe/stage 3 full writer case not yet run |
-| [T06](T06/plan.md) | `focused_excerpt` | T06-001 baseline/review complete; T06-002 preparation complete; T06-003 fresh rerun complete with sibling Materials/Work; T06-003 review implemented; T06-004 has 242 passing mechanical observations but partial semantic resolution |
-| [T27](T27/plan.md) | `manuscript_discovery` | V2 broad shared fixture and traced run preparation implemented; no live manager run |
+| [T01](T01/plan.md) | focused_excerpt | Fixture checked; stage 2 partial probe and stage 3 full management/writer case have not run. |
+| [T06](T06/plan.md) | focused_excerpt | Curated authority/context preparation implemented; latest T06-006 is satisfactory. No writer/evaluator ran. |
+| [T27](T27/plan.md) | manuscript_discovery | Broad indexed-project discovery implemented; latest T27-006 is satisfactory. No writer/evaluator ran. |
 
-T02–T05 and T07–T26 remain case designs in the [master matrix](../../docs/main-agent-test-plan.md#5-management-case-matrix); individual fixtures are not yet implemented. Do not infer implementation or a passing result from a test ID alone.
+T02–T05 and T07–T26 remain designs in the [master matrix](../../docs/main-agent-test-plan.md#5-management-case-matrix); individual case fixtures are not implemented. The [implementation plan](../../docs/main-agent-implementation-plan.md#next-steps) lists the remaining stage 2 work. A test ID alone does not imply an implemented or passed case.
 
-Actual execution evidence belongs under `tests/runs/<run-id>/`: the agent reads workspace/materials/ and writes sibling workspace/work/, while test-records/ holds operator evidence. The same workspace remains after execution; see the [layout](../run-templates/file-structure.md). A run directory may be created before launch to freeze inputs: its status must then be `prepared_not_launched`, with zero live executions. Completed runs preserve exact inputs, interventions, outputs, and findings. Repetitions use new IDs. The distinction is case definition versus a particular attempt, including its prelaunch state.
+Current T06/T27 setup uses `tests/external_discovery.py`, with external shared manuscript Materials and Workflow. Run evidence lives under tests/runs/&lt;run-id&gt;/: workspace/ holds the request and generated work/, while adjacent test-records/ holds operator evidence. See the [directory contract](../run-templates/file-structure.md). Prepared runs have status prepared_not_launched and zero live executions until a real session runs. Retries use new IDs.
 
-`tests/stage1.py` explicitly selects focused-excerpt cases. `tests/discovery.py` handles legacy T27 setup and, with `--fixture-v2`, revised task-curated T06 or general-workspace T27 setup. Both are fixture/evidence utilities; neither starts agents or evaluates manuscript quality.
+`tests/stage1.py` supports historical focused-excerpt fixture checks/materialization. `tests/discovery.py` supports historical internal-materials T06/T27 setups. These and the current harness are fixture/evidence utilities; none starts agents or evaluates manuscript quality. Use the [testing guide](../README.md) for current commands and historical verification.

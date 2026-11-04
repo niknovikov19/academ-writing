@@ -1,30 +1,31 @@
 # Main-agent implementation plan
 
-Shared-fixture validation: [T06-006](../tests/runs/T06-006/README.md) and [T27-006](../tests/runs/T27-006/README.md) completed concurrently in fresh **gpt-6.1-sol / medium** sessions. Both are satisfactory for preparation: 101 and 97 mechanical observations pass respectively, alongside 48 unit/setup/export tests. Both reference the same immutable external Workflow v1; T06 uses the external curated project and T27 discovers context in the broader external project. Shared inputs remain unchanged, with no per-run copies except the management target snapshot. Direct output records T06 path/CWD recovery and truncated reads in both runs. No writer/evaluator ran; stage 2 coverage and writer usability remain incomplete. Instructions are 0.7, assignment format 0.5. See the [directory contract](../tests/run-templates/file-structure.md). The earlier results below retain their historical inputs and layouts.
+This document owns the current implementation status and next steps. The [specification](main-agent-spec.md) defines requirements; the [testing plan](main-agent-test-plan.md) defines cases and their stage mapping. Detailed preparation evidence is in [stage 2 implementation](stage-2-implementation.md). Historical run records retain the instructions, layouts and verdicts actually tested.
 
+## Current status
 
-Current result: [T27-004](../tests/runs/T27-004/README.md) is satisfactory for external-project discovery/preparation after the preserved T27-002/003 partial attempts. The loop is closed: source-administration recommendations are absent, actual selection matches preparation.md, external sources stay shared, and the recovery snapshot/request bindings pass. All 109 mechanical observations and 45 unit/setup/export tests pass. Main-agent instructions are 0.6.2 and assignment format is 0.5. Visible messages/tool calls/results were monitored and preserved; truncated read batches and one recovered Python-version error remain efficiency observations. No writer/evaluator ran; reliability and writer usability remain untested.
+| Stage | Status | Evidence or remaining work |
+| --- | --- | --- |
+| 1. Records and fixtures | Fixture checks complete | [Stage 1 results](stage-1-results.md); this is not a live management pass. |
+| 2. Task and context preparation | Implemented; coverage incomplete | T06-006 and T27-006 are satisfactory preparation trials. T07, T22, T23 and partial probes of T01–T03/T17 remain. |
+| 3. Delegation and report handling | Planned | Role contracts, controlled report handling and the first live writer pilot on T01. |
+| 4. Iteration and recovery | Planned | Author feedback, iteration, writer replacement, delivery and recovery. |
+| 5. Configuration | Planned | Setting semantics and explicit boundary tests; production defaults remain open. |
+| 6. Integrated trials | Planned | Complete controlled suite and representative live cycles; later academic-quality assessment is separate. |
 
+The latest trials, [T06-006](../tests/runs/T06-006/README.md) and [T27-006](../tests/runs/T27-006/README.md), ran concurrently in fresh **gpt-6.1-sol / medium** sessions. They passed 101 and 97 mechanical observations respectively, with satisfactory independent preparation assessments. The last implementation verification passed 48 unit/setup/export tests. No writer or evaluator has run; writer usability, scientific quality and repeated-run reliability remain unestablished. Repository-wide routing is inactive.
 
-External-project regression: [T27-002](../tests/runs/T27-002/README.md) improved writer recommendations but failed retained-input-snapshot and exact-request checks. Its frozen inputs also contained old layout prose. Main-agent instructions 0.6.1 clarify the snapshot exception and remove that contradiction. [T27-003](../tests/runs/T27-003/README.md) was the second partial attempt; T27-004 is the satisfactory confirmation. Historical attempts remain unchanged.
+Current preparation instructions are **0.7** and assignment format is **0.5**. New T06/T27 runs use external shared manuscript Materials and Workflow, with only the request and generated Work inside the working workspace. The tested Workflow v1 is immutable; preparing a run does not refresh it from repository instructions. See the [directory contract](../tests/run-templates/file-structure.md).
 
+## Next steps
 
-External-project update: instructions 0.6 and assignment format 0.5 separate external manuscript Materials, reusable Workflow and generated Work. A dedicated unchanged scientific fixture is read in place outside run workspaces. Historical format 0.4 remains supported. T27 now explicitly assesses whether every optional recommendation serves the task; provenance/extraction administration stays with the main agent. Author review found the earlier T27-001 operator assessment too permissive on this point; its recorded artifacts/verdict remain unchanged as historical evidence. See [current T27 plan](../tests/cases/T27/plan.md) and [T27-002](../tests/runs/T27-002/README.md) for the new trial and actual status. No writer trial is implied.
+1. Prepare the remaining stage 2 cases **T07, T22 and T23**, and partial probes of **T01, T02, T03 and T17**. Define exact inputs and assessment criteria before each run. Include the relevant unresolved [semantic probes](assignment-review-implementation.md#behavioral-verification-still-required) without treating earlier successful clarity trials as their substitutes.
+2. Run and assess those preparation scenarios. Preserve direct output as well as generated files. Repair observed failures and rerun affected cases using new IDs; repeat T06/T27 when a change affects their tested behavior.
+3. Review stage 2 exit evidence. Then implement stage 3 delegation/report handling and run the **T01 live writer pilot**, alongside controlled report/error cases. This is the first test of actual writer use of the prepared context.
 
-
-Latest discovery evidence: [T27-001](../tests/runs/T27-001/README.md) completed one fresh, unassisted session against the general 30-unit indexed fixture. The [operator assessment](../tests/runs/T27-001/test-records/assessment.md) is satisfactory for this discovery/preparation trial; all 235 mechanical observations pass. Correct target and scoped authority were found without a preselected decision list. No writer/evaluator ran. The remaining stage 2 cases/partial probes, repeated-run reliability and stage 3 writer usability remain open.
-
-Earlier trial: [T06-004](../tests/runs/T06-004/README.md) completed one fresh preparation session under the current implementation. All 242 mechanical observations pass, but operator assessment is **partially resolved**: unnecessary boundary history, a repeated common scope reminder and an irrelevant Figure 8 warning remain. Core T06 scope/authority is correct. No writer/evaluator ran, and the output was not repaired.
-
-T06-003 assignment content review is complete. Its agreed rules are implemented in instructions 0.5 and assignment format 0.4: fixed section order, origin-specific titles/pointers, two reading groups, targeted limitations, direct boundaries and separate candidate/report expectations. Mechanical enforcement and pending semantic trials are mapped in [the implementation note](assignment-review-implementation.md). Historical runs remain unchanged; no new live trial was run for this implementation.
-
-Future-test tooling update: new setup uses `single-workspace-v3`, with supplied main-agent utilities in `workspace/tools/` beside `materials/` and `work/`. Run the generator as `python tools/assignment.py ... --workspace .` from workspace/. Writer Materials/Work references are unchanged; the subsequent content review is now implemented in assignment format 0.4. T06-003 retains its tested layout and has not been rerun.
-
-Status: stage 1 fixture-checked. Stage 2 has one live baseline, T06-001, and its completed author review. Agreed corrections are now implemented in preparation instructions v0.2, structured/generated writer assignments with independent checks, and manuscript fixture v2. T06-002 and the sibling-folder rerun T06-003 completed preparation with mechanical checks passing; the latest content review is complete. Current instructions are v0.5; T06-003 passed 250 artifact observations, and all 42 unit/setup tests pass. T27-001 has now completed one satisfactory discovery/preparation trial; the remaining stage 2 cases have not run; stage 2 exit conditions remain unverified. Stages 3–6 remain planned and repository routing is inactive. See [stage 2 details](stage-2-implementation.md).
+The stage sequence and test mapping below are unchanged. This plan does not authorize a live run by itself.
 
 ## 1. Deliverable and exclusions
-
-Current storage/format update: experiments use the [single retained workspace layout](../tests/run-templates/file-structure.md), and writer assignment format 0.4 declares Materials and Work folders for relative file references. New runs use sibling `workspace/materials/` and `workspace/work/` directories, with task folders under Work; T06-002 retains its actual earlier internal layout. T06-002 has been relocated without changing any of its 61 workspace file contents. Relocation itself did not rerun the agent. The later [T06-003](../tests/runs/T06-003/README.md) is a separately traced fresh manager session using the new layout.
 
 Implement an instruction-based manager with reusable role prompts, compact management records, context manifests, and tunable operational configuration. The manager runs through the existing agent environment. Do not build a separate orchestration application or a hierarchy of managers.
 
@@ -69,11 +70,11 @@ Testing: prepare fixtures for T01 and T06 and validate their records and provena
 
 ### Stage 2: implement the manager's task and context preparation
 
-The T06 baseline and latest assignment content review are complete. Instructions 0.5, assignment contract/checks 0.4 and fixture v2 are implemented; fresh behavioral evidence for the current revision is pending. The [manual entry point](../instructions/README.md) invokes preparation without activating repository-wide routing. See [implementation details and limitations](stage-2-implementation.md).
+Status: implemented for preparation, with satisfactory T06-006 and T27-006 trials; the remaining cases and partial probes listed above have not run. The [manual entry point](../instructions/README.md) invokes preparation without activating repository-wide routing. See [implementation details and evidence](stage-2-implementation.md).
 
 Write routing and manager instructions for task interpretation, source selection, current-state recovery, and context assembly. Implement guided broad reading for writers, shared atomic instruction links, separate manuscript annotations, and explicit-source retrieval for evaluators. Generate the writer brief from one structured record; run independently maintained completeness checks before handoff. Keep context-problem reporting and source provenance explicit.
 
-T06-002 through T06-005 completed preparation/review rounds, and T27-001 completed one general-workspace discovery trial. Continue with the remaining stage 2 cases and partial probes. Preserve T06-001 unchanged. Check the task record and actual writer assignment before long iteration trials. The Section 3 third-copy task remains the stage 3 writer pilot.
+Check the task record and actual writer assignment before long iteration trials. Preserve historical inputs, outputs and assessments unchanged. The Section 3 third-copy task remains the stage 3 writer pilot.
 
 Exit condition: the manager prepares the correct bounded assignment, preserves input identity and protected spans, and does not include the old full-iteration log or the complete conversation by default. Demonstrate retrieval from a general manuscript workspace without an operator-provided task shortlist (T27); packet assembly from already filtered sources does not satisfy this part. New-project initialization is a separate setup behavior still to specify.
 
@@ -140,4 +141,4 @@ Before activating repository routing, inspect the operational instructions for c
 
 Check links and example records. Run the applicable management tests. Publish a short status distinguishing implemented behavior, scripted-test observations, live-agent observations, and substantive evaluation work still pending.
 
-Stage 1 implements records and the fixture workspace without activating a new `AGENTS.md`, choosing production defaults, altering the archived manuscript, or creating the substantive evaluation inventory.
+Repository routing remains inactive until this review is complete. Preparation trials do not select production defaults, alter the archived manuscript, or establish the substantive evaluation inventory.

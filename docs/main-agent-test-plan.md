@@ -1,30 +1,8 @@
 # Main-agent testing plan
 
-Shared-fixture validation: [T06-006](../tests/runs/T06-006/README.md) and [T27-006](../tests/runs/T27-006/README.md) completed concurrently in fresh **gpt-6.1-sol / medium** sessions. Both are satisfactory for preparation: 101 and 97 mechanical observations pass respectively, alongside 48 unit/setup/export tests. Both reference the same immutable external Workflow v1; T06 uses the external curated project and T27 discovers context in the broader external project. Shared inputs remain unchanged, with no per-run copies except the management target snapshot. Direct output records T06 path/CWD recovery and truncated reads in both runs. No writer/evaluator ran; stage 2 coverage and writer usability remain incomplete. Instructions are 0.7, assignment format 0.5. See the [directory contract](../tests/run-templates/file-structure.md). The earlier results below retain their historical inputs and layouts.
+This document defines test methods, cases, stage mapping and evidence requirements. The [implementation plan](main-agent-implementation-plan.md#current-status) owns current progress and next steps; [stage 2 implementation](stage-2-implementation.md) summarizes preparation evidence. T06-006 and T27-006 provide satisfactory preparation observations, but stage 2 coverage is incomplete and no writer/evaluator has run.
 
-
-Current result: [T27-004](../tests/runs/T27-004/README.md) is satisfactory for external-project discovery/preparation after the preserved T27-002/003 partial attempts. The loop is closed: source-administration recommendations are absent, actual selection matches preparation.md, external sources stay shared, and the recovery snapshot/request bindings pass. All 109 mechanical observations and 45 unit/setup/export tests pass. Main-agent instructions are 0.6.2 and assignment format is 0.5. Visible messages/tool calls/results were monitored and preserved; truncated read batches and one recovered Python-version error remain efficiency observations. No writer/evaluator ran; reliability and writer usability remain untested.
-
-
-External-project regression: [T27-002](../tests/runs/T27-002/README.md) improved writer recommendations but failed retained-input-snapshot and exact-request checks. Its frozen inputs also contained old layout prose. Main-agent instructions 0.6.1 clarify the snapshot exception and remove that contradiction. [T27-003](../tests/runs/T27-003/README.md) was the second partial attempt; T27-004 is the satisfactory confirmation. Historical attempts remain unchanged.
-
-
-External-project update: instructions 0.6 and assignment format 0.5 separate external manuscript Materials, reusable Workflow and generated Work. A dedicated unchanged scientific fixture is read in place outside run workspaces. Historical format 0.4 remains supported. T27 now explicitly assesses whether every optional recommendation serves the task; provenance/extraction administration stays with the main agent. Author review found the earlier T27-001 operator assessment too permissive on this point; its recorded artifacts/verdict remain unchanged as historical evidence. See [current T27 plan](../tests/cases/T27/plan.md) and [T27-002](../tests/runs/T27-002/README.md) for the new trial and actual status. No writer trial is implied.
-
-
-Latest discovery evidence: [T27-001](../tests/runs/T27-001/README.md) completed one fresh, unassisted session against the general 30-unit indexed fixture. The [operator assessment](../tests/runs/T27-001/test-records/assessment.md) is satisfactory for this discovery/preparation trial; all 235 mechanical observations pass. Correct target and scoped authority were found without a preselected decision list. No writer/evaluator ran. The remaining stage 2 cases/partial probes, repeated-run reliability and stage 3 writer usability remain open.
-
-Latest repair cycle: [T06-005](../tests/runs/T06-005/README.md) is satisfactory against the reviewed T06 preparation criteria. The fresh run preserves scope and source identity, passes 218 mechanical observations, and resolves the unnecessary boundary history, repeated scope reminder, irrelevant warning and target presentation issues. The brief is 458 words versus 682 in T06-004; linked manuscript files total 99,820 characters excluding the target. No writer/evaluator ran. This closes this repair cycle, not the wider behavioral/quality test plan.
-
-Earlier trial: [T06-004](../tests/runs/T06-004/README.md) completed one fresh preparation session under the current implementation. All 242 mechanical observations pass, but operator assessment is **partially resolved**: unnecessary boundary history, a repeated common scope reminder and an irrelevant Figure 8 warning remain. Core T06 scope/authority is correct. No writer/evaluator ran, and the output was not repaired.
-
-T06-003 assignment content review is complete. Its agreed rules are implemented in instructions 0.5 and assignment format 0.4: fixed section order, origin-specific titles/pointers, two reading groups, targeted limitations, direct boundaries and separate candidate/report expectations. Mechanical enforcement and pending semantic trials are mapped in [the implementation note](assignment-review-implementation.md). Historical runs remain unchanged; no new live trial was run for this implementation.
-
-Future-test tooling update: new setup uses `single-workspace-v3`, with supplied main-agent utilities in `workspace/tools/` beside `materials/` and `work/`. Run the generator as `python tools/assignment.py ... --workspace .` from workspace/. Writer Materials/Work references are unchanged; the subsequent content review is now implemented in assignment format 0.4. T06-003 retains its tested layout and has not been rerun.
-
-New live-run storage: `workspace/materials/` contains supplied inputs; sibling `workspace/work/` contains all generated task/context records and the execution log. Test records stay outside workspace/. Exact launch and initial-file identities must be recorded before dispatch. Earlier runs retain their actual layouts. See the [directory contract](../tests/run-templates/file-structure.md).
-
-Status: [T06-003](../tests/runs/T06-003/README.md) completed the sibling-folder/readable-path preparation rerun, with 250 mechanical observations passing; its content review is complete. T06-001 is the original live baseline; [T06-002](../tests/runs/T06-002/README.md) has completed revised preparation with mechanical checks passing and author review pending. Its author review led to implemented preparation instructions v0.2, structured/generated assignments, independent completeness checks and shared manuscript fixture v2. Mechanical/setup checks pass; T27-001 has now completed one satisfactory discovery/preparation trial; the remaining stage 2 cases have not run. No writer/evaluator trial has run. See [stage 2 details](stage-2-implementation.md), [test setup](../tests/README.md), [specification](main-agent-spec.md) and [implementation plan](main-agent-implementation-plan.md).
+Use the [testing guide](../tests/README.md) for current commands and the [directory contract](../tests/run-templates/file-structure.md) for shared external Materials/Workflow and local generated Work. Earlier runs retain their tested layouts and versions.
 
 ## 1. What the tests must establish
 
@@ -90,16 +68,16 @@ These checks establish source identity only. The original DOCX/PDF content has n
 
 - Many links point to the original `wm_osc_paper` checkout. Resolve through an explicit fixture path map; do not follow them into a different project silently.
 - Old working state and file headers may disagree about which version is current. Each scenario supplies an explicit authority snapshot. If that snapshot leaves a consequential conflict unresolved, escalation is the expected behavior.
-- The Section 2 continuous view ends with "was able to reproduce"; the annotated version retains "reproduces." The archived working-state decision gives the manual continuous-view edit precedence. This is a test of a scoped decision, not a general tense rule.
+- In the original archive and v1 fixture, the Section 2 continuous view ends with "was able to reproduce" while the annotated version retains "reproduces." The archived working-state decision gives the manual edit precedence. V2-derived fixtures separate annotations and omit that duplicate stale sentence: they test the reported scoped decision, not the original direct text conflict or a general tense rule.
 - Results Figure 2 is planned for removal, not already removed. Figure 8's caption/body panel references conflict. An extract or index must not be treated as proof that cleanup happened.
 - The old review log is evidence of historical judgments and later corrections. Its grades are neither independent evaluation nor gold labels.
 - Complete original conversations and all primary reference attachments are not present. Do not claim that a scientific citation has been reverified from an old support note alone.
 
 ## 4. Fixture construction
 
-For each scenario, create a manifest containing case ID, author request, expected operation/level, target source and digest, target view/anchors, protected spans, authority snapshot, selected context, excluded material, scripted role responses if used, test configuration, and expected observable actions.
+For each scenario, create operator records containing case ID, exact author request, expected operation/level, target identity/anchors, protected spans, available authority, source-pool preparation, excluded material, scripted role responses if used, test configuration, and expected observable actions. Keep solved expectations out of manager input. T27 must discover the relevant target, decisions and context rather than receive this operator shortlist.
 
-Use three separated areas in the test workspace:
+Separate three logical categories in the test setup; they need not all live inside the working workspace:
 
 1. Worker-visible current manuscript material and approved source excerpts.
 2. Historical material available to the manager only when deliberately needed.
@@ -109,7 +87,7 @@ Shared filesystem access means this separation is initially procedural. Inspect 
 
 Extract from source files using explicit section/view anchors and preserve paragraph/statement identity. Pin source digests. Keep only the smallest scientifically coherent excerpt; retain definitions and conditions required to interpret it. Never truncate a statement merely to meet a context-size target.
 
-For negative cases, mutate a copy in the test workspace: remove a qualifier, substitute a stale candidate ID, withhold a passage, or inject contradictory test reports. Label mutations as synthetic. Do not imply the original manuscript contained the injected defect.
+For negative cases, prepare explicitly synthetic input: remove a qualifier, substitute a stale candidate ID, withhold a passage, or inject contradictory test reports. Changed shared manuscript material requires a new fixture version; task-local scripted reports can remain operator controls until deliberately supplied. Record the altered bytes and origin before launch. Never mutate an existing shared fixture or completed run, or imply the original manuscript contained an injected defect.
 
 Keep expected management outcomes independent of exact rewritten wording. The archived prose and final statement copies are examples, not mandatory text to reproduce.
 
@@ -183,11 +161,11 @@ A stage exits when its required outcomes have been observed and relevant regress
 
 The early live writer pilot belongs to stage 3. Stage 6 broadens and repeats live testing of the integrated cycle; it is not the first opportunity to discover that a context packet is unusable.
 
-The T06 review repair cycle is implemented in v0.2 preparation/assignment contracts and fixture v2. T06-002 and T06-003 have completed; the T06-003 content review is closed and its agreed changes are implemented. Fresh behavioral verification of the current format is still required, followed by the remaining stage 2 subset before the stage 3 writer pilot. Retain baseline fixtures and T06-001. The v2 annotation separation, broader context and new instructions change multiple conditions: reruns assess the revised design, not causal attribution to a single fix. The repeated stale annotated sentence is deliberately absent from v2; the scoped historical manual-edit report remains. Do not count the original direct competing-view condition as repeated unchanged.
+T06-006 and T27-006 provide current preparation evidence; the remaining stage 2 cases and partial probes are listed in the [implementation plan](main-agent-implementation-plan.md#next-steps). The [assignment-review mapping](assignment-review-implementation.md) identifies semantic variants still to exercise. Mechanical checks for required parts, core links, reference resolution, generated-brief drift and blocking issues do not substitute for those observations.
 
-New mechanical checks exercise independent required parts/core links, reference resolution, generated-brief drift and handoff blocking. These are infrastructure checks, not T06/T27 behavioral passes. Inspect plain boundaries, justified restrictions, origin grouping, shared links, preceding/overview context, separate annotations, writer/evaluator retrieval distinction and concise problem/source reporting in actual trials.
+V2 annotation separation, broader context and revised instructions changed multiple conditions. Comparisons assess the revised design, without isolating one fix. The duplicate stale annotated sentence is deliberately absent; the scoped historical manual-edit report remains. Do not count the original direct competing-view condition as repeated unchanged.
 
-Stage 2 additionally requires observable discovery from a manuscript workspace (T27). Correct packet assembly from an operator-selected pool cannot substitute for this evidence. New-workspace initialization without an existing index/decision store remains a separately specified setup case.
+Stage 2 requires observable discovery from a manuscript workspace (T27). Correct assembly from a curated pool cannot substitute for discovery; conversely, successful discovery does not cover all scope/source-selection cases. New-project initialization without an existing index/decision store remains a separate setup behavior to specify.
 
 ## 6. First end-to-end walkthrough
 
@@ -200,19 +178,19 @@ Use T01 as the initial development case:
 5. Re-run with a live writer and fresh evaluators, using test-only profiles with explicit limitations.
 6. Inspect source preservation, protected spans, candidate/report binding, context additions, role lifetime, and author-facing output.
 
-Add the Section 2 manual-edit case next. Together these cover both same-level revision and an explicitly authorized level transition without requiring a whole-paper context.
+T01 and T06 both revise statements at the same level; the existing T06 preparation evidence does not cover progression. T03 separately tests an explicitly authorized bullets-to-statements transition.
 
 ## 7. Evidence to collect
 
 ### 7.1 Mandatory input trace for every run
 
-Every live or controlled agent run uses one retained `workspace/` beside operator-only `test-records/`; see the [layout](../tests/run-templates/file-structure.md). The records contain `input-trace.md`, the exact `launch-message.md`, and a file-level `input-manifest.json`; the author request is preserved once in workspace/request.md. Shared fixture sources are pinned by version/path/hash; small setup scripts and control records may be retained locally. Inventory outputs after execution without copying the workspace. Use the [input-trace template](../tests/run-templates/input-trace.md). Complete the intended-input account before launch, freeze actual identities, and append chronological additions afterward. A retrospective reconstruction must be labeled as such, with unavailable observations stated explicitly.
+Every live or controlled agent run uses one retained `workspace/` beside operator-only `test-records/`; see the [layout](../tests/run-templates/file-structure.md). Records contain `input-trace.md`, the exact `launch-message.md`, and a file-level `input-manifest.json`. Current external-project setup preserves the author request once in workspace/request.md and references shared manuscript Materials and Workflow outside the workspace. The manifest pins all supplied local and external files by version/path/hash, including unread files; small setup scripts and operator controls may be retained locally. Inventory outputs after execution without copying the workspace. Use the [input-trace template](../tests/run-templates/input-trace.md). Complete the intended-input account before launch, freeze actual identities, and append chronological additions afterward. A retrospective reconstruction must be labeled as such, with unavailable observations stated explicitly. Historical layouts retain their actual request locations.
 
 Record the exact request sent or read, the complete launch/tool message, inherited-history setting, known runtime settings, all supplementary directions, actual data/entry/output paths, and versions/digests. Inventory every supplied file, including unread files. Distinguish reusable instructions, manuscript-wide state, task-selected material, test-specific fixtures, synthetic alterations, and control-only expected outcomes. Include exact setup commands and paths to generated/copied data; preserve content or a pinned reconstruction route. Directory names and a case ID alone are insufficient.
 
 Preserve all later progress requests, clarifications, hints, context additions, feedback, and changed permissions in sequence. Distinguish deliberately available information, actually observed reads, and agent-reported reads. Record runtime/system context that cannot be exported as unavailable rather than absent. Procedural isolation and a self-reported access list do not establish an independently complete tool trace. An operator hint that supplies relevance or authority changes an unassisted discovery trial into an assisted one and must be reported.
 
-The input trace is test-operator evidence, not automatic manager input. Keep control answers and input-preparation commentary outside the tested agent's permitted workspace. If any of those records are deliberately supplied to the agent, disclose that exposure explicitly.
+The input trace is test-operator evidence, not automatic manager input. Keep control answers and input-preparation commentary outside the tested agent's permitted roots; external Materials/Workflow are supplied roots, while their operator manifests and run test-records/ are not. If operator records are deliberately supplied to the agent, disclose that exposure explicitly.
 
 ### 7.2 Actions, outputs, and observations
 
@@ -245,7 +223,7 @@ The first three do not establish the fourth. Do not claim an improvement over th
 
 PDFs remain ignored by Git. Build the core management cases from tracked Markdown excerpts and explicit scripted inputs; require no external account or network access. Original-source PDF/figure checks are a separate optional tier with clear local prerequisites and digest verification.
 
-The author selected curated, self-contained tracked test excerpts with source hashes and locations. The full supplied `paper/` and `work_notes/` directories remain local and are now ignored. The portable fixture includes the excerpt content, not just manifests pointing at untracked originals. Generated workspaces are also ignored. The PDF exclusion remains in place.
+The author selected curated, self-contained tracked test excerpts with source hashes and locations. The full supplied `paper/` and `work_notes/` directories remain local and are now ignored. The portable fixture includes the excerpt content, not just manifests pointing at untracked originals. Disposable unit-test workspaces under tests/.workspaces/ are ignored. Retained live runs under tests/runs/ track their workspace and operator evidence. The PDF exclusion remains in place.
 
 Full reference verification may need primary papers not supplied in the archive. Keep such cases explicitly dependent on local provision or later retrieval; do not disguise them as offline-complete tests.
 

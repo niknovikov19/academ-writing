@@ -1,22 +1,8 @@
-# Workflow planning
+# Workflow planning and interview record
 
-Latest repair cycle: [T06-005](tests/runs/T06-005/README.md) is satisfactory against the reviewed T06 preparation criteria. The fresh run preserves scope and source identity, passes 218 mechanical observations, and resolves the unnecessary boundary history, repeated scope reminder, irrelevant warning and target presentation issues. The brief is 458 words versus 682 in T06-004; linked manuscript files total 99,820 characters excluding the target. No writer/evaluator ran. This closes this repair cycle, not the wider behavioral/quality test plan.
+This document records the agreed design direction and the interview that led to it. The [implementation plan](docs/main-agent-implementation-plan.md#current-status) owns current progress and next steps; the [specification](docs/main-agent-spec.md) defines the workflow and the [testing plan](docs/main-agent-test-plan.md) maps its verification. Preparation evidence is summarized in [stage 2 implementation](docs/stage-2-implementation.md).
 
-Latest trial: [T06-004](tests/runs/T06-004/README.md) completed one fresh preparation session under the current implementation. All 242 mechanical observations pass, but operator assessment is **partially resolved**: unnecessary boundary history, a repeated common scope reminder and an irrelevant Figure 8 warning remain. Core T06 scope/authority is correct. No writer/evaluator ran, and the output was not repaired.
-
-T06-003 assignment content review is complete. Its agreed rules are implemented in instructions 0.5 and assignment format 0.4: fixed section order, origin-specific titles/pointers, two reading groups, targeted limitations, direct boundaries and separate candidate/report expectations. Mechanical enforcement and pending semantic trials are mapped in [the implementation note](docs/assignment-review-implementation.md). Historical runs remain unchanged; no new live trial was run for this implementation.
-
-Future-test tooling update: new setup uses `single-workspace-v3`, with supplied main-agent utilities in `workspace/tools/` beside `materials/` and `work/`. Run the generator as `python tools/assignment.py ... --workspace .` from workspace/. Writer Materials/Work references are unchanged; the subsequent content review is now implemented in assignment format 0.4. T06-003 retains its tested layout and has not been rerun.
-
-Current path clarification: new experiments separate supplied `workspace/materials/` and generated `workspace/work/` as siblings. Task folders live under Work; writer references use the declared Materials and task Work roots. T06-002 retains its historical internal paths. T06-003 completed the authorized fresh preparation rerun after this change: 250 mechanical observations passed, all 48 inputs are unchanged, and the writer brief has completed its content review. All 35 unit/setup checks pass. No writer/evaluator ran.
-
-Status: stage 1 fixture-checked. The T06-001 review is complete; agreed stage 2 corrections are implemented in preparation instructions v0.2, structured/generated writer assignments with independent checks, and fixture v2. Mechanical verification passes; T06-002 and T06-003 have completed revised preparation; the latest assignment content review is complete. Current preparation instructions are v0.5. Stage 2 exit conditions remain unverified. See [stage 2 status](docs/stage-2-implementation.md). Earlier entries below preserve development/interview history.
-
-Current deliverables: [main-agent specification](docs/main-agent-spec.md), [implementation plan](docs/main-agent-implementation-plan.md), and [testing plan](docs/main-agent-test-plan.md).
-
-Storage/path cleanup after T06-002: the author agreed to one retained workspace per run, with supervisor evidence in adjacent test-records/. T06-002 was relocated with all 61 workspace files byte-identical; duplicate workspace/source copies were removed after verification and a relocation record retained. Future setup uses this layout and references shared fixture versions by identity. The author also requested explicit Materials and Work folders in assignments. Format 0.3 declares those two roots once and uses relative file references under each, replacing parent-directory Markdown navigation. The example and current preparation instructions implement this; the historical T06-002 output remains unchanged.
-
-Implementation after the T06 review: preparation instructions v0.2 now use linked atomic guidance, broad guided writer reading, plain justified editing boundaries, separate conversation-local notes, problem-only receipt reports and the conflict-stop rule. One structured writer assignment generates its readable brief; independently maintained requirements check completeness before handoff. Fixture v2 separates annotations, adds preceding/overview context and organizes shared Results/terminology, with reproducible provenance and preserved baselines. Mechanical verification covers 31 passing unit/setup tests, pinned archive selections/transformations, and the generated format example. At implementation completion no revised live trial had run. T06-002 has since completed: its generated assignment and file/scope bindings pass mechanical inspection, while the 782-word brief and broad reading route await author review. No T27, writer or evaluator trial has run. The author later authorized the separately documented T06-003 path/layout rerun; review that latest assignment before further trials.
+Interview entries below describe decisions and implementation state **at the time of each entry**. They are retained as history, including superseded proposals and then-pending work; they are not current execution instructions or a second status log.
 
 ## Design direction
 
@@ -55,18 +41,11 @@ If internal revisions stop making progress and a fresh writer also fails to prod
 
 Operational parameters should be tunable through configuration, potentially a JSON file read by the main agent. Iteration limits and writer-reset limits are examples; the parameter inventory, exact stopping rules, format, and defaults remain to be developed. Do not hard-code arbitrary values during planning. This configuration supports the instruction-based workflow without requiring a programmatic orchestrator. It does not override author authority over scope and development-level transitions.
 
-## Provisional sequence of future work
+## Development sequence
 
-1. **Clarify requirements through the interview.** Establish representative tasks, expected inputs and outputs, author involvement, and the main agent's responsibilities.
-2. **Define operations and context boundaries.** Specify the roles, task handoffs, source access, and the distinction between current accepted material, provisional work, and historical attempts. Determine how agents obtain missing information without loading the entire project.
-3. **Develop the evaluation inventory.** This is a substantial development phase, deferred from the current interview at the author's request. Revise the criteria and their grouping; define minimally sufficient context for each evaluation; and specify when each evaluation is appropriate, including the relevant development levels and operations. Define scoring anchors, evidence required for judgments, handling of unavailable evidence, and conditions that prevent acceptance regardless of other scores. Determine which reviews are independent and which require another review's findings. The four groups suggested during the interview are not an accepted inventory.
-4. **Define the revision cycle.** Build on the agreed writer continuity, evaluator renewal, and fallback after stalled revisions. The main agent combines compatible findings and presents disagreements to the author. Specify how disagreements are presented, the exact context a reviser receives, and configurable conditions for stopping or restarting.
-5. **Specify a first usable workflow.** Write the necessary instructions, handoff formats, and operational configuration after the preceding choices are settled. Define configuration parameters and defaults. Select which archived principles and guides to retain or adapt.
-6. **Try the workflow on representative material.** Agree on how to assess writing quality and reliability, then revise the design from observed failures. The precise trial and comparison method remains open.
+The original provisional sequence is superseded by the [six-stage implementation plan](docs/main-agent-implementation-plan.md#3-implementation-stages) and its [test mapping](docs/main-agent-test-plan.md#51-mapping-cases-to-implementation-stages). Management preparation comes first, followed by delegation with an early writer pilot, iteration/recovery, configurable limits and integrated trials. The substantive evaluation inventory remains separate deferred work; it is not a prerequisite for controlled management tests or the early writer pilot, which will use explicitly test-only profiles where needed.
 
-These steps identify work to be planned, not mandatory stages for every future writing task.
-
-## Design questions to resolve
+## Design questions from the initial interview
 
 - **Scope:** The workflow is reusable within academic writing, with revision, refinement, evaluation, expansion, and author-requested progression as its core operations. Determine typical text units and how task size affects execution.
 - **Coordination:** Management initially belongs to the main agent. The details of source retrieval, task handoffs, state maintenance, and retained context remain to be specified. Manager sub-agents may be considered later if justified.
@@ -80,6 +59,8 @@ These steps identify work to be planned, not mandatory stages for every future w
 - **Quality:** How will we recognize improvement in academic prose as well as adherence to instructions and scientific fidelity?
 
 ## Interview record
+
+Entries retain their chronological scope. For subsequent implementation and test outcomes, follow the current plan and preserved run records linked above.
 
 ### Round 1: intended use and division of responsibility
 
