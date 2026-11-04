@@ -1,5 +1,10 @@
 # T27: discover task context from a manuscript workspace
 
+Latest shared-fixture result: [T27-006](../../runs/T27-006/README.md) completed one fresh gpt-6.1-sol / medium session in parallel with the other case. Operator assessment is satisfactory for preparation; 97 mechanical observations pass and the brief is 418 words. Shared inputs remain unchanged; direct output and execution recoveries are retained. No writer/evaluator ran.
+
+Current setup: `external-project-v2` references both manuscript Materials and a versioned Workflow outside the working workspace. Workflow fixture v1 contains instructions 0.7, templates and utilities; assignments remain format 0.5 with an absolute Workflow root supported. Prepare uses the selected frozen Workflow, not current repository instruction files. Setup/trace pin both collections. Use `python tests/external_discovery.py prepare --run-id <unused-T27-id>`; select a different immutable version with --workflow-fixture. T27-006 completed the first trial of this layout in parallel with T06-006 under gpt-6.1-sol / medium. T27-002 through T27-005 and their local Workflow copies remain historical evidence. See the [layout contract](../../run-templates/file-structure.md).
+
+
 Additional configuration trial: [T27-005](../../runs/T27-005/README.md) completed one fresh **gpt-6.1-sol / medium** session with the same supplied bytes as high-reasoning T27-004. Operator assessment is satisfactory against the same preparation criteria; all 101 mechanical observations pass and the brief is 418 words. Direct output is retained, including truncated reads and corrected path/Python-version errors. No writer/evaluator or automatic repair/rerun. One trial per setting does not establish comparative reliability or superiority.
 
 

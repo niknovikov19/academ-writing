@@ -1,5 +1,8 @@
 # Testing workspace
 
+Current T06/T27 setup uses [shared Workflow fixture v1](fixtures/workflow-v1/README.md) outside the working workspace, alongside external manuscript Materials. T06 selects the [focused project](fixtures/paper-project-focused-v1/README.md); T27 selects the [broader project](fixtures/paper-project-v1/README.md). Instructions, templates and utilities are reused in place. Each run pins all shared file identities; its workspace initially contains only request.md and empty work/. Setup never refreshes a fixture or copies shared files. See the [directory contract](run-templates/file-structure.md). [T06-006](runs/T06-006/README.md) and [T27-006](runs/T27-006/README.md) completed the first parallel trials of this layout using **gpt-6.1-sol / medium**. Both assessments are satisfactory; 101/97 mechanical observations and all 48 unit/setup/export tests pass. Both fixtures remain unchanged and no input copies reappeared. T06 corrected path/CWD errors; both had truncated broad reads followed by focused retrieval. No writer/evaluator ran. Historical runs remain unchanged.
+
+
 Additional configuration trial: [T27-005](runs/T27-005/README.md) completed one fresh **gpt-6.1-sol / medium** session with the same supplied bytes as high-reasoning T27-004. Operator assessment is satisfactory against the same preparation criteria; all 101 mechanical observations pass and the brief is 418 words. Direct output is retained, including truncated reads and corrected path/Python-version errors. No writer/evaluator or automatic repair/rerun. One trial per setting does not establish comparative reliability or superiority.
 
 
@@ -22,7 +25,7 @@ Cases define reusable scenarios; each run records a particular attempt. [T06-001
 
 Use the [general directory layout](run-templates/file-structure.md). Every new run has workspace/ for the tested agent and test-records/ for the operator. The same workspace remains after execution; input identities and output inventories record what changed. Shared fixture versions are referenced rather than duplicated under each run's setup records.
 
-New runs put writing inputs under `workspace/materials/`, main-agent utilities under sibling `workspace/tools/`, and generated files under sibling `workspace/work/`. Tool files are frozen in the input manifest but are outside writer reading. A writer declares Materials as the former and Work as its task folder under the latter.
+Current external-project runs put only request.md and generated work/ inside workspace. Materials and Workflow are independent shared roots outside it. Earlier internal-materials runs retain sibling materials/, tools/ and work/ directories as tested. Tool files are pinned in the input manifest and stay outside writer reading.
 
 For the latest discovery trial, see [T27-001](runs/T27-001/README.md). The latest T06 repair result is [T06-005](runs/T06-005/README.md). The earlier partially resolved [T06-004](runs/T06-004/README.md) retains its [operator assessment](runs/T06-004/test-records/assessment.md). For the preceding completed example, see [T06-003](runs/T06-003/README.md) and its [directory map](runs/T06-003/file-structure.md). Its 250 mechanical observations pass; 48 inputs remain unchanged. For the earlier completed example, see [T06-002 directory map](runs/T06-002/file-structure.md). Its former runtime and before/after copies were consolidated, with all 61 workspace file contents unchanged. Exact launch/agent texts still record historical paths; the relocation record explains current locations.
 
@@ -30,7 +33,7 @@ For the latest discovery trial, see [T27-001](runs/T27-001/README.md). The lates
 | --- | --- |
 | [cases/](cases/README.md) | Scenario plans, structured cases and operator expectations |
 | fixtures/ | Shared, versioned portable sources and provenance |
-| runs/&lt;run-id&gt;/workspace/ | Sibling materials/, tools/ and work/, preserved once |
+| runs/&lt;run-id&gt;/workspace/ | Request and generated work, preserved once; historical layouts retain supplied local files |
 | runs/&lt;run-id&gt;/test-records/ | Exact request/launch trace, controls, identities, invocation and operator findings |
 | [run-templates/](run-templates/file-structure.md) | General layout and mandatory [input-trace content](run-templates/input-trace.md) |
 | .workspaces/ | Ignored disposable unit-test and legacy fixture workspaces; not the location for new live runs |

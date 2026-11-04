@@ -1,0 +1,25 @@
+{
+  "files": [
+    {
+      "path": "case.json",
+      "sha256_raw": "1cfb5648bca9e1bc21f16423c4846aaeecf7c7267e8fd8c8ef7b255baa56ad2b"
+    },
+    {
+      "path": "expectations-v2.json",
+      "sha256_raw": "66b23385f1a50ac0c99ab79c0222935e7269bf5b210e7a5ecc21f7706a92b84c"
+    },
+    {
+      "path": "protected-spans.json",
+      "sha256_raw": "0d2f63925ca821e1605e7cffe52b69cf9477e3b401ccc3633a6610a0cfb6fb4f"
+    },
+    {
+      "path": "revised-setup.json",
+      "sha256_raw": "dda7fa2e60c5b1618b0d38eb5c744f830dea6eebd0d592e43a62c7182ff7ab9b"
+    }
+  ],
+  "setup_sha256": "7e9e38447c70de48e4e1e25273c51d3c142a889177c06984a5105d7494a3ca93",
+  "fixture_manifest_sha256": "632627799f0345d926dddd18e7d0a72d138332778069bcf6a9a8ebbf184511a3",
+  "fixture_manifest": "tests/fixtures/paper-project-focused-v1/manifest.json",
+  "workflow_manifest_sha256": "636ee5d5a5f42aef28820c3d54413fc498613ee800734f2b841b9fe3319ea106",
+  "workflow_manifest": "tests/fixtures/workflow-v1/manifest.json"
+}

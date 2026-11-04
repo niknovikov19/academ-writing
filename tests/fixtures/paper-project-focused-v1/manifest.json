@@ -1,0 +1,143 @@
+{
+  "version": "1",
+  "origin": "tests/fixtures/paper-project-v1",
+  "selection": {
+    "fixture_path": "tests/fixtures/manuscript-v2",
+    "source_ids": [
+      "section-2-statements",
+      "section-2-statements-annotations",
+      "section-2-statements-notes",
+      "section-1-statements",
+      "section-1-statements-annotations",
+      "section-1-statements-notes",
+      "discussion-plan",
+      "development-state",
+      "terminology-model-and-rate-shifts",
+      "terminology-wm-measures",
+      "terminology-wording",
+      "results-2-1",
+      "results-2-2",
+      "results-2-3",
+      "results-2-4",
+      "results-2-5",
+      "results-2-6",
+      "results-2-7",
+      "results-provenance",
+      "figure-index",
+      "extract-metadata"
+    ],
+    "decision_ids": [
+      "section2-manual-edit"
+    ],
+    "note": "T06-002 setup remains explicitly task-curated; use T27 for discovery. No duplicated stale sentence in v2 annotations; the historical authority conflict remains reported in development state."
+  },
+  "selection_sha256_raw": "dda7fa2e60c5b1618b0d38eb5c744f830dea6eebd0d592e43a62c7182ff7ab9b",
+  "decisions_sha256_raw": "fdc31a6ed1f228b93c95225cd3b2a72570d7d00180675c01517fd2ee8232d753",
+  "policy": "Existing T06 v2 source selection and scoped decision; immutable shared project, not independent discovery.",
+  "files": [
+    {
+      "path": "manuscript/decisions.json",
+      "sha256_raw": "9185aebba10de28c597f1202ac77d03020dac96db52566d8fd01d81f9e27f385"
+    },
+    {
+      "path": "manuscript/documents/annotations/section-1.md",
+      "sha256_raw": "b8b4d9e7e4e86e5bc2c992b1122f2320af53135c93a277491acfb620a82d747a"
+    },
+    {
+      "path": "manuscript/documents/annotations/section-2.md",
+      "sha256_raw": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313"
+    },
+    {
+      "path": "manuscript/documents/instructions/writing-state.md",
+      "sha256_raw": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c"
+    },
+    {
+      "path": "manuscript/documents/planning-notes/section-1.md",
+      "sha256_raw": "3c44c9fffaca5c5880e0ea0b0edcd1e3e42d79b7af90760acc7477e39e85e93f"
+    },
+    {
+      "path": "manuscript/documents/planning-notes/section-2.md",
+      "sha256_raw": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b"
+    },
+    {
+      "path": "manuscript/documents/plans/discussion.md",
+      "sha256_raw": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e"
+    },
+    {
+      "path": "manuscript/documents/results/2-1.md",
+      "sha256_raw": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319"
+    },
+    {
+      "path": "manuscript/documents/results/2-2.md",
+      "sha256_raw": "0159293c9111904d952a0e7fcb47cad40fb637041101c28e3452dc7f727f3f32"
+    },
+    {
+      "path": "manuscript/documents/results/2-3.md",
+      "sha256_raw": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b"
+    },
+    {
+      "path": "manuscript/documents/results/2-4.md",
+      "sha256_raw": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2"
+    },
+    {
+      "path": "manuscript/documents/results/2-5.md",
+      "sha256_raw": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411"
+    },
+    {
+      "path": "manuscript/documents/results/2-6.md",
+      "sha256_raw": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04"
+    },
+    {
+      "path": "manuscript/documents/results/2-7.md",
+      "sha256_raw": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650"
+    },
+    {
+      "path": "manuscript/documents/results/provenance.md",
+      "sha256_raw": "14cd677c0662f072d0d6b52de8e3515fdbac6dd053515f2d49ad76387ff5c31d"
+    },
+    {
+      "path": "manuscript/documents/statements/section-1.md",
+      "sha256_raw": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9"
+    },
+    {
+      "path": "manuscript/documents/statements/section-2.md",
+      "sha256_raw": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f"
+    },
+    {
+      "path": "manuscript/documents/terminology/model-and-rate-shifts.md",
+      "sha256_raw": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78"
+    },
+    {
+      "path": "manuscript/documents/terminology/wm-measures.md",
+      "sha256_raw": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40"
+    },
+    {
+      "path": "manuscript/documents/terminology/wording.md",
+      "sha256_raw": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88"
+    },
+    {
+      "path": "manuscript/documents/work_notes/source_extracts/README.md",
+      "sha256_raw": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9"
+    },
+    {
+      "path": "manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "sha256_raw": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958"
+    },
+    {
+      "path": "manuscript/optional-resources.json",
+      "sha256_raw": "be522741662ccb5458ed2726d14610f69ddee86a9b286cd53b150b996da90663"
+    },
+    {
+      "path": "manuscript/path-map.json",
+      "sha256_raw": "dddbff01b152083df5844f67215fb2d29d4df754002df4e77dde72321d97e2af"
+    },
+    {
+      "path": "manuscript/README.md",
+      "sha256_raw": "0bcaca22531d676bd3cb96bd3814bbf1fe79a6eefc0ed824b0fbbf8aa1a73de3"
+    },
+    {
+      "path": "manuscript/registry.json",
+      "sha256_raw": "d2526d7a17c05b07443c81e1403bc804d16b90b3ef64cf29565e3063f083037f"
+    }
+  ]
+}

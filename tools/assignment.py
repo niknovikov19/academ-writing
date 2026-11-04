@@ -71,7 +71,13 @@ def roots(record, workspace):
 
 def workflow_root(record, workspace):
     if record["record_version"] == "0.5":
-        return folder(Path(workspace).resolve(), record["folders"]["workflow"])
+        value = record["folders"]["workflow"]
+        require(nonempty(value), "Declare the Workflow folder")
+        if Path(value).is_absolute():
+            result = Path(value).resolve()
+            require(result.is_dir(), "Workflow folder is missing")
+            return result
+        return folder(Path(workspace).resolve(), value)
     return roots(record, Path(workspace).resolve())[0]
 
 

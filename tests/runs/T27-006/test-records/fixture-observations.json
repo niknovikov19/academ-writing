@@ -1,0 +1,19 @@
+{
+  "shared_roots_independent": true,
+  "workflow_files_unchanged": true,
+  "materials_files_unchanged": true,
+  "workspace_top_level": [
+    "request.md",
+    "work"
+  ],
+  "snapshot_byte_identical": true,
+  "common_instructions_linked_in_place": true,
+  "recorded_visible_events": {
+    "custom_tool_call": 15,
+    "custom_tool_call_output": 15,
+    "message": 4
+  },
+  "source_admin_in_recommendations": false,
+  "candidate_absent": true,
+  "semantic_notes": "Operator read the actual generated brief, structured assignment and preparation record. Source pointers serve the clarity revision; annotations remain separate. Not a writer test or complete access audit."
+}

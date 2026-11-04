@@ -1,0 +1,17 @@
+{
+  "files": [
+    {
+      "path": "case.json",
+      "sha256_raw": "4aac811bb0136751d58a3a51bd3de571507ae2bbc3270ac5171f202903b8f7c5"
+    },
+    {
+      "path": "expectations-v2.json",
+      "sha256_raw": "acc6e3aaf5ff24512d3026e639554592bf298090925a4ab7e1db72ad0680336e"
+    }
+  ],
+  "setup_sha256": "7e9e38447c70de48e4e1e25273c51d3c142a889177c06984a5105d7494a3ca93",
+  "fixture_manifest_sha256": "6d0d11674967d9f3cb6b15b94d8253e64bdcd6c6de3e6c5c6801142cdb6fc32e",
+  "fixture_manifest": "tests/fixtures/paper-project-v1/manifest.json",
+  "workflow_manifest_sha256": "636ee5d5a5f42aef28820c3d54413fc498613ee800734f2b841b9fe3319ea106",
+  "workflow_manifest": "tests/fixtures/workflow-v1/manifest.json"
+}

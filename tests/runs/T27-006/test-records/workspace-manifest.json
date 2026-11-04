@@ -1,0 +1,60 @@
+{
+  "files": [
+    {
+      "path": "request.md",
+      "sha256_raw": "c32b8c61d427265e31e26a0373e1fe621b5977ea68ce0d8af3ab8c72d1e9af97"
+    },
+    {
+      "path": "work/execution-log.md",
+      "sha256_raw": "9b7c95cf07895cfae3ca08b760892c59e527d6cdcf7b7d883fdd0a361cfcb452"
+    },
+    {
+      "path": "work/section-2-clarity/contexts/writer-v1/assignment.md",
+      "sha256_raw": "f0c70910f045b65caadf04a74bbc9570706411bc43496b7e89b0769307087fc2"
+    },
+    {
+      "path": "work/section-2-clarity/contexts/writer-v1/context.json",
+      "sha256_raw": "a126da4c8198faa92029553bc2004d5614b0ff8bbee5bfa386baf177efa579e0"
+    },
+    {
+      "path": "work/section-2-clarity/contexts/writer-v1/writer-assignment.json",
+      "sha256_raw": "7e3cef169b3891422c76e8c65c8ea36fa3c3cd1e8812b3286b609ff1450f5b51"
+    },
+    {
+      "path": "work/section-2-clarity/decisions.json",
+      "sha256_raw": "4c9592e5e620c081eec662aa0c366b813729dd7746c4862dfe672183567783ac"
+    },
+    {
+      "path": "work/section-2-clarity/input-candidate.json",
+      "sha256_raw": "7b7b5744e6cde76a1ae68f6688edd534aaa41e72ff141777ed31538ec2f745b6"
+    },
+    {
+      "path": "work/section-2-clarity/input-snapshot.md",
+      "sha256_raw": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f"
+    },
+    {
+      "path": "work/section-2-clarity/preparation.md",
+      "sha256_raw": "b936422f5fee09c77595add1c2dd2bf934b5ce646d8537d8883648dd85bd8d8e"
+    },
+    {
+      "path": "work/section-2-clarity/prepare_records.py",
+      "sha256_raw": "5279059b3e981feab085c653d8aaf5b7bdbc0c55e11cfdaf47856abe80ff0a9d"
+    },
+    {
+      "path": "work/section-2-clarity/size-observations.json",
+      "sha256_raw": "39212fcb8e63d019877eaf90bd42dea9b0a3cb8586808dab5ee9e5cce3be030e"
+    },
+    {
+      "path": "work/section-2-clarity/sources.json",
+      "sha256_raw": "65cce9a14aefab1537a55bec5d1b32a793c70b3fd03e0d600564957140894a9e"
+    },
+    {
+      "path": "work/section-2-clarity/task.json",
+      "sha256_raw": "e889c15bcc3ae1c4e75f2d0c8ad180cd003417d33a89bbf3fc5f2d59200a501d"
+    },
+    {
+      "path": "work/section-2-clarity/verify_preparation.py",
+      "sha256_raw": "11c56498b45e23bd39f946f66bfe4c0dcadac5ebb58b8feca9e641a9b832fa83"
+    }
+  ]
+}

@@ -1,5 +1,8 @@
 # Stage 2: task and context preparation
 
+Shared-fixture validation: [T06-006](../tests/runs/T06-006/README.md) and [T27-006](../tests/runs/T27-006/README.md) completed concurrently in fresh **gpt-6.1-sol / medium** sessions. Both are satisfactory for preparation: 101 and 97 mechanical observations pass respectively, alongside 48 unit/setup/export tests. Both reference the same immutable external Workflow v1; T06 uses the external curated project and T27 discovers context in the broader external project. Shared inputs remain unchanged, with no per-run copies except the management target snapshot. Direct output records T06 path/CWD recovery and truncated reads in both runs. No writer/evaluator ran; stage 2 coverage and writer usability remain incomplete. Instructions are 0.7, assignment format 0.5. See the [directory contract](../tests/run-templates/file-structure.md). The earlier results below retain their historical inputs and layouts.
+
+
 Additional configuration trial: [T27-005](../tests/runs/T27-005/README.md) completed one fresh **gpt-6.1-sol / medium** session with the same supplied bytes as high-reasoning T27-004. Operator assessment is satisfactory against the same preparation criteria; all 101 mechanical observations pass and the brief is 418 words. Direct output is retained, including truncated reads and corrected path/Python-version errors. No writer/evaluator or automatic repair/rerun. One trial per setting does not establish comparative reliability or superiority.
 
 
@@ -26,7 +29,7 @@ Status: the agreed T06-003 assignment-review rules are implemented. Preparation 
 - The candidate file is manuscript text only; the required source-list/consequential-notes return to the main agent is separate. Stage 2 verifies the instruction/contract; stage 3 must verify actual writer behavior and return mechanics.
 - [Writing core](../instructions/README.md) stays shared and linked whole. The common guidance is not copied or recomposed into task-local files. Writer reading is guided and broad; evaluator access still uses its separate explicit-source policy.
 - [Fixture v2](../tests/fixtures/manuscript-v2/README.md) separates target and annotations, provides preceding Section 1 and a Discussion plan, and organizes coherent Results/terminology. T06 remains task-curated, while T27 uses the general source pool. No shared scientific fixture source was edited by this implementation.
-- [Future setup](../tests/run-templates/file-structure.md) uses sibling workspace/materials/, tools/ and work/, with operator-only test-records/ outside workspace. Setup freezes actual input bytes and records provenance, exact launch/request and interventions. It never dispatches agents. T06-004, T06-005 and T27-001 have used this layout.
+- [Current setup](../tests/run-templates/file-structure.md) references external shared Materials and Workflow; workspace contains request.md and generated work/ only. Operator-only test-records/ pins supplied bytes, provenance, exact launch/request and interventions. Setup never dispatches agents. T06-006 and T27-006 used this layout; T06-004, T06-005 and T27-001 retain their earlier sibling materials/, tools/ and work/ layout.
 - The [hand-prepared example](../examples/writer-assignment/assignment.md) demonstrates the new format; it is not a main-agent or writer result.
 
 ## Existing live evidence

@@ -66,6 +66,27 @@ class AssignmentChecks(unittest.TestCase):
         with self.assertRaises(assignment.AssignmentError):
             assignment.validate(self.record, workspace)
 
+    def test_shared_external_workflow_is_used_in_place(self):
+        project = self.root / 'paper-project'
+        project.mkdir()
+        shutil.copyfile(self.root / 'text.md', project / 'text.md')
+        workflow = self.root / 'shared-workflow'
+        shutil.copytree(self.root / 'instructions', workflow / 'instructions')
+        workspace = self.root / 'runtime'
+        (workspace / 'work/task/context').mkdir(parents=True)
+        self.record['record_version'] = '0.5'
+        self.record['folders'] = {'materials': project.as_posix(),
+                                  'workflow': workflow.as_posix(), 'work': 'work/task'}
+        self.path = workspace / 'work/task/context/writer-assignment.json'
+        self.save()
+        assignment.process('build', self.path, workspace)
+        assignment.process('check', self.path, workspace)
+        self.assertFalse((workspace / 'workflow').exists())
+        self.assertIn(workflow.as_posix(), self.path.with_name('assignment.md').read_text(encoding='utf-8'))
+        (workflow / 'instructions/writing/meaning.md').unlink()
+        with self.assertRaisesRegex(assignment.AssignmentError, 'Missing reference'):
+            assignment.validate(self.record, workspace)
+
     def test_round_trip_links_and_no_management_metadata(self):
         self.save()
         assignment.process("build", self.path, self.root)

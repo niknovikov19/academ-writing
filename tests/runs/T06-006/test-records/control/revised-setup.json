@@ -1,0 +1,30 @@
+{
+  "fixture_path": "tests/fixtures/manuscript-v2",
+  "source_ids": [
+    "section-2-statements",
+    "section-2-statements-annotations",
+    "section-2-statements-notes",
+    "section-1-statements",
+    "section-1-statements-annotations",
+    "section-1-statements-notes",
+    "discussion-plan",
+    "development-state",
+    "terminology-model-and-rate-shifts",
+    "terminology-wm-measures",
+    "terminology-wording",
+    "results-2-1",
+    "results-2-2",
+    "results-2-3",
+    "results-2-4",
+    "results-2-5",
+    "results-2-6",
+    "results-2-7",
+    "results-provenance",
+    "figure-index",
+    "extract-metadata"
+  ],
+  "decision_ids": [
+    "section2-manual-edit"
+  ],
+  "note": "T06-002 setup remains explicitly task-curated; use T27 for discovery. No duplicated stale sentence in v2 annotations; the historical authority conflict remains reported in development state."
+}

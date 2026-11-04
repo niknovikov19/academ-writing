@@ -1,0 +1,6 @@
+{
+  "status": "not_independently_recoverable_from_user_message_records",
+  "saved_launch_sha256_raw": "c07f4118ee3f16cc5674638a49de19cf5b54abc51d313c72df856f5cf49fad42",
+  "delivery": "Exact LF text sent through the recorded spawn invocation. No matching user-role launch text was exposed in the inspected local runtime records; do not treat missing export as a mismatch.",
+  "scope": "No hidden prompt or reasoning is exported."
+}

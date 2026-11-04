@@ -1,6 +1,37 @@
 # Experiment directory layout
 
-Current external T27 layout (`external-project-v1`):
+Current setup uses `external-project-v2`, with a shared versioned Workflow outside the working workspace:
+
+```text
+tests/fixtures/paper-project-v1/project/manuscript/  Shared manuscript Materials
+tests/fixtures/paper-project-focused-v1/project/manuscript/  T06 curated alternative
+tests/fixtures/workflow-v1/
+  workflow/
+    instructions/                                Shared reusable instructions
+    templates/                                   Shared record contracts
+    tools/                                       Shared main-agent utilities
+  manifest.json                                  Operator-only file identities
+  README.md                                      Operator-only fixture description
+
+tests/runs/<run-id>/
+  workspace/
+    request.md
+    work/<task-id>/                              Generated records and candidate
+  test-records/                                  Launch, identities, observations
+```
+
+Materials, Workflow and the working workspace are independent roots. A run references shared sources and instructions in place, without per-run copies or symlinks. Its input manifest pins every shared file, including unread files, and both fixture manifests are pinned in provenance.json. The one exact revision-target recovery snapshot remains under task Work. Workflow paths in assignments may be absolute; common references remain relative to Workflow. Work/output paths stay inside the workspace.
+
+Create the reusable Workflow fixture once with `python tests/external_discovery.py curate-workflow`. This refuses overwriting. To test changed instructions/templates/tools, explicitly curate a new fixture version using `--workflow-fixture tests/fixtures/workflow-v2` and select that version during prepare. Routine preparation never copies or refreshes shared Workflow and does not use the current repository instructions implicitly. Start a future run with `python tests/external_discovery.py prepare --run-id <unused-T27-id>`. Setup does not launch an agent. Verify checks local inputs plus both shared collections; inventory/inspect retain the same post-run evidence model. Tools are invoked from the declared Workflow/tools/ path with --workspace pointing to the working workspace.
+
+T06-006 and T27-006 are the first parallel trials of this layout, using gpt-6.1-sol / medium. T06 selects the shared focused project (21 units plus the supplied scoped decision); T27 selects the broader project (30 units, no task-specific shortlist). Both reference the identical shared Workflow. T27-002 through T27-005 retain their supplied local Workflow/tools snapshots and original evidence. Verification supports both external layouts; do not move or rewrite historical runs.
+
+Create the T06 project once with `python tests/external_discovery.py curate-focused`; this refuses overwriting. Then prepare an unused T06 ID with the same prepare command. The input trace discloses task-specific filtering and the supplied decision. Operator controls remain outside the tested agent's permitted roots. Neither fixture curation nor preparation dispatches agents.
+
+## Earlier external-project layout
+
+
+Earlier external T27 layout (`external-project-v1`, retained for T27-002?005):
 
 ```text
 tests/fixtures/paper-project-v1/

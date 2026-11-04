@@ -1,0 +1,90 @@
+{
+  "version": "1",
+  "policy": "Shared immutable workflow; prepare references it in place. Changes require a new version.",
+  "files": [
+    {
+      "path": "instructions/assignment-boundary.md",
+      "sha256_raw": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217"
+    },
+    {
+      "path": "instructions/context-and-sources.md",
+      "sha256_raw": "ec617c7af7c76aaac120f4ea5073b3df96e7d00f2285c7246a57e205b299e3cc"
+    },
+    {
+      "path": "instructions/development-levels.md",
+      "sha256_raw": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014"
+    },
+    {
+      "path": "instructions/evaluator-sources.md",
+      "sha256_raw": "64943b2378d919502800816352024e1b239b27e985e3901ba1294b690ba87605"
+    },
+    {
+      "path": "instructions/main-agent.md",
+      "sha256_raw": "568a889807a3ae3034de56018beae223ab5ebdc5b01b9d6d92bf1d2870dee2af"
+    },
+    {
+      "path": "instructions/README.md",
+      "sha256_raw": "7671d7157bd9d266e06d4d22d81b02ae3797559895d08424e6331ac183d2c972"
+    },
+    {
+      "path": "instructions/writer-receipt.md",
+      "sha256_raw": "32f96df96e44194d5a006af673f9650a5a0e88eec3d6f330c9da9ff4ca8ad658"
+    },
+    {
+      "path": "instructions/writing/expression.md",
+      "sha256_raw": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc"
+    },
+    {
+      "path": "instructions/writing/flow.md",
+      "sha256_raw": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082"
+    },
+    {
+      "path": "instructions/writing/meaning.md",
+      "sha256_raw": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5"
+    },
+    {
+      "path": "templates/assignment.md",
+      "sha256_raw": "4a838490765c6224edf6b3aad676e936f6a5f10894c5be4bead528b489a0a466"
+    },
+    {
+      "path": "templates/candidate.json",
+      "sha256_raw": "3e00d9cce8c19d223549c88b48f1b273e4b7cd1d3c7a2391fd685fde283f3097"
+    },
+    {
+      "path": "templates/context-request.md",
+      "sha256_raw": "34d356974b250cc5cf8b5278d1f6a5b1458d1d14ef0ac599faaf817c53bf2ec3"
+    },
+    {
+      "path": "templates/context.json",
+      "sha256_raw": "c1a28e7f7f809d2d77552767c64426ebda4b12cc019a8396123871f6f42d6f53"
+    },
+    {
+      "path": "templates/preparation.md",
+      "sha256_raw": "29de122aa37245c5c01615979cfc5722d4f61ed29d68c4cf2daa150aac36dae3"
+    },
+    {
+      "path": "templates/README.md",
+      "sha256_raw": "1aea943f7bc5cc55835f6d154367f6036afb7560c27b1bb4ae9809eddc8ed738"
+    },
+    {
+      "path": "templates/review.json",
+      "sha256_raw": "43a17959e0fd9e68682b1d3856d35ddeafcb1736ab33aeff1e0ca0188cd98833"
+    },
+    {
+      "path": "templates/task.json",
+      "sha256_raw": "292e0ffb7896cc4fc2d339c9b3520c46b4dac3c5214c35f1a79cdeb43d868c25"
+    },
+    {
+      "path": "templates/writer-assignment.json",
+      "sha256_raw": "246b2b25cb1873883084d91052c143f1e7cdbd0d1ebebfa7ec58e334a8bd1c8c"
+    },
+    {
+      "path": "tools/assignment-requirements.json",
+      "sha256_raw": "25fd8f3bdaa816d49261192c8b06307ee1c9fdbfbb9ab69949ac7d79b04acf08"
+    },
+    {
+      "path": "tools/assignment.py",
+      "sha256_raw": "61c155abb1970a12065ce528b578827459fd859052febd969c0483e75245da0c"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-# Preparation instructions, version 0.6
+# Preparation instructions, version 0.7
 
 Invoke explicitly for manuscript preparation. Developing this repository does not invoke manuscript work. No automatic repository-wide routing is active.
 
@@ -13,4 +13,4 @@ Every writer assignment links these shared modules in full:
 
 The three writing units adapt the reusable substance of `_old/instructions/writing-rules.md`; archived workflow commands and manuscript-specific corrections are not imported. This initial core is reviewable through upcoming trials, not an approved evaluation inventory. Link applicable additions separately. Shared instructions remain at their shared paths: do not extract, paraphrase, or copy them into task-local guidance.
 
-Use [record contracts](../templates/README.md). The writer receives the generated brief and shared references; context/source/decision records remain management-only. Format 0.5 declares Materials (existing manuscript project, possibly external), Workflow (reusable instructions/templates) and Work (generated task folder). References are relative to their named root; common instructions use Workflow and manuscript files use Materials. Tools stay outside writer reading. Keep generated records/candidates inside the working workspace and reference external sources in place. Management bindings may use absolute paths for external sources. Format 0.4 remains supported for earlier evidence.
+Use [record contracts](../templates/README.md). The writer receives the generated brief and shared references; context/source/decision records remain management-only. Format 0.5 declares Materials (existing manuscript project, possibly external), Workflow (reusable instructions/templates/tools, possibly external) and Work (generated task folder). References are relative to their named root; common instructions use Workflow and manuscript files use Materials. Tools stay outside writer reading. Keep generated records/candidates inside the working workspace and reference external sources in place. Management bindings may use absolute paths for external sources. Format 0.4 remains supported for earlier evidence.

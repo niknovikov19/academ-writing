@@ -1,0 +1,26 @@
+{
+  "method": "Unicode character count after LF normalization; whitespace-split words; unique paths per category",
+  "linked_writer_material": {
+    "characters_lf": 102267,
+    "whitespace_words": 13836,
+    "files": 16
+  },
+  "generated_brief": {
+    "characters_lf": 3822,
+    "whitespace_words": 418,
+    "files": 1
+  },
+  "management_records_excluding_snapshot_and_utilities": {
+    "characters_lf": 39948,
+    "whitespace_words": 3007,
+    "files": 6
+  },
+  "observed_actual_reads": {
+    "status": "not_measured",
+    "characters": null,
+    "words": null,
+    "note": "Several combined tool reads were truncated; no exact loaded-character tally available."
+  },
+  "exact_token_count": null,
+  "numeric_policy": "undecided"
+}
