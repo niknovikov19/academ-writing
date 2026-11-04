@@ -1,0 +1,57 @@
+{
+  "method": "len and whitespace split of canonical LF UTF-8 text; file categories measured separately; exact tokens unavailable.",
+  "brief": {
+    "characters": 4045,
+    "whitespace_words": 458
+  },
+  "management_metadata_excluding_this_size_record_and_snapshot": {
+    "characters": 33727,
+    "whitespace_words": 2767
+  },
+  "files": {
+    "work/section2-clarity/input-candidate.json": {
+      "characters": 609,
+      "whitespace_words": 32
+    },
+    "work/section2-clarity/preparation.md": {
+      "characters": 7015,
+      "whitespace_words": 858
+    },
+    "work/section2-clarity/task.json": {
+      "characters": 2293,
+      "whitespace_words": 220
+    },
+    "work/section2-clarity/contexts/writer-v1/assignment.md": {
+      "characters": 4045,
+      "whitespace_words": 458
+    },
+    "work/section2-clarity/contexts/writer-v1/context.json": {
+      "characters": 7446,
+      "whitespace_words": 477
+    },
+    "work/section2-clarity/contexts/writer-v1/decisions.json": {
+      "characters": 1277,
+      "whitespace_words": 140
+    },
+    "work/section2-clarity/contexts/writer-v1/sources.json": {
+      "characters": 9620,
+      "whitespace_words": 555
+    },
+    "work/section2-clarity/contexts/writer-v1/writer-assignment.json": {
+      "characters": 5467,
+      "whitespace_words": 485
+    },
+    "work/section2-clarity/snapshots/section-2-input.md": {
+      "characters": 4423,
+      "whitespace_words": 545
+    }
+  },
+  "observed_manager_reads": {
+    "method": "tool-output passage log; cumulative character/word counts unavailable due repeated and truncated reads",
+    "characters": null,
+    "words": null
+  },
+  "worker_reads": "No writer dispatched; no worker access monitoring run.",
+  "exact_tokens": null,
+  "numeric_policy": "undecided"
+}

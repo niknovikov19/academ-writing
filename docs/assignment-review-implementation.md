@@ -1,5 +1,9 @@
 # Implementation of the T06-003 assignment review
 
+Latest repair cycle: [T06-005](../tests/runs/T06-005/README.md) is satisfactory against the reviewed T06 preparation criteria. The fresh run preserves scope and source identity, passes 218 mechanical observations, and resolves the unnecessary boundary history, repeated scope reminder, irrelevant warning and target presentation issues. The brief is 458 words versus 682 in T06-004; linked manuscript files total 99,820 characters excluding the target. No writer/evaluator ran. This closes this repair cycle, not the wider behavioral/quality test plan.
+
+Subsequent live evidence: [T06-004](../tests/runs/T06-004/README.md) confirms the structural controls but finds incomplete adherence to free-text content rules. See the [independent assessment](../tests/runs/T06-004/test-records/assessment.md). The paired behavioral probes below and actual writer trial remain outstanding; one positive preparation cannot establish them.
+
 The [review decisions](writer-assignment-review.md#t06-003-content-review) are implemented in preparation instructions 0.5, writer receipt instructions 0.3, and assignment format 0.4. This changes the system that prepares future assignments. Historical T06 inputs, tools, outputs and operator records remain unchanged. No new live manager or writer trial was launched during implementation.
 
 ## Responsibility and verification

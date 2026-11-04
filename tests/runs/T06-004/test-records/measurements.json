@@ -1,0 +1,137 @@
+{
+  "method": "UTF-8 text with universal-newline normalization; Unicode character and whitespace-split word counts. Linked measures count full unique local files, not required passage reading, actual reads, tokens or model context. A file appearing in multiple groups is counted once in the overall total.",
+  "runs": {
+    "T06-003": {
+      "brief": {
+        "characters": 6437,
+        "whitespace_words": 732
+      },
+      "groups": {
+        "common_instructions": {
+          "references": 6,
+          "unique_local_files": 6,
+          "characters": 8167,
+          "whitespace_words": 1135,
+          "paths": [
+            "instructions/assignment-boundary.md",
+            "instructions/development-levels.md",
+            "instructions/writer-receipt.md",
+            "instructions/writing/expression.md",
+            "instructions/writing/flow.md",
+            "instructions/writing/meaning.md"
+          ]
+        },
+        "manuscript_context": {
+          "references": 19,
+          "unique_local_files": 19,
+          "characters": 142391,
+          "whitespace_words": 20253,
+          "paths": [
+            "manuscript/decisions.json",
+            "manuscript/documents/annotations/section-2.md",
+            "manuscript/documents/planning-notes/section-2.md",
+            "manuscript/documents/plans/discussion.md",
+            "manuscript/documents/results/2-1.md",
+            "manuscript/documents/results/2-3.md",
+            "manuscript/documents/results/2-4.md",
+            "manuscript/documents/results/2-5.md",
+            "manuscript/documents/results/2-6.md",
+            "manuscript/documents/results/2-7.md",
+            "manuscript/documents/results/provenance.md",
+            "manuscript/documents/statements/section-1.md",
+            "manuscript/documents/terminology/model-and-rate-shifts.md",
+            "manuscript/documents/terminology/wm-measures.md",
+            "manuscript/documents/terminology/wording.md",
+            "manuscript/documents/work_notes/source_extracts/README.md",
+            "manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+            "manuscript/optional-resources.json",
+            "manuscript/path-map.json"
+          ]
+        },
+        "local_conversation": {
+          "references": 1,
+          "unique_local_files": 1,
+          "characters": 367,
+          "whitespace_words": 53,
+          "paths": [
+            "request.md"
+          ]
+        }
+      },
+      "all_unique_local_linked_files": 27,
+      "all_linked_full_text": {
+        "characters": 155348,
+        "whitespace_words": 21986
+      }
+    },
+    "T06-004": {
+      "brief": {
+        "characters": 5950,
+        "whitespace_words": 682
+      },
+      "groups": {
+        "common_instructions": {
+          "references": 6,
+          "unique_local_files": 6,
+          "characters": 8495,
+          "whitespace_words": 1185,
+          "paths": [
+            "instructions/assignment-boundary.md",
+            "instructions/development-levels.md",
+            "instructions/writer-receipt.md",
+            "instructions/writing/expression.md",
+            "instructions/writing/flow.md",
+            "instructions/writing/meaning.md"
+          ]
+        },
+        "start_here": {
+          "references": 5,
+          "unique_local_files": 5,
+          "characters": 66894,
+          "whitespace_words": 8639,
+          "paths": [
+            "manuscript/documents/annotations/section-2.md",
+            "manuscript/documents/planning-notes/section-2.md",
+            "manuscript/documents/plans/discussion.md",
+            "manuscript/documents/statements/section-1.md",
+            "manuscript/documents/terminology/model-and-rate-shifts.md"
+          ]
+        },
+        "consult_as_needed": {
+          "references": 14,
+          "unique_local_files": 14,
+          "characters": 123338,
+          "whitespace_words": 17651,
+          "paths": [
+            "manuscript/documents/instructions/writing-state.md",
+            "manuscript/documents/results/2-1.md",
+            "manuscript/documents/results/2-3.md",
+            "manuscript/documents/results/2-4.md",
+            "manuscript/documents/results/2-5.md",
+            "manuscript/documents/results/2-6.md",
+            "manuscript/documents/results/2-7.md",
+            "manuscript/documents/results/provenance.md",
+            "manuscript/documents/terminology/wm-measures.md",
+            "manuscript/documents/terminology/wording.md",
+            "manuscript/documents/work_notes/source_extracts/README.md",
+            "manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+            "manuscript/path-map.json",
+            "manuscript/registry.json"
+          ]
+        },
+        "local_conversation": {
+          "references": 0,
+          "unique_local_files": 0,
+          "characters": 0,
+          "whitespace_words": 0,
+          "paths": []
+        }
+      },
+      "all_unique_local_linked_files": 26,
+      "all_linked_full_text": {
+        "characters": 203150,
+        "whitespace_words": 28020
+      }
+    }
+  }
+}

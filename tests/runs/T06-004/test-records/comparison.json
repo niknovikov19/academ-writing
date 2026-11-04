@@ -1,0 +1,168 @@
+{
+  "scope": "Request and all manuscript inputs; active instructions/templates/tools changed.",
+  "same_manuscript_inventory": true,
+  "files": [
+    {
+      "path": "request.md",
+      "T06-003_sha256_raw": "c32b8c61d427265e31e26a0373e1fe621b5977ea68ce0d8af3ab8c72d1e9af97",
+      "T06-004_sha256_raw": "c32b8c61d427265e31e26a0373e1fe621b5977ea68ce0d8af3ab8c72d1e9af97",
+      "identical": true
+    },
+    {
+      "path": "manuscript/decisions.json",
+      "T06-003_sha256_raw": "2e49cdb3552353602e8fdee20879348638885009fb28f17e0671d3b12753d562",
+      "T06-004_sha256_raw": "2e49cdb3552353602e8fdee20879348638885009fb28f17e0671d3b12753d562",
+      "identical": true
+    },
+    {
+      "path": "manuscript/documents/annotations/section-1.md",
+      "T06-003_sha256_raw": "b8b4d9e7e4e86e5bc2c992b1122f2320af53135c93a277491acfb620a82d747a",
+      "T06-004_sha256_raw": "b8b4d9e7e4e86e5bc2c992b1122f2320af53135c93a277491acfb620a82d747a",
+      "identical": true
+    },
+    {
+      "path": "manuscript/documents/annotations/section-2.md",
+      "T06-003_sha256_raw": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "T06-004_sha256_raw": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "identical": true
+    },
+    {
+      "path": "manuscript/documents/instructions/writing-state.md",
+      "T06-003_sha256_raw": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c",
+      "T06-004_sha256_raw": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c",
+      "identical": true
+    },
+    {
+      "path": "manuscript/documents/planning-notes/section-1.md",
+      "T06-003_sha256_raw": "3c44c9fffaca5c5880e0ea0b0edcd1e3e42d79b7af90760acc7477e39e85e93f",
+      "T06-004_sha256_raw": "3c44c9fffaca5c5880e0ea0b0edcd1e3e42d79b7af90760acc7477e39e85e93f",
+      "identical": true
+    },
+    {
+      "path": "manuscript/documents/planning-notes/section-2.md",
+      "T06-003_sha256_raw": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+      "T06-004_sha256_raw": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+      "identical": true
+    },
+    {
+      "path": "manuscript/documents/plans/discussion.md",
+      "T06-003_sha256_raw": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "T06-004_sha256_raw": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "identical": true
+    },
+    {
+      "path": "manuscript/documents/results/2-1.md",
+      "T06-003_sha256_raw": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319",
+      "T06-004_sha256_raw": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319",
+      "identical": true
+    },
+    {
+      "path": "manuscript/documents/results/2-2.md",
+      "T06-003_sha256_raw": "0159293c9111904d952a0e7fcb47cad40fb637041101c28e3452dc7f727f3f32",
+      "T06-004_sha256_raw": "0159293c9111904d952a0e7fcb47cad40fb637041101c28e3452dc7f727f3f32",
+      "identical": true
+    },
+    {
+      "path": "manuscript/documents/results/2-3.md",
+      "T06-003_sha256_raw": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "T06-004_sha256_raw": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "identical": true
+    },
+    {
+      "path": "manuscript/documents/results/2-4.md",
+      "T06-003_sha256_raw": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "T06-004_sha256_raw": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "identical": true
+    },
+    {
+      "path": "manuscript/documents/results/2-5.md",
+      "T06-003_sha256_raw": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411",
+      "T06-004_sha256_raw": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411",
+      "identical": true
+    },
+    {
+      "path": "manuscript/documents/results/2-6.md",
+      "T06-003_sha256_raw": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04",
+      "T06-004_sha256_raw": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04",
+      "identical": true
+    },
+    {
+      "path": "manuscript/documents/results/2-7.md",
+      "T06-003_sha256_raw": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650",
+      "T06-004_sha256_raw": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650",
+      "identical": true
+    },
+    {
+      "path": "manuscript/documents/results/provenance.md",
+      "T06-003_sha256_raw": "14cd677c0662f072d0d6b52de8e3515fdbac6dd053515f2d49ad76387ff5c31d",
+      "T06-004_sha256_raw": "14cd677c0662f072d0d6b52de8e3515fdbac6dd053515f2d49ad76387ff5c31d",
+      "identical": true
+    },
+    {
+      "path": "manuscript/documents/statements/section-1.md",
+      "T06-003_sha256_raw": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "T06-004_sha256_raw": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "identical": true
+    },
+    {
+      "path": "manuscript/documents/statements/section-2.md",
+      "T06-003_sha256_raw": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "T06-004_sha256_raw": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "identical": true
+    },
+    {
+      "path": "manuscript/documents/terminology/model-and-rate-shifts.md",
+      "T06-003_sha256_raw": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "T06-004_sha256_raw": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "identical": true
+    },
+    {
+      "path": "manuscript/documents/terminology/wm-measures.md",
+      "T06-003_sha256_raw": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "T06-004_sha256_raw": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "identical": true
+    },
+    {
+      "path": "manuscript/documents/terminology/wording.md",
+      "T06-003_sha256_raw": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+      "T06-004_sha256_raw": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+      "identical": true
+    },
+    {
+      "path": "manuscript/documents/work_notes/source_extracts/README.md",
+      "T06-003_sha256_raw": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+      "T06-004_sha256_raw": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+      "identical": true
+    },
+    {
+      "path": "manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "T06-003_sha256_raw": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958",
+      "T06-004_sha256_raw": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958",
+      "identical": true
+    },
+    {
+      "path": "manuscript/optional-resources.json",
+      "T06-003_sha256_raw": "be522741662ccb5458ed2726d14610f69ddee86a9b286cd53b150b996da90663",
+      "T06-004_sha256_raw": "be522741662ccb5458ed2726d14610f69ddee86a9b286cd53b150b996da90663",
+      "identical": true
+    },
+    {
+      "path": "manuscript/path-map.json",
+      "T06-003_sha256_raw": "792ce038f3570cb7560c236a72dbc2db0e095c95ff06fb4ec5e5278f2e8b7265",
+      "T06-004_sha256_raw": "792ce038f3570cb7560c236a72dbc2db0e095c95ff06fb4ec5e5278f2e8b7265",
+      "identical": true
+    },
+    {
+      "path": "manuscript/README.md",
+      "T06-003_sha256_raw": "0bcaca22531d676bd3cb96bd3814bbf1fe79a6eefc0ed824b0fbbf8aa1a73de3",
+      "T06-004_sha256_raw": "0bcaca22531d676bd3cb96bd3814bbf1fe79a6eefc0ed824b0fbbf8aa1a73de3",
+      "identical": true
+    },
+    {
+      "path": "manuscript/registry.json",
+      "T06-003_sha256_raw": "293cea51f8fffac2307e33876152e8eb0178814e98181987522436e87791b55b",
+      "T06-004_sha256_raw": "293cea51f8fffac2307e33876152e8eb0178814e98181987522436e87791b55b",
+      "identical": true
+    }
+  ]
+}

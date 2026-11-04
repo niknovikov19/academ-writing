@@ -178,8 +178,11 @@ def render(record, root, brief):
                 for item in items]
     lines = ["# Writer assignment", "", "Materials folder: `" + materials.as_posix() + "`.", "",
              "Working folder: `" + work_root.as_posix() + "`.", "",
-             "Read `Materials:` paths from the materials folder; write `Work:` paths from the working folder.", "",
-             "## Text to revise", "", link(record["target"])]
+             "A path labeled `Materials:` is inside the Materials folder. A path labeled `Work:` is inside the working folder.", "",
+             "## Text to revise", "", "**" + record["target"]["title"] + "**", "",
+             "File (inside Materials): `" + record["target"]["path"] + "`.", "",
+             "Location in file: " + (re.sub(r"^#{1,6}\s+", "", record["target"]["location"])
+                                     if record["target"]["location"] else "whole file") + "."]
     lines += notes("target")
     lines += ["", "## Requested work", "", record["work"]["request"], "",
               "Development level: " + record["work"]["development_level"] + "."]

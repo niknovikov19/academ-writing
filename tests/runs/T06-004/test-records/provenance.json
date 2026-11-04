@@ -1,0 +1,195 @@
+{
+  "layout_version": "single-workspace-v3",
+  "files": [
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-v2/selection.json",
+      "sha256_raw": "6776403b3a2fd6d267464e2d0379f47921729fd536b13e573f95ab3042cf768b",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "shared_versioned_source",
+      "current_repo_path": "tests/fixtures/manuscript-v2/selection.json"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-v2/manifest.json",
+      "sha256_raw": "4dd65d5540e6bfb799e8d18fba17fd22542e0c176a7f7f06d7a6002457ee91c7",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "shared_versioned_source",
+      "current_repo_path": "tests/fixtures/manuscript-v2/manifest.json"
+    },
+    {
+      "origin_repo_path": "tests/cases/T06/case.json",
+      "sha256_raw": "1cfb5648bca9e1bc21f16423c4846aaeecf7c7267e8fd8c8ef7b255baa56ad2b",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "preserved_file",
+      "current_repo_path": "tests/runs/T06-004/test-records/control/case.json"
+    },
+    {
+      "origin_repo_path": "tests/cases/T06/protected-spans.json",
+      "sha256_raw": "0d2f63925ca821e1605e7cffe52b69cf9477e3b401ccc3633a6610a0cfb6fb4f",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "preserved_file",
+      "current_repo_path": "tests/runs/T06-004/test-records/control/protected-spans.json"
+    },
+    {
+      "origin_repo_path": "tests/discovery.py",
+      "sha256_raw": "642fe64ff309dd3ecd3dcc5e4f8627819c4cd9aba0906ca314febcb761f1f779",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "preserved_file",
+      "current_repo_path": "tests/runs/T06-004/test-records/setup-code/discovery.py"
+    },
+    {
+      "origin_repo_path": "tests/stage1.py",
+      "sha256_raw": "d43d0dc7c9685642a719c53416d1709cd78bb192573a6559f7bdb26f84102d1d",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "preserved_file",
+      "current_repo_path": "tests/runs/T06-004/test-records/setup-code/stage1.py"
+    },
+    {
+      "origin_repo_path": "tests/run_layout.py",
+      "sha256_raw": "f3c608f32d7fe41042d8dafd6519286a893715d3e9783b59b0647c94bf33cb1a",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "preserved_file",
+      "current_repo_path": "tests/runs/T06-004/test-records/setup-code/run_layout.py"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/optional-resources.json",
+      "sha256_raw": "be522741662ccb5458ed2726d14610f69ddee86a9b286cd53b150b996da90663",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "shared_versioned_source",
+      "current_repo_path": "tests/fixtures/optional-resources.json"
+    },
+    {
+      "origin_repo_path": "tests/fixture_v2.py",
+      "sha256_raw": "0c75f04c7bc2436271998bcd8cbb460e1bdc327f042325de5182e716893bad6e",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "preserved_file",
+      "current_repo_path": "tests/runs/T06-004/test-records/setup-code/fixture_v2.py"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/selection.json",
+      "sha256_raw": "2e9d7174141fee72f4480e9da3b9be2b559f89f68b666335fbe09aa3c84ed17b",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "shared_versioned_source",
+      "current_repo_path": "tests/fixtures/manuscript-discovery-v1/selection.json"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manifest.json",
+      "sha256_raw": "00b1b1fee9b17b7ab90288b7bde1ef1e1b8affe1a6487a6e43efe636522e13bc",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "shared_versioned_source",
+      "current_repo_path": "tests/fixtures/manuscript-discovery-v1/manifest.json"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/optional-resources.json",
+      "sha256_raw": "be522741662ccb5458ed2726d14610f69ddee86a9b286cd53b150b996da90663",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "shared_versioned_source",
+      "current_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/optional-resources.json"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/decisions.json",
+      "sha256_raw": "fdc31a6ed1f228b93c95225cd3b2a72570d7d00180675c01517fd2ee8232d753",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "shared_versioned_source",
+      "current_repo_path": "tests/fixtures/decisions.json"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_2_statements.md",
+      "sha256_raw": "64d425ac4a91bff5db41bf55b5c572e217fd3a0199e903bf1fa91eaaaa0f80a4",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "shared_versioned_source",
+      "current_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_2_statements.md"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_3_statements_3.md",
+      "sha256_raw": "ee7bc7ca6c770c17b35faccb9beba2d0ae281cc168295ada7f8f11be462d7545",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "shared_versioned_source",
+      "current_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_3_statements_3.md"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_3_statements_4.md",
+      "sha256_raw": "0383f378cd9c7def6e56db53cd69449b63353894ba25be9f6ebe4424ad479d58",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "shared_versioned_source",
+      "current_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_3_statements_4.md"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_3_bullets.md",
+      "sha256_raw": "09a11170ec584ff31b58fb06b2cfbc60741ae81cdff75ddbf8ffb24a2fd545dd",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "shared_versioned_source",
+      "current_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_3_bullets.md"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_3_sources.md",
+      "sha256_raw": "7e098c72737a34d3dd603030ebc8f687bc0d03c49c3b9284857f78659f64780d",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "shared_versioned_source",
+      "current_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_3_sources.md"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/main_terminology.md",
+      "sha256_raw": "65e9a2ac6a31a29d3d6bd22d7e56ce52892ad828ec00c658d788ea57e05ce4d1",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "shared_versioned_source",
+      "current_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/main_terminology.md"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/instructions/writing-state.md",
+      "sha256_raw": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "shared_versioned_source",
+      "current_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/instructions/writing-state.md"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/source_extracts/Results_clean_text.md",
+      "sha256_raw": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "shared_versioned_source",
+      "current_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/source_extracts/Results_clean_text.md"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "sha256_raw": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "shared_versioned_source",
+      "current_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/source_extracts/README.md",
+      "sha256_raw": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "shared_versioned_source",
+      "current_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/source_extracts/README.md"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/section_3_2_revision_feedback_audit.md",
+      "sha256_raw": "7c95de538fdc2805afab4c7f26a0b0a222fca38396d297e94bc45d7383aefb42",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "shared_versioned_source",
+      "current_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/section_3_2_revision_feedback_audit.md"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-v2/source-inputs/section-1-statements.md",
+      "sha256_raw": "1e9804e4a2c399086ede9f164b96cde111546b792739ea53954358c1eb95cd27",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "shared_versioned_source",
+      "current_repo_path": "tests/fixtures/manuscript-v2/source-inputs/section-1-statements.md"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-v2/source-inputs/discussion-plan.md",
+      "sha256_raw": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "shared_versioned_source",
+      "current_repo_path": "tests/fixtures/manuscript-v2/source-inputs/discussion-plan.md"
+    },
+    {
+      "origin_repo_path": "tests/cases/T06/revised-setup.json",
+      "sha256_raw": "dda7fa2e60c5b1618b0d38eb5c744f830dea6eebd0d592e43a62c7182ff7ab9b",
+      "exposure": "operator-only preparation evidence; not manager input",
+      "storage": "preserved_file",
+      "current_repo_path": "tests/runs/T06-004/test-records/control/revised-setup.json"
+    }
+  ],
+  "policy": "Shared fixture versions remain in tests/fixtures. Hashes pin actual bytes; small setup scripts and controls are retained locally."
+}

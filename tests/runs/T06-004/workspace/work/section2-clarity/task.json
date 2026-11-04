@@ -1,0 +1,72 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "section2-clarity",
+  "manuscript_id": "wm-osc-shared",
+  "status": "preparing",
+  "preceding_task_id": null,
+  "request": "Revise the Section 2 statements for clarity while preserving the scientific content and the author's finalized closing statement in paragraph 3. Work at statement level using the designated continuous view, and preserve the three-paragraph grouping. Do not move to prose. Use the manuscript's scoped decisions to identify the controlling wording when views disagree.\n",
+  "operation": "revise",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "section-2-statements",
+    "view": "continuous",
+    "editable_spans": [
+      {
+        "start": "1. In the classical attractor approach to WM,",
+        "end": "\n### 2:P2"
+      },
+      {
+        "start": "1. Because population gains and STP-dependent effective recurrent weights",
+        "end": "\n### 2:P3"
+      },
+      {
+        "start": "1. To model rhythmic influences from the surrounding network,",
+        "end": "7. With deliberately selected parameters, one simple E/I model was able to reproduce several oscillation-related WM effects through a common mean-rate-shift mechanism."
+      }
+    ],
+    "protected_spans": [
+      {
+        "start": "7. With deliberately selected parameters, one simple E/I model was able to reproduce several oscillation-related WM effects through a common mean-rate-shift mechanism.",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "author-request",
+      "section-2-statements",
+      "development-state",
+      "scoped-decisions",
+      "terminology-model-and-rate-shifts",
+      "terminology-wm-measures",
+      "terminology-wording"
+    ],
+    "decision_ids": [
+      "section2-manual-edit"
+    ],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "separate_candidate",
+    "path": "work/section2-clarity/outputs/section-2-statements-candidate.md"
+  },
+  "context_ids": [
+    "section2-clarity-writer-v1"
+  ],
+  "evaluation": {
+    "profile_refs": [],
+    "status": "not_configured"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "section2-clarity-input-v1",
+    "writer_id": null,
+    "review_round": 0,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "Preparation complete; retain packet for later authorized writer dispatch. No execution in this stage."
+  }
+}

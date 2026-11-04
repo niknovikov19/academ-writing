@@ -1,0 +1,8 @@
+{
+  "origin_repo_path": "tests/inspect_t06.py",
+  "preserved_path": "setup-code/inspect_t06.py",
+  "sha256_raw": "6235620cb4f3be2a6456ce306343c1f394efb69a6de08bb9de43c02343658566",
+  "exposure": "Operator-only; frozen before launch, not manager input.",
+  "command": "python tests/inspect_t06.py --run-id T06-004",
+  "snapshot_note": "Restore the snapshot in its repository location in an appropriate checkout to execute this exact version."
+}

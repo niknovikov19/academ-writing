@@ -1,5 +1,7 @@
 # Writer assignment review
 
+Latest repair cycle: [T06-005](../tests/runs/T06-005/README.md) is satisfactory against the reviewed T06 preparation criteria. The fresh run preserves scope and source identity, passes 218 mechanical observations, and resolves the unnecessary boundary history, repeated scope reminder, irrelevant warning and target presentation issues. The brief is 458 words versus 682 in T06-004; linked manuscript files total 99,820 characters excluding the target. No writer/evaluator ran. This closes this repair cycle, not the wider behavioral/quality test plan.
+
 Status: T06-001 author review and the bounded assignment-design interview are complete. Their implementation is now recorded in [stage 2 status](stage-2-implementation.md): instructions v0.2, structured assignment/generated brief, independent checks, initial writing core, and fixture v2. The original run/fixtures remain unchanged. Decision entries below preserve what was agreed and what had not yet been implemented at the time. Mechanical checks are not workflow or writer-performance evidence.
 
 Reviewed artifact: [T06-001 assignment](../tests/runs/T06-001/artifacts/tasks/s2-statement-clarity-001/contexts/s2-writer-context-001/assignment.md).
@@ -127,3 +129,13 @@ The content review is closed. Required follow-up is to map accepted decisions to
 ## Implementation after the T06-003 content review
 
 The author requested implementation. Preparation instructions 0.5, writer receipt/source-report instructions 0.3, and assignment format 0.4 now implement the agreed rules. See the [responsibility and verification mapping](assignment-review-implementation.md). The schema, renderer, handoff gate, hand-prepared example and future inspection support were updated; historical T06 runs remain byte-identical. Mechanical checks and example generation are not live behavioral evidence. No new agent trial or manuscript revision was performed. Semantic preparation checks and actual writer usability remain future evidence.
+
+
+## T06-004 verification of the implemented rules
+
+At the author's request, one fresh manager rerun was performed and independently assessed. [T06-004](../tests/runs/T06-004/README.md) passes 242 mechanical observations with all 48 inputs unchanged. Its [operator assessment](../tests/runs/T06-004/test-records/assessment.md) finds partial resolution: structural rules work, but unnecessary closing-protection history, a repeated shared scope reminder and an irrelevant Figure 8 warning remain. The brief is 682 words versus 732; full linked-file text is larger, not smaller. The same request and manuscript inputs were used, with no review transcript, previous assignment or operator hint supplied to the manager. No writer/evaluator ran and no post-run repair was made. These findings do not change the agreed rules; they identify which semantic requirements still need repair/testing.
+
+
+## T06-004 presentation feedback
+
+The author found the generated root explanation obscure and the target line a mixture of title, path and heading. These are generator-owned presentation problems, independent of the manager's content selection. For future assignments, the renderer now explains Materials:/Work: as locations inside the declared folders and displays target title, file and location separately. The schema is unchanged. The hand-prepared format example is regenerated; T06-004 and earlier tested artifacts remain unchanged. This does not repair the semantic selection failures recorded in the T06-004 assessment.

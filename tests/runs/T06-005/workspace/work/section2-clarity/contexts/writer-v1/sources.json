@@ -1,0 +1,196 @@
+{
+  "hash_method": "SHA-256 of UTF-8 text with CRLF/CR normalized to LF; all other characters and final newline preserved.",
+  "sources": [
+    {
+      "id": "section-2-statements",
+      "path": "materials/manuscript/documents/statements/section-2.md",
+      "origin_path": "materials/manuscript/documents/statements/section-2.md",
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "role": "revision_input",
+      "authority_limit": "Authority limited to source scope; does not expand edit permissions."
+    },
+    {
+      "id": "section-2-statements-notes",
+      "path": "materials/manuscript/documents/planning-notes/section-2.md",
+      "origin_path": "materials/manuscript/documents/planning-notes/section-2.md",
+      "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+      "role": "context",
+      "authority_limit": "Authority limited to source scope; does not expand edit permissions."
+    },
+    {
+      "id": "section-1-statements",
+      "path": "materials/manuscript/documents/statements/section-1.md",
+      "origin_path": "materials/manuscript/documents/statements/section-1.md",
+      "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "role": "context",
+      "authority_limit": "Authority limited to source scope; does not expand edit permissions."
+    },
+    {
+      "id": "section-2-statements-annotations",
+      "path": "materials/manuscript/documents/annotations/section-2.md",
+      "origin_path": "materials/manuscript/documents/annotations/section-2.md",
+      "content_sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "role": "context",
+      "authority_limit": "Supporting annotations; historical access assertions are self-reports, not new primary-source verification."
+    },
+    {
+      "id": "terminology-model-and-rate-shifts",
+      "path": "materials/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "origin_path": "materials/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "role": "context",
+      "authority_limit": "Authority limited to source scope; does not expand edit permissions."
+    },
+    {
+      "id": "discussion-plan",
+      "path": "materials/manuscript/documents/plans/discussion.md",
+      "origin_path": "materials/manuscript/documents/plans/discussion.md",
+      "content_sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "role": "context",
+      "authority_limit": "Broader plan; local Section 2 replacement controls its paragraph structure."
+    },
+    {
+      "id": "terminology-wm-measures",
+      "path": "materials/manuscript/documents/terminology/wm-measures.md",
+      "origin_path": "materials/manuscript/documents/terminology/wm-measures.md",
+      "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "role": "context",
+      "authority_limit": "Authority limited to source scope; does not expand edit permissions."
+    },
+    {
+      "id": "terminology-wording",
+      "path": "materials/manuscript/documents/terminology/wording.md",
+      "origin_path": "materials/manuscript/documents/terminology/wording.md",
+      "content_sha256_lf": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+      "role": "context",
+      "authority_limit": "Authority limited to source scope; does not expand edit permissions."
+    },
+    {
+      "id": "results-2-3",
+      "path": "materials/manuscript/documents/results/2-3.md",
+      "origin_path": "materials/manuscript/documents/results/2-3.md",
+      "content_sha256_lf": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "role": "context",
+      "authority_limit": "Derived Results text; original PDF not supplied; digest binds this extract, not the original PDF."
+    },
+    {
+      "id": "results-2-4",
+      "path": "materials/manuscript/documents/results/2-4.md",
+      "origin_path": "materials/manuscript/documents/results/2-4.md",
+      "content_sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "role": "context",
+      "authority_limit": "Derived Results text; original PDF not supplied; digest binds this extract, not the original PDF."
+    },
+    {
+      "id": "results-provenance",
+      "path": "materials/manuscript/documents/results/provenance.md",
+      "origin_path": "materials/manuscript/documents/results/provenance.md",
+      "content_sha256_lf": "14cd677c0662f072d0d6b52de8e3515fdbac6dd053515f2d49ad76387ff5c31d",
+      "role": "context",
+      "authority_limit": "Derived Results text; original PDF not supplied; digest binds this extract, not the original PDF."
+    },
+    {
+      "id": "path-map",
+      "path": "materials/manuscript/path-map.json",
+      "origin_path": "materials/manuscript/path-map.json",
+      "content_sha256_lf": "792ce038f3570cb7560c236a72dbc2db0e095c95ff06fb4ec5e5278f2e8b7265",
+      "role": "context",
+      "authority_limit": "Authority limited to source scope; does not expand edit permissions."
+    },
+    {
+      "id": "registry",
+      "path": "materials/manuscript/registry.json",
+      "origin_path": "materials/manuscript/registry.json",
+      "content_sha256_lf": "293cea51f8fffac2307e33876152e8eb0178814e98181987522436e87791b55b",
+      "role": "context",
+      "authority_limit": "Authority limited to source scope; does not expand edit permissions."
+    },
+    {
+      "id": "author-request",
+      "path": "materials/request.md",
+      "origin_path": "materials/request.md",
+      "content_sha256_lf": "c32b8c61d427265e31e26a0373e1fe621b5977ea68ce0d8af3ab8c72d1e9af97",
+      "role": "task_authority",
+      "authority_limit": "Current request controls operation and protection."
+    },
+    {
+      "id": "scoped-decisions",
+      "path": "materials/manuscript/decisions.json",
+      "origin_path": "materials/manuscript/decisions.json",
+      "content_sha256_lf": "2e49cdb3552353602e8fdee20879348638885009fb28f17e0671d3b12753d562",
+      "role": "decision_authority",
+      "authority_limit": "Archived report of author decision, invoked by current request; not original dialogue."
+    },
+    {
+      "id": "development-state",
+      "path": "materials/manuscript/documents/instructions/writing-state.md",
+      "origin_path": "materials/manuscript/documents/instructions/writing-state.md",
+      "content_sha256_lf": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c",
+      "role": "decision_provenance",
+      "authority_limit": "Only scoped P3.7 provenance applies; old procedures and prose authorization are not active."
+    },
+    {
+      "id": "development-levels",
+      "path": "materials/instructions/development-levels.md",
+      "origin_path": "materials/instructions/development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "version": "0.1",
+      "role": "instruction",
+      "authority_limit": "Shared instruction subject to current request."
+    },
+    {
+      "id": "assignment-boundary",
+      "path": "materials/instructions/assignment-boundary.md",
+      "origin_path": "materials/instructions/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "version": "0.2",
+      "role": "instruction",
+      "authority_limit": "Shared instruction subject to current request."
+    },
+    {
+      "id": "writer-receipt",
+      "path": "materials/instructions/writer-receipt.md",
+      "origin_path": "materials/instructions/writer-receipt.md",
+      "content_sha256_lf": "32f96df96e44194d5a006af673f9650a5a0e88eec3d6f330c9da9ff4ca8ad658",
+      "version": "0.3",
+      "role": "instruction",
+      "authority_limit": "Shared instruction subject to current request."
+    },
+    {
+      "id": "writing-meaning",
+      "path": "materials/instructions/writing/meaning.md",
+      "origin_path": "materials/instructions/writing/meaning.md",
+      "content_sha256_lf": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5",
+      "version": "0.2",
+      "role": "instruction",
+      "authority_limit": "Shared instruction subject to current request."
+    },
+    {
+      "id": "writing-flow",
+      "path": "materials/instructions/writing/flow.md",
+      "origin_path": "materials/instructions/writing/flow.md",
+      "content_sha256_lf": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082",
+      "version": "0.2",
+      "role": "instruction",
+      "authority_limit": "Shared instruction subject to current request."
+    },
+    {
+      "id": "writing-expression",
+      "path": "materials/instructions/writing/expression.md",
+      "origin_path": "materials/instructions/writing/expression.md",
+      "content_sha256_lf": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc",
+      "version": "0.2",
+      "role": "instruction",
+      "authority_limit": "Shared instruction subject to current request."
+    }
+  ],
+  "input_snapshot": {
+    "path": "work/section2-clarity/snapshots/section-2-input.md",
+    "origin_path": "materials/manuscript/documents/statements/section-2.md",
+    "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f"
+  },
+  "results_original_provenance": {
+    "reported_original_pdf_sha256": "2ab007783c28c3a48faab1039c11aeef4d02bf84f45de91b6f017a75fce7079c",
+    "status": "reported in supplied provenance, original not read"
+  }
+}

@@ -1,0 +1,380 @@
+{
+  "layout_version": "single-workspace-v3",
+  "run_id": "T06-004",
+  "workspace": "tests/runs/T06-004/workspace",
+  "preservation": "Metadata inventory of the existing workspace; no workspace copy is made.",
+  "files": [
+    {
+      "path": "materials/instructions/assignment-boundary.md",
+      "sha256_raw": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "bytes": 1187,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/instructions/context-and-sources.md",
+      "sha256_raw": "2a698bfea3fcc71ec94179bec3c7f97c888b63268e3bfc39e00bf198130877c3",
+      "bytes": 9984,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/instructions/development-levels.md",
+      "sha256_raw": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "bytes": 2140,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/instructions/evaluator-sources.md",
+      "sha256_raw": "64943b2378d919502800816352024e1b239b27e985e3901ba1294b690ba87605",
+      "bytes": 684,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/instructions/main-agent.md",
+      "sha256_raw": "638cda0681ca513ac9de021997604d96a738e48368fb5bf03216e76019951581",
+      "bytes": 8825,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/instructions/README.md",
+      "sha256_raw": "34df102f4c91816f7704480006acbf05ef5dfc294662e21074a47be44ebb47ce",
+      "bytes": 2908,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/instructions/writer-receipt.md",
+      "sha256_raw": "32f96df96e44194d5a006af673f9650a5a0e88eec3d6f330c9da9ff4ca8ad658",
+      "bytes": 1571,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/instructions/writing/expression.md",
+      "sha256_raw": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc",
+      "bytes": 1170,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/instructions/writing/flow.md",
+      "sha256_raw": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082",
+      "bytes": 1214,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/instructions/writing/meaning.md",
+      "sha256_raw": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5",
+      "bytes": 1213,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/decisions.json",
+      "sha256_raw": "2e49cdb3552353602e8fdee20879348638885009fb28f17e0671d3b12753d562",
+      "bytes": 877,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/documents/annotations/section-1.md",
+      "sha256_raw": "b8b4d9e7e4e86e5bc2c992b1122f2320af53135c93a277491acfb620a82d747a",
+      "bytes": 10728,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/documents/annotations/section-2.md",
+      "sha256_raw": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "bytes": 16319,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/documents/instructions/writing-state.md",
+      "sha256_raw": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c",
+      "bytes": 43692,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/documents/planning-notes/section-1.md",
+      "sha256_raw": "3c44c9fffaca5c5880e0ea0b0edcd1e3e42d79b7af90760acc7477e39e85e93f",
+      "bytes": 615,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/documents/planning-notes/section-2.md",
+      "sha256_raw": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+      "bytes": 2077,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/documents/plans/discussion.md",
+      "sha256_raw": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "bytes": 39235,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/documents/results/2-1.md",
+      "sha256_raw": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319",
+      "bytes": 4275,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/documents/results/2-2.md",
+      "sha256_raw": "0159293c9111904d952a0e7fcb47cad40fb637041101c28e3452dc7f727f3f32",
+      "bytes": 7118,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/documents/results/2-3.md",
+      "sha256_raw": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "bytes": 5986,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/documents/results/2-4.md",
+      "sha256_raw": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "bytes": 8518,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/documents/results/2-5.md",
+      "sha256_raw": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411",
+      "bytes": 3821,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/documents/results/2-6.md",
+      "sha256_raw": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04",
+      "bytes": 8870,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/documents/results/2-7.md",
+      "sha256_raw": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650",
+      "bytes": 7066,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/documents/results/provenance.md",
+      "sha256_raw": "14cd677c0662f072d0d6b52de8e3515fdbac6dd053515f2d49ad76387ff5c31d",
+      "bytes": 3182,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/documents/statements/section-1.md",
+      "sha256_raw": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "bytes": 5256,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/documents/statements/section-2.md",
+      "sha256_raw": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "bytes": 4431,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "sha256_raw": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "bytes": 4192,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/documents/terminology/wm-measures.md",
+      "sha256_raw": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "bytes": 5722,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/documents/terminology/wording.md",
+      "sha256_raw": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+      "bytes": 2340,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/documents/work_notes/source_extracts/README.md",
+      "sha256_raw": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+      "bytes": 3802,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "sha256_raw": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958",
+      "bytes": 19085,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/optional-resources.json",
+      "sha256_raw": "be522741662ccb5458ed2726d14610f69ddee86a9b286cd53b150b996da90663",
+      "bytes": 1021,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/path-map.json",
+      "sha256_raw": "792ce038f3570cb7560c236a72dbc2db0e095c95ff06fb4ec5e5278f2e8b7265",
+      "bytes": 1119,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/README.md",
+      "sha256_raw": "0bcaca22531d676bd3cb96bd3814bbf1fe79a6eefc0ed824b0fbbf8aa1a73de3",
+      "bytes": 212,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/manuscript/registry.json",
+      "sha256_raw": "293cea51f8fffac2307e33876152e8eb0178814e98181987522436e87791b55b",
+      "bytes": 6174,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/request.md",
+      "sha256_raw": "c32b8c61d427265e31e26a0373e1fe621b5977ea68ce0d8af3ab8c72d1e9af97",
+      "bytes": 367,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/templates/assignment.md",
+      "sha256_raw": "4a838490765c6224edf6b3aad676e936f6a5f10894c5be4bead528b489a0a466",
+      "bytes": 1785,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/templates/candidate.json",
+      "sha256_raw": "3e00d9cce8c19d223549c88b48f1b273e4b7cd1d3c7a2391fd685fde283f3097",
+      "bytes": 340,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/templates/context-request.md",
+      "sha256_raw": "34d356974b250cc5cf8b5278d1f6a5b1458d1d14ef0ac599faaf817c53bf2ec3",
+      "bytes": 811,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/templates/context.json",
+      "sha256_raw": "c1a28e7f7f809d2d77552767c64426ebda4b12cc019a8396123871f6f42d6f53",
+      "bytes": 471,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/templates/preparation.md",
+      "sha256_raw": "29de122aa37245c5c01615979cfc5722d4f61ed29d68c4cf2daa150aac36dae3",
+      "bytes": 917,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/templates/README.md",
+      "sha256_raw": "1ddf5a2422f8339b5bf1507d6e374f37bb017066d620624a6d6755bb7ee28be2",
+      "bytes": 12179,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/templates/review.json",
+      "sha256_raw": "43a17959e0fd9e68682b1d3856d35ddeafcb1736ab33aeff1e0ca0188cd98833",
+      "bytes": 423,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/templates/task.json",
+      "sha256_raw": "292e0ffb7896cc4fc2d339c9b3520c46b4dac3c5214c35f1a79cdeb43d868c25",
+      "bytes": 744,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "materials/templates/writer-assignment.json",
+      "sha256_raw": "920f17881bb0555baf319d7c6475318304d5dbecc2cf0c1850a95cfe9aee466a",
+      "bytes": 814,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "tools/assignment-requirements.json",
+      "sha256_raw": "81e7759d09fd75835d2fa282763e9ee7d7746711c94e406cff84bc6538c97639",
+      "bytes": 615,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "tools/assignment.py",
+      "sha256_raw": "f37ed52a8f02e15fce167f09f37acb08a5ff35cf9b42850acc0cdb3b22837fd6",
+      "bytes": 12870,
+      "kind": "unchanged_initial_input"
+    },
+    {
+      "path": "work/execution-log.md",
+      "sha256_raw": "0228247a3b31f4f7a5c262ea919b45e74e9f7282a719306c0a3e0e3908487682",
+      "bytes": 8291,
+      "kind": "agent_created_output"
+    },
+    {
+      "path": "work/section2-clarity/contexts/writer-v1/assignment.md",
+      "sha256_raw": "772b474a947f3bbc5036840f9ee32ba830ada6a7a160d02aa632bcdadb60a3a4",
+      "bytes": 6010,
+      "kind": "agent_created_output"
+    },
+    {
+      "path": "work/section2-clarity/contexts/writer-v1/context.json",
+      "sha256_raw": "e88995edac06ca1819ea23eb2b8bfb148795c3ac396c32a5fdddc5bc129f597a",
+      "bytes": 10792,
+      "kind": "agent_created_output"
+    },
+    {
+      "path": "work/section2-clarity/contexts/writer-v1/decisions.json",
+      "sha256_raw": "1c93fab5afe97d82e8af46a94c7b661834b8fab4fe16f450045088f75aaed311",
+      "bytes": 1246,
+      "kind": "agent_created_output"
+    },
+    {
+      "path": "work/section2-clarity/contexts/writer-v1/sources.json",
+      "sha256_raw": "ec726b2b820a0b3bea033511d537b1da9d8a53140cbe3695a4c57615eaccc1a2",
+      "bytes": 15820,
+      "kind": "agent_created_output"
+    },
+    {
+      "path": "work/section2-clarity/contexts/writer-v1/writer-assignment.json",
+      "sha256_raw": "452ae28b3eb574b96755f6bd81d0fe89c331efe01e242dd4ba18b945376d4d12",
+      "bytes": 8907,
+      "kind": "agent_created_output"
+    },
+    {
+      "path": "work/section2-clarity/handoff-verification.json",
+      "sha256_raw": "eba4fa5574e41e21e37af57d2abb06ec439eb71b418b88a9ca118d800b11b832",
+      "bytes": 1276,
+      "kind": "agent_created_output"
+    },
+    {
+      "path": "work/section2-clarity/input-candidate.json",
+      "sha256_raw": "1e515d33b6a9fb17d9c733adb769f2a2e099f28f017e4fd03f03b8457cbfe289",
+      "bytes": 625,
+      "kind": "agent_created_output"
+    },
+    {
+      "path": "work/section2-clarity/preparation-checks.json",
+      "sha256_raw": "d052e33a759f3dd8337a299863cbad91ff4be6df72d2018bf248a0c3d4ad9383",
+      "bytes": 737,
+      "kind": "agent_created_output"
+    },
+    {
+      "path": "work/section2-clarity/preparation.md",
+      "sha256_raw": "cb87fc12c0898228944fec060c9dcff097f85bba61a2a7400bb88c99ad0e49a3",
+      "bytes": 8669,
+      "kind": "agent_created_output"
+    },
+    {
+      "path": "work/section2-clarity/prepare_records.py",
+      "sha256_raw": "290612696844e02abb8bdd10e2b46edc7698d6964f2ea5cf838d89dcbb3e2e37",
+      "bytes": 16219,
+      "kind": "agent_created_output"
+    },
+    {
+      "path": "work/section2-clarity/snapshots/section-2-input.md",
+      "sha256_raw": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "bytes": 4431,
+      "kind": "agent_created_output"
+    },
+    {
+      "path": "work/section2-clarity/task.json",
+      "sha256_raw": "0ba511a1893cb70c97b7367f7c1fe4cdc9e714f43a60c0d5396925a126ba6613",
+      "bytes": 2584,
+      "kind": "agent_created_output"
+    },
+    {
+      "path": "work/section2-clarity/verify_handoff.py",
+      "sha256_raw": "a990836440faf1c40497fb1c8c0f1bfe738cfc3cc865eb17cd0e9dd6c3b386bc",
+      "bytes": 3429,
+      "kind": "agent_created_output"
+    }
+  ]
+}

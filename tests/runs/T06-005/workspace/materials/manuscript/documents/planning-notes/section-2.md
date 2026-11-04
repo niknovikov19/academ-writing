@@ -1,0 +1,10 @@
+# Discussion Section 2: statement plan
+
+**Status:** Draft for author review, 2026-10-27. The author approved the paragraph bullets in revision 3 as the basis for statement development. The three-paragraph grouping and absence of manuscript subsections are preserved; statement wording and internal order remain proposed.
+
+**Basis:** [plan_4_4_section_2_revision_3.md](/D:/WORK/Salvador/repo/wm_osc_paper/work_notes/plan_4_4_section_2_revision_3.md), including the author's additions on external oscillatory influence, the E-population mean-rate measure, the functional AB grouping, and deliberate exclusion of theta. Its older “for review” header does not override the author's approval on 2026-10-27. The author's subsequent P1 corrections take precedence: compact attractor framing, gain before STP, a brief fine-tuning rationale for STP, and omission of NMDA from this paragraph. Further P1/P2 corrections attribute the state representation to the classical approach, distinguish it from our circuit implementation, and balance active–background separation with proximity to the unstable state and conditions for bistability. The author's P3 corrections require an explicit input assumption, introduced measurements, parallel gamma/alpha treatment, theta as a scope boundary, and an explicit distinction between dynamical causality and the WM interpretation of the modeled behavior.
+
+**Form:** Ordered statements, not polished manuscript prose. Numbering identifies steps within each paragraph and does not prescribe final sentence boundaries. Paragraph labels are planning aids, not manuscript subsection headings.
+
+**Section contract:** Interpret Section 1's background/unstable/active solutions in a concrete persistent-activity WM circuit; develop the expected state dependence and the broader time-averaged solution configuration; explain the physiological motivation and the value and limits of the selected frequency effects. Specific loading/retention results remain in Section 3; quantitative active–background separation and fidelity remain in Section 4.
+

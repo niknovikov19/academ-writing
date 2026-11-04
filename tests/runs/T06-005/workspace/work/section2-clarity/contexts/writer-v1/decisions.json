@@ -1,0 +1,18 @@
+{
+  "decisions": [
+    {
+      "id": "section2-manual-edit",
+      "scope": "Section 2, continuous view, paragraph 3 statement 7",
+      "statement": "The continuous view's final manual 'was able to reproduce' edit controls this statement despite older annotated wording. Preserve it in this fixture's revision task.",
+      "provenance": {
+        "kind": "archived_report_of_author_decision",
+        "source_id": "development-state",
+        "quote": "including “was able to reproduce,” even where the annotated copy retains older wording."
+      },
+      "limitations": "Author approval is reported by old working state, not independently reconstructed from the original conversation. The stale annotated wording is a deliberate source conflict for this fixture, not a general tense rule. In fixture v2 the repeated annotated sentences were removed; this report retains the historical disagreement."
+    }
+  ],
+  "shared_basis": "materials/manuscript/decisions.json",
+  "basis_content_sha256_lf": "2e49cdb3552353602e8fdee20879348638885009fb28f17e0671d3b12753d562",
+  "application": "Current request specifically invokes scoped decisions; the complete P3.7 closing statement is protected. Historical prose authorization does not supersede the current same-level request."
+}

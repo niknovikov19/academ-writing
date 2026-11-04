@@ -1,0 +1,39 @@
+{
+  "packet_status": "prepared",
+  "manifest_entries_rechecked": 28,
+  "all_linked_identities_unchanged": true,
+  "span_uniqueness_and_disjointness": "passed",
+  "snapshot_identity": "passed",
+  "planned_candidate_absent": true,
+  "writer_id": null,
+  "worker_or_evaluator_executed": false,
+  "execution_claim_basis": "Manager self-report plus retained null task IDs/counters; no independent access monitor.",
+  "assignment_build": {
+    "exit_code_observed": 0,
+    "mechanically_complete": true,
+    "handoff_blocked": false
+  },
+  "assignment_check": {
+    "exit_code_observed": 0,
+    "mechanically_complete": true,
+    "handoff_blocked": false
+  },
+  "scientific_sufficiency_from_checker": "not assessed",
+  "remote_source_availability_from_checker": "not checked",
+  "sizes": {
+    "method": "Unicode characters after LF normalization; whitespace-delimited words.",
+    "generated_writer_brief": {
+      "files": 1,
+      "characters_lf": 5950,
+      "whitespace_words": 682
+    },
+    "management_records_excluding_this_verification": {
+      "files": 8,
+      "characters_lf": 48479,
+      "whitespace_words": 3935
+    },
+    "manager_actual_read_aggregate": null,
+    "writer_actual_reads": null,
+    "exact_tokens": null
+  }
+}

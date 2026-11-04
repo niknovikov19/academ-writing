@@ -1,0 +1,235 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "section2-clarity-writer-v1",
+  "task_id": "section2-clarity",
+  "role": "writer",
+  "candidate_id": "section2-clarity-input-v1",
+  "operation": "revise",
+  "output_level": "statements",
+  "scope_ref": "work/section2-clarity/task.json#/target",
+  "assignment_ref": "work/section2-clarity/contexts/writer-v1/writer-assignment.json",
+  "guidance_refs": [
+    {
+      "module_id": "instructions-development-levels",
+      "version": "0.1",
+      "path": "materials/instructions/development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "reason": "Mandatory whole-unit writer instruction."
+    },
+    {
+      "module_id": "instructions-assignment-boundary",
+      "version": "0.2",
+      "path": "materials/instructions/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "reason": "Mandatory whole-unit writer instruction."
+    },
+    {
+      "module_id": "instructions-writer-receipt",
+      "version": "0.3",
+      "path": "materials/instructions/writer-receipt.md",
+      "content_sha256_lf": "32f96df96e44194d5a006af673f9650a5a0e88eec3d6f330c9da9ff4ca8ad658",
+      "reason": "Mandatory whole-unit writer instruction."
+    },
+    {
+      "module_id": "instructions-writing-meaning",
+      "version": "0.2",
+      "path": "materials/instructions/writing/meaning.md",
+      "content_sha256_lf": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5",
+      "reason": "Mandatory whole-unit writer instruction."
+    },
+    {
+      "module_id": "instructions-writing-flow",
+      "version": "0.2",
+      "path": "materials/instructions/writing/flow.md",
+      "content_sha256_lf": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082",
+      "reason": "Mandatory whole-unit writer instruction."
+    },
+    {
+      "module_id": "instructions-writing-expression",
+      "version": "0.2",
+      "path": "materials/instructions/writing/expression.md",
+      "content_sha256_lf": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc",
+      "reason": "Mandatory whole-unit writer instruction."
+    }
+  ],
+  "entries": [
+    {
+      "source_id": "section-2-statements",
+      "path": "materials/manuscript/documents/statements/section-2.md",
+      "location": "### 2. State-dependent mean-rate shifts in a working-memory model",
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "reason": "Designated continuous revision target."
+    },
+    {
+      "source_id": "section-1-statements",
+      "path": "materials/manuscript/documents/statements/section-1.md",
+      "location": null,
+      "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "reason": "Read the relevant preceding argument, especially the closing Section 1.2 statements."
+    },
+    {
+      "source_id": "section-2-statements-annotations",
+      "path": "materials/manuscript/documents/annotations/section-2.md",
+      "location": null,
+      "content_sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "reason": "Locate roles by paragraph and statement number. Legacy support links have only the mappings supplied below; original papers and source documents are not included."
+    },
+    {
+      "source_id": "section-2-statements-notes",
+      "path": "materials/manuscript/documents/planning-notes/section-2.md",
+      "location": null,
+      "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+      "reason": "See Form and Section contract; the current request and protected closing statement control over historical review labels."
+    },
+    {
+      "source_id": "discussion-plan",
+      "path": "materials/manuscript/documents/plans/discussion.md",
+      "location": null,
+      "content_sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "reason": "See Governing paper-level logic and the neighboring Sections 1, 3 and 4. Its older Section 2 subdivision is superseded by the designated three-paragraph target."
+    },
+    {
+      "source_id": "terminology-model-and-rate-shifts",
+      "path": "materials/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "location": null,
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "reason": "See Levels that must remain distinct and State dependence in the WM model."
+    },
+    {
+      "source_id": "terminology-wm-measures",
+      "path": "materials/manuscript/documents/terminology/wm-measures.md",
+      "location": null,
+      "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "reason": "See operational definitions and the limits of fidelity and robustness interpretations."
+    },
+    {
+      "source_id": "terminology-wording",
+      "path": "materials/manuscript/documents/terminology/wording.md",
+      "location": null,
+      "content_sha256_lf": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+      "reason": "Task-specific clarification source."
+    },
+    {
+      "source_id": "development-state",
+      "path": "materials/manuscript/documents/instructions/writing-state.md",
+      "location": null,
+      "content_sha256_lf": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c",
+      "reason": "Consult only Section 2 entries in Accepted manuscript-specific decisions and the continuous-view manual-edit entry in Source authority; unrelated historical targets and execution procedures do not govern this assignment."
+    },
+    {
+      "source_id": "legacy-path-map",
+      "path": "materials/manuscript/path-map.json",
+      "location": null,
+      "content_sha256_lf": "792ce038f3570cb7560c236a72dbc2db0e095c95ff06fb4ec5e5278f2e8b7265",
+      "reason": "Resolve legacy links only through listed source IDs in the registry; some old bullet and Discussion files have no supplied mapping."
+    },
+    {
+      "source_id": "source-registry",
+      "path": "materials/manuscript/registry.json",
+      "location": null,
+      "content_sha256_lf": "293cea51f8fffac2307e33876152e8eb0178814e98181987522436e87791b55b",
+      "reason": "Use source IDs from the path map to locate supplied files."
+    },
+    {
+      "source_id": "extract-metadata",
+      "path": "materials/manuscript/documents/work_notes/source_extracts/README.md",
+      "location": null,
+      "content_sha256_lf": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+      "reason": "Read before using Results extracts. The original PDF is unavailable here; exact symbols or direct figure inspection would require additional context."
+    },
+    {
+      "source_id": "results-provenance",
+      "path": "materials/manuscript/documents/results/provenance.md",
+      "location": null,
+      "content_sha256_lf": "14cd677c0662f072d0d6b52de8e3515fdbac6dd053515f2d49ad76387ff5c31d",
+      "reason": "Source PDF identity and extraction scope; this Markdown is derived text, not the original PDF."
+    },
+    {
+      "source_id": "results-2-1",
+      "path": "materials/manuscript/documents/results/2-1.md",
+      "location": null,
+      "content_sha256_lf": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319",
+      "reason": "Task-specific clarification source."
+    },
+    {
+      "source_id": "results-2-3",
+      "path": "materials/manuscript/documents/results/2-3.md",
+      "location": null,
+      "content_sha256_lf": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "reason": "Task-specific clarification source."
+    },
+    {
+      "source_id": "results-2-4",
+      "path": "materials/manuscript/documents/results/2-4.md",
+      "location": null,
+      "content_sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "reason": "Task-specific clarification source."
+    },
+    {
+      "source_id": "results-2-5",
+      "path": "materials/manuscript/documents/results/2-5.md",
+      "location": null,
+      "content_sha256_lf": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411",
+      "reason": "Task-specific clarification source."
+    },
+    {
+      "source_id": "results-2-6",
+      "path": "materials/manuscript/documents/results/2-6.md",
+      "location": null,
+      "content_sha256_lf": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04",
+      "reason": "Task-specific clarification source."
+    },
+    {
+      "source_id": "results-2-7",
+      "path": "materials/manuscript/documents/results/2-7.md",
+      "location": null,
+      "content_sha256_lf": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650",
+      "reason": "For terminology and interpretation, use the current WM-measures note; this extract retains older robustness wording."
+    },
+    {
+      "source_id": "figure-index",
+      "path": "materials/manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "location": null,
+      "content_sha256_lf": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958",
+      "reason": "Locate current Figures 1, 3 and 4; captions are derived and the PDF is unavailable. Preserve the recorded Figure 8 panel inconsistency if it becomes relevant."
+    }
+  ],
+  "decision_ids": [
+    "section2-manual-edit"
+  ],
+  "reading": {
+    "mode": "guided",
+    "allowed_sources": null
+  },
+  "exclusions": [
+    {
+      "category": "Historical execution procedures and unrelated Section 3 status",
+      "reason": "Not current instructions or author acceptance for this task."
+    },
+    {
+      "category": "Evaluation packets and past verdicts",
+      "reason": "No applicable profile or fixed writer candidate; evaluation is outside this preparation stage."
+    },
+    {
+      "category": "Supplied main-agent tools and management records",
+      "reason": "Outside default writer reading."
+    }
+  ],
+  "size": {
+    "method": "Unicode character counts after LF normalization; words split on whitespace; complete linked files, not inferred writer reads.",
+    "value": {
+      "linked_common_instructions": {
+        "files": 6,
+        "characters_lf": 8495,
+        "whitespace_words": 1185
+      },
+      "linked_manuscript_context_including_target": {
+        "files": 20,
+        "characters_lf": 194655,
+        "whitespace_words": 26835
+      }
+    },
+    "policy": "undecided"
+  }
+}

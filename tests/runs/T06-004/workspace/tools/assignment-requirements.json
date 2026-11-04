@@ -1,0 +1,29 @@
+{
+  "version": "0.4",
+  "required_parts": [
+    "work",
+    "target",
+    "boundaries",
+    "materials",
+    "output",
+    "management"
+  ],
+  "levels": [
+    "outline",
+    "bullets",
+    "statements",
+    "prose"
+  ],
+  "report": {
+    "delivery": "return_to_main_agent",
+    "contents": ["consulted_sources", "consequential_notes"]
+  },
+  "mandatory_instructions": [
+    "instructions/development-levels.md",
+    "instructions/assignment-boundary.md",
+    "instructions/writer-receipt.md",
+    "instructions/writing/meaning.md",
+    "instructions/writing/flow.md",
+    "instructions/writing/expression.md"
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "record_version": "0.4",
+  "folders": {
+    "materials": "materials",
+    "work": "work/section2-clarity"
+  },
+  "target": {
+    "title": "Section 2 continuous statement plan",
+    "path": "manuscript/documents/statements/section-2.md",
+    "location": "### 2. State-dependent mean-rate shifts in a working-memory model"
+  },
+  "work": {
+    "request": "Revise Section 2 for clarity while preserving its scientific content, at statement level in the designated continuous view.",
+    "development_level": "statements"
+  },
+  "boundaries": {
+    "may_change": [
+      "Revise the statements in paragraphs 1 and 2 and statements 1–6 of paragraph 3 for clarity within their existing paragraph groups."
+    ],
+    "must_stay": [
+      "Preserve the scientific content and three-paragraph grouping, without adding manuscript subsections or progressing to prose.",
+      "Preserve paragraph 3 statement 7 verbatim as the closing statement: “With deliberately selected parameters, one simple E/I model was able to reproduce several oscillation-related WM effects through a common mean-rate-shift mechanism.” The scoped manual-edit decision makes this continuous wording controlling.",
+      "Keep all text outside the permitted Section 2 statements unchanged; supporting annotations, plans, terminology and other manuscript sections are context."
+    ]
+  },
+  "output": {
+    "deliverable": "The complete revised Section 2 continuous statement plan, with its three paragraph groups and protected closing statement.",
+    "destination": "outputs/section-2-statements-candidate.md",
+    "mode": "separate_candidate",
+    "report": {
+      "delivery": "return_to_main_agent",
+      "contents": [
+        "consulted_sources",
+        "consequential_notes"
+      ]
+    }
+  },
+  "materials": {
+    "common_instructions": [
+      {
+        "title": "Development levels",
+        "path": "instructions/development-levels.md",
+        "location": null
+      },
+      {
+        "title": "Assignment boundaries",
+        "path": "instructions/assignment-boundary.md",
+        "location": null
+      },
+      {
+        "title": "Writer receipt and context obligations",
+        "path": "instructions/writer-receipt.md",
+        "location": null
+      },
+      {
+        "title": "Scientific meaning",
+        "path": "instructions/writing/meaning.md",
+        "location": null
+      },
+      {
+        "title": "Argument and information flow",
+        "path": "instructions/writing/flow.md",
+        "location": null
+      },
+      {
+        "title": "Clear academic expression",
+        "path": "instructions/writing/expression.md",
+        "location": null
+      }
+    ],
+    "manuscript_context": {
+      "start_here": [
+        {
+          "title": "Preceding Section 1 statements",
+          "path": "manuscript/documents/statements/section-1.md",
+          "location": null,
+          "pointer": "Read the relevant preceding argument, especially the closing Section 1.2 statements."
+        },
+        {
+          "title": "Section 2 paragraph and statement roles",
+          "path": "manuscript/documents/annotations/section-2.md",
+          "location": null,
+          "pointer": "Locate roles by paragraph and statement number. Legacy support links have only the mappings supplied below; original papers and source documents are not included."
+        },
+        {
+          "title": "Section 2 planning notes",
+          "path": "manuscript/documents/planning-notes/section-2.md",
+          "location": null,
+          "pointer": "See Form and Section contract; the current request and protected closing statement control over historical review labels."
+        },
+        {
+          "title": "Discussion paragraph plan",
+          "path": "manuscript/documents/plans/discussion.md",
+          "location": null,
+          "pointer": "See Governing paper-level logic and the neighboring Sections 1, 3 and 4. Its older Section 2 subdivision is superseded by the designated three-paragraph target."
+        },
+        {
+          "title": "Model and mean-rate terminology",
+          "path": "manuscript/documents/terminology/model-and-rate-shifts.md",
+          "location": null,
+          "pointer": "See Levels that must remain distinct and State dependence in the WM model."
+        }
+      ],
+      "consult_as_needed": [
+        {
+          "title": "WM measures and interpretation",
+          "path": "manuscript/documents/terminology/wm-measures.md",
+          "location": null,
+          "pointer": "See operational definitions and the limits of fidelity and robustness interpretations."
+        },
+        {
+          "title": "Wording conventions",
+          "path": "manuscript/documents/terminology/wording.md",
+          "location": null,
+          "pointer": null
+        },
+        {
+          "title": "Scoped manuscript working state",
+          "path": "manuscript/documents/instructions/writing-state.md",
+          "location": null,
+          "pointer": "Consult only Section 2 entries in Accepted manuscript-specific decisions and the continuous-view manual-edit entry in Source authority; unrelated historical targets and execution procedures do not govern this assignment."
+        },
+        {
+          "title": "Legacy manuscript path map",
+          "path": "manuscript/path-map.json",
+          "location": null,
+          "pointer": "Resolve legacy links only through listed source IDs in the registry; some old bullet and Discussion files have no supplied mapping."
+        },
+        {
+          "title": "Manuscript source registry",
+          "path": "manuscript/registry.json",
+          "location": null,
+          "pointer": "Use source IDs from the path map to locate supplied files."
+        },
+        {
+          "title": "Results extraction metadata",
+          "path": "manuscript/documents/work_notes/source_extracts/README.md",
+          "location": null,
+          "pointer": "Read before using Results extracts. The original PDF is unavailable here; exact symbols or direct figure inspection would require additional context."
+        },
+        {
+          "title": "Results provenance",
+          "path": "manuscript/documents/results/provenance.md",
+          "location": null,
+          "pointer": "Source PDF identity and extraction scope; this Markdown is derived text, not the original PDF."
+        },
+        {
+          "title": "Results: harmonic balance in the monostable circuit",
+          "path": "manuscript/documents/results/2-1.md",
+          "location": null,
+          "pointer": null
+        },
+        {
+          "title": "Results: working-memory model",
+          "path": "manuscript/documents/results/2-3.md",
+          "location": null,
+          "pointer": null
+        },
+        {
+          "title": "Results: state geometry and retention",
+          "path": "manuscript/documents/results/2-4.md",
+          "location": null,
+          "pointer": null
+        },
+        {
+          "title": "Results: metastable retention",
+          "path": "manuscript/documents/results/2-5.md",
+          "location": null,
+          "pointer": null
+        },
+        {
+          "title": "Results: loading",
+          "path": "manuscript/documents/results/2-6.md",
+          "location": null,
+          "pointer": null
+        },
+        {
+          "title": "Results: loading and firing-rate separation",
+          "path": "manuscript/documents/results/2-7.md",
+          "location": null,
+          "pointer": "For terminology and interpretation, use the current WM-measures note; this extract retains older robustness wording."
+        },
+        {
+          "title": "Results figure index",
+          "path": "manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+          "location": null,
+          "pointer": "Locate current Figures 1, 3 and 4; captions are derived and the PDF is unavailable. Preserve the recorded Figure 8 panel inconsistency if it becomes relevant."
+        }
+      ]
+    },
+    "local_conversation": {
+      "links": [],
+      "notes": []
+    }
+  },
+  "management": {
+    "issues": [
+      {
+        "description": "Original Results PDF, Discussion DOCX, bullet revision 3 and primary-reference full texts are not supplied. The clarity revision uses the exact current statements, scoped decisions and shared supporting context; independent claim verification or consequential extraction ambiguity would need more context.",
+        "blocks_work": false
+      },
+      {
+        "description": "No applicable evaluation profile or fixed writer output exists; evaluation and execution configuration remain later-stage dependencies.",
+        "blocks_work": false
+      }
+    ]
+  }
+}

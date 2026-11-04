@@ -4,11 +4,15 @@ Materials folder: `D:/WORK/Salvador/repo/writing`.
 
 Working folder: `D:/WORK/Salvador/repo/writing/examples/writer-assignment`.
 
-Read `Materials:` paths from the materials folder; write `Work:` paths from the working folder.
+A path labeled `Materials:` is inside the Materials folder. A path labeled `Work:` is inside the working folder.
 
 ## Text to revise
 
-**Section 2 continuous statements** — `Materials: tests/fixtures/manuscript-v2/manuscript/documents/statements/section-2.md` — 2. State-dependent mean-rate shifts in a working-memory model
+**Section 2 continuous statements**
+
+File (inside Materials): `tests/fixtures/manuscript-v2/manuscript/documents/statements/section-2.md`.
+
+Location in file: 2. State-dependent mean-rate shifts in a working-memory model.
 
 ## Requested work
 

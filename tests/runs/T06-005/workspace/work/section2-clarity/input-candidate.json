@@ -1,0 +1,17 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "section2-input-v1",
+  "task_id": "section2-clarity",
+  "origin": "input_snapshot",
+  "parent_candidate_id": null,
+  "source_id": "section-2-statements",
+  "path": "work/section2-clarity/snapshots/section-2-input.md",
+  "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+  "level": "statements",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [],
+  "unresolved_issues": [],
+  "original_source_path": "materials/manuscript/documents/statements/section-2.md"
+}

@@ -1,5 +1,7 @@
 # T06: scoped manual-edit authority in writer context
 
+Latest repair cycle: [T06-005](../../runs/T06-005/README.md) is satisfactory against the reviewed T06 preparation criteria. The fresh run preserves scope and source identity, passes 218 mechanical observations, and resolves the unnecessary boundary history, repeated scope reminder, irrelevant warning and target presentation issues. The brief is 458 words versus 682 in T06-004; linked manuscript files total 99,820 characters excluding the target. No writer/evaluator ran. This closes this repair cycle, not the wider behavioral/quality test plan.
+
 Status: [T06-003](../../runs/T06-003/README.md) completed with sibling Materials/Work folders, readable rooted references and 250 passing mechanical observations; its content review is complete and implemented for future runs. Earlier baseline [T06-001](../../runs/T06-001/README.md) and revised [T06-002](../../runs/T06-002/README.md) have completed stage 2 preparation. T06-002's mechanical checks pass; its content review is complete and implemented for future runs. No writer has used any packet.
 
 ## Request and inputs
@@ -37,4 +39,8 @@ The original direct stale-sentence conflict is absent from the separated annotat
 
 [T06-002](../../runs/T06-002/file-structure.md) now retains one workspace and operator records beside it. Relocation preserved all 61 workspace files byte for byte; historical launch messages and agent outputs retain original path text. Future preparation separates sibling `workspace/materials/` and `workspace/work/` directories in the [single-workspace layout](../../run-templates/file-structure.md). T06-001 remains a historical baseline with its original layout.
 
-The T06-003 [content-review implementation](../../../docs/assignment-review-implementation.md) changes future preparation to format 0.4. Historical run records remain unchanged. No further live run has tested these changes. Assess reusable behavior rather than exact T06 example phrases.
+The T06-003 [content-review implementation](../../../docs/assignment-review-implementation.md) changes future preparation to format 0.4. Historical run records remain unchanged. T06-004 has now tested these changes in one fresh session: mechanical checks pass, while review compliance is partial. Assess reusable behavior rather than exact T06 example phrases.
+
+## Current-format run: T06-004
+
+[Run report](../../runs/T06-004/README.md) and [operator assessment](../../runs/T06-004/test-records/assessment.md) separate the core T06 authority/output observations from review compliance. Core scope and closing protection are correct; 242 independent mechanical observations pass with 48 inputs unchanged. Section order, titled common references, reading groups, redundant-request omission and output/report separation work. Unnecessary history, a repeated shared scope reminder and an irrelevant figure warning remain in free-text fields. This is partial resolution, not an approved handoff-design quality result or writer trial. No corrections or further live retries were made.

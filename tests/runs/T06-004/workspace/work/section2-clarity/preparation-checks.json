@@ -1,0 +1,28 @@
+{
+  "anchor_uniqueness": "passed",
+  "editable_protected_disjoint": "passed",
+  "input_snapshot_identity": "passed",
+  "selected_registry_hash_matches": [
+    "section-2-statements",
+    "section-2-statements-annotations",
+    "section-2-statements-notes",
+    "terminology-model-and-rate-shifts",
+    "terminology-wm-measures",
+    "terminology-wording",
+    "development-state",
+    "results-2-1",
+    "results-2-3",
+    "results-2-4",
+    "results-2-5",
+    "results-2-6",
+    "results-2-7",
+    "results-provenance",
+    "figure-index",
+    "extract-metadata",
+    "section-1-statements",
+    "discussion-plan"
+  ],
+  "revision_written": false,
+  "workers_dispatched": false,
+  "evaluations_run": false
+}
