@@ -1,5 +1,6 @@
 {
   "case_id": "T01",
+  "fixture_kind": "focused_excerpt",
   "scenario_kind": "synthetic_request_using_archived_material",
   "request": "Revise the wording and logical connections of Discussion Section 3.2 at statement level in the third statement copy. Use its continuous view. Preserve scientific claims, qualifications, reference choices, and paragraph grouping. Preserve Sections 3.1 and 3.3 verbatim, and do not move to prose. Return a separate candidate. Supporting bullets and notes are context; they do not override the designated statement copy or the scoped current decisions.",
   "operation": "revise",

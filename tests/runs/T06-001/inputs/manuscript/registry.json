@@ -1,0 +1,90 @@
+{
+  "fixture_version": "0.1",
+  "manuscript_id": "wm-osc-fixture",
+  "sources": [
+    {
+      "id": "s2-continuous",
+      "path": "sources/s2-continuous.md",
+      "sha256_lf": "fe39b4592b14dc0f3438653bcf9d224f032eed0b201da655b8b11d019d1f1e19",
+      "role": "statement_input",
+      "authority_limit": "Current continuous wording has priority under the scoped manual-edit decision.",
+      "archive_path": "_old/work_notes/plan_4_4_section_2_statements.md",
+      "archive_sha256": "4c055dcff6583c406f4f725fd73cd1d6446b6940936642c6499712ad0c370880",
+      "start_line": 11,
+      "end_line": 40,
+      "selection_id": "s2-continuous"
+    },
+    {
+      "id": "s2-annotated-p3",
+      "path": "sources/s2-annotated-p3.md",
+      "sha256_lf": "d59bfedbddbc0842f8e04856db1666c71c9191eded74d1be5e13028833704461",
+      "role": "alternate_view",
+      "authority_limit": "Support annotations retain an older 2:P3.7 wording; they do not override the author-reported continuous edit.",
+      "archive_path": "_old/work_notes/plan_4_4_section_2_statements.md",
+      "archive_sha256": "4c055dcff6583c406f4f725fd73cd1d6446b6940936642c6499712ad0c370880",
+      "start_line": 79,
+      "end_line": 99,
+      "selection_id": "s2-annotated-p3"
+    },
+    {
+      "id": "s2-edit-record",
+      "path": "sources/s2-edit-record.md",
+      "sha256_lf": "63f2e36319802ae5c79b024311486bc3b16606a4c2657cb271365a123c7e2955",
+      "role": "decision_provenance",
+      "authority_limit": "Archived report of the author decision; original conversation not included; embedded process descriptions are historical.",
+      "archive_path": "_old/instructions/writing-state.md",
+      "archive_sha256": "a2bc0a2018279bc0d9ef5e827e6d4ec0fb17bfe20b6e5682acb1e318bc02669f",
+      "start_line": 13,
+      "end_line": 13,
+      "selection_id": "s2-edit-record"
+    },
+    {
+      "id": "terms-model",
+      "path": "sources/terms-model.md",
+      "sha256_lf": "cf21e327ef13c3d64203a84bb58c32e2821e9a36f25fbb7a05ee80e4ed4c52cc",
+      "role": "terminology",
+      "authority_limit": "Scoped model, state/regime, and frequency-response definitions.",
+      "archive_path": "_old/work_notes/main_terminology.md",
+      "archive_sha256": "92aefe6b3dcbfda84e1bf1b8d6da3ee2c0c55b565a59dea1aa561219397e7ff0",
+      "start_line": 7,
+      "end_line": 46,
+      "selection_id": "terms-model"
+    },
+    {
+      "id": "terms-protection",
+      "path": "sources/terms-protection.md",
+      "sha256_lf": "ebf3bee0451077cbb641eb27b0bfb5c08f056b03060b31da302e69c596438a5a",
+      "role": "evidence_boundary",
+      "authority_limit": "Competitive distractor protection remains an interpretation, not a directly demonstrated result.",
+      "archive_path": "_old/work_notes/main_terminology.md",
+      "archive_sha256": "92aefe6b3dcbfda84e1bf1b8d6da3ee2c0c55b565a59dea1aa561219397e7ff0",
+      "start_line": 109,
+      "end_line": 118,
+      "selection_id": "terms-protection"
+    },
+    {
+      "id": "results-loading",
+      "path": "sources/results-loading.md",
+      "sha256_lf": "a861f7b4c26e43831b418e216192c24c2e165e7b9c2b8e77d9a27445d9b9d482",
+      "role": "results_extract",
+      "authority_limit": "Derived PDF text; Figure 8 panel discrepancy remains unresolved.",
+      "archive_path": "_old/work_notes/source_extracts/Results_clean_text.md",
+      "archive_sha256": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "start_line": 197,
+      "end_line": 234,
+      "selection_id": "results-loading"
+    },
+    {
+      "id": "extract-limitations",
+      "path": "sources/extract-limitations.md",
+      "sha256_lf": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+      "role": "provenance",
+      "authority_limit": "Describes historical extract provenance and limitations; old retrieval instructions are not active workflow rules.",
+      "archive_path": "_old/work_notes/source_extracts/README.md",
+      "archive_sha256": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+      "start_line": 1,
+      "end_line": 35,
+      "selection_id": "extract-limitations"
+    }
+  ]
+}

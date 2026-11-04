@@ -1,0 +1,1 @@
+The current continuous Section 2 view controls that final edit, including “was able to reproduce,” even where the annotated copy retains older wording. 

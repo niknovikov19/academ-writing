@@ -1,40 +1,18 @@
-# Preparation instructions, version 0.1
+# Preparation instructions, version 0.4
 
-Status: implemented for review; untested. Invoke explicitly for manuscript-task preparation. There is no active repository-wide routing file. Working on this repository's design or code does not invoke the manuscript workflow.
+Invoke explicitly for manuscript preparation. Developing this repository does not invoke manuscript work. No automatic repository-wide routing is active.
 
-## Entry point and modules
+Start with [main-agent.md](main-agent.md), the author's request, relevant dialogue/current task state, and the manuscript workspace location. The main agent reads [development-levels](development-levels.md) and [context-and-sources](context-and-sources.md). Do not load design/interview history as routine manuscript context.
 
-Start the main agent with [main-agent.md](main-agent.md), the author's current request, and the manuscript workspace location. Read the following manager modules in full once; retain their versions rather than repeatedly reloading them.
+Every writer assignment links these shared modules in full:
 
-| Module ID | Version | Readers | Purpose |
-| --- | --- | --- | --- |
-| `main-agent` | 0.1 | Main agent | Preparation procedure and stopping boundary |
-| `development-levels` | 0.1 | Main agent and workers | Levels, views, and transition authority |
-| `context-and-sources` | 0.1 | Main agent | Authority, selection, assembly, and expansion |
-| `assignment-boundary` | 0.1 | Workers; main agent during assembly | Shared scope and retrieval contract |
+- [Development levels](development-levels.md), version 0.1.
+- [Assignment boundaries](assignment-boundary.md), version 0.2.
+- [Writer receipt/context obligations](writer-receipt.md), version 0.2.
+- Writing core: [scientific meaning](writing/meaning.md), [argument flow](writing/flow.md), and [expression](writing/expression.md), version 0.2.
 
-Workers receive complete applicable modules, not the manager's whole instruction set. The [assignment template](../templates/assignment.md) carries task-specific directions. Additional writing guidance and evaluation profiles must be separately registered and applicable; none are supplied by this version. Do not import archived guidance to fill that gap automatically.
+The three writing units adapt the reusable substance of `_old/instructions/writing-rules.md`; archived workflow commands and manuscript-specific corrections are not imported. This initial core is reviewable through upcoming trials, not an approved evaluation inventory. Link applicable additions separately. Shared instructions remain at their shared paths: do not extract, paraphrase, or copy them into task-local guidance.
 
-These modules implement preparation only. Writer/evaluator role contracts, dispatch, report handling, iterative execution, and operational defaults remain later stages. A preparation-ready packet is not authorization to run those unimplemented stages or a completed writing task.
+Use [record contracts](../templates/README.md). A writer context contains `writer-assignment.json`, generated `assignment.md`, management `context.json`/`sources.json`/`decisions.json`, with the latter outside default writer reading. Shared manuscript files remain in their ordinary locations. Management paths are workspace-relative. The workspace separates writing inputs in `materials/`, main-agent utilities in `tools/`, and generated files in `work/` as sibling directories. Tool code is outside writer reading. Assignment format 0.3 declares Materials as `materials` and Work as `work/<task-id>`; its readable file references are relative to those roots, without parent-directory navigation. These references identify shared files without copying their text.
 
-## Workspace convention
-
-Resolve record paths relative to the supplied manuscript workspace unless explicitly labeled otherwise. Keep the source registry and accepted decisions separate from task outputs. A preparation uses:
-
-```text
-tasks/<task-id>/
-  task.json
-  input-candidate.json
-  preparation.md
-  contexts/<context-id>/
-    context.json
-    assignment.md
-    sources.json
-    decisions.json
-    guidance/
-    sources/
-```
-
-Context packets are self-contained except for individually declared additional readable sources. Their `sources.json` maps source IDs to packet paths, original identity, selected spans, role, and authority limits. Context IDs are immutable; changes produce a new ID. This is a storage convention for an agent, not a programmatic runner.
-
-When preparing evaluation of a future writer output, record that dependency instead of binding a packet to the old input. An executable evaluator packet can only be frozen after its candidate and applicable profile exist.
+This stage stops after preparation. Writer dispatch, complete execution/report contracts, evaluator profiles, iteration, and operational defaults remain later-stage work. Evaluator preparation still requires a fixed candidate, a real applicable profile, and an explicit allowed-source set.

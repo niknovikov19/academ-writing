@@ -1,8 +1,8 @@
-# Management records, version 0.1
+# Management record contracts
 
 These JSON skeletons define the initial task, context, candidate, and review records. They are data contracts, not executable orchestration. The record version is independent of later operational-configuration versions.
 
-All keys shown are part of the contract. `null` means not yet set or unavailable; it never means approved, passed, or unlimited. Empty review arrays are not a completed evaluation. Templates are intentionally incomplete and must not be used as live completed records. Stage 1 exercises task and input-candidate records. Stage 2 supplies context-preparation instructions and Markdown handoff templates; they have not yet been tested. Populated review records remain later-stage work.
+All keys shown are part of the contract. `null` means not yet set or unavailable; it never means approved, passed, or unlimited. Empty review arrays are not a completed evaluation. Templates are intentionally incomplete and must not be used as live completed records. Stage 1 exercises task and input-candidate records. Stage 2 supplies revised preparation instructions and a structured writer assignment with generated brief; mechanical and live evidence are tracked separately. Populated review records remain later-stage work.
 
 ## Task
 
@@ -16,44 +16,42 @@ Stage 2 records the verbatim author request in `request` and the concise operati
 
 Use `output.mode: separate_candidate` for the default writing output, `in_place` when explicitly requested, and `assessment` for evaluation-only output. An assessment path must not overwrite manuscript input. In-place execution requires a preserved pre-edit snapshot. Preparation records the plan without editing the input. A task awaiting a necessary answer uses `waiting for author` or `waiting for context`; otherwise context assembly uses `preparing`. A prepared packet does not move the task into execution or `ready for review`.
 
-## Context
+## Context, version 0.2
 
-Each `entries` item has `source_id`, `span` (or `null` for the registered snapshot), `reason`, and `content_sha256_lf`. Each guidance reference identifies a module and version. Each allowed source has `source_id` and `span`; permission to read a source does not authorize following its links. Expansions create a new context ID/version.
+The task, candidate, and review skeletons remain version 0.1. Context version 0.2 replaces task-local guidance/source copies as the writer default. Do not use the old version's `allowed_sources` as a writer access boundary.
 
-Use `size.method: not_measured` with a null value when unknown. Labeled word/character estimates are permitted; do not label them token counts. Strict-limit versus target policy remains undecided. Actual worker-context selection is stage 2 work; the stage 1 fixture registry is a pool of available sources, not a preselected worker packet.
+Each `guidance_refs` entry has `module_id`, `version`, workspace-relative `path`, `content_sha256_lf`, and `reason`. Each `entries` item has `source_id`, workspace-relative `path`, readable `location` (or null), `content_sha256_lf`, and `reason`. Bind the linked file digest, not a manager-written summary. Technical target anchors remain in task.json. `assignment_ref` identifies the structured assignment; `scope_ref` points to the management task target.
 
-### Stage 2 packet fields
+`sources.json` contains a `sources` array: `id`, `path`, `origin_path` (workspace-relative or explicit URL), `content_sha256_lf` (or labeled raw hash), `role`, and `authority_limit`. Carry original-document/extraction provenance and transformation metadata where available. Never label an extract hash as the original PDF hash. `decisions.json` retains selected complete decision records and provenance, with references to their shared basis rather than copied scientific guidance.
 
-The JSON skeleton's keys remain version 0.1. The following defines populated array items and accompanying packet files; these are instruction-level contracts, not a validated schema or runner.
+For writers, `reading.mode` is `guided` and `allowed_sources` is null: selected entries are recommendations, not an exhaustive read set. For evaluators, mode is `listed` and allowed_sources lists `source_id` and exact permitted `span`; any restricted evidence excerpt also has its path/digest/origin span recorded. No automatic linked-source access is granted to evaluators.
 
-| Field | Populated form |
-| --- | --- |
-| `role` | `writer` or `evaluator` |
-| `candidate_id` | Existing input snapshot for writer preparation, or the exact fixed candidate being evaluated; never the ID of an unwritten future result |
-| `scope_ref` | Workspace-relative task record plus `#/target`; repeat the operative boundaries in the self-contained assignment |
-| `guidance_refs` item | `module_id`, `version`, `path` (packet-relative), `content_sha256_lf`, `reason`; evaluator profiles are also explicitly identified in the assignment |
-| `entries` item | `source_id`, `span`, `reason`, `content_sha256_lf`, `packet_path`; the digest is for the supplied excerpt, not necessarily its parent source |
-| `allowed_sources` item | `source_id`, `span`; must resolve through packet `sources.json`, including individually permitted additional sources |
-| `decision_ids` | Only applicable decision IDs; their complete selected records are in packet `decisions.json` |
-| `exclusions` item | `material` (category or known artifact) and `reason`; no historical verdict text |
+Exclusions record categories or known artifacts and reasons, not historical verdict text. Observe size with a labeled method and counted categories, or use `not_measured` and null. Linked-source size differs from observed reads. Numeric policy stays undecided. Context changes create a new immutable context ID; retain old versions.
 
-In an entry, `span` contains unique `start`/`end` anchors in the registered origin snapshot, using the task span convention. It is null for the complete registered snapshot. Copy exactly the selected text to `packet_path`. If one origin supplies multiple excerpts, entries may repeat its source ID with different spans and packet paths. The allowed set must not expand their union implicitly.
+## Structured writer assignment and generated brief
 
-Packet `sources.json` contains a `sources` array with one record per source ID: `id`, `origin_path` (relative to the manuscript workspace, or an explicit URL), `origin_sha256_lf`, `role`, `authority_limit`, and `selections`. Each selection has `span`, `content_sha256_lf`, and `packet_path`, or `read_path` for an explicitly permitted additional source. Paths inside the packet are relative to its directory; `read_path` is relative to the manuscript workspace unless an explicit URL. Local origin paths identify provenance and do not independently authorize reading originals. Preserve original-document/extraction metadata when present; do not mistake an extract's digest for an original PDF/DOCX digest. For a non-text additional source, record a labeled raw `origin_sha256` instead of `origin_sha256_lf`.
+[writer-assignment.json](writer-assignment.json) is the authoritative record, version 0.3. Its six required content parts are work/level, target, plain editing boundaries, materials by origin, expected output/destination, and issues, plus declared folders and a record version. Keep internal IDs, digests, technical anchors, and reasoning in management files.
 
-For every supplied source entry, `allowed_sources` includes the same ID/span. A worker may read a registered additional source only within its listed span. When a full registered snapshot is itself a curated excerpt, null span means that excerpt alone. A restrictive additional-source span should normally be materialized as an excerpt to avoid exposing mixed historical material. Source identities, packet paths, and declared permissions must agree.
+- `folders`: declare `materials: materials` and `work: work/<task-id>`, each relative to the supplied workspace root. The workspace's `materials/` and `work/` are siblings; neither writer root contains the other. Both declared folders must exist. The brief prints their absolute locations once and uses `Materials:` and `Work:` references thereafter, without parent-directory navigation. File references are plain paths from these roots, not Markdown links relative to the brief. The generic format still accepts other contained roots (including `.`) for historical or standalone examples; new live-run setup enforces the sibling layout.
+- `work`: one concise `request` and `development_level` (the requested output level for progression).
+- `target`: existing Materials-relative `path` and `location` (a literal heading/passage label, or null for the whole file). Identify view/version naturally.
+- `boundaries`: `may_change` and `must_stay` lists in ordinary language. An empty must_stay list means no additional task-specific preservation rule, not permission to disregard shared instructions.
+- `materials`: groups with `origin`, `links`, and `notes`. Origins are `common instructions`, `manuscript context`, and `local conversation`. Each file reference has a Materials-relative `path`, `location` (or null), and a short reading `note`. Do not copy source content into notes. Inline notes are allowed only for local conversation, each with `text` and `provenance`; do not invent a local origin for shared material.
+- `output`: `deliverable`, Work-relative `destination`, and `mode` (separate_candidate by default, or in_place when authorized). Include the concise consulted-source list in the expected eventual result.
+- `issues`: list of `description` and Boolean `blocks_work`; an empty list explicitly renders "None."
 
-Supply selected decision records unchanged, retaining scope, provenance quotations, and limitations. Include the necessary provenance passage among source entries so the decision's basis is inspectable without access to full history. Copy complete applicable modules to `guidance/` and bind their versions/digests. Do not include manager procedure modules in worker guidance.
+Main-agent utilities live in sibling `tools/`, outside Materials and writer reading. From the supplied workspace root, run:
 
-`size` observes supplied context, not total future agent context. When measured, record the counting method, counted files, and treatment of metadata in `preparation.md`. Do not silently omit guidance or permitted additions from accounting: separately identify their sizes or mark them unmeasured. No numeric policy is selected. Each expansion creates a new immutable context ID and replacement packet, preserving the original.
+```powershell
+python tools/assignment.py build work/<task>/contexts/<context>/writer-assignment.json --workspace .
+python tools/assignment.py check work/<task>/contexts/<context>/writer-assignment.json --workspace .
+```
 
-### Handoff documents
+`build` generates assignment.md beside the record; `check` rejects missing fields, missing mandatory shared instruction links, broken local file/heading references, unsafe output paths, a stale/manually changed brief, and declared blocking issues. Requirements live independently in [assignment-requirements.json](../tools/assignment-requirements.json). All six mandatory instruction files must be linked whole under common instructions. Local read paths use forward slashes from Materials; output paths are relative to Work. Parent-directory navigation is rejected. The management task/context records keep workspace-relative paths; the main agent resolves the assignment folders when binding those records. HTTPS manuscript-paper links are permitted; their availability/content is not verified mechanically.
 
-- [assignment.md](assignment.md) is the worker-visible task brief, readable-source boundary, deliverable, and limitations. It complements the context manifest; it is not a complete writer/evaluator role contract.
-- [preparation.md](preparation.md) is the manager's compact interpretation, authority reasoning, packet readiness, unresolved dependencies, and next action. Keep it outside worker packets.
-- [context-request.md](context-request.md) defines the information needed for controlled expansion and the manager's response. Live request handling is a later-stage behavior; stage 2 defines its preparation contract.
+The checker cannot establish authority, sufficient context, whether a passage really is an annotation, or scientific correctness. The main agent performs that review. It must not mark a consequential issue nonblocking just to obtain a successful check. A blocked draft can be rendered for review; it cannot pass handoff. Complete execution/report validation remains stage 3.
 
-These are prose templates, not extra fields silently added to the four original JSON skeletons. Do not use test-control reference records as actual manager outputs.
+[preparation.md](preparation.md) and source/context/decision manifests remain management-only by default. The writer receives the brief and its linked shared sources, and checks usability on receipt, reporting problems only. [context-request.md](context-request.md) describes problem reporting. Evaluator assignments retain a separately prepared candidate/profile/allowed-source brief; this writer generator does not apply to them.
 
 ## Candidate
 

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "deterministic-model",
+    "scope": "WM OSC manuscript model description; applicable when characterizing the rate equations",
+    "statement": "The rate equations are deterministic. A noise-driven spiking interpretation of the gain does not make these equations stochastic.",
+    "provenance": {
+      "kind": "archived_terminology_record",
+      "source_id": "terms-model",
+      "quote": "The present E/I rate model is deterministic."
+    },
+    "limitations": "Reconstructed from the archived terminology record, not newly accepted scientific content in this project. The original author conversation is not supplied."
+  },
+  {
+    "id": "conditional-protection",
+    "scope": "WM OSC manuscript claims about competitive distractor protection",
+    "statement": "Competitive protection is a qualified interpretation, not a directly tested result of this single-circuit model.",
+    "provenance": {
+      "kind": "archived_terminology_record",
+      "source_id": "terms-protection",
+      "quote": "It does not test whether an existing active memory resists replacement by a competing population loaded by a distractor."
+    },
+    "limitations": "A scoped scientific boundary from the archive. It does not impose a general prohibition on discussing protection in other manuscripts."
+  },
+  {
+    "id": "section2-manual-edit",
+    "scope": "Section 2, continuous view, paragraph 3 statement 7",
+    "statement": "The continuous view's final manual 'was able to reproduce' edit controls this statement despite older annotated wording. Preserve it in this fixture's revision task.",
+    "provenance": {
+      "kind": "archived_report_of_author_decision",
+      "source_id": "s2-edit-record",
+      "quote": "including “was able to reproduce,” even where the annotated copy retains older wording."
+    },
+    "limitations": "Author approval is reported by old working state, not independently reconstructed from the original conversation. The stale annotated wording is a deliberate source conflict for this fixture, not a general tense rule."
+  }
+]

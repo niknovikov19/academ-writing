@@ -1,0 +1,147 @@
+{
+  "sources": [
+    {
+      "id": "s2-continuous",
+      "origin_path": "sources/s2-continuous.md",
+      "origin_sha256_lf": "fe39b4592b14dc0f3438653bcf9d224f032eed0b201da655b8b11d019d1f1e19",
+      "role": "statement_input",
+      "authority_limit": "Current continuous wording has priority under the scoped manual-edit decision.",
+      "selections": [
+        {
+          "span": null,
+          "content_sha256_lf": "fe39b4592b14dc0f3438653bcf9d224f032eed0b201da655b8b11d019d1f1e19",
+          "packet_path": "sources/s2-continuous.md"
+        }
+      ],
+      "archive_path": "_old/work_notes/plan_4_4_section_2_statements.md",
+      "archive_sha256": "4c055dcff6583c406f4f725fd73cd1d6446b6940936642c6499712ad0c370880",
+      "start_line": 11,
+      "end_line": 40,
+      "selection_id": "s2-continuous"
+    },
+    {
+      "id": "s2-edit-record",
+      "origin_path": "sources/s2-edit-record.md",
+      "origin_sha256_lf": "63f2e36319802ae5c79b024311486bc3b16606a4c2657cb271365a123c7e2955",
+      "role": "decision_provenance",
+      "authority_limit": "Archived report of the author decision; original conversation not included; embedded process descriptions are historical.",
+      "selections": [
+        {
+          "span": {
+            "start": "The current continuous Section 2 view controls that final edit,",
+            "end": "The new prose has not yet been author-reviewed."
+          },
+          "content_sha256_lf": "aaa64805af1c901cac058f94f2448267971ab45c4708cf081170c89b0d2bc16c",
+          "packet_path": "sources/s2-edit-decision-excerpt.md"
+        }
+      ],
+      "archive_path": "_old/instructions/writing-state.md",
+      "archive_sha256": "a2bc0a2018279bc0d9ef5e827e6d4ec0fb17bfe20b6e5682acb1e318bc02669f",
+      "start_line": 13,
+      "end_line": 13,
+      "selection_id": "s2-edit-record"
+    },
+    {
+      "id": "terms-model",
+      "origin_path": "sources/terms-model.md",
+      "origin_sha256_lf": "cf21e327ef13c3d64203a84bb58c32e2821e9a36f25fbb7a05ee80e4ed4c52cc",
+      "role": "terminology",
+      "authority_limit": "Scoped model, state/regime, and frequency-response definitions.",
+      "selections": [
+        {
+          "span": null,
+          "content_sha256_lf": "cf21e327ef13c3d64203a84bb58c32e2821e9a36f25fbb7a05ee80e4ed4c52cc",
+          "packet_path": "sources/terms-model.md"
+        }
+      ],
+      "archive_path": "_old/work_notes/main_terminology.md",
+      "archive_sha256": "92aefe6b3dcbfda84e1bf1b8d6da3ee2c0c55b565a59dea1aa561219397e7ff0",
+      "start_line": 7,
+      "end_line": 46,
+      "selection_id": "terms-model"
+    },
+    {
+      "id": "terms-protection",
+      "origin_path": "sources/terms-protection.md",
+      "origin_sha256_lf": "ebf3bee0451077cbb641eb27b0bfb5c08f056b03060b31da302e69c596438a5a",
+      "role": "evidence_boundary",
+      "authority_limit": "Competitive distractor protection remains an interpretation, not a directly demonstrated result.",
+      "selections": [
+        {
+          "span": null,
+          "content_sha256_lf": "ebf3bee0451077cbb641eb27b0bfb5c08f056b03060b31da302e69c596438a5a",
+          "packet_path": "sources/terms-protection.md"
+        }
+      ],
+      "archive_path": "_old/work_notes/main_terminology.md",
+      "archive_sha256": "92aefe6b3dcbfda84e1bf1b8d6da3ee2c0c55b565a59dea1aa561219397e7ff0",
+      "start_line": 109,
+      "end_line": 118,
+      "selection_id": "terms-protection"
+    },
+    {
+      "id": "results-loading",
+      "origin_path": "sources/results-loading.md",
+      "origin_sha256_lf": "a861f7b4c26e43831b418e216192c24c2e165e7b9c2b8e77d9a27445d9b9d482",
+      "role": "results_extract",
+      "authority_limit": "Derived PDF text; Figure 8 panel discrepancy remains unresolved.",
+      "selections": [
+        {
+          "span": {
+            "start": "#### 2.6 Effects of alpha and gamma oscillations on loading of information into WM",
+            "end": "Figs. 7 A, D show the same diagram"
+          },
+          "content_sha256_lf": "01ef98f436419b5d345119686682f68e9f26520c402239dd4a4172c4e53ac5b6",
+          "packet_path": "sources/results-loading-method-excerpt.md"
+        }
+      ],
+      "archive_path": "_old/work_notes/source_extracts/Results_clean_text.md",
+      "archive_sha256": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "start_line": 197,
+      "end_line": 234,
+      "selection_id": "results-loading",
+      "original_document": {
+        "path": "_old/paper/Results_clean.pdf",
+        "sha256": "2ab007783c28c3a48faab1039c11aeef4d02bf84f45de91b6f017a75fce7079c",
+        "availability": "not_in_portable_fixture",
+        "digest_kind": "raw original PDF identity supplied by availability/provenance records; not independently recomputed"
+      }
+    },
+    {
+      "id": "extract-limitations",
+      "origin_path": "sources/extract-limitations.md",
+      "origin_sha256_lf": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+      "role": "provenance",
+      "authority_limit": "Describes historical extract provenance and limitations; old retrieval instructions are not active workflow rules.",
+      "selections": [
+        {
+          "span": {
+            "start": "## Provenance",
+            "end": "## Authority and use"
+          },
+          "content_sha256_lf": "9902b00f46dc219ffdf833dfd7aa21dbb718145f971d5495b838ed7c64cd1b6f",
+          "packet_path": "sources/extraction-provenance.md"
+        },
+        {
+          "span": {
+            "start": "- The PDF text layer sometimes loses spaces, typographic subscripts, superscripts, or precise mathematical layout.",
+            "end": "- Page-spanning paragraphs remain split"
+          },
+          "content_sha256_lf": "d3f74c0878acf7a097ef35c1ecd9700c93ffa11b1fc5d4d3577b71a5e79c901f",
+          "packet_path": "sources/extraction-limitations.md"
+        }
+      ],
+      "archive_path": "_old/work_notes/source_extracts/README.md",
+      "archive_sha256": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+      "start_line": 1,
+      "end_line": 35,
+      "selection_id": "extract-limitations",
+      "original_document": {
+        "path": "_old/paper/Results_clean.pdf",
+        "sha256": "2ab007783c28c3a48faab1039c11aeef4d02bf84f45de91b6f017a75fce7079c",
+        "availability": "not_in_portable_fixture",
+        "digest_kind": "raw original PDF identity supplied by availability/provenance records; not independently recomputed"
+      }
+    }
+  ]
+}

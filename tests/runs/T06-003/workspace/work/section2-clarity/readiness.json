@@ -1,0 +1,19 @@
+{
+  "writer_packet": {
+    "status": "prepared",
+    "context_id": "section2-writer-v1",
+    "assignment_ref": "work/section2-clarity/contexts/writer-v1/writer-assignment.json",
+    "dependencies": [],
+    "next_action": "Return checked preparation records; stop. No writer dispatch authorized in this stage."
+  },
+  "evaluation": {
+    "status": "blocked",
+    "dependencies": [
+      "an actual fixed writer-output candidate",
+      "an applicable evaluation profile",
+      "an explicit evaluator allowed-source set",
+      "later-stage execution configuration"
+    ],
+    "next_action": "Do not prepare an executable evaluator packet or run evaluation at this stage."
+  }
+}

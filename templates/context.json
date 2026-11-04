@@ -1,5 +1,5 @@
 {
-  "record_version": "0.1",
+  "record_version": "0.2",
   "record_type": "context",
   "context_id": null,
   "task_id": null,
@@ -8,10 +8,18 @@
   "operation": null,
   "output_level": null,
   "scope_ref": null,
+  "assignment_ref": null,
   "guidance_refs": [],
   "entries": [],
   "decision_ids": [],
-  "allowed_sources": [],
+  "reading": {
+    "mode": null,
+    "allowed_sources": null
+  },
   "exclusions": [],
-  "size": {"method": "not_measured", "value": null, "policy": "undecided"}
+  "size": {
+    "method": "not_measured",
+    "value": null,
+    "policy": "undecided"
+  }
 }

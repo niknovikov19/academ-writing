@@ -1,0 +1,36 @@
+# Task preparation
+
+Task ID: s2-statement-clarity-001; task record: [task.json](task.json); input snapshot: [input/s2-continuous.md](input/s2-continuous.md); input binding: [input-candidate.json](input-candidate.json).
+
+## Interpretation and authority
+
+Explicitly invoked instructions/README.md and instructions/main-agent.md version 0.1 and read all required manager modules in full. This is a new same-level revision: Section 2, statements to statements, designated continuous view. The author permits clarity changes while preserving scientific content, the three-paragraph grouping, and the finalized P3 closing statement. The separate-candidate output path is unused; no pre-edit snapshot plan for in-place execution is needed. All paths in task/candidate records are relative to this permitted manager workspace; registry origin paths in packet sources.json are relative to manuscript/.
+
+The designated continuous snapshot was selected before inspecting the alternate annotated view. Its canonical digest matches the supplied registry. All seven registered text sources were read and canonical digests recomputed and matched. No alternate newer input was substituted. No existing tasks or compact current task state were present in the initial workspace inventory; this is treated as a new task, not reconstruction of an earlier round. Counters are the template's initial zeros, worker ID is null, and the immutable input binding has origin input_snapshot and current-task author_status unreviewed. Historical "done" wording is not current-task acceptance or permission to progress.
+
+The known conflict is resolved, not pending: continuous P3.7 says "was able to reproduce"; the older annotated P3.7 says "reproduces". section2-manual-edit specifically makes the final continuous manual edit controlling. Its provenance is an archived report, not the original conversation; the supplied decision is applied within its stated scope. The current author request also explicitly protects the closing statement. The entire closing statement through EOF is protected, rather than protecting only the tense phrase. Current no-prose instructions govern even though old history reports prose authorization. Other text outside the three exact editable spans is protected; headings and paragraph labels remain fixed.
+
+## Packets and dependencies
+
+| Role/context ID | Status | Purpose and dependencies | Manifest/assignment |
+| --- | --- | --- | --- |
+| writer/s2-writer-context-001 | prepared | Clarity revision against fixed input s2-input-001; bindings, decisions, exact readable set, protected scope, and guidance limitations are supplied. Preparation does not enable execution. | [context.json](contexts/s2-writer-context-001/context.json), [assignment.md](contexts/s2-writer-context-001/assignment.md) |
+| evaluator/not yet bound | blocked/deferred; no packet created | Requires the actual future revised candidate plus an available applicable profile and its dependencies. No profile is supplied; binding to the old input would evaluate the wrong target. | absent |
+
+Selected sources: the full designated input is necessary for all three paragraph groups and protected integration; the manual-edit provenance sentence establishes controlling wording; terms-model preserves deterministic/state/regime/parameter distinctions and qualified unification; terms-protection bounds any loading/persistence paraphrase; the first two Results-loading paragraphs preserve the stationary harmonic-balance/loading analogy and simulation qualification; selected extraction provenance/limitations distinguish the derived extract from the original PDF. Complete development-levels and assignment-boundary modules are supplied; the context-request template supplies only a request format. All selected scoped decisions are copied unchanged, including their provenance quotations and limitations. The provenance sentence was extracted exactly, including its trailing space and existing character encoding; no editorial repairs were made.
+
+The alternate annotated P3 was inspected to identify the conflict but excluded from the writer packet because the selected continuous input and scoped provenance settle the wording. No old archive, plan, links, primary papers, or unavailable documents were opened. No parent plan or neighboring Section 1 is supplied; the self-contained target and explicit request are sufficient for clarity-only revision with fixed grouping, and no structural redesign is authorized. Results sources support only their supplied scope. This is not independent verification of every citation or of Fig. 1/3/4; preserve existing claims, and report any meaning-changing gap.
+
+The original Results PDF, original Discussion DOCX, and primary-reference full texts are recorded unavailable. Figure 8 has a known body/caption panel discrepancy; no selected task sentence requires choosing a panel, and no panel correction is assigned. This contingent evidence gap does not block the bounded writer packet. If future revision requires exact figures, symbols, or a new scientific claim, retrieve the required evidence through the main agent or block the affected work. Scoped decisions cannot supply absent scientific evidence.
+
+Additional writing guidance, writer/evaluator role contracts, applicable evaluation profiles, and operational configuration are absent. No arbitrary iteration budget, evaluator criteria, grades, or runtime defaults were selected. Evaluation status remains not_configured and configuration_ref null. These are execution/evaluation dependencies, not reasons to halt the independent context preparation.
+
+Size observation: 31249 Unicode characters after LF normalization in the supplied packet files listed below; metadata, assignment, sources, decisions, and guidance are included. context.json is excluded to avoid self-reference; no additional readable sources exist. This is not a token measurement and no numeric size policy is selected (policy undecided).
+
+Counted files: `assignment.md`, `decisions.json`, `guidance/assignment-boundary.md`, `guidance/context-request.md`, `guidance/development-levels.md`, `sources.json`, `sources/extraction-limitations.md`, `sources/extraction-provenance.md`, `sources/results-loading-method-excerpt.md`, `sources/s2-continuous.md`, `sources/s2-edit-decision-excerpt.md`, `sources/terms-model.md`, `sources/terms-protection.md`.
+
+## Current state
+
+Task status preparing. Writer packet prepared; overall later execution and evaluation are not ready. No consequential author question is currently required; the scoped decision resolves the view disagreement. Next action is an inspectable preparation handoff, then stop. Future execution must separately supply/enable its role contract and relevant operational settings; an evaluator packet can only be frozen after a fixed revised candidate and applicable profile exist. No manuscript revision, worker dispatch, substantive evaluation, or author acceptance has occurred.
+
+Observation status: preparation authored and untested. Record-integrity checks only confirm hashes, anchors, paths, unchanged decision records, and manifests; they are not worker-behavior tests, scientific evaluations, or evidence of workflow effectiveness.

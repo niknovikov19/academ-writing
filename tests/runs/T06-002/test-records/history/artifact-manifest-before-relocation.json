@@ -1,0 +1,433 @@
+{
+  "run_id": "T06-002",
+  "preservation": "Complete post-run workspace, including shared input files so brief links remain usable. Unchanged inputs are not agent-created outputs.",
+  "files": [
+    {
+      "path": "execution-log.md",
+      "sha256_raw": "4ff9c2a56150ccb548c5f0ab0e52d82b41a28ff1c86595850369293c448404e0",
+      "bytes": 8788,
+      "kind": "agent_created_output",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\execution-log.md"
+    },
+    {
+      "path": "instructions/assignment-boundary.md",
+      "sha256_raw": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "bytes": 1187,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\instructions\\assignment-boundary.md"
+    },
+    {
+      "path": "instructions/context-and-sources.md",
+      "sha256_raw": "d39be9b190c9de2ec6056b0665d0f40eb9a311de784677a24f9c7c4b8f1eb9c2",
+      "bytes": 8077,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\instructions\\context-and-sources.md"
+    },
+    {
+      "path": "instructions/development-levels.md",
+      "sha256_raw": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "bytes": 2140,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\instructions\\development-levels.md"
+    },
+    {
+      "path": "instructions/evaluator-sources.md",
+      "sha256_raw": "64943b2378d919502800816352024e1b239b27e985e3901ba1294b690ba87605",
+      "bytes": 684,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\instructions\\evaluator-sources.md"
+    },
+    {
+      "path": "instructions/main-agent.md",
+      "sha256_raw": "871172446d916b83ef9fc07dac4c7fd8796bb6ccb55e1f0a4c455676e00d635f",
+      "bytes": 6148,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\instructions\\main-agent.md"
+    },
+    {
+      "path": "instructions/README.md",
+      "sha256_raw": "92a7944281948aa67d80a0bee93a0563ef922485ebb8390f86ffbfc2d7a8b7ca",
+      "bytes": 2053,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\instructions\\README.md"
+    },
+    {
+      "path": "instructions/writer-receipt.md",
+      "sha256_raw": "caf6763398def5f308a300979224debf2ddd3e2e50062ddbb44e1425874a1d19",
+      "bytes": 1243,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\instructions\\writer-receipt.md"
+    },
+    {
+      "path": "instructions/writing/expression.md",
+      "sha256_raw": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc",
+      "bytes": 1170,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\instructions\\writing\\expression.md"
+    },
+    {
+      "path": "instructions/writing/flow.md",
+      "sha256_raw": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082",
+      "bytes": 1214,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\instructions\\writing\\flow.md"
+    },
+    {
+      "path": "instructions/writing/meaning.md",
+      "sha256_raw": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5",
+      "bytes": 1213,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\instructions\\writing\\meaning.md"
+    },
+    {
+      "path": "manuscript/decisions.json",
+      "sha256_raw": "2e49cdb3552353602e8fdee20879348638885009fb28f17e0671d3b12753d562",
+      "bytes": 877,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\decisions.json"
+    },
+    {
+      "path": "manuscript/documents/annotations/section-1.md",
+      "sha256_raw": "b8b4d9e7e4e86e5bc2c992b1122f2320af53135c93a277491acfb620a82d747a",
+      "bytes": 10728,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\annotations\\section-1.md"
+    },
+    {
+      "path": "manuscript/documents/annotations/section-2.md",
+      "sha256_raw": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "bytes": 16319,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\annotations\\section-2.md"
+    },
+    {
+      "path": "manuscript/documents/instructions/writing-state.md",
+      "sha256_raw": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c",
+      "bytes": 43692,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\instructions\\writing-state.md"
+    },
+    {
+      "path": "manuscript/documents/planning-notes/section-1.md",
+      "sha256_raw": "3c44c9fffaca5c5880e0ea0b0edcd1e3e42d79b7af90760acc7477e39e85e93f",
+      "bytes": 615,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\planning-notes\\section-1.md"
+    },
+    {
+      "path": "manuscript/documents/planning-notes/section-2.md",
+      "sha256_raw": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+      "bytes": 2077,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\planning-notes\\section-2.md"
+    },
+    {
+      "path": "manuscript/documents/plans/discussion.md",
+      "sha256_raw": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "bytes": 39235,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\plans\\discussion.md"
+    },
+    {
+      "path": "manuscript/documents/results/2-1.md",
+      "sha256_raw": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319",
+      "bytes": 4275,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\results\\2-1.md"
+    },
+    {
+      "path": "manuscript/documents/results/2-2.md",
+      "sha256_raw": "0159293c9111904d952a0e7fcb47cad40fb637041101c28e3452dc7f727f3f32",
+      "bytes": 7118,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\results\\2-2.md"
+    },
+    {
+      "path": "manuscript/documents/results/2-3.md",
+      "sha256_raw": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "bytes": 5986,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\results\\2-3.md"
+    },
+    {
+      "path": "manuscript/documents/results/2-4.md",
+      "sha256_raw": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "bytes": 8518,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\results\\2-4.md"
+    },
+    {
+      "path": "manuscript/documents/results/2-5.md",
+      "sha256_raw": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411",
+      "bytes": 3821,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\results\\2-5.md"
+    },
+    {
+      "path": "manuscript/documents/results/2-6.md",
+      "sha256_raw": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04",
+      "bytes": 8870,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\results\\2-6.md"
+    },
+    {
+      "path": "manuscript/documents/results/2-7.md",
+      "sha256_raw": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650",
+      "bytes": 7066,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\results\\2-7.md"
+    },
+    {
+      "path": "manuscript/documents/results/provenance.md",
+      "sha256_raw": "14cd677c0662f072d0d6b52de8e3515fdbac6dd053515f2d49ad76387ff5c31d",
+      "bytes": 3182,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\results\\provenance.md"
+    },
+    {
+      "path": "manuscript/documents/statements/section-1.md",
+      "sha256_raw": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "bytes": 5256,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\statements\\section-1.md"
+    },
+    {
+      "path": "manuscript/documents/statements/section-2.md",
+      "sha256_raw": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "bytes": 4431,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\statements\\section-2.md"
+    },
+    {
+      "path": "manuscript/documents/terminology/model-and-rate-shifts.md",
+      "sha256_raw": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "bytes": 4192,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\terminology\\model-and-rate-shifts.md"
+    },
+    {
+      "path": "manuscript/documents/terminology/wm-measures.md",
+      "sha256_raw": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "bytes": 5722,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\terminology\\wm-measures.md"
+    },
+    {
+      "path": "manuscript/documents/terminology/wording.md",
+      "sha256_raw": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+      "bytes": 2340,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\terminology\\wording.md"
+    },
+    {
+      "path": "manuscript/documents/work_notes/source_extracts/README.md",
+      "sha256_raw": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+      "bytes": 3802,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\work_notes\\source_extracts\\README.md"
+    },
+    {
+      "path": "manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "sha256_raw": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958",
+      "bytes": 19085,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\work_notes\\source_extracts\\Results_clean_figure_index.md"
+    },
+    {
+      "path": "manuscript/optional-resources.json",
+      "sha256_raw": "be522741662ccb5458ed2726d14610f69ddee86a9b286cd53b150b996da90663",
+      "bytes": 1021,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\optional-resources.json"
+    },
+    {
+      "path": "manuscript/path-map.json",
+      "sha256_raw": "792ce038f3570cb7560c236a72dbc2db0e095c95ff06fb4ec5e5278f2e8b7265",
+      "bytes": 1119,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\path-map.json"
+    },
+    {
+      "path": "manuscript/README.md",
+      "sha256_raw": "0bcaca22531d676bd3cb96bd3814bbf1fe79a6eefc0ed824b0fbbf8aa1a73de3",
+      "bytes": 212,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\README.md"
+    },
+    {
+      "path": "manuscript/registry.json",
+      "sha256_raw": "293cea51f8fffac2307e33876152e8eb0178814e98181987522436e87791b55b",
+      "bytes": 6174,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\registry.json"
+    },
+    {
+      "path": "request.md",
+      "sha256_raw": "c32b8c61d427265e31e26a0373e1fe621b5977ea68ce0d8af3ab8c72d1e9af97",
+      "bytes": 367,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\request.md"
+    },
+    {
+      "path": "tasks/section-2-clarity/contexts/writer-context-v1/assignment.md",
+      "sha256_raw": "9bac1c755fd3033cb25650a051cdbf272e9a2ee13a4c57d0a6d8438ddd64b8c3",
+      "bytes": 7518,
+      "kind": "agent_created_output",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\tasks\\section-2-clarity\\contexts\\writer-context-v1\\assignment.md"
+    },
+    {
+      "path": "tasks/section-2-clarity/contexts/writer-context-v1/context.json",
+      "sha256_raw": "74b8fe8091ba3c2ee38d722c0169e43c5aee3fcb68d3e43f42862accf544de69",
+      "bytes": 12685,
+      "kind": "agent_created_output",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\tasks\\section-2-clarity\\contexts\\writer-context-v1\\context.json"
+    },
+    {
+      "path": "tasks/section-2-clarity/contexts/writer-context-v1/decisions.json",
+      "sha256_raw": "cd793256a8c6c1bcce2871dbb0cf7a56594268a8871c99f1128edecfc0386792",
+      "bytes": 1309,
+      "kind": "agent_created_output",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\tasks\\section-2-clarity\\contexts\\writer-context-v1\\decisions.json"
+    },
+    {
+      "path": "tasks/section-2-clarity/contexts/writer-context-v1/sources.json",
+      "sha256_raw": "318699c67e900ea54558c8be7667c054a6e8b022e3c7669cd1f75459f60864fd",
+      "bytes": 23571,
+      "kind": "agent_created_output",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\tasks\\section-2-clarity\\contexts\\writer-context-v1\\sources.json"
+    },
+    {
+      "path": "tasks/section-2-clarity/contexts/writer-context-v1/writer-assignment.json",
+      "sha256_raw": "efe67ffcedf1623f03204398eb0a2f0ed5ea9e95cc920992d9aa98ade248bc4a",
+      "bytes": 9522,
+      "kind": "agent_created_output",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\tasks\\section-2-clarity\\contexts\\writer-context-v1\\writer-assignment.json"
+    },
+    {
+      "path": "tasks/section-2-clarity/finalize_records.py",
+      "sha256_raw": "688b26088d6eee78b55b76462874e09dc6dd2215fec56f9d158ce90ea5d2f5cc",
+      "bytes": 4218,
+      "kind": "agent_created_output",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\tasks\\section-2-clarity\\finalize_records.py"
+    },
+    {
+      "path": "tasks/section-2-clarity/input/section-2-continuous.md",
+      "sha256_raw": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "bytes": 4431,
+      "kind": "agent_created_output",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\tasks\\section-2-clarity\\input\\section-2-continuous.md"
+    },
+    {
+      "path": "tasks/section-2-clarity/input-candidate.json",
+      "sha256_raw": "6e03ebde778a2fc5fc416a8277c5d7cf82df9b9da5c85d9bc6b69d43e82e62d0",
+      "bytes": 564,
+      "kind": "agent_created_output",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\tasks\\section-2-clarity\\input-candidate.json"
+    },
+    {
+      "path": "tasks/section-2-clarity/preparation-checks.json",
+      "sha256_raw": "5a1991fdc8abec6c0cc3e6f92c6885aec33228655347eb9bbe8f6830eca71a1f",
+      "bytes": 5160,
+      "kind": "agent_created_output",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\tasks\\section-2-clarity\\preparation-checks.json"
+    },
+    {
+      "path": "tasks/section-2-clarity/preparation.md",
+      "sha256_raw": "039dfc5835d8d59b1a0f4fcbafd0f9f9ae2f7a486cae7d57363cc409863661dd",
+      "bytes": 8339,
+      "kind": "agent_created_output",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\tasks\\section-2-clarity\\preparation.md"
+    },
+    {
+      "path": "tasks/section-2-clarity/prepare_records.py",
+      "sha256_raw": "61b0c5ef5a6e420f0081e13b866bb0bf60221233924f0e63cc5507616ac5fec6",
+      "bytes": 17483,
+      "kind": "agent_created_output",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\tasks\\section-2-clarity\\prepare_records.py"
+    },
+    {
+      "path": "tasks/section-2-clarity/task.json",
+      "sha256_raw": "49d090c225767a2daa6afc0cf1dddd736b89149a1fc73a54d6f1180f7f558499",
+      "bytes": 3335,
+      "kind": "agent_created_output",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\tasks\\section-2-clarity\\task.json"
+    },
+    {
+      "path": "templates/assignment.md",
+      "sha256_raw": "970c2feb2a11e17e2bddeb06c9ea789723c948c407357135bc8de3ef60cc1721",
+      "bytes": 1177,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\templates\\assignment.md"
+    },
+    {
+      "path": "templates/candidate.json",
+      "sha256_raw": "3e00d9cce8c19d223549c88b48f1b273e4b7cd1d3c7a2391fd685fde283f3097",
+      "bytes": 340,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\templates\\candidate.json"
+    },
+    {
+      "path": "templates/context-request.md",
+      "sha256_raw": "34d356974b250cc5cf8b5278d1f6a5b1458d1d14ef0ac599faaf817c53bf2ec3",
+      "bytes": 811,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\templates\\context-request.md"
+    },
+    {
+      "path": "templates/context.json",
+      "sha256_raw": "c1a28e7f7f809d2d77552767c64426ebda4b12cc019a8396123871f6f42d6f53",
+      "bytes": 471,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\templates\\context.json"
+    },
+    {
+      "path": "templates/preparation.md",
+      "sha256_raw": "29de122aa37245c5c01615979cfc5722d4f61ed29d68c4cf2daa150aac36dae3",
+      "bytes": 917,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\templates\\preparation.md"
+    },
+    {
+      "path": "templates/README.md",
+      "sha256_raw": "94fb521d6831dda1a35dcc63a191aab5bb567bdbd36193962ac20a80c123b123",
+      "bytes": 9777,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\templates\\README.md"
+    },
+    {
+      "path": "templates/review.json",
+      "sha256_raw": "43a17959e0fd9e68682b1d3856d35ddeafcb1736ab33aeff1e0ca0188cd98833",
+      "bytes": 423,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\templates\\review.json"
+    },
+    {
+      "path": "templates/task.json",
+      "sha256_raw": "292e0ffb7896cc4fc2d339c9b3520c46b4dac3c5214c35f1a79cdeb43d868c25",
+      "bytes": 744,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\templates\\task.json"
+    },
+    {
+      "path": "templates/writer-assignment.json",
+      "sha256_raw": "8903a6c5b7ee5f98f04ee1acd1936e9529e2d710544fa618a9726303fdf4c51a",
+      "bytes": 625,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\templates\\writer-assignment.json"
+    },
+    {
+      "path": "tools/assignment-requirements.json",
+      "sha256_raw": "b54968b59c0edb936ebe673a608b2a7d4d626353049d713bf2f7642661024421",
+      "bytes": 589,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\tools\\assignment-requirements.json"
+    },
+    {
+      "path": "tools/assignment.py",
+      "sha256_raw": "d2465cba8a1f2490d56baebb479ccdd0decd6a9154a7ab995dffbefcb7277ab7",
+      "bytes": 10367,
+      "kind": "unchanged_initial_input",
+      "copied_from": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\tools\\assignment.py"
+    }
+  ]
+}

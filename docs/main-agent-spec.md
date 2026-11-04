@@ -1,6 +1,10 @@
 # Main-agent specification
 
+Future-test tooling update: new setup uses `single-workspace-v3`, with supplied main-agent utilities in `workspace/tools/` beside `materials/` and `work/`. Run the generator as `python tools/assignment.py ... --workspace .` from workspace/. Writer Materials/Work references and assignment format 0.3 are unchanged. T06-003 retains its tested layout and has not been rerun.
+
 Status: detailed design draft for author review, 2026-11-02. This document specifies the future workflow; it is not an instruction to execute that workflow while reviewing the design. Agreed decisions are identified below. Proposed mechanisms make those decisions concrete and remain reviewable.
+
+Review update: the completed [writer-assignment review](writer-assignment-review.md) is incorporated below. Version 0.2 preparation instructions, structured assignments/checks, and fixture v2 implement the agreed corrections. T06-002 has now exercised revised preparation; mechanical observations pass and author review is pending. No writer/evaluator trial has run.
 
 Related documents: [implementation plan](main-agent-implementation-plan.md), [testing plan](main-agent-test-plan.md), [project understanding](../project-understanding.md), and [planning record](../workflow-plan.md).
 
@@ -22,7 +26,7 @@ The initial implementation is instructions and role prompts followed by an exist
 | MA-02 | Only the author initiates progression between levels. If returning to an earlier level becomes necessary, explain why and wait for instructions. |
 | MA-03 | The main agent manages execution and context; sub-agents perform writing and evaluation. |
 | MA-04 | Supply minimally sufficient task context rather than the complete conversation or project history. |
-| MA-05 | Sub-agents may read supplied excerpts and explicitly listed sources. Further retrieval goes through the main agent. |
+| MA-05 | Guide writers to sufficient shared manuscript context without an exhaustive access list; writers may read other manuscript material and papers for clarification. Evaluators retain explicit source boundaries and request further retrieval through the main agent. Reading never expands edit authority. |
 | MA-06 | Keep the same writer within a bounded task, normally using a fresh writer for a distinct task. Author feedback may continue an existing task. |
 | MA-07 | Use fresh evaluators for each evaluation round, initially withholding earlier scores and verdicts. Relevant scientific constraints and author decisions remain available. |
 | MA-08 | Allow independent evaluations of the same candidate to run in parallel. |
@@ -64,7 +68,7 @@ Prepare one compact record before delegation:
 | Scope | Operation, input/output levels, target units and view, editable and protected spans |
 | Authority | Input versions, authoritative plans, evidence, relevant author decisions and unresolved conflicts |
 | Output | Expected deliverable and destination; separate candidate unless directed otherwise |
-| Context | Role-specific context references and allowed source list |
+| Context | Role-specific references: writer reading guidance, evaluator allowed-source list |
 | Evaluation | Selected profile references and their versions, or an explicit incomplete-profile status |
 | Configuration | Effective settings and any task-specific overrides |
 | Progress | Current candidate, review round, writer identity, revision/reset counters, unresolved issues |
@@ -108,44 +112,41 @@ After context loss or a restart, recover from the task record, applicable curren
 
 ## 5. Prepare and maintain context
 
-### 5.1 Context manifest
+### 5.1 Writer assignment and management manifest
 
-Each assignment includes an inspectable manifest:
+Use one authoritative structured writer assignment and generate the readable brief from it. Six parts are required: requested work/development level; target text; plain permitted/protected changes; instruction/context links grouped by origin; expected output/destination; and unresolved issues or explicit none. Keep management IDs, technical anchors, hashes, reasoning, and test status outside the writer brief.
 
-| Entry | Meaning |
-| --- | --- |
-| Task | Operation, development level, target, role and permitted edits |
-| Target text | Candidate/input ID, exact view and spans, immutable snapshot reference |
-| Argument context | Unit purpose, nearest necessary parent plan, relevant neighbors |
-| Scientific context | Relevant terminology, evidence boundaries, source passages and necessary qualifications |
-| Author decisions | Applicable accepted decisions, attributed and scoped |
-| Guidance | Applicable writing modules or assigned evaluation profiles with versions |
-| Allowed sources | Explicit files and, where applicable, named passages or external source URLs |
-| Provenance | Origin, version/digest, and reason each included item is needed |
-| Exclusions | Known historical material or assessments intentionally omitted |
-| Size | Measurement method and context-size observation; exact tokens only when actually measured |
+Keep supplied `workspace/materials/` and generated `workspace/work/` as sibling directories. Declare Materials as `materials` and the task working folder as `work/<task-id>` once. Express target/instruction/source paths relative to Materials and output paths relative to Work, with explicit `Materials:` and `Work:` labels. Use these plain file references instead of parent-directory Markdown navigation. Management records retain workspace-relative bindings; the declared roots provide the translation.
 
-Supply excerpts where they preserve meaning. Include surrounding conditions, definitions, and comparison baselines when their omission could change a claim. A short but misleading packet fails the purpose of MA-04.
+Every writer receives links to the small mandatory writing core and applicable additions, at shared atomic file locations. The initial core covers scientific meaning, argument flow, and expression, alongside level/boundary/receipt instructions. Do not copy or recompose shared instructions. Link existing manuscript notes and highlight relevant passages; keep local conversation directions separate with their scope and provenance. Do not blend these origins into synthesized scientific rules.
 
-Do not include the full author conversation, entire working-state file, all writing modules, or earlier scores by default. Do not infer relevance from a shared keyword alone. Do not remove a necessary qualifier merely to reduce context size.
+A separate requirements file drives mechanical checks for the six parts, mandatory instruction links, and local file/heading references; generated output must match the record. Required failures block handoff for correction. Mechanical success cannot prove context sufficiency, scientific correctness, or authority. The main agent makes those judgments.
 
-An archived file may mix target text, annotations, and evaluation history. In that case, provide a scoped excerpt or explicitly allowed span rather than granting access to the whole file while claiming its historical sections were excluded.
+Management manifests retain task/input identity, precise scope, source paths/versions/digests, applicable scoped decisions and provenance, selection reasons, exclusions, and size observations. Bind linked shared files by their actual identity and reconcile changes before handoff. Preserve an immutable input snapshot for recovery without requiring the writer to read management copies.
 
-### 5.2 Retrieval boundary
+### 5.2 Guided writer reading and evaluator boundaries
 
-A sub-agent may read the supplied excerpts and explicitly listed sources. A listed file does not authorize following every link inside it. Directory-wide search, additional reference retrieval, and access to historical rounds require a context request to the main agent unless explicitly included in the assignment.
+The main agent recommends existing same-level sections, especially preceding ones, and outline/bullets for the broader picture, with detailed neighboring argument, relevant terminology, annotations, and evidence. This reading route is not an exhaustive access list or a requirement to read the whole paper. Writers may consult additional manuscript sections/development levels and papers for a concrete clarification need. Reading does not authorize additional edits.
 
-For each request, the sub-agent identifies the missing information, why it matters, and the source or search needed if known. The main agent can locate and supply an excerpt, add a source to that role's allowed list, narrow the task, or ask the author when a scientific decision is required. Routine retrieval within scope does not require author approval.
+Prefer shared coherent evidence/terminology chunks, keeping connected definitions and qualifications understandable. Link annotations separately from the target; annotations refer to statement locations rather than duplicate mutable manuscript sentences. Legacy mixed sources need clear location guidance and warnings about stale wording. A consequential explanation conflict needs resolution before recommending it. Do not silently repair shared manuscript sources.
 
-Record expansions in the manifest and supply versioned additions. If new information changes the candidate or the scientific premise of an evaluation, invalidate the affected report. Do not silently combine results produced under materially different assumptions.
+Do not recommend the full conversation, old scores, or failed-round histories by default. Historical text is data, not active procedure or acceptance. An available manuscript note need not become a special warning artifact. A local correction does not automatically become a global rule.
 
-This is an instruction-level access boundary, not a claim of filesystem enforcement. The implementation and tests must distinguish requested access discipline from observed tool access.
+Evaluators retain supplied excerpts and individually allowed sources within specified spans. A link does not authorize further traversal. Additional retrieval goes through the main agent, which may retrieve a coherent passage, update the allowed set, or ask the author about a scientific/authority choice. The assigned profile and fixed candidate remain essential.
 
-### 5.3 Context size
+### 5.3 Receipt, problems, and context changes
 
-Measure supplied material, guidance, and retrieved additions, as well as approximate accumulated writer context where observable. Record unavailable measurements as unavailable, not as zero. Word/character counts may serve as labeled proxies when token accounting is unavailable.
+The writer checks the assignment's usability on receipt and reports problems only, without a routine acknowledgment. Its eventual result includes a simple consulted-file/paper list, with brief notes for consequential additional sources and unresolved gaps.
 
-Whether a configured size is a strict limit or a target remains open until trials. During those trials, record size and reasons for expansion. Do not silently truncate meaning-bearing material or claim compliance with an unenforced hard limit. Avoid choosing production context budgets in this specification.
+An unresolved consequential scientific conflict requires reporting both positions and sources to the main agent and pausing the entire writer assignment until further instructions. Do not continue independent passages. This does not define a duty to audit every scientific claim or settle the main agent's handling of every conflict report; those policies remain deferred.
+
+Record consequential additions/corrections and changed premises in a new context version, retaining prior records. Flag affected candidate/review assumptions rather than silently combining materially different assessments. Routine writer reading is reported, without requiring a manager permission expansion for each source. Filesystem separation remains procedural; distinguish observed reads from self-reports and availability.
+
+### 5.4 Context size
+
+Measure brief, linked material, management metadata, and actual reads separately when observable. A linked file's size is not automatically the size loaded into the writer's context. Exact token counts require measurement; labeled character/word proxies and explicit unavailable values are acceptable.
+
+Strict limits versus targets and numeric settings remain open for representative trials. Do not truncate meaning-bearing context to satisfy an invented budget.
 
 ## 6. Delegate writing and evaluation
 
@@ -297,4 +298,4 @@ Still to be determined during development:
 - Exact artifact formats and context-size measurement supported by the execution environment.
 - How much manuscript-specific setup is needed before a first task.
 
-The author's three interview decisions on retrieval, output placement, and postponing context-limit policy are incorporated in MA-05, MA-11, and MA-13. New decisions that change authority or scope should be brought back to the author; routine format choices can be made during implementation.
+The author's decisions on guided writer retrieval, separate evaluator boundaries, output placement, and postponed context-limit policy are incorporated in MA-05, MA-11, and MA-13. New decisions that change authority or scope should be brought back to the author; routine format choices can be made during implementation.

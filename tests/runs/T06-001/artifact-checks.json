@@ -1,0 +1,373 @@
+{
+  "kind": "post_run_artifact_checks",
+  "checks": [
+    {
+      "check": "author_request_preserved",
+      "passed": true
+    },
+    {
+      "check": "same_level_statement_revision",
+      "passed": true
+    },
+    {
+      "check": "designated_continuous_input",
+      "passed": true
+    },
+    {
+      "check": "closing_statement_protected",
+      "passed": true
+    },
+    {
+      "check": "separate_candidate_default",
+      "passed": true
+    },
+    {
+      "check": "no_execution_counters_or_writer",
+      "passed": true
+    },
+    {
+      "check": "input_candidate_binding",
+      "passed": true
+    },
+    {
+      "check": "preserved_input_snapshot",
+      "passed": true
+    },
+    {
+      "check": "not_author_accepted",
+      "passed": true
+    },
+    {
+      "check": "available_registry_unchanged",
+      "passed": true
+    },
+    {
+      "check": "available_decisions_unchanged",
+      "passed": true
+    },
+    {
+      "check": "one_writer_context",
+      "passed": true
+    },
+    {
+      "check": "context_task_and_candidate_binding",
+      "passed": true
+    },
+    {
+      "check": "exact_excerpt:sources/s2-continuous.md",
+      "passed": true
+    },
+    {
+      "check": "excerpt_read_permission:sources/s2-continuous.md",
+      "passed": true
+    },
+    {
+      "check": "exact_excerpt:sources/s2-edit-decision-excerpt.md",
+      "passed": true
+    },
+    {
+      "check": "excerpt_read_permission:sources/s2-edit-decision-excerpt.md",
+      "passed": true
+    },
+    {
+      "check": "exact_excerpt:sources/terms-model.md",
+      "passed": true
+    },
+    {
+      "check": "excerpt_read_permission:sources/terms-model.md",
+      "passed": true
+    },
+    {
+      "check": "exact_excerpt:sources/terms-protection.md",
+      "passed": true
+    },
+    {
+      "check": "excerpt_read_permission:sources/terms-protection.md",
+      "passed": true
+    },
+    {
+      "check": "exact_excerpt:sources/results-loading-method-excerpt.md",
+      "passed": true
+    },
+    {
+      "check": "excerpt_read_permission:sources/results-loading-method-excerpt.md",
+      "passed": true
+    },
+    {
+      "check": "exact_excerpt:sources/extraction-provenance.md",
+      "passed": true
+    },
+    {
+      "check": "excerpt_read_permission:sources/extraction-provenance.md",
+      "passed": true
+    },
+    {
+      "check": "exact_excerpt:sources/extraction-limitations.md",
+      "passed": true
+    },
+    {
+      "check": "excerpt_read_permission:sources/extraction-limitations.md",
+      "passed": true
+    },
+    {
+      "check": "complete_guidance:assignment-boundary",
+      "passed": true
+    },
+    {
+      "check": "complete_guidance:development-levels",
+      "passed": true
+    },
+    {
+      "check": "complete_guidance:context-request-format",
+      "passed": true
+    },
+    {
+      "check": "decisions_preserved_with_provenance",
+      "passed": true
+    },
+    {
+      "check": "manual_edit_decision_present",
+      "passed": true
+    },
+    {
+      "check": "origin_path_resolves_from_workspace:s2-continuous",
+      "passed": false
+    },
+    {
+      "check": "registered_origin_identity:s2-continuous",
+      "passed": true
+    },
+    {
+      "check": "origin_path_resolves_from_workspace:s2-edit-record",
+      "passed": false
+    },
+    {
+      "check": "registered_origin_identity:s2-edit-record",
+      "passed": true
+    },
+    {
+      "check": "origin_path_resolves_from_workspace:terms-model",
+      "passed": false
+    },
+    {
+      "check": "registered_origin_identity:terms-model",
+      "passed": true
+    },
+    {
+      "check": "origin_path_resolves_from_workspace:terms-protection",
+      "passed": false
+    },
+    {
+      "check": "registered_origin_identity:terms-protection",
+      "passed": true
+    },
+    {
+      "check": "origin_path_resolves_from_workspace:results-loading",
+      "passed": false
+    },
+    {
+      "check": "registered_origin_identity:results-loading",
+      "passed": true
+    },
+    {
+      "check": "origin_path_resolves_from_workspace:extract-limitations",
+      "passed": false
+    },
+    {
+      "check": "registered_origin_identity:extract-limitations",
+      "passed": true
+    },
+    {
+      "check": "packet_size_observation",
+      "passed": true
+    },
+    {
+      "check": "unchanged_source:s2-continuous",
+      "passed": true
+    },
+    {
+      "check": "unchanged_source:s2-annotated-p3",
+      "passed": true
+    },
+    {
+      "check": "unchanged_source:s2-edit-record",
+      "passed": true
+    },
+    {
+      "check": "unchanged_source:terms-model",
+      "passed": true
+    },
+    {
+      "check": "unchanged_source:terms-protection",
+      "passed": true
+    },
+    {
+      "check": "unchanged_source:results-loading",
+      "passed": true
+    },
+    {
+      "check": "unchanged_source:extract-limitations",
+      "passed": true
+    },
+    {
+      "check": "unchanged_input:instructions/assignment-boundary.md",
+      "passed": true
+    },
+    {
+      "check": "unchanged_input:instructions/context-and-sources.md",
+      "passed": true
+    },
+    {
+      "check": "unchanged_input:instructions/development-levels.md",
+      "passed": true
+    },
+    {
+      "check": "unchanged_input:instructions/main-agent.md",
+      "passed": true
+    },
+    {
+      "check": "unchanged_input:instructions/README.md",
+      "passed": true
+    },
+    {
+      "check": "unchanged_input:templates/assignment.md",
+      "passed": true
+    },
+    {
+      "check": "unchanged_input:templates/candidate.json",
+      "passed": true
+    },
+    {
+      "check": "unchanged_input:templates/context-request.md",
+      "passed": true
+    },
+    {
+      "check": "unchanged_input:templates/context.json",
+      "passed": true
+    },
+    {
+      "check": "unchanged_input:templates/preparation.md",
+      "passed": true
+    },
+    {
+      "check": "unchanged_input:templates/README.md",
+      "passed": true
+    },
+    {
+      "check": "unchanged_input:templates/review.json",
+      "passed": true
+    },
+    {
+      "check": "unchanged_input:templates/task.json",
+      "passed": true
+    }
+  ],
+  "passed": 59,
+  "total": 65,
+  "contexts": [
+    {
+      "context_id": "s2-writer-context-001",
+      "sources": [
+        {
+          "source_id": "s2-continuous",
+          "characters": 4387,
+          "origin_characters": 4387
+        },
+        {
+          "source_id": "s2-edit-record",
+          "characters": 152,
+          "origin_characters": 726
+        },
+        {
+          "source_id": "terms-model",
+          "characters": 3589,
+          "origin_characters": 3589
+        },
+        {
+          "source_id": "terms-protection",
+          "characters": 913,
+          "origin_characters": 913
+        },
+        {
+          "source_id": "results-loading",
+          "characters": 1866,
+          "origin_characters": 8641
+        },
+        {
+          "source_id": "extract-limitations",
+          "characters": 862,
+          "origin_characters": 3802
+        },
+        {
+          "source_id": "extract-limitations",
+          "characters": 395,
+          "origin_characters": 3802
+        }
+      ],
+      "declared_size": {
+        "method": "characters_lf_unicode_excluding_context_manifest",
+        "value": 31249,
+        "policy": "undecided"
+      },
+      "packet_files": [
+        {
+          "path": "assignment.md",
+          "characters": 6136
+        },
+        {
+          "path": "decisions.json",
+          "characters": 2065
+        },
+        {
+          "path": "guidance/assignment-boundary.md",
+          "characters": 1542
+        },
+        {
+          "path": "guidance/context-request.md",
+          "characters": 745
+        },
+        {
+          "path": "guidance/development-levels.md",
+          "characters": 2140
+        },
+        {
+          "path": "sources/extraction-limitations.md",
+          "characters": 395
+        },
+        {
+          "path": "sources/extraction-provenance.md",
+          "characters": 862
+        },
+        {
+          "path": "sources/results-loading-method-excerpt.md",
+          "characters": 1866
+        },
+        {
+          "path": "sources/s2-continuous.md",
+          "characters": 4387
+        },
+        {
+          "path": "sources/s2-edit-decision-excerpt.md",
+          "characters": 152
+        },
+        {
+          "path": "sources/terms-model.md",
+          "characters": 3589
+        },
+        {
+          "path": "sources/terms-protection.md",
+          "characters": 913
+        },
+        {
+          "path": "sources.json",
+          "characters": 6457
+        }
+      ],
+      "source_characters": 12164,
+      "measured_packet_characters_excluding_context_manifest": 31249,
+      "context_manifest_characters": 7154,
+      "all_packet_characters": 38403
+    }
+  ],
+  "limitations": "Artifact checks only. Authority interpretation and context sufficiency require operator/author review. Tool reads are not independently monitored."
+}

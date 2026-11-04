@@ -1,0 +1,42 @@
+{
+  "original_root": "/D:/WORK/Salvador/repo/wm_osc_paper/",
+  "files": {
+    "work_notes/plan_4_4_section_2_statements.md": [
+      "section-2-statements",
+      "section-2-statements-annotations",
+      "section-2-statements-notes"
+    ],
+    "work_notes/main_terminology.md": [
+      "terminology-model-and-rate-shifts",
+      "terminology-wm-measures",
+      "terminology-wording"
+    ],
+    "instructions/writing-state.md": [
+      "development-state"
+    ],
+    "work_notes/source_extracts/Results_clean_text.md": [
+      "results-2-1",
+      "results-2-2",
+      "results-2-3",
+      "results-2-4",
+      "results-2-5",
+      "results-2-6",
+      "results-2-7",
+      "results-provenance"
+    ],
+    "work_notes/source_extracts/Results_clean_figure_index.md": [
+      "figure-index"
+    ],
+    "work_notes/source_extracts/README.md": [
+      "extract-metadata"
+    ],
+    "work_notes/plan_4_4_section_1_statements.md": [
+      "section-1-statements",
+      "section-1-statements-annotations",
+      "section-1-statements-notes"
+    ],
+    "work_notes/plan_4_4_enriched.md": [
+      "discussion-plan"
+    ]
+  }
+}

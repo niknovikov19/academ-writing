@@ -1,0 +1,23 @@
+[
+  {
+    "id": "original-results-pdf",
+    "availability": "not_in_portable_fixture",
+    "local_archive_path": "_old/paper/Results_clean.pdf",
+    "sha256": "2ab007783c28c3a48faab1039c11aeef4d02bf84f45de91b6f017a75fce7079c",
+    "needed_for": "Direct figure inspection, exact symbols, or resolving consequential extraction ambiguity. Core stage 1 checks use Markdown excerpts."
+  },
+  {
+    "id": "original-discussion-docx",
+    "availability": "not_in_portable_fixture",
+    "local_archive_path": "_old/paper/Discussion_upd_4.docx",
+    "sha256": "4e731718af3fbc60e793b48c7b174a473d8b93835d943a731bc7ed977e7c34bf",
+    "needed_for": "Checking original Discussion content when the supplied extracts are insufficient."
+  },
+  {
+    "id": "primary-reference-full-texts",
+    "availability": "not_in_portable_fixture",
+    "local_archive_path": null,
+    "sha256": null,
+    "needed_for": "Independent claim verification. Historical access notes and links do not establish that a new agent read the primary papers."
+  }
+]

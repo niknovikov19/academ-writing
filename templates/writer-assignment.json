@@ -1,0 +1,42 @@
+{
+  "record_version": "0.3",
+  "work": {
+    "request": null,
+    "development_level": null
+  },
+  "target": {
+    "path": null,
+    "location": null
+  },
+  "boundaries": {
+    "may_change": [],
+    "must_stay": []
+  },
+  "materials": [
+    {
+      "origin": "common instructions",
+      "links": [],
+      "notes": []
+    },
+    {
+      "origin": "manuscript context",
+      "links": [],
+      "notes": []
+    },
+    {
+      "origin": "local conversation",
+      "links": [],
+      "notes": []
+    }
+  ],
+  "output": {
+    "deliverable": null,
+    "destination": null,
+    "mode": "separate_candidate"
+  },
+  "issues": [],
+  "folders": {
+    "materials": "materials",
+    "work": null
+  }
+}

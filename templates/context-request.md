@@ -1,13 +1,7 @@
-# Context request
+# Context problem report
 
-Task ID: <id>; context ID: <id>; role/worker: <identity>
-Candidate/input binding: <ID and digest>
-Missing information: <specific passage, definition, evidence, or decision>
-Why needed: <claim, edit, or criterion that depends on it>
-Permitted sources already consulted: <IDs/spans and remaining gap>
-Suggested source or search: <if known; this is a request, not retrieval permission>
-Affected work: <what must wait; independent work if any>
+Describe the missing, conflicting, or unusable information, the relevant files/passages, why it matters, and the affected work. Suggest a source if known. Keep the report concise.
 
-Manager response: <supply excerpt, extend allowed set, record unavailability, narrow scope, or ask author>
-Replacement context ID: <new ID if changed; preserve the earlier packet>
-Consequences: <changed premise/candidate; reports needing reconsideration when execution is implemented>
+Writers may consult additional manuscript material and papers for a concrete task need without asking permission for each read. An unresolved consequential scientific conflict requires a report to the main agent and a pause of the entire assignment until further instructions. Reading cannot authorize changes to other text.
+
+Evaluators request additional retrieval through the main agent and retain their explicit source boundaries. The main agent records any changed assignment, new source identities, and affected dependencies; it resolves scientific/authority questions or asks the author as needed.

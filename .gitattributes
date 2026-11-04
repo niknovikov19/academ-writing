@@ -1,0 +1,3 @@
+# Raw hashes pin fixture and experiment evidence; retain source bytes/whitespace.
+/tests/fixtures/** -text -whitespace
+/tests/runs/** -text -whitespace

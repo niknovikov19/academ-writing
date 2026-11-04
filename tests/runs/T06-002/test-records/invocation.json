@@ -1,0 +1,16 @@
+{
+  "run_id": "T06-002",
+  "agent_task_name": "/root/t06_002_manager",
+  "tool": "collaboration.spawn_agent",
+  "fork_turns": "none",
+  "model_override": null,
+  "reasoning_override": null,
+  "message_file": "launch-message.md",
+  "message_delivery": "Exact saved text passed as the spawn message, including its final newline.",
+  "launch_time_observation_utc": "2026-11-03 05:36:19 UTC (clock reading immediately before launch)",
+  "resolved_model": "not observed by operator",
+  "hidden_runtime_context": "not observable; no claim that the saved message was the entire runtime prompt",
+  "initial_agent_cwd": "not observed by operator; supplied workspace path is explicit in launch message",
+  "separation": "procedural boundary on shared filesystem",
+  "operator_interventions_after_launch": []
+}

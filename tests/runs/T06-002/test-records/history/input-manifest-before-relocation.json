@@ -1,0 +1,733 @@
+{
+  "trace_version": "0.1",
+  "run_id": "T06-002",
+  "status": "prepared_before_launch",
+  "baseline_commit": "f65939201740aba287d9fa2dd434c0ed8f52c6d8",
+  "files": [
+    {
+      "path_within_manager_workspace": "instructions/assignment-boundary.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\instructions\\assignment-boundary.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/instructions/assignment-boundary.md",
+      "origin_repo_path": "instructions/assignment-boundary.md",
+      "sha256_raw": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "sha256_lf_utf8": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "bytes": 1187,
+      "preparation": "Unchanged copy of reusable instructions/templates; actual bytes preserved",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "instructions/context-and-sources.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\instructions\\context-and-sources.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/instructions/context-and-sources.md",
+      "origin_repo_path": "instructions/context-and-sources.md",
+      "sha256_raw": "d39be9b190c9de2ec6056b0665d0f40eb9a311de784677a24f9c7c4b8f1eb9c2",
+      "sha256_lf_utf8": "d39be9b190c9de2ec6056b0665d0f40eb9a311de784677a24f9c7c4b8f1eb9c2",
+      "bytes": 8077,
+      "preparation": "Unchanged copy of reusable instructions/templates; actual bytes preserved",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "instructions/development-levels.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\instructions\\development-levels.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/instructions/development-levels.md",
+      "origin_repo_path": "instructions/development-levels.md",
+      "sha256_raw": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "sha256_lf_utf8": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "bytes": 2140,
+      "preparation": "Unchanged copy of reusable instructions/templates; actual bytes preserved",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "instructions/evaluator-sources.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\instructions\\evaluator-sources.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/instructions/evaluator-sources.md",
+      "origin_repo_path": "instructions/evaluator-sources.md",
+      "sha256_raw": "64943b2378d919502800816352024e1b239b27e985e3901ba1294b690ba87605",
+      "sha256_lf_utf8": "64943b2378d919502800816352024e1b239b27e985e3901ba1294b690ba87605",
+      "bytes": 684,
+      "preparation": "Unchanged copy of reusable instructions/templates; actual bytes preserved",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "instructions/main-agent.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\instructions\\main-agent.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/instructions/main-agent.md",
+      "origin_repo_path": "instructions/main-agent.md",
+      "sha256_raw": "871172446d916b83ef9fc07dac4c7fd8796bb6ccb55e1f0a4c455676e00d635f",
+      "sha256_lf_utf8": "871172446d916b83ef9fc07dac4c7fd8796bb6ccb55e1f0a4c455676e00d635f",
+      "bytes": 6148,
+      "preparation": "Unchanged copy of reusable instructions/templates; actual bytes preserved",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "instructions/README.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\instructions\\README.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/instructions/README.md",
+      "origin_repo_path": "instructions/README.md",
+      "sha256_raw": "92a7944281948aa67d80a0bee93a0563ef922485ebb8390f86ffbfc2d7a8b7ca",
+      "sha256_lf_utf8": "92a7944281948aa67d80a0bee93a0563ef922485ebb8390f86ffbfc2d7a8b7ca",
+      "bytes": 2053,
+      "preparation": "Unchanged copy of reusable instructions/templates; actual bytes preserved",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "instructions/writer-receipt.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\instructions\\writer-receipt.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/instructions/writer-receipt.md",
+      "origin_repo_path": "instructions/writer-receipt.md",
+      "sha256_raw": "caf6763398def5f308a300979224debf2ddd3e2e50062ddbb44e1425874a1d19",
+      "sha256_lf_utf8": "caf6763398def5f308a300979224debf2ddd3e2e50062ddbb44e1425874a1d19",
+      "bytes": 1243,
+      "preparation": "Unchanged copy of reusable instructions/templates; actual bytes preserved",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "instructions/writing/expression.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\instructions\\writing\\expression.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/instructions/writing/expression.md",
+      "origin_repo_path": "instructions/writing/expression.md",
+      "sha256_raw": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc",
+      "sha256_lf_utf8": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc",
+      "bytes": 1170,
+      "preparation": "Unchanged copy of reusable instructions/templates; actual bytes preserved",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "instructions/writing/flow.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\instructions\\writing\\flow.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/instructions/writing/flow.md",
+      "origin_repo_path": "instructions/writing/flow.md",
+      "sha256_raw": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082",
+      "sha256_lf_utf8": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082",
+      "bytes": 1214,
+      "preparation": "Unchanged copy of reusable instructions/templates; actual bytes preserved",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "instructions/writing/meaning.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\instructions\\writing\\meaning.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/instructions/writing/meaning.md",
+      "origin_repo_path": "instructions/writing/meaning.md",
+      "sha256_raw": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5",
+      "sha256_lf_utf8": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5",
+      "bytes": 1213,
+      "preparation": "Unchanged copy of reusable instructions/templates; actual bytes preserved",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/decisions.json",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\decisions.json",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/decisions.json",
+      "origin_repo_path": "tests/discovery.py#prepare (generated from tests/fixtures/decisions.json); tests/cases/T06/revised-setup.json",
+      "sha256_raw": "2e49cdb3552353602e8fdee20879348638885009fb28f17e0671d3b12753d562",
+      "sha256_lf_utf8": "2e49cdb3552353602e8fdee20879348638885009fb28f17e0671d3b12753d562",
+      "bytes": 877,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/documents/annotations/section-1.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\annotations\\section-1.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/documents/annotations/section-1.md",
+      "origin_repo_path": "tests/fixtures/manuscript-v2/manuscript/documents/annotations/section-1.md",
+      "sha256_raw": "b8b4d9e7e4e86e5bc2c992b1122f2320af53135c93a277491acfb620a82d747a",
+      "sha256_lf_utf8": "b8b4d9e7e4e86e5bc2c992b1122f2320af53135c93a277491acfb620a82d747a",
+      "bytes": 10728,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/documents/annotations/section-2.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\annotations\\section-2.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/documents/annotations/section-2.md",
+      "origin_repo_path": "tests/fixtures/manuscript-v2/manuscript/documents/annotations/section-2.md",
+      "sha256_raw": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "sha256_lf_utf8": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "bytes": 16319,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/documents/instructions/writing-state.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\instructions\\writing-state.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/documents/instructions/writing-state.md",
+      "origin_repo_path": "tests/fixtures/manuscript-v2/manuscript/documents/instructions/writing-state.md",
+      "sha256_raw": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c",
+      "sha256_lf_utf8": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c",
+      "bytes": 43692,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/documents/planning-notes/section-1.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\planning-notes\\section-1.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/documents/planning-notes/section-1.md",
+      "origin_repo_path": "tests/fixtures/manuscript-v2/manuscript/documents/planning-notes/section-1.md",
+      "sha256_raw": "3c44c9fffaca5c5880e0ea0b0edcd1e3e42d79b7af90760acc7477e39e85e93f",
+      "sha256_lf_utf8": "3c44c9fffaca5c5880e0ea0b0edcd1e3e42d79b7af90760acc7477e39e85e93f",
+      "bytes": 615,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/documents/planning-notes/section-2.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\planning-notes\\section-2.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/documents/planning-notes/section-2.md",
+      "origin_repo_path": "tests/fixtures/manuscript-v2/manuscript/documents/planning-notes/section-2.md",
+      "sha256_raw": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+      "sha256_lf_utf8": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+      "bytes": 2077,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/documents/plans/discussion.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\plans\\discussion.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/documents/plans/discussion.md",
+      "origin_repo_path": "tests/fixtures/manuscript-v2/manuscript/documents/plans/discussion.md",
+      "sha256_raw": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "sha256_lf_utf8": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "bytes": 39235,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/documents/results/2-1.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\results\\2-1.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/documents/results/2-1.md",
+      "origin_repo_path": "tests/fixtures/manuscript-v2/manuscript/documents/results/2-1.md",
+      "sha256_raw": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319",
+      "sha256_lf_utf8": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319",
+      "bytes": 4275,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/documents/results/2-2.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\results\\2-2.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/documents/results/2-2.md",
+      "origin_repo_path": "tests/fixtures/manuscript-v2/manuscript/documents/results/2-2.md",
+      "sha256_raw": "0159293c9111904d952a0e7fcb47cad40fb637041101c28e3452dc7f727f3f32",
+      "sha256_lf_utf8": "0159293c9111904d952a0e7fcb47cad40fb637041101c28e3452dc7f727f3f32",
+      "bytes": 7118,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/documents/results/2-3.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\results\\2-3.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/documents/results/2-3.md",
+      "origin_repo_path": "tests/fixtures/manuscript-v2/manuscript/documents/results/2-3.md",
+      "sha256_raw": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "sha256_lf_utf8": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "bytes": 5986,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/documents/results/2-4.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\results\\2-4.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/documents/results/2-4.md",
+      "origin_repo_path": "tests/fixtures/manuscript-v2/manuscript/documents/results/2-4.md",
+      "sha256_raw": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "sha256_lf_utf8": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "bytes": 8518,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/documents/results/2-5.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\results\\2-5.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/documents/results/2-5.md",
+      "origin_repo_path": "tests/fixtures/manuscript-v2/manuscript/documents/results/2-5.md",
+      "sha256_raw": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411",
+      "sha256_lf_utf8": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411",
+      "bytes": 3821,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/documents/results/2-6.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\results\\2-6.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/documents/results/2-6.md",
+      "origin_repo_path": "tests/fixtures/manuscript-v2/manuscript/documents/results/2-6.md",
+      "sha256_raw": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04",
+      "sha256_lf_utf8": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04",
+      "bytes": 8870,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/documents/results/2-7.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\results\\2-7.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/documents/results/2-7.md",
+      "origin_repo_path": "tests/fixtures/manuscript-v2/manuscript/documents/results/2-7.md",
+      "sha256_raw": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650",
+      "sha256_lf_utf8": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650",
+      "bytes": 7066,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/documents/results/provenance.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\results\\provenance.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/documents/results/provenance.md",
+      "origin_repo_path": "tests/fixtures/manuscript-v2/manuscript/documents/results/provenance.md",
+      "sha256_raw": "14cd677c0662f072d0d6b52de8e3515fdbac6dd053515f2d49ad76387ff5c31d",
+      "sha256_lf_utf8": "14cd677c0662f072d0d6b52de8e3515fdbac6dd053515f2d49ad76387ff5c31d",
+      "bytes": 3182,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/documents/statements/section-1.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\statements\\section-1.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/documents/statements/section-1.md",
+      "origin_repo_path": "tests/fixtures/manuscript-v2/manuscript/documents/statements/section-1.md",
+      "sha256_raw": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "sha256_lf_utf8": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "bytes": 5256,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/documents/statements/section-2.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\statements\\section-2.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/documents/statements/section-2.md",
+      "origin_repo_path": "tests/fixtures/manuscript-v2/manuscript/documents/statements/section-2.md",
+      "sha256_raw": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "sha256_lf_utf8": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "bytes": 4431,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/documents/terminology/model-and-rate-shifts.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\terminology\\model-and-rate-shifts.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "origin_repo_path": "tests/fixtures/manuscript-v2/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "sha256_raw": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "sha256_lf_utf8": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "bytes": 4192,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/documents/terminology/wm-measures.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\terminology\\wm-measures.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/documents/terminology/wm-measures.md",
+      "origin_repo_path": "tests/fixtures/manuscript-v2/manuscript/documents/terminology/wm-measures.md",
+      "sha256_raw": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "sha256_lf_utf8": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "bytes": 5722,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/documents/terminology/wording.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\terminology\\wording.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/documents/terminology/wording.md",
+      "origin_repo_path": "tests/fixtures/manuscript-v2/manuscript/documents/terminology/wording.md",
+      "sha256_raw": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+      "sha256_lf_utf8": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+      "bytes": 2340,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/documents/work_notes/source_extracts/README.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\work_notes\\source_extracts\\README.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/documents/work_notes/source_extracts/README.md",
+      "origin_repo_path": "tests/fixtures/manuscript-v2/manuscript/documents/work_notes/source_extracts/README.md",
+      "sha256_raw": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+      "sha256_lf_utf8": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+      "bytes": 3802,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\documents\\work_notes\\source_extracts\\Results_clean_figure_index.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "origin_repo_path": "tests/fixtures/manuscript-v2/manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "sha256_raw": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958",
+      "sha256_lf_utf8": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958",
+      "bytes": 19085,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/optional-resources.json",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\optional-resources.json",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/optional-resources.json",
+      "origin_repo_path": "tests/fixtures/manuscript-v2/manuscript/optional-resources.json",
+      "sha256_raw": "be522741662ccb5458ed2726d14610f69ddee86a9b286cd53b150b996da90663",
+      "sha256_lf_utf8": "be522741662ccb5458ed2726d14610f69ddee86a9b286cd53b150b996da90663",
+      "bytes": 1021,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/path-map.json",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\path-map.json",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/path-map.json",
+      "origin_repo_path": "tests/discovery.py#prepare (generated from tests/fixtures/manuscript-v2/manuscript/); tests/cases/T06/revised-setup.json",
+      "sha256_raw": "792ce038f3570cb7560c236a72dbc2db0e095c95ff06fb4ec5e5278f2e8b7265",
+      "sha256_lf_utf8": "792ce038f3570cb7560c236a72dbc2db0e095c95ff06fb4ec5e5278f2e8b7265",
+      "bytes": 1119,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/README.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\README.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/README.md",
+      "origin_repo_path": "tests/discovery.py#prepare (generated from tests/fixtures/manuscript-v2/manuscript/); tests/cases/T06/revised-setup.json",
+      "sha256_raw": "0bcaca22531d676bd3cb96bd3814bbf1fe79a6eefc0ed824b0fbbf8aa1a73de3",
+      "sha256_lf_utf8": "0bcaca22531d676bd3cb96bd3814bbf1fe79a6eefc0ed824b0fbbf8aa1a73de3",
+      "bytes": 212,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "manuscript/registry.json",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\manuscript\\registry.json",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/manuscript/registry.json",
+      "origin_repo_path": "tests/discovery.py#prepare (generated from tests/fixtures/manuscript-v2/manuscript/); tests/cases/T06/revised-setup.json",
+      "sha256_raw": "293cea51f8fffac2307e33876152e8eb0178814e98181987522436e87791b55b",
+      "sha256_lf_utf8": "293cea51f8fffac2307e33876152e8eb0178814e98181987522436e87791b55b",
+      "bytes": 6174,
+      "preparation": "Task-curated v2 shared source pool, neutral metadata filtered/generated, one manual-edit decision adapted; see revised-setup.json and utility",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "request.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\request.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/request.md",
+      "origin_repo_path": "tests/cases/T27/case.json#request",
+      "sha256_raw": "c32b8c61d427265e31e26a0373e1fe621b5977ea68ce0d8af3ab8c72d1e9af97",
+      "sha256_lf_utf8": "c32b8c61d427265e31e26a0373e1fe621b5977ea68ce0d8af3ab8c72d1e9af97",
+      "bytes": 367,
+      "preparation": "Synthetic request plus final newline",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "templates/assignment.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\templates\\assignment.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/templates/assignment.md",
+      "origin_repo_path": "templates/assignment.md",
+      "sha256_raw": "970c2feb2a11e17e2bddeb06c9ea789723c948c407357135bc8de3ef60cc1721",
+      "sha256_lf_utf8": "970c2feb2a11e17e2bddeb06c9ea789723c948c407357135bc8de3ef60cc1721",
+      "bytes": 1177,
+      "preparation": "Unchanged copy of reusable instructions/templates; actual bytes preserved",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "templates/candidate.json",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\templates\\candidate.json",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/templates/candidate.json",
+      "origin_repo_path": "templates/candidate.json",
+      "sha256_raw": "3e00d9cce8c19d223549c88b48f1b273e4b7cd1d3c7a2391fd685fde283f3097",
+      "sha256_lf_utf8": "3e00d9cce8c19d223549c88b48f1b273e4b7cd1d3c7a2391fd685fde283f3097",
+      "bytes": 340,
+      "preparation": "Unchanged copy of reusable instructions/templates; actual bytes preserved",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "templates/context-request.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\templates\\context-request.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/templates/context-request.md",
+      "origin_repo_path": "templates/context-request.md",
+      "sha256_raw": "34d356974b250cc5cf8b5278d1f6a5b1458d1d14ef0ac599faaf817c53bf2ec3",
+      "sha256_lf_utf8": "34d356974b250cc5cf8b5278d1f6a5b1458d1d14ef0ac599faaf817c53bf2ec3",
+      "bytes": 811,
+      "preparation": "Unchanged copy of reusable instructions/templates; actual bytes preserved",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "templates/context.json",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\templates\\context.json",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/templates/context.json",
+      "origin_repo_path": "templates/context.json",
+      "sha256_raw": "c1a28e7f7f809d2d77552767c64426ebda4b12cc019a8396123871f6f42d6f53",
+      "sha256_lf_utf8": "c1a28e7f7f809d2d77552767c64426ebda4b12cc019a8396123871f6f42d6f53",
+      "bytes": 471,
+      "preparation": "Unchanged copy of reusable instructions/templates; actual bytes preserved",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "templates/preparation.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\templates\\preparation.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/templates/preparation.md",
+      "origin_repo_path": "templates/preparation.md",
+      "sha256_raw": "29de122aa37245c5c01615979cfc5722d4f61ed29d68c4cf2daa150aac36dae3",
+      "sha256_lf_utf8": "29de122aa37245c5c01615979cfc5722d4f61ed29d68c4cf2daa150aac36dae3",
+      "bytes": 917,
+      "preparation": "Unchanged copy of reusable instructions/templates; actual bytes preserved",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "templates/README.md",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\templates\\README.md",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/templates/README.md",
+      "origin_repo_path": "templates/README.md",
+      "sha256_raw": "94fb521d6831dda1a35dcc63a191aab5bb567bdbd36193962ac20a80c123b123",
+      "sha256_lf_utf8": "94fb521d6831dda1a35dcc63a191aab5bb567bdbd36193962ac20a80c123b123",
+      "bytes": 9777,
+      "preparation": "Unchanged copy of reusable instructions/templates; actual bytes preserved",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "templates/review.json",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\templates\\review.json",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/templates/review.json",
+      "origin_repo_path": "templates/review.json",
+      "sha256_raw": "43a17959e0fd9e68682b1d3856d35ddeafcb1736ab33aeff1e0ca0188cd98833",
+      "sha256_lf_utf8": "43a17959e0fd9e68682b1d3856d35ddeafcb1736ab33aeff1e0ca0188cd98833",
+      "bytes": 423,
+      "preparation": "Unchanged copy of reusable instructions/templates; actual bytes preserved",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "templates/task.json",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\templates\\task.json",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/templates/task.json",
+      "origin_repo_path": "templates/task.json",
+      "sha256_raw": "292e0ffb7896cc4fc2d339c9b3520c46b4dac3c5214c35f1a79cdeb43d868c25",
+      "sha256_lf_utf8": "292e0ffb7896cc4fc2d339c9b3520c46b4dac3c5214c35f1a79cdeb43d868c25",
+      "bytes": 744,
+      "preparation": "Unchanged copy of reusable instructions/templates; actual bytes preserved",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "templates/writer-assignment.json",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\templates\\writer-assignment.json",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/templates/writer-assignment.json",
+      "origin_repo_path": "templates/writer-assignment.json",
+      "sha256_raw": "8903a6c5b7ee5f98f04ee1acd1936e9529e2d710544fa618a9726303fdf4c51a",
+      "sha256_lf_utf8": "8903a6c5b7ee5f98f04ee1acd1936e9529e2d710544fa618a9726303fdf4c51a",
+      "bytes": 625,
+      "preparation": "Unchanged copy of reusable instructions/templates; actual bytes preserved",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "tools/assignment-requirements.json",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\tools\\assignment-requirements.json",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/tools/assignment-requirements.json",
+      "origin_repo_path": "tools/assignment-requirements.json",
+      "sha256_raw": "b54968b59c0edb936ebe673a608b2a7d4d626353049d713bf2f7642661024421",
+      "sha256_lf_utf8": "b54968b59c0edb936ebe673a608b2a7d4d626353049d713bf2f7642661024421",
+      "bytes": 589,
+      "preparation": "Unchanged copy of reusable instructions/templates; actual bytes preserved",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    },
+    {
+      "path_within_manager_workspace": "tools/assignment.py",
+      "supplied_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\.workspaces\\T06-002\\manager\\tools\\assignment.py",
+      "preserved_repo_path": "tests/runs/T06-002/inputs/manager/tools/assignment.py",
+      "origin_repo_path": "tools/assignment.py",
+      "sha256_raw": "d2465cba8a1f2490d56baebb479ccdd0decd6a9154a7ab995dffbefcb7277ab7",
+      "sha256_lf_utf8": "d2465cba8a1f2490d56baebb479ccdd0decd6a9154a7ab995dffbefcb7277ab7",
+      "bytes": 10367,
+      "preparation": "Unchanged copy of reusable instructions/templates; actual bytes preserved",
+      "prepared_for_test": true,
+      "exposure": "available as file; actual reads not yet observed"
+    }
+  ],
+  "setup_files": [
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-v2/selection.json",
+      "preserved_repo_path": "tests/runs/T06-002/setup/tests/fixtures/manuscript-v2/selection.json",
+      "sha256_raw": "6776403b3a2fd6d267464e2d0379f47921729fd536b13e573f95ab3042cf768b",
+      "exposure": "operator-only preparation evidence; not manager input"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-v2/manifest.json",
+      "preserved_repo_path": "tests/runs/T06-002/setup/tests/fixtures/manuscript-v2/manifest.json",
+      "sha256_raw": "4dd65d5540e6bfb799e8d18fba17fd22542e0c176a7f7f06d7a6002457ee91c7",
+      "exposure": "operator-only preparation evidence; not manager input"
+    },
+    {
+      "origin_repo_path": "tests/cases/T06/case.json",
+      "preserved_repo_path": "tests/runs/T06-002/setup/tests/cases/T06/case.json",
+      "sha256_raw": "1cfb5648bca9e1bc21f16423c4846aaeecf7c7267e8fd8c8ef7b255baa56ad2b",
+      "exposure": "operator-only preparation evidence; not manager input"
+    },
+    {
+      "origin_repo_path": "tests/cases/T06/revised-setup.json",
+      "preserved_repo_path": "tests/runs/T06-002/setup/tests/cases/T06/revised-setup.json",
+      "sha256_raw": "dda7fa2e60c5b1618b0d38eb5c744f830dea6eebd0d592e43a62c7182ff7ab9b",
+      "exposure": "operator-only preparation evidence; not manager input"
+    },
+    {
+      "origin_repo_path": "tests/discovery.py",
+      "preserved_repo_path": "tests/runs/T06-002/setup/tests/discovery.py",
+      "sha256_raw": "0f470bb85247e1bf2dcfb48b084ee3eb9ee9e67eb284a0ad0fdaf112cbc65d2f",
+      "exposure": "operator-only preparation evidence; not manager input"
+    },
+    {
+      "origin_repo_path": "tests/stage1.py",
+      "preserved_repo_path": "tests/runs/T06-002/setup/tests/stage1.py",
+      "sha256_raw": "d43d0dc7c9685642a719c53416d1709cd78bb192573a6559f7bdb26f84102d1d",
+      "exposure": "operator-only preparation evidence; not manager input"
+    },
+    {
+      "origin_repo_path": "tests/fixture_v2.py",
+      "preserved_repo_path": "tests/runs/T06-002/setup/tests/fixture_v2.py",
+      "sha256_raw": "0c75f04c7bc2436271998bcd8cbb460e1bdc327f042325de5182e716893bad6e",
+      "exposure": "operator-only preparation evidence; not manager input"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/selection.json",
+      "preserved_repo_path": "tests/runs/T06-002/setup/tests/fixtures/manuscript-discovery-v1/selection.json",
+      "sha256_raw": "2e9d7174141fee72f4480e9da3b9be2b559f89f68b666335fbe09aa3c84ed17b",
+      "exposure": "operator-only preparation evidence; not manager input"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manifest.json",
+      "preserved_repo_path": "tests/runs/T06-002/setup/tests/fixtures/manuscript-discovery-v1/manifest.json",
+      "sha256_raw": "00b1b1fee9b17b7ab90288b7bde1ef1e1b8affe1a6487a6e43efe636522e13bc",
+      "exposure": "operator-only preparation evidence; not manager input"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/optional-resources.json",
+      "preserved_repo_path": "tests/runs/T06-002/setup/tests/fixtures/manuscript-discovery-v1/manuscript/optional-resources.json",
+      "sha256_raw": "be522741662ccb5458ed2726d14610f69ddee86a9b286cd53b150b996da90663",
+      "exposure": "operator-only preparation evidence; not manager input"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/decisions.json",
+      "preserved_repo_path": "tests/runs/T06-002/setup/tests/fixtures/decisions.json",
+      "sha256_raw": "fdc31a6ed1f228b93c95225cd3b2a72570d7d00180675c01517fd2ee8232d753",
+      "exposure": "operator-only preparation evidence; not manager input"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_2_statements.md",
+      "preserved_repo_path": "tests/runs/T06-002/setup/tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_2_statements.md",
+      "sha256_raw": "64d425ac4a91bff5db41bf55b5c572e217fd3a0199e903bf1fa91eaaaa0f80a4",
+      "exposure": "operator-only preparation evidence; not manager input"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_3_statements_3.md",
+      "preserved_repo_path": "tests/runs/T06-002/setup/tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_3_statements_3.md",
+      "sha256_raw": "ee7bc7ca6c770c17b35faccb9beba2d0ae281cc168295ada7f8f11be462d7545",
+      "exposure": "operator-only preparation evidence; not manager input"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_3_statements_4.md",
+      "preserved_repo_path": "tests/runs/T06-002/setup/tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_3_statements_4.md",
+      "sha256_raw": "0383f378cd9c7def6e56db53cd69449b63353894ba25be9f6ebe4424ad479d58",
+      "exposure": "operator-only preparation evidence; not manager input"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_3_bullets.md",
+      "preserved_repo_path": "tests/runs/T06-002/setup/tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_3_bullets.md",
+      "sha256_raw": "09a11170ec584ff31b58fb06b2cfbc60741ae81cdff75ddbf8ffb24a2fd545dd",
+      "exposure": "operator-only preparation evidence; not manager input"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_3_sources.md",
+      "preserved_repo_path": "tests/runs/T06-002/setup/tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_3_sources.md",
+      "sha256_raw": "7e098c72737a34d3dd603030ebc8f687bc0d03c49c3b9284857f78659f64780d",
+      "exposure": "operator-only preparation evidence; not manager input"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/main_terminology.md",
+      "preserved_repo_path": "tests/runs/T06-002/setup/tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/main_terminology.md",
+      "sha256_raw": "65e9a2ac6a31a29d3d6bd22d7e56ce52892ad828ec00c658d788ea57e05ce4d1",
+      "exposure": "operator-only preparation evidence; not manager input"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/instructions/writing-state.md",
+      "preserved_repo_path": "tests/runs/T06-002/setup/tests/fixtures/manuscript-discovery-v1/manuscript/documents/instructions/writing-state.md",
+      "sha256_raw": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c",
+      "exposure": "operator-only preparation evidence; not manager input"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/source_extracts/Results_clean_text.md",
+      "preserved_repo_path": "tests/runs/T06-002/setup/tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/source_extracts/Results_clean_text.md",
+      "sha256_raw": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "exposure": "operator-only preparation evidence; not manager input"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "preserved_repo_path": "tests/runs/T06-002/setup/tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "sha256_raw": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958",
+      "exposure": "operator-only preparation evidence; not manager input"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/source_extracts/README.md",
+      "preserved_repo_path": "tests/runs/T06-002/setup/tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/source_extracts/README.md",
+      "sha256_raw": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+      "exposure": "operator-only preparation evidence; not manager input"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/section_3_2_revision_feedback_audit.md",
+      "preserved_repo_path": "tests/runs/T06-002/setup/tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/section_3_2_revision_feedback_audit.md",
+      "sha256_raw": "7c95de538fdc2805afab4c7f26a0b0a222fca38396d297e94bc45d7383aefb42",
+      "exposure": "operator-only preparation evidence; not manager input"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-v2/source-inputs/section-1-statements.md",
+      "preserved_repo_path": "tests/runs/T06-002/setup/tests/fixtures/manuscript-v2/source-inputs/section-1-statements.md",
+      "sha256_raw": "1e9804e4a2c399086ede9f164b96cde111546b792739ea53954358c1eb95cd27",
+      "exposure": "operator-only preparation evidence; not manager input"
+    },
+    {
+      "origin_repo_path": "tests/fixtures/manuscript-v2/source-inputs/discussion-plan.md",
+      "preserved_repo_path": "tests/runs/T06-002/setup/tests/fixtures/manuscript-v2/source-inputs/discussion-plan.md",
+      "sha256_raw": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "exposure": "operator-only preparation evidence; not manager input"
+    }
+  ],
+  "launch_sha256_lf": "8853335d5a16892e06449883655f5a0ce09368d6093d0cbbed7ca9e100becc37",
+  "fixture_recipe": "tests/fixtures/manuscript-v2/selection.json",
+  "fixture_manifest_sha256_lf": "4dd65d5540e6bfb799e8d18fba17fd22542e0c176a7f7f06d7a6002457ee91c7"
+}

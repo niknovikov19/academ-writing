@@ -1,0 +1,149 @@
+{
+  "fixture_version": "0.1",
+  "preparation": "Fixed multi-unit archival snapshot; exact selections with LF normalization only. No per-request shortlist or preselected decision list.",
+  "documents": [
+    {
+      "id": "section-2-statements",
+      "title": "Discussion Section 2 statement plan",
+      "document_type": "statement_plan",
+      "path": "documents/work_notes/plan_4_4_section_2_statements.md",
+      "archive_path": "_old/work_notes/plan_4_4_section_2_statements.md",
+      "archive_sha256": "4c055dcff6583c406f4f725fd73cd1d6446b6940936642c6499712ad0c370880",
+      "span": {
+        "start": "# Discussion Section 2: statement plan\n",
+        "end": "## Evaluation record\n"
+      },
+      "omission": "Evaluation tail omitted; both views and source/scope notes retained."
+    },
+    {
+      "id": "section-3-statements-3",
+      "title": "Discussion Section 3 statement copy 3",
+      "document_type": "statement_plan",
+      "path": "documents/work_notes/plan_4_4_section_3_statements_3.md",
+      "archive_path": "_old/work_notes/plan_4_4_section_3_statements_3.md",
+      "archive_sha256": "af4c5ea7a874b8ffa766115c2c1f187452b9ad5286778c675ce228f53c9bf058",
+      "span": {
+        "start": "# Discussion Section 3: statement plan\n",
+        "end": "## Evaluation record\n"
+      },
+      "omission": "Evaluation tail omitted; all three subsections in both views retained."
+    },
+    {
+      "id": "section-3-statements-4",
+      "title": "Discussion Section 3 statement copy 4",
+      "document_type": "statement_plan",
+      "path": "documents/work_notes/plan_4_4_section_3_statements_4.md",
+      "archive_path": "_old/work_notes/plan_4_4_section_3_statements_4.md",
+      "archive_sha256": "5bab6ee4f69c30e96bdfc8f962ea153e18475944d5fc9f39734c99b1c6609327",
+      "span": {
+        "start": "# Discussion Section 3: statement plan\n",
+        "end": "## Evaluation record\n"
+      },
+      "omission": "Evaluation tail omitted; all three subsections in both views retained."
+    },
+    {
+      "id": "section-3-bullets",
+      "title": "Discussion Section 3 paragraph bullets",
+      "document_type": "paragraph_plan",
+      "path": "documents/work_notes/plan_4_4_section_3_bullets.md",
+      "archive_path": "_old/work_notes/plan_4_4_section_3_bullets.md",
+      "archive_sha256": "621462a00368071530719b176a56d47d99faba1cc3c16bce6906ad26a8989683",
+      "span": {
+        "start": "# Discussion Section 3 – paragraph bullets\n",
+        "end": null
+      },
+      "omission": "Complete small Markdown planning document; covers three subsections."
+    },
+    {
+      "id": "section-3-sources",
+      "title": "Discussion Section 3 source passages",
+      "document_type": "source_notes",
+      "path": "documents/work_notes/plan_4_4_section_3_sources.md",
+      "archive_path": "_old/work_notes/plan_4_4_section_3_sources.md",
+      "archive_sha256": "8f9de4cccb8f5e3acc692111126b55eb8ef843e98b3097882d1205386a08a57f",
+      "span": {
+        "start": "# Discussion Section 3 – source passages\n",
+        "end": "## Reference-selection audit for 3.1:P2\n"
+      },
+      "omission": "Later retrieval/audit appendices omitted; source passages across 3.1-3.3 retained."
+    },
+    {
+      "id": "terminology",
+      "title": "Manuscript terminology",
+      "document_type": "terminology",
+      "path": "documents/work_notes/main_terminology.md",
+      "archive_path": "_old/work_notes/main_terminology.md",
+      "archive_sha256": "92aefe6b3dcbfda84e1bf1b8d6da3ee2c0c55b565a59dea1aa561219397e7ff0",
+      "span": {
+        "start": "# Main Terminology for the Discussion\n",
+        "end": "## Ready-to-use synthesis\n"
+      },
+      "omission": "Final synthesis/open-matters tail omitted; all terminology categories retained."
+    },
+    {
+      "id": "development-state",
+      "title": "Manuscript development state",
+      "document_type": "development_state",
+      "path": "documents/instructions/writing-state.md",
+      "archive_path": "_old/instructions/writing-state.md",
+      "archive_sha256": "a2bc0a2018279bc0d9ef5e827e6d4ec0fb17bfe20b6e5682acb1e318bc02669f",
+      "span": {
+        "start": "# Manuscript working state\n",
+        "end": "## Deferred and open work\n"
+      },
+      "omission": "Deferred-work tail omitted; current status, authority, decisions and source flags across units retained."
+    },
+    {
+      "id": "results",
+      "title": "Results derived text",
+      "document_type": "results_extract",
+      "path": "documents/work_notes/source_extracts/Results_clean_text.md",
+      "archive_path": "_old/work_notes/source_extracts/Results_clean_text.md",
+      "archive_sha256": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "span": {
+        "start": "# Results_clean derived Results extract\n",
+        "end": null
+      },
+      "omission": "Complete existing derived Results extract, itself covering Results on PDF pages 9-26; no original PDF supplied."
+    },
+    {
+      "id": "figure-index",
+      "title": "Results figure index",
+      "document_type": "figure_index",
+      "path": "documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "archive_path": "_old/work_notes/source_extracts/Results_clean_figure_index.md",
+      "archive_sha256": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958",
+      "span": {
+        "start": "# Results_clean figure index\n",
+        "end": null
+      },
+      "omission": "Complete small Markdown figure index; all nine figures retained."
+    },
+    {
+      "id": "extract-metadata",
+      "title": "Source extraction metadata",
+      "document_type": "extraction_metadata",
+      "path": "documents/work_notes/source_extracts/README.md",
+      "archive_path": "_old/work_notes/source_extracts/README.md",
+      "archive_sha256": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+      "span": {
+        "start": "# Discussion source extracts\n",
+        "end": null
+      },
+      "omission": "Complete small extraction metadata document."
+    },
+    {
+      "id": "review-audit",
+      "title": "Section 3.2 feedback audit",
+      "document_type": "historical_review",
+      "path": "documents/work_notes/section_3_2_revision_feedback_audit.md",
+      "archive_path": "_old/work_notes/section_3_2_revision_feedback_audit.md",
+      "archive_sha256": "19887992831b7c671605411ffd32a6ed6596739c412a81d012ff319a3af2305e",
+      "span": {
+        "start": "# Section 3.2: feedback-inventory audit\n",
+        "end": "## Post-repair check, 2026-10-29\n"
+      },
+      "omission": "Later round updates omitted; original inventory/defects and assessment boundary retained as historical data."
+    }
+  ]
+}

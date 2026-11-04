@@ -71,8 +71,10 @@ def resolve_link(path_map, link):
             "coverage": "Selected excerpts only; verify fragment within a supplied excerpt."}
 
 
-def case_paths():
-    return sorted(CASES.glob("T*/case.json"))
+def case_paths(cases=None):
+    """This utility handles focused excerpts; discovery cases have their own setup."""
+    return [path for path in sorted((cases or CASES).glob("T*/case.json"))
+            if read_json(path).get("fixture_kind", "focused_excerpt") == "focused_excerpt"]
 
 
 def make_reference_records(case, manifest):
@@ -175,7 +177,7 @@ def check(fixtures=FIXTURES, cases=CASES, verify_archive=False):
             raise ValueError("Unscoped or unsupported decision")
         if decision["provenance"]["quote"] not in text(within(fixtures, entries[decision["provenance"]["source_id"]]["path"])):
             raise ValueError("Decision quote does not match its source")
-    found_cases = sorted(cases.glob("T*/case.json"))
+    found_cases = case_paths(cases)
     for case_path in found_cases:
         case = read_json(case_path)
         task = read_json(case_path.parent / "reference-task.json")
@@ -233,7 +235,7 @@ def materialize(output, fixtures=FIXTURES, cases=CASES):
     sources = {entry["id"]: entry for entry in manifest["sources"]}
     all_decisions = read_json(fixtures / "decisions.json")
     full_map = read_json(fixtures / "path-map.json")
-    for case_path in sorted(cases.glob("T*/case.json")):
+    for case_path in case_paths(cases):
         case = read_json(case_path)
         case_root = destination / case["case_id"]
         manager = case_root / "manager"

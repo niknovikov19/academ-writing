@@ -1,0 +1,174 @@
+{
+  "status": "preparation_complete",
+  "writer_packet": "prepared",
+  "observations": {
+    "unique_anchors": true,
+    "editable_protected_spans_disjoint": true,
+    "input_snapshot_matches_source_canonical_and_raw": true,
+    "linked_identities_rechecked": [
+      {
+        "path": "manuscript/documents/statements/section-2.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "manuscript/documents/annotations/section-2.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "manuscript/documents/planning-notes/section-2.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "manuscript/documents/statements/section-1.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "manuscript/documents/plans/discussion.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "manuscript/documents/terminology/model-and-rate-shifts.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "manuscript/documents/terminology/wm-measures.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "manuscript/documents/terminology/wording.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "manuscript/documents/instructions/writing-state.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "manuscript/documents/work_notes/source_extracts/README.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "manuscript/documents/results/provenance.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "manuscript/documents/results/2-1.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "manuscript/documents/results/2-3.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "manuscript/documents/results/2-4.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "manuscript/documents/results/2-5.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "manuscript/documents/results/2-6.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "manuscript/documents/results/2-7.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "manuscript/decisions.json",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "request.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "manuscript/path-map.json",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "manuscript/registry.json",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "instructions/development-levels.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "instructions/assignment-boundary.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "instructions/writer-receipt.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "instructions/writing/meaning.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "instructions/writing/flow.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "instructions/writing/expression.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "manuscript/optional-resources.json",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "manuscript/README.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "instructions/README.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "instructions/main-agent.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "instructions/context-and-sources.md",
+        "matches_bound_identity": true
+      },
+      {
+        "path": "tasks/section-2-clarity/input/section-2-continuous.md",
+        "matches_bound_identity": true
+      }
+    ],
+    "candidate_destination_unused": true,
+    "worker_id_null_and_counters_zero": true,
+    "generated_brief_read_by_manager": true
+  },
+  "writer_or_evaluator_dispatched": false,
+  "manuscript_revised": false,
+  "evaluations_run": false,
+  "mechanical_build": {
+    "exit_code": 0,
+    "mechanically_complete": true,
+    "handoff_blocked": false
+  },
+  "mechanical_check": {
+    "exit_code": 0,
+    "mechanically_complete": true,
+    "handoff_blocked": false
+  },
+  "substantive_evaluation": "not performed",
+  "independent_access_monitor": "unavailable to this manager",
+  "evaluation_packet": {
+    "status": "blocked",
+    "dependencies": [
+      "A revised fixed candidate",
+      "An applicable supplied profile",
+      "An explicit allowed-source set and required profile evidence"
+    ],
+    "next_action": "Resolve only at a later authorized stage."
+  }
+}

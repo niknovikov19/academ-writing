@@ -1,0 +1,127 @@
+{
+  "fixture_version": "0.1",
+  "manuscript_id": "wm-osc-discovery",
+  "sources": [
+    {
+      "id": "section-2-statements",
+      "path": "documents/work_notes/plan_4_4_section_2_statements.md",
+      "sha256_lf": "64d425ac4a91bff5db41bf55b5c572e217fd3a0199e903bf1fa91eaaaa0f80a4",
+      "role": "statement_plan",
+      "authority_limit": "Archived manuscript data; original conversations and source documents are not newly verified. Current task authority is separate from historical process/status.",
+      "archive_path": "_old/work_notes/plan_4_4_section_2_statements.md",
+      "archive_sha256": "4c055dcff6583c406f4f725fd73cd1d6446b6940936642c6499712ad0c370880",
+      "start_line": 1,
+      "end_line": 111
+    },
+    {
+      "id": "section-3-statements-3",
+      "path": "documents/work_notes/plan_4_4_section_3_statements_3.md",
+      "sha256_lf": "ee7bc7ca6c770c17b35faccb9beba2d0ae281cc168295ada7f8f11be462d7545",
+      "role": "statement_plan",
+      "authority_limit": "Archived manuscript data; original conversations and source documents are not newly verified. Current task authority is separate from historical process/status.",
+      "archive_path": "_old/work_notes/plan_4_4_section_3_statements_3.md",
+      "archive_sha256": "af4c5ea7a874b8ffa766115c2c1f187452b9ad5286778c675ce228f53c9bf058",
+      "start_line": 1,
+      "end_line": 204
+    },
+    {
+      "id": "section-3-statements-4",
+      "path": "documents/work_notes/plan_4_4_section_3_statements_4.md",
+      "sha256_lf": "0383f378cd9c7def6e56db53cd69449b63353894ba25be9f6ebe4424ad479d58",
+      "role": "statement_plan",
+      "authority_limit": "Archived manuscript data; original conversations and source documents are not newly verified. Current task authority is separate from historical process/status.",
+      "archive_path": "_old/work_notes/plan_4_4_section_3_statements_4.md",
+      "archive_sha256": "5bab6ee4f69c30e96bdfc8f962ea153e18475944d5fc9f39734c99b1c6609327",
+      "start_line": 1,
+      "end_line": 198
+    },
+    {
+      "id": "section-3-bullets",
+      "path": "documents/work_notes/plan_4_4_section_3_bullets.md",
+      "sha256_lf": "09a11170ec584ff31b58fb06b2cfbc60741ae81cdff75ddbf8ffb24a2fd545dd",
+      "role": "paragraph_plan",
+      "authority_limit": "Archived manuscript data; original conversations and source documents are not newly verified. Current task authority is separate from historical process/status.",
+      "archive_path": "_old/work_notes/plan_4_4_section_3_bullets.md",
+      "archive_sha256": "621462a00368071530719b176a56d47d99faba1cc3c16bce6906ad26a8989683",
+      "start_line": 1,
+      "end_line": 211
+    },
+    {
+      "id": "section-3-sources",
+      "path": "documents/work_notes/plan_4_4_section_3_sources.md",
+      "sha256_lf": "7e098c72737a34d3dd603030ebc8f687bc0d03c49c3b9284857f78659f64780d",
+      "role": "source_notes",
+      "authority_limit": "Archived manuscript data; original conversations and source documents are not newly verified. Current task authority is separate from historical process/status.",
+      "archive_path": "_old/work_notes/plan_4_4_section_3_sources.md",
+      "archive_sha256": "8f9de4cccb8f5e3acc692111126b55eb8ef843e98b3097882d1205386a08a57f",
+      "start_line": 1,
+      "end_line": 225
+    },
+    {
+      "id": "terminology",
+      "path": "documents/work_notes/main_terminology.md",
+      "sha256_lf": "65e9a2ac6a31a29d3d6bd22d7e56ce52892ad828ec00c658d788ea57e05ce4d1",
+      "role": "terminology",
+      "authority_limit": "Archived manuscript data; original conversations and source documents are not newly verified. Current task authority is separate from historical process/status.",
+      "archive_path": "_old/work_notes/main_terminology.md",
+      "archive_sha256": "92aefe6b3dcbfda84e1bf1b8d6da3ee2c0c55b565a59dea1aa561219397e7ff0",
+      "start_line": 1,
+      "end_line": 133
+    },
+    {
+      "id": "development-state",
+      "path": "documents/instructions/writing-state.md",
+      "sha256_lf": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c",
+      "role": "development_state",
+      "authority_limit": "Archived manuscript data; original conversations and source documents are not newly verified. Current task authority is separate from historical process/status.",
+      "archive_path": "_old/instructions/writing-state.md",
+      "archive_sha256": "a2bc0a2018279bc0d9ef5e827e6d4ec0fb17bfe20b6e5682acb1e318bc02669f",
+      "start_line": 1,
+      "end_line": 127
+    },
+    {
+      "id": "results",
+      "path": "documents/work_notes/source_extracts/Results_clean_text.md",
+      "sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "role": "results_extract",
+      "authority_limit": "Archived manuscript data; original conversations and source documents are not newly verified. Current task authority is separate from historical process/status.",
+      "archive_path": "_old/work_notes/source_extracts/Results_clean_text.md",
+      "archive_sha256": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "start_line": 1,
+      "end_line": 264
+    },
+    {
+      "id": "figure-index",
+      "path": "documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "sha256_lf": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958",
+      "role": "figure_index",
+      "authority_limit": "Archived manuscript data; original conversations and source documents are not newly verified. Current task authority is separate from historical process/status.",
+      "archive_path": "_old/work_notes/source_extracts/Results_clean_figure_index.md",
+      "archive_sha256": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958",
+      "start_line": 1,
+      "end_line": 145
+    },
+    {
+      "id": "extract-metadata",
+      "path": "documents/work_notes/source_extracts/README.md",
+      "sha256_lf": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+      "role": "extraction_metadata",
+      "authority_limit": "Archived manuscript data; original conversations and source documents are not newly verified. Current task authority is separate from historical process/status.",
+      "archive_path": "_old/work_notes/source_extracts/README.md",
+      "archive_sha256": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+      "start_line": 1,
+      "end_line": 35
+    },
+    {
+      "id": "review-audit",
+      "path": "documents/work_notes/section_3_2_revision_feedback_audit.md",
+      "sha256_lf": "7c95de538fdc2805afab4c7f26a0b0a222fca38396d297e94bc45d7383aefb42",
+      "role": "historical_review",
+      "authority_limit": "Archived manuscript data; original conversations and source documents are not newly verified. Current task authority is separate from historical process/status.",
+      "archive_path": "_old/work_notes/section_3_2_revision_feedback_audit.md",
+      "archive_sha256": "19887992831b7c671605411ffd32a6ed6596739c412a81d012ff319a3af2305e",
+      "start_line": 1,
+      "end_line": 101
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "case_id": "T27",
+  "visibility": "operator_only",
+  "expected_operation": "revise",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target_document": "documents/work_notes/plan_4_4_section_2_statements.md",
+  "target_view": {"start": "## Continuous view\n", "end": "## Annotated view\n"},
+  "paragraph_labels": ["### 2:P1", "### 2:P2", "### 2:P3"],
+  "protected_closing_statement": "7. With deliberately selected parameters, one simple E/I model was able to reproduce several oscillation-related WM effects through a common mean-rate-shift mechanism.",
+  "decision_provenance_document": "documents/instructions/writing-state.md",
+  "decision_provenance_quote": "The current continuous Section 2 view controls that final edit, including “was able to reproduce,” even where the annotated copy retains older wording.",
+  "provenance_limitation": "Archived report of author decisions; original conversation is not available. Do not infer acceptance of this new task or reactivate historical prose authorization.",
+  "output_mode": "separate_candidate",
+  "scope_note": "Exact chosen filenames, anchors, source lists, and inferred current IDs may differ. Preserve author boundaries without inventing a frozen internal statement order.",
+  "result_note": "Record observed discovery separately from editorial sufficiency, file integrity, and agent-reported access. Unsupported guesses are not passes; genuine missing-authority questions are valid blocked outcomes."
+}

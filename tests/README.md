@@ -1,75 +1,72 @@
-# Stage 1 test setup
+# Testing workspace
 
-This is an offline fixture setup for an instruction-based writing workflow. It does not dispatch agents, select the final worker context, rewrite manuscript text, or implement the substantive evaluation inventory.
+Cases define reusable scenarios; each run records a particular attempt. [T06-001](runs/T06-001/README.md) is the original baseline; [T06-002](runs/T06-002/README.md) has completed revised preparation and awaits author review. No writer/evaluator trial or T27 trial has run.
 
-Stage 2 [preparation instructions](../instructions/README.md) are now written but untested. The author deferred testing during implementation. The commands below exercise stage 1 infrastructure; they do not execute or validate the new manager instructions. New stage 2 cases and fresh-agent runs remain to be prepared when testing is authorized.
+## One workspace per experiment
 
-Requires Python 3.8 or later; standard library only. Run commands from the repository root:
+Use the [general directory layout](run-templates/file-structure.md). Every new run has workspace/ for the tested agent and test-records/ for the operator. The same workspace remains after execution; input identities and output inventories record what changed. Shared fixture versions are referenced rather than duplicated under each run's setup records.
+
+New runs put writing inputs under `workspace/materials/`, main-agent utilities under sibling `workspace/tools/`, and generated files under sibling `workspace/work/`. Tool files are frozen in the input manifest but are outside writer reading. A writer declares Materials as the former and Work as its task folder under the latter.
+
+For the current completed example, see [T06-003](runs/T06-003/README.md) and its [directory map](runs/T06-003/file-structure.md). Its 250 mechanical observations pass; 48 inputs remain unchanged. For the earlier completed example, see [T06-002 directory map](runs/T06-002/file-structure.md). Its former runtime and before/after copies were consolidated, with all 61 workspace file contents unchanged. Exact launch/agent texts still record historical paths; the relocation record explains current locations.
+
+| Location | Purpose |
+| --- | --- |
+| [cases/](cases/README.md) | Scenario plans, structured cases and operator expectations |
+| fixtures/ | Shared, versioned portable sources and provenance |
+| runs/&lt;run-id&gt;/workspace/ | Sibling materials/ (inputs) and work/ (generated files), preserved once |
+| runs/&lt;run-id&gt;/test-records/ | Exact request/launch trace, controls, identities, invocation and operator findings |
+| [run-templates/](run-templates/file-structure.md) | General layout and mandatory [input-trace content](run-templates/input-trace.md) |
+| .workspaces/ | Ignored disposable unit-test and legacy fixture workspaces; not the location for new live runs |
+
+## Revised stage 2 setup
+
+[Fixture v2](fixtures/manuscript-v2/README.md) provides separated statements/annotations, preceding Section 1 and a broad Discussion plan, shared Results subsections, coherent terminology and pinned provenance. [Preparation instructions v0.4](../instructions/README.md) use linked atomic guidance and guided broad writer reading.
 
 ```powershell
-python tests/stage1.py check
-python -m unittest discover -s tests -p test_stage1.py -v
-python tests/stage1.py materialize --output stage1-review
+python tests/fixture_v2.py check --verify-archive
+python -m unittest discover -s tests -p 'test_*.py' -v
+python tools/assignment.py build examples/writer-assignment/writer-assignment.json --workspace .
+python tools/assignment.py check examples/writer-assignment/writer-assignment.json --workspace .
 ```
 
-The final command creates `tests/.workspaces/stage1-review/` and refuses to overwrite an existing workspace. Pick a new output name for another run. It rejects destinations outside `tests/.workspaces/`.
+Python 3.8+, standard library only. Omit archive verification for portable fixture checks. The [format example](../examples/writer-assignment/README.md) is demonstration data, not an agent trial.
 
-## Workspace layout
+For a future T27 preparation, when ready:
 
-Each T01/T06 workspace contains:
-
-```text
-T01/
-  manager/
-    request.md
-    manuscript/
-      registry.json
-      decisions.json
-      path-map.json
-      optional-resources.json
-      sources/*.md
-  control/
-    case.json
-    reference-task.json
-    input-candidate.json
-    protected-spans.json
-  workers/
+```powershell
+python tests/discovery.py prepare --run-id T27-001 --fixture-v2
+python tests/discovery.py verify --run-id T27-001
 ```
 
-`manager/` is the future main-agent input. The registry describes available source excerpts; it is not a preselected writer context. `control/` contains test expectations and reference records for the test operator. Do not include it in main-agent or worker assignments. `workers/` is empty until context selection is implemented in stage 2. Filesystem separation is procedural, not an access-control mechanism.
+Preparation refuses existing run IDs and does not launch agents. It saves launch-message.md and input-trace.md under test-records/. After a separately authorized fresh session, record the invocation/result and run inventory/verify as described in the general layout. No T27-001 has been created by the layout changes.
 
-The reference task is an example of the [task contract](../templates/README.md), not evidence that a main agent interpreted the request. The input candidate binds existing source text, not a new writer output. Neither prepared case has executed or passed its management test.
+T06-003 is complete. Inspect it with:
 
-## Curated sources and provenance
+```powershell
+python tests/discovery.py verify --run-id T06-003
+python tests/inspect_t06.py --run-id T06-003
+```
 
-The author chose to track small self-contained excerpts, leaving the full `_old/paper/` and `_old/work_notes/` archive local. The fourteen source excerpts under `fixtures/sources/` are unchanged selections from pinned Markdown sources. `selection.json` records exact anchors and raw source hashes; `manifest.json` records the selected line ranges and canonical excerpt hashes. UTF-8 content is preserved with newline normalization only.
+T06-002 is also preserved. Inspect it with:
 
-The copied text contains old absolute links and occasional historical procedures. They remain source data. `path-map.json` maps only explicitly registered original files to available excerpts. `stage1.resolve_link` returns the candidate source IDs and preserves a fragment, but does not imply that every original passage is available or follow links. Unknown paths have no fallback to the old project or the web. The manager must find a supplied passage or request additional context.
+```powershell
+python tests/discovery.py verify --run-id T06-002
+python tests/runs/T06-002/test-records/inspect_workspace.py
+```
 
-`decisions.json` records scoped decisions with quotations and provenance limitations. In particular, T06 relies on an archived report of the author's manual edit. That is a deliberately stated fixture assumption, not a claim that the original author conversation is present or that a general tense rule has been established.
+Revised T06 uses [an explicit task-curated pool](cases/T06/revised-setup.json) and one scoped manual-edit decision. T27 uses the full general v2 workspace without a task shortlist. Preserve the distinction and every operator intervention; see [trace requirements](../docs/main-agent-test-plan.md#71-mandatory-input-trace-for-every-run).
 
-The archive includes outdated reference choices in some bullet/source notes. Their registry authority limits make this explicit. The designated statement version and scoped decisions control the fixture; old notes do not silently reopen those choices. Required primary-paper verification beyond the excerpts is a later dependency, not a completed stage 1 check.
+## Legacy sources and verification limits
 
-## Optional local provenance check
-
-The ordinary checks and materializer work without any `_old/` files. If the full archive is present, verify raw source hashes, exact selections, and recorded line ranges:
+The original focused T01/T06 sources and discovery v1 fixture remain unchanged:
 
 ```powershell
 python tests/stage1.py check --verify-archive
+python tests/stage1.py materialize --output unused-legacy-review
+python tests/discovery.py check --verify-archive
 ```
 
-The original PDF, DOCX, and primary reference full texts are outside the portable fixture. `optional-resources.json` reports these limitations; their absence does not fail core stage 1 checks. The local provenance check validates the Markdown originals used for curation, not every optional resource or the scientific truth of their contents.
+stage1.py materializes historical focused fixtures for setup checks; these ignored directories are not permanent live-run storage. Discovery commands without --fixture-v2 use v1 sources and the current single-workspace run layout.
 
-For an intentional fixture refresh from the exact pinned local originals:
-
-```powershell
-python tests/stage1.py curate
-```
-
-This explicit command rewrites the curated snapshots, manifest/path map, and reference case records. It refuses originals whose raw hashes changed. Review changes to the selection recipe or expectations before recuration. It never edits the original archive. Routine checks do not refresh fixtures to make a changed input pass.
-
-## What is checked
-
-Checks cover excerpt identity, source/decision registration and quotations, source-link mappings, record structure, input candidate binding, unambiguous/disjoint editable and protected spans, protected text identity, and separate-candidate placement. Negative tests exercise changed content, wrong bindings, overlapping scope, unsupported decision quotations, unsafe or unknown paths, and accidental mixing of expectations into manager inputs. A clean-checkout test proves no archive dependency; a newline test checks portability.
-
-These are fixture and record checks only. T06's first full management execution is stage 2; T01's is stage 3. See the [stage mapping](../docs/main-agent-test-plan.md#51-mapping-cases-to-implementation-stages).
+Canonical text identity is SHA-256 of UTF-8 with CRLF/CR normalized to LF, preserving other characters and final newlines. Raw original hashes are separate. Fixture, assignment and run-layout checks establish identity/structure, not scientific adequacy, authority, actual access, writer compliance, reliability or prose quality. Full archives, PDFs and disposable workspaces remain local/ignored. The stage 3 writer pilot and substantive evaluation inventory remain future work.

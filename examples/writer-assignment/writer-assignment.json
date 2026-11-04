@@ -1,0 +1,124 @@
+{
+  "record_version": "0.3",
+  "work": {
+    "request": "Revise Section 2 for clarity while preserving its scientific content.",
+    "development_level": "statements"
+  },
+  "target": {
+    "path": "tests/fixtures/manuscript-v2/manuscript/documents/statements/section-2.md",
+    "location": "### 2. State-dependent mean-rate shifts in a working-memory model"
+  },
+  "boundaries": {
+    "may_change": [
+      "Revise the Section 2 statements for clarity, except the finalized closing statement."
+    ],
+    "must_stay": [
+      "Keep the three-paragraph grouping and statement-level form.",
+      "Preserve paragraph 3, statement 7 exactly as it appears in the continuous text."
+    ]
+  },
+  "materials": [
+    {
+      "origin": "common instructions",
+      "links": [
+        {
+          "path": "instructions/development-levels.md",
+          "location": null,
+          "note": "Apply the requested working level."
+        },
+        {
+          "path": "instructions/assignment-boundary.md",
+          "location": null,
+          "note": "Follow the scope and authority rules."
+        },
+        {
+          "path": "instructions/writer-receipt.md",
+          "location": null,
+          "note": "Check usability; report problems and consulted sources as described."
+        },
+        {
+          "path": "instructions/writing/meaning.md",
+          "location": null,
+          "note": "Preserve scientific meaning."
+        },
+        {
+          "path": "instructions/writing/flow.md",
+          "location": null,
+          "note": "Maintain the argument and information flow."
+        },
+        {
+          "path": "instructions/writing/expression.md",
+          "location": null,
+          "note": "Use clear academic expression."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "origin": "manuscript context",
+      "links": [
+        {
+          "path": "tests/fixtures/manuscript-v2/manuscript/documents/statements/section-1.md",
+          "location": null,
+          "note": "Read the preceding section for established concepts and continuity."
+        },
+        {
+          "path": "tests/fixtures/manuscript-v2/manuscript/documents/plans/discussion.md",
+          "location": "## Governing paper-level logic",
+          "note": "Use the broader argument and Section 2 plan for orientation."
+        },
+        {
+          "path": "tests/fixtures/manuscript-v2/manuscript/documents/annotations/section-2.md",
+          "location": null,
+          "note": "Consult paragraph purposes and statement roles; these are supporting notes, separate from the text to revise."
+        },
+        {
+          "path": "tests/fixtures/manuscript-v2/manuscript/documents/planning-notes/section-2.md",
+          "location": "Section contract",
+          "note": "Check the intended section function and existing manuscript decisions."
+        },
+        {
+          "path": "tests/fixtures/manuscript-v2/manuscript/documents/instructions/writing-state.md",
+          "location": "## Current status",
+          "note": "Under Accepted development state, read the scoped manual-edit report; historical workflow directions are not active instructions."
+        },
+        {
+          "path": "tests/fixtures/manuscript-v2/manuscript/documents/terminology/model-and-rate-shifts.md",
+          "location": null,
+          "note": "Use the manuscript's model and rate-shift definitions."
+        },
+        {
+          "path": "tests/fixtures/manuscript-v2/manuscript/documents/terminology/wm-measures.md",
+          "location": null,
+          "note": "Available for the relationships among WM measures and their interpretations."
+        },
+        {
+          "path": "tests/fixtures/manuscript-v2/manuscript/documents/results/2-3.md",
+          "location": null,
+          "note": "Consult the shared WM-model Results for circuit and parameter context."
+        },
+        {
+          "path": "tests/fixtures/manuscript-v2/manuscript/documents/results/provenance.md",
+          "location": null,
+          "note": "Check the Results extraction's source and coverage."
+        },
+        {
+          "path": "tests/fixtures/manuscript-v2/manuscript/documents/work_notes/source_extracts/README.md",
+          "location": null,
+          "note": "Refer to extraction limits when using the evidence."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "output": {
+    "deliverable": "Revised statements in a separate candidate, with a list of consulted files and papers and brief notes on consequential additional sources or unresolved gaps.",
+    "destination": "candidate.md",
+    "mode": "separate_candidate"
+  },
+  "issues": [],
+  "folders": {
+    "materials": ".",
+    "work": "examples/writer-assignment"
+  }
+}

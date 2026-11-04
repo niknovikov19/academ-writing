@@ -1,0 +1,56 @@
+{
+  "check_type": "mechanical_identity_and_handoff_only",
+  "assignment_build": {
+    "exit_code": 0,
+    "mechanically_complete": true,
+    "handoff_blocked": false
+  },
+  "assignment_check": {
+    "exit_code": 0,
+    "mechanically_complete": true,
+    "handoff_blocked": false
+  },
+  "source_identity_recheck": {
+    "status": "passed",
+    "bindings_checked": 30,
+    "paths": [
+      "materials/manuscript/documents/statements/section-2.md",
+      "materials/manuscript/decisions.json",
+      "materials/manuscript/documents/planning-notes/section-2.md",
+      "materials/manuscript/documents/annotations/section-2.md",
+      "materials/manuscript/documents/statements/section-1.md",
+      "materials/manuscript/documents/plans/discussion.md",
+      "materials/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "materials/manuscript/documents/terminology/wm-measures.md",
+      "materials/manuscript/documents/terminology/wording.md",
+      "materials/manuscript/documents/work_notes/source_extracts/README.md",
+      "materials/manuscript/documents/results/provenance.md",
+      "materials/manuscript/documents/results/2-1.md",
+      "materials/manuscript/documents/results/2-3.md",
+      "materials/manuscript/documents/results/2-4.md",
+      "materials/manuscript/documents/results/2-5.md",
+      "materials/manuscript/documents/results/2-6.md",
+      "materials/manuscript/documents/results/2-7.md",
+      "materials/manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "materials/manuscript/path-map.json",
+      "materials/manuscript/optional-resources.json",
+      "materials/request.md",
+      "materials/manuscript/documents/instructions/writing-state.md",
+      "materials/manuscript/registry.json",
+      "materials/instructions/development-levels.md",
+      "materials/instructions/assignment-boundary.md",
+      "materials/instructions/writer-receipt.md",
+      "materials/instructions/writing/meaning.md",
+      "materials/instructions/writing/flow.md",
+      "materials/instructions/writing/expression.md",
+      "work/section2-clarity/contexts/writer-v1/input-snapshot.md"
+    ]
+  },
+  "input_snapshot_matches_designated_source": true,
+  "verbatim_request_matches": true,
+  "planned_output_absent": true,
+  "workers_dispatched": false,
+  "writer_usability_trial": "not_run",
+  "scientific_evaluation": "not_run",
+  "originals_or_remote_sources_verified": false
+}

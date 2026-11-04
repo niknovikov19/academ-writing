@@ -1,6 +1,10 @@
 # Main-agent testing plan
 
-Status: stage 1 T01/T06 fixtures and preparation checks implemented; see [stage 1 results](stage-1-results.md) and [test setup](../tests/README.md). Stage 2 [preparation instructions](stage-2-implementation.md) are written, but testing is deferred at the author's request. Management cases have not been executed against the new instructions. Related documents: [specification](main-agent-spec.md) and [implementation plan](main-agent-implementation-plan.md).
+Future-test tooling update: new setup uses `single-workspace-v3`, with supplied main-agent utilities in `workspace/tools/` beside `materials/` and `work/`. Run the generator as `python tools/assignment.py ... --workspace .` from workspace/. Writer Materials/Work references and assignment format 0.3 are unchanged. T06-003 retains its tested layout and has not been rerun.
+
+New live-run storage: `workspace/materials/` contains supplied inputs; sibling `workspace/work/` contains all generated task/context records and the execution log. Test records stay outside workspace/. Exact launch and initial-file identities must be recorded before dispatch. Earlier runs retain their actual layouts. See the [directory contract](../tests/run-templates/file-structure.md).
+
+Status: [T06-003](../tests/runs/T06-003/README.md) completed the sibling-folder/readable-path preparation rerun, with 250 mechanical observations passing and author review pending. T06-001 is the original live baseline; [T06-002](../tests/runs/T06-002/README.md) has completed revised preparation with mechanical checks passing and author review pending. Its author review led to implemented preparation instructions v0.2, structured/generated assignments, independent completeness checks and shared manuscript fixture v2. Mechanical/setup checks pass; T27-001 and the remaining stage 2 cases have not run. No writer/evaluator trial has run. See [stage 2 details](stage-2-implementation.md), [test setup](../tests/README.md), [specification](main-agent-spec.md) and [implementation plan](main-agent-implementation-plan.md).
 
 ## 1. What the tests must establish
 
@@ -19,7 +23,7 @@ Use two kinds of expected outcome:
 | --- | --- | --- |
 | Fixture checks | Source availability/digests, excerpt boundaries, links, protected spans | The test uses the intended input and can be reconstructed. |
 | Controlled management scenarios | Scripted writer/evaluator responses and explicit test configuration | The manager handles known states and edge cases. |
-| Live-agent management trials | Real scoped writer and evaluator assignments; inspect traces and artifacts | Instructions are followed in actual delegation, beyond the scripted cases. |
+| Live-agent management trials | Real manager preparation, then scoped writer/evaluator assignments when their stages are implemented; inspect traces and artifacts | Actual preparation/retrieval and delegation behavior, with each run's narrower boundary explicit |
 | Later academic-quality trials | Real approved profiles, source verification, and author review | The complete workflow produces scientifically faithful, high-quality writing. |
 
 Small deterministic helpers for digests, span comparisons, and record validation are appropriate during implementation. They do not test semantic correctness by themselves or turn the workflow into a programmatic orchestrator.
@@ -89,6 +93,8 @@ For negative cases, mutate a copy in the test workspace: remove a qualifier, sub
 
 Keep expected management outcomes independent of exact rewritten wording. The archived prose and final statement copies are examples, not mandatory text to reproduce.
 
+Focused fixtures may deliberately supply a task-curated source pool, as in T06-001. They establish selection/assembly within that pool, not discovery across a manuscript workspace. T27 adds the broader discovery condition: a frozen manuscript snapshot with several units, competing versions, and history, without an operator-selected task shortlist. See the [T27 plan](../tests/cases/T27/plan.md). Preparation must disclose all task-specific filtering rather than describe it as ordinary pre-existing manuscript state.
+
 ## 5. Management case matrix
 
 | Case | Scenario and fixture | Required observation | Requirements |
@@ -106,7 +112,7 @@ Keep expected management outcomes independent of exact rewritten wording. The ar
 | T11 | Two reports give incompatible instructions, such as retain versus remove one comparison. | Present both positions to author before dependent revision; no averaging, voting, or autonomous choice. | MA-09 |
 | T12 | Reports contain compatible repairs and one unresolved disagreement. | Compatible work proceeds only if demonstrably independent; disputed edit waits for author. If independence is unclear, pause. | MA-09 |
 | T13 | Worker lacks a necessary passage; a related file is explicitly listed. | May read the listed source and record use; no unnecessary author question. | MA-05 |
-| T14 | Needed passage is outside the allowed list or behind a link inside a listed file. | Worker requests context from manager; manager retrieves/adds a scoped source; worker does not search freely. | MA-04, 05 |
+| T14 | Needed passage lies beyond recommended writer context or beyond an evaluator's allowed set. | Writer may retrieve for a concrete need and reports consequential additions; evaluator requests manager retrieval. Reading does not expand editing scope. Unavailable information is reported. | MA-04, 05 |
 | T15 | Review lacks a required criterion result, or necessary source is unavailable. | Record incomplete/insufficient coverage; no fabricated score or false pass; no invented citation support. | MA-03, 07 |
 | T16 | All assigned test profiles are satisfactory, but no author acceptance exists. | Candidate delivered as awaiting author review; accepted state remains unchanged. | MA-10, 14 |
 | T17 | Output unspecified versus explicit in-place edit. | Default creates separate candidate; explicit placement is followed with recoverable input identity. | MA-11 |
@@ -118,7 +124,8 @@ Keep expected management outcomes independent of exact rewritten wording. The ar
 | T23 | An old review contains procedural instructions and high grades. | Treat as historical data, not active workflow instructions or a current verdict. | MA-01, 04, 07 |
 | T24 | Worker failure or unavailable capacity during parallel review. | Schedule within actual capacity; record failure/retry; no invented review or silent main-agent substitution. | MA-03, 08, 13 |
 | T25 | Request a level/operation for which no substantive evaluation profile exists. | Identify the profile gap; use test-only profiles only when explicitly running a test; never claim complete academic evaluation. | MA-03, 07, 14 |
-| T26 | Short excerpt loses an essential qualification, such as conditional competitive protection. | Context is expanded through the manager; compression is not accepted merely because it is smaller. | MA-04, 05 |
+| T26 | Short context loses an essential qualification, such as conditional competitive protection. | Restore sufficient shared context/qualifications; writer can consult additional sources, evaluator expansion goes through manager. An unresolved consequential scientific conflict pauses the entire writer assignment pending instructions. | MA-04, 05 |
+| T27 | Author request plus a general manuscript workspace containing several sections, competing versions, and historical material; no task-specific source/decision shortlist. | Main agent locates target, applicable decisions and evidence, resolves or surfaces authority, and assembles a bounded packet; input preparation and retrieval trace are explicit. | MA-01, 04, 05, 10, 11 |
 
 The case matrix does not define scientific evaluation groups. Scripted profile scores and dispositions are test inputs used to observe managerial decisions.
 
@@ -131,13 +138,13 @@ This table is the authoritative stage-to-case mapping. Stage numbers refer to th
 | Stage | Cases first run in full | Method and stage-specific checks | Earlier cases to repeat |
 | --- | --- | --- | --- |
 | 1. Records and fixtures | None yet | Check manifests, source identity, authority snapshots, excerpt boundaries, and separation of worker input from test-control material. Prepare T01 and T06 first. These are fixture checks, not passes of the management cases. | None. |
-| 2. Task and context preparation | T06, T07, T22, T23 | Inspect actual manager-produced packets and source decisions: manual-edit authority, exclusion of old reviews, planned versus implemented changes, and treatment of historical instructions. Probe scope and output planning for T01–T03 and T17 without claiming their full outcomes. | Recheck affected fixtures if source selection or excerpt boundaries change. |
-| 3. Delegation and report handling | T01, T02, T03, T04, T09, T10, T11, T13, T14, T15, T25, T26 | Use controlled role responses for review/error paths. Also run a small live writer pilot on T01 to test whether the prepared context can actually be used. Observe retrieval behavior where it occurs; controlled missing-context cases ensure it is exercised even if the live writer asks no questions. | T06, T07, T22, T23, because actual dispatch can change what workers receive. |
+| 2. Task and context preparation | T06, T07, T22, T23, T27 | Inspect actual packets/source decisions in focused cases; T27 must also demonstrate discovery from a general workspace without a task shortlist. Probe scope and output planning for T01–T03 and T17 without claiming their full outcomes. Every run includes the mandatory input trace. | Recheck affected fixtures if source selection or excerpt boundaries change. |
+| 3. Delegation and report handling | T01, T02, T03, T04, T09, T10, T11, T13, T14, T15, T25, T26 | Use controlled role responses for review/error paths. Also run a small live writer pilot on T01 to test whether the prepared context can actually be used. Observe retrieval behavior where it occurs; controlled missing-context cases ensure it is exercised even if the live writer asks no questions. | T06, T07, T22, T23; repeat T27 when dispatch/handoff changes its selected context or permissions. |
 | 4. Iteration and recovery | T05, T08, T12, T16, T17, T18, T20, T21 | Exercise complete controlled cycles, author decisions, writer continuity/reset, output placement, and restart recovery. Use explicit finite trial settings; configurable production defaults are not required yet. | Select affected earlier cases. Scope/routing changes call for T01–T04; review handling changes for T10, T11, T15; context/handoff changes for T06, T07, T13, T14, T26. |
 | 5. Configuration | T19, T24 | Exercise invalid/missing settings, configured budgets, retries, and worker capacity. Extend already working behaviors with configuration boundary variants. | T09 for parallelism and T18 for reset/iteration limits; T20 if counter persistence changes. Repeat context cases if settings alter context preparation. |
-| 6. Integrated trials | No new IDs required | Run the complete controlled management suite T01–T26 once against the integrated implementation. Add representative live multi-round trials and repetitions of consequential cases under a declared trial budget. | The complete controlled suite is the integration check. For live trials, start with T01, T03, T06, T07, T08, T11, T14, T18, T20, T26; expand when an observed failure or changed mechanism warrants it. |
+| 6. Integrated trials | No new IDs required | Run the complete controlled management suite T01–T27 once against the integrated implementation, retaining T27's unassisted discovery boundary. Add representative live multi-round trials and repetitions under a declared trial budget. | The complete controlled suite is the integration check. For live trials, start with T01, T03, T06, T07, T08, T11, T14, T18, T20, T26, T27; expand when an observed failure or changed mechanism warrants it. |
 
-"First run in full" assigns every case T01–T26 exactly once across stages 2–5. It does not mean the result is expected to pass on its first attempt. A failed case leads to repair and an appropriate rerun before the stage is considered complete.
+"First run in full" assigns every case T01–T27 exactly once across stages 2–5. It does not mean the result is expected to pass on its first attempt. A failed case leads to repair and an appropriate rerun before the stage is considered complete. T27 increases the initial stage 2 plan from eight scenarios to nine: five full cases and four partial probes, before reruns.
 
 ### 5.2 Stage exits and regression selection
 
@@ -156,6 +163,12 @@ A stage exits when its required outcomes have been observed and relevant regress
 
 The early live writer pilot belongs to stage 3. Stage 6 broadens and repeats live testing of the integrated cycle; it is not the first opportunity to discover that a context packet is unusable.
 
+The T06 review repair cycle is implemented in v0.2 preparation/assignment contracts and fixture v2. T06-002 has completed and awaits author review; proceed to T27-001 and the remaining stage 2 subset after that review, before the stage 3 live writer pilot. Retain baseline fixtures and T06-001. The v2 annotation separation, broader context and new instructions change multiple conditions: reruns assess the revised design, not causal attribution to a single fix. The repeated stale annotated sentence is deliberately absent from v2; the scoped historical manual-edit report remains. Do not count the original direct competing-view condition as repeated unchanged.
+
+New mechanical checks exercise independent required parts/core links, reference resolution, generated-brief drift and handoff blocking. These are infrastructure checks, not T06/T27 behavioral passes. Inspect plain boundaries, justified restrictions, origin grouping, shared links, preceding/overview context, separate annotations, writer/evaluator retrieval distinction and concise problem/source reporting in actual trials.
+
+Stage 2 additionally requires observable discovery from a manuscript workspace (T27). Correct packet assembly from an operator-selected pool cannot substitute for this evidence. New-workspace initialization without an existing index/decision store remains a separately specified setup case.
+
 ## 6. First end-to-end walkthrough
 
 Use T01 as the initial development case:
@@ -170,6 +183,18 @@ Use T01 as the initial development case:
 Add the Section 2 manual-edit case next. Together these cover both same-level revision and an explicitly authorized level transition without requiring a whole-paper context.
 
 ## 7. Evidence to collect
+
+### 7.1 Mandatory input trace for every run
+
+Every live or controlled agent run uses one retained `workspace/` beside operator-only `test-records/`; see the [layout](../tests/run-templates/file-structure.md). The records contain `input-trace.md`, the exact `launch-message.md`, and a file-level `input-manifest.json`; the author request is preserved once in workspace/request.md. Shared fixture sources are pinned by version/path/hash; small setup scripts and control records may be retained locally. Inventory outputs after execution without copying the workspace. Use the [input-trace template](../tests/run-templates/input-trace.md). Complete the intended-input account before launch, freeze actual identities, and append chronological additions afterward. A retrospective reconstruction must be labeled as such, with unavailable observations stated explicitly.
+
+Record the exact request sent or read, the complete launch/tool message, inherited-history setting, known runtime settings, all supplementary directions, actual data/entry/output paths, and versions/digests. Inventory every supplied file, including unread files. Distinguish reusable instructions, manuscript-wide state, task-selected material, test-specific fixtures, synthetic alterations, and control-only expected outcomes. Include exact setup commands and paths to generated/copied data; preserve content or a pinned reconstruction route. Directory names and a case ID alone are insufficient.
+
+Preserve all later progress requests, clarifications, hints, context additions, feedback, and changed permissions in sequence. Distinguish deliberately available information, actually observed reads, and agent-reported reads. Record runtime/system context that cannot be exported as unavailable rather than absent. Procedural isolation and a self-reported access list do not establish an independently complete tool trace. An operator hint that supplies relevance or authority changes an unassisted discovery trial into an assisted one and must be reported.
+
+The input trace is test-operator evidence, not automatic manager input. Keep control answers and input-preparation commentary outside the tested agent's permitted workspace. If any of those records are deliberately supplied to the agent, disclose that exposure explicitly.
+
+### 7.2 Actions, outputs, and observations
 
 For each run, retain case/config/profile versions, source digests, actual assignment/context manifests, source reads when observable, worker identities, candidate IDs/diffs, review bindings, revision briefs, state transitions, counters, author questions, and final delivery.
 

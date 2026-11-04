@@ -1,0 +1,73 @@
+# Experiment directory layout
+
+Each new experiment has **one workspace**, used by the tested agent and retained afterward, plus **operator-only records** beside it.
+
+```text
+tests/runs/<run-id>/
+  README.md
+  workspace/                       Actual agent workspace, retained once
+    materials/                     Supplied writing inputs; do not modify
+      request.md
+      instructions/
+      manuscript/
+      templates/
+    tools/                         Supplied main-agent utilities; not writer reading
+      assignment.py                When applicable
+      assignment-requirements.json
+    work/                          All generated files
+      execution-log.md             Agent self-report
+      <task-id>/
+        task.json
+        input-candidate.json
+        preparation.md
+        contexts/<context-id>/
+        outputs/                   Planned writer destination; empty in preparation
+  test-records/                    Operator evidence, outside agent boundary
+    run.json
+    launch-message.md              Exact message sent to fresh agent
+    input-trace.md                 Request and all supplied material/preparation
+    input-manifest.json            Every initial file, including unread files
+    interventions.md               Exact additional inputs, or none
+    provenance.json                Shared-source identities and setup evidence
+    control/                       Case definition, selection, expected outcomes
+    setup-code/                    Small frozen setup scripts
+    invocation.json                Actual invocation/runtime observations
+    agent-result.md                Exact final response
+    workspace-manifest.json        Post-run inventory; no workspace copy
+    checks.json                    Operator findings
+```
+
+The operator creates the run and supplies initial files once. The tested agent works only in workspace/, adding its permitted outputs there. The operator adds invocation, interventions and results to test-records/. A prepared run is not an executed run: agent identity/counts remain null/zero until a real session runs.
+
+Writer briefs declare Materials as `materials` and Work as `work/<task-id>`, relative to the workspace. Materials, tools/ and work/ are siblings; the task folder is beneath work/. Neither writer root contains the other. The workspace itself is the common container, not a Materials folder. Their file references use `Materials:` and `Work:` paths from those locations; they do not depend on where the brief itself is stored. The assignment checker resolves these roots to verify files and destinations.
+
+## Preparation, execution and inspection
+
+1. Prepare an unused run ID. Supply request/instructions/manuscript data in workspace/materials/ supply main-agent utilities under sibling workspace/tools/, create an empty workspace/work/, and record all initial file identities. Legacy fixture setup may leave tools/ empty. Save the exact launch message and input trace under test-records/. Setup commands never dispatch agents.
+2. Start a fresh agent with the saved message when a live trial is authorized. Its permitted workspace is the absolute workspace/ path in that message. The boundary is procedural on a shared filesystem. Do not supply control answers, operator reports or preceding run context.
+3. Preserve every later hint, author answer, source addition or restart under test-records/. Distinguish supplied files, observed reads and self-reported reads.
+4. After the agent stops, keep the same workspace in place. Verify the initial files; record the complete workspace inventory and inspect outputs. No input/archive/output copies of the workspace are made.
+
+Example future setup (not an instruction to execute a live trial):
+
+```powershell
+python tests/discovery.py prepare --run-id T27-001 --fixture-v2
+python tests/discovery.py verify --run-id T27-001
+# After a separately launched session has stopped:
+python tests/discovery.py inventory --run-id T27-001
+python tests/discovery.py verify --run-id T27-001
+```
+
+The inventory command refuses overwriting an existing inventory. Its classifications distinguish unchanged initial inputs, changed initial inputs and agent-created files; it does not claim that an evaluation ran or that outputs are good. Verification rejects changed/missing inputs, any undeclared file under materials/ or tools/, generated files outside work/, altered setup evidence and changes to an inventoried output. Manifests and management bindings use workspace-relative paths (`materials/...` or `work/...`). Writer input paths omit the materials/ prefix; writer outputs omit the work/<task-id>/ prefix. Run `python tools/assignment.py build <record> --workspace .` and `check` from workspace/. Tool paths are workspace-relative; they do not use the writer's Materials root.
+
+## Shared provenance
+
+Keep reusable fixture versions in tests/fixtures/. provenance.json records their exact repository paths and hashes, plus recipe/manifest identities. Preserve old fixture versions when adding new ones. A shared source that changes unexpectedly fails verification; do not refresh identities to conceal that change.
+
+Small setup scripts and operator controls are retained under setup-code/ and control/, because these may differ from later repository versions. These are evidence copies, not another manuscript or workspace snapshot. Code snapshots record how setup worked; reproducing an earlier run means restoring the recorded version in an appropriate checkout, not executing it over an existing run directory.
+
+The input manifest inventories every supplied workspace file, including files not read. Content identity does not establish relevance, scientific adequacy or actual access. Keep context-size observations separate from full linked-file volume.
+
+## Existing runs
+
+[T06-002](../runs/T06-002/file-structure.md) was relocated to the earlier single-workspace-v1 layout after execution. Its inputs remain directly under workspace/ and generated task files under workspace/tasks/. Do not move its internal files or rewrite historical artifacts to resemble a new run. T06-003 uses single-workspace-v2, with tools inside Materials; it remains unchanged. Future runs use single-workspace-v3, with tools beside Materials and Work as shown above. All three layout versions remain verifiable. T06-002's original launch/agent texts retain actual historical paths; relocation.json maps them to current paths and verifies unchanged bytes. T06-001 keeps its historical layout. Disposable unit-test/legacy fixture workspaces under tests/.workspaces/ are separate from the permanent directories used by new live experiments.

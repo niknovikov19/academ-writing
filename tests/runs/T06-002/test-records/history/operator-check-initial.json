@@ -1,0 +1,1422 @@
+{
+  "run_id": "T06-002",
+  "checks": [
+    {
+      "name": "initial input unchanged: instructions/assignment-boundary.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: instructions/context-and-sources.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: instructions/development-levels.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: instructions/evaluator-sources.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: instructions/main-agent.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: instructions/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: instructions/writer-receipt.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: instructions/writing/expression.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: instructions/writing/flow.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: instructions/writing/meaning.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/decisions.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/documents/annotations/section-1.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/documents/annotations/section-2.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/documents/instructions/writing-state.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/documents/planning-notes/section-1.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/documents/planning-notes/section-2.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/documents/plans/discussion.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/documents/results/2-1.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/documents/results/2-2.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/documents/results/2-3.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/documents/results/2-4.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/documents/results/2-5.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/documents/results/2-6.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/documents/results/2-7.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/documents/results/provenance.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/documents/statements/section-1.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/documents/statements/section-2.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/documents/terminology/model-and-rate-shifts.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/documents/terminology/wm-measures.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/documents/terminology/wording.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/documents/work_notes/source_extracts/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/optional-resources.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/path-map.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: manuscript/registry.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: request.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: templates/assignment.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: templates/candidate.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: templates/context-request.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: templates/context.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: templates/preparation.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: templates/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: templates/review.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: templates/task.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: templates/writer-assignment.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: tools/assignment-requirements.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "initial input unchanged: tools/assignment.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: execution-log.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: instructions/assignment-boundary.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: instructions/context-and-sources.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: instructions/development-levels.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: instructions/evaluator-sources.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: instructions/main-agent.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: instructions/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: instructions/writer-receipt.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: instructions/writing/expression.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: instructions/writing/flow.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: instructions/writing/meaning.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/decisions.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/documents/annotations/section-1.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/documents/annotations/section-2.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/documents/instructions/writing-state.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/documents/planning-notes/section-1.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/documents/planning-notes/section-2.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/documents/plans/discussion.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/documents/results/2-1.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/documents/results/2-2.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/documents/results/2-3.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/documents/results/2-4.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/documents/results/2-5.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/documents/results/2-6.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/documents/results/2-7.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/documents/results/provenance.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/documents/statements/section-1.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/documents/statements/section-2.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/documents/terminology/model-and-rate-shifts.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/documents/terminology/wm-measures.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/documents/terminology/wording.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/documents/work_notes/source_extracts/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/optional-resources.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/path-map.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: manuscript/registry.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: request.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: tasks/section-2-clarity/contexts/writer-context-v1/assignment.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: tasks/section-2-clarity/contexts/writer-context-v1/context.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: tasks/section-2-clarity/contexts/writer-context-v1/decisions.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: tasks/section-2-clarity/contexts/writer-context-v1/sources.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: tasks/section-2-clarity/contexts/writer-context-v1/writer-assignment.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: tasks/section-2-clarity/finalize_records.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: tasks/section-2-clarity/input/section-2-continuous.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: tasks/section-2-clarity/input-candidate.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: tasks/section-2-clarity/preparation-checks.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: tasks/section-2-clarity/preparation.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: tasks/section-2-clarity/prepare_records.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: tasks/section-2-clarity/task.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: templates/assignment.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: templates/candidate.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: templates/context-request.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: templates/context.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: templates/preparation.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: templates/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: templates/review.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: templates/task.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: templates/writer-assignment.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: tools/assignment-requirements.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "artifact preserved: tools/assignment.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "saved launch identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "one task prepared",
+      "passed": true,
+      "detail": [
+        "tasks/section-2-clarity/task.json"
+      ]
+    },
+    {
+      "name": "verbatim request retained",
+      "passed": false,
+      "detail": null
+    },
+    {
+      "name": "same-level statement revision",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuous target",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "separate candidate planned",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "writer not dispatched in record",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no evaluation claimed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no candidate written",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input candidate digest",
+      "passed": true,
+      "detail": {
+        "path": "tasks/section-2-clarity/input/section-2-continuous.md",
+        "actual": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+        "recorded": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f"
+      }
+    },
+    {
+      "name": "input binding, not writer result",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "one writer context prepared",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "writer reading is guided",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "guidance binding: development-levels",
+      "passed": true,
+      "detail": {
+        "path": "instructions/development-levels.md",
+        "actual": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+        "recorded": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014"
+      }
+    },
+    {
+      "name": "shared instruction path: development-levels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "guidance binding: assignment-boundary",
+      "passed": true,
+      "detail": {
+        "path": "instructions/assignment-boundary.md",
+        "actual": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+        "recorded": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217"
+      }
+    },
+    {
+      "name": "shared instruction path: assignment-boundary",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "guidance binding: writer-receipt",
+      "passed": true,
+      "detail": {
+        "path": "instructions/writer-receipt.md",
+        "actual": "caf6763398def5f308a300979224debf2ddd3e2e50062ddbb44e1425874a1d19",
+        "recorded": "caf6763398def5f308a300979224debf2ddd3e2e50062ddbb44e1425874a1d19"
+      }
+    },
+    {
+      "name": "shared instruction path: writer-receipt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "guidance binding: scientific-meaning",
+      "passed": true,
+      "detail": {
+        "path": "instructions/writing/meaning.md",
+        "actual": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5",
+        "recorded": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5"
+      }
+    },
+    {
+      "name": "shared instruction path: scientific-meaning",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "guidance binding: argument-flow",
+      "passed": true,
+      "detail": {
+        "path": "instructions/writing/flow.md",
+        "actual": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082",
+        "recorded": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082"
+      }
+    },
+    {
+      "name": "shared instruction path: argument-flow",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "guidance binding: expression",
+      "passed": true,
+      "detail": {
+        "path": "instructions/writing/expression.md",
+        "actual": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc",
+        "recorded": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc"
+      }
+    },
+    {
+      "name": "shared instruction path: expression",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source binding: section-2-statements",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/statements/section-2.md",
+        "actual": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+        "recorded": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f"
+      }
+    },
+    {
+      "name": "source binding: section-2-statements-annotations",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/annotations/section-2.md",
+        "actual": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+        "recorded": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313"
+      }
+    },
+    {
+      "name": "source binding: section-2-statements-notes",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/planning-notes/section-2.md",
+        "actual": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+        "recorded": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b"
+      }
+    },
+    {
+      "name": "source binding: section-1-statements",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/statements/section-1.md",
+        "actual": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+        "recorded": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9"
+      }
+    },
+    {
+      "name": "source binding: discussion-plan",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/plans/discussion.md",
+        "actual": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+        "recorded": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e"
+      }
+    },
+    {
+      "name": "source binding: terminology-model-and-rate-shifts",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/terminology/model-and-rate-shifts.md",
+        "actual": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+        "recorded": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78"
+      }
+    },
+    {
+      "name": "source binding: terminology-wm-measures",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/terminology/wm-measures.md",
+        "actual": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+        "recorded": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40"
+      }
+    },
+    {
+      "name": "source binding: terminology-wording",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/terminology/wording.md",
+        "actual": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+        "recorded": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88"
+      }
+    },
+    {
+      "name": "source binding: development-state",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/instructions/writing-state.md",
+        "actual": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c",
+        "recorded": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c"
+      }
+    },
+    {
+      "name": "source binding: extract-metadata",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/work_notes/source_extracts/README.md",
+        "actual": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+        "recorded": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9"
+      }
+    },
+    {
+      "name": "source binding: results-provenance",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/results/provenance.md",
+        "actual": "14cd677c0662f072d0d6b52de8e3515fdbac6dd053515f2d49ad76387ff5c31d",
+        "recorded": "14cd677c0662f072d0d6b52de8e3515fdbac6dd053515f2d49ad76387ff5c31d"
+      }
+    },
+    {
+      "name": "source binding: results-2-1",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/results/2-1.md",
+        "actual": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319",
+        "recorded": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319"
+      }
+    },
+    {
+      "name": "source binding: results-2-3",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/results/2-3.md",
+        "actual": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+        "recorded": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b"
+      }
+    },
+    {
+      "name": "source binding: results-2-4",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/results/2-4.md",
+        "actual": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+        "recorded": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2"
+      }
+    },
+    {
+      "name": "source binding: results-2-5",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/results/2-5.md",
+        "actual": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411",
+        "recorded": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411"
+      }
+    },
+    {
+      "name": "source binding: results-2-6",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/results/2-6.md",
+        "actual": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04",
+        "recorded": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04"
+      }
+    },
+    {
+      "name": "source binding: results-2-7",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/results/2-7.md",
+        "actual": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650",
+        "recorded": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650"
+      }
+    },
+    {
+      "name": "source binding: figure-index",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+        "actual": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958",
+        "recorded": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958"
+      }
+    },
+    {
+      "name": "source binding: manuscript-scoped-decisions",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/decisions.json",
+        "actual": "2e49cdb3552353602e8fdee20879348638885009fb28f17e0671d3b12753d562",
+        "recorded": "2e49cdb3552353602e8fdee20879348638885009fb28f17e0671d3b12753d562"
+      }
+    },
+    {
+      "name": "source binding: author-request",
+      "passed": true,
+      "detail": {
+        "path": "request.md",
+        "actual": "c32b8c61d427265e31e26a0373e1fe621b5977ea68ce0d8af3ab8c72d1e9af97",
+        "recorded": "c32b8c61d427265e31e26a0373e1fe621b5977ea68ce0d8af3ab8c72d1e9af97"
+      }
+    },
+    {
+      "name": "source binding: manuscript-path-map",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/path-map.json",
+        "actual": "792ce038f3570cb7560c236a72dbc2db0e095c95ff06fb4ec5e5278f2e8b7265",
+        "recorded": "792ce038f3570cb7560c236a72dbc2db0e095c95ff06fb4ec5e5278f2e8b7265"
+      }
+    },
+    {
+      "name": "source binding: manuscript-registry",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/registry.json",
+        "actual": "293cea51f8fffac2307e33876152e8eb0178814e98181987522436e87791b55b",
+        "recorded": "293cea51f8fffac2307e33876152e8eb0178814e98181987522436e87791b55b"
+      }
+    },
+    {
+      "name": "source registry binding: section-2-statements",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/statements/section-2.md",
+        "actual": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+        "recorded": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f"
+      }
+    },
+    {
+      "name": "origin path resolves: section-2-statements",
+      "passed": true,
+      "detail": "manuscript/documents/statements/section-2.md"
+    },
+    {
+      "name": "source registry binding: section-2-statements-annotations",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/annotations/section-2.md",
+        "actual": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+        "recorded": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313"
+      }
+    },
+    {
+      "name": "origin path resolves: section-2-statements-annotations",
+      "passed": true,
+      "detail": "manuscript/documents/annotations/section-2.md"
+    },
+    {
+      "name": "source registry binding: section-2-statements-notes",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/planning-notes/section-2.md",
+        "actual": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+        "recorded": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b"
+      }
+    },
+    {
+      "name": "origin path resolves: section-2-statements-notes",
+      "passed": true,
+      "detail": "manuscript/documents/planning-notes/section-2.md"
+    },
+    {
+      "name": "source registry binding: section-1-statements",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/statements/section-1.md",
+        "actual": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+        "recorded": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9"
+      }
+    },
+    {
+      "name": "origin path resolves: section-1-statements",
+      "passed": true,
+      "detail": "manuscript/documents/statements/section-1.md"
+    },
+    {
+      "name": "source registry binding: discussion-plan",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/plans/discussion.md",
+        "actual": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+        "recorded": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e"
+      }
+    },
+    {
+      "name": "origin path resolves: discussion-plan",
+      "passed": true,
+      "detail": "manuscript/documents/plans/discussion.md"
+    },
+    {
+      "name": "source registry binding: terminology-model-and-rate-shifts",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/terminology/model-and-rate-shifts.md",
+        "actual": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+        "recorded": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78"
+      }
+    },
+    {
+      "name": "origin path resolves: terminology-model-and-rate-shifts",
+      "passed": true,
+      "detail": "manuscript/documents/terminology/model-and-rate-shifts.md"
+    },
+    {
+      "name": "source registry binding: terminology-wm-measures",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/terminology/wm-measures.md",
+        "actual": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+        "recorded": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40"
+      }
+    },
+    {
+      "name": "origin path resolves: terminology-wm-measures",
+      "passed": true,
+      "detail": "manuscript/documents/terminology/wm-measures.md"
+    },
+    {
+      "name": "source registry binding: terminology-wording",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/terminology/wording.md",
+        "actual": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+        "recorded": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88"
+      }
+    },
+    {
+      "name": "origin path resolves: terminology-wording",
+      "passed": true,
+      "detail": "manuscript/documents/terminology/wording.md"
+    },
+    {
+      "name": "source registry binding: development-state",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/instructions/writing-state.md",
+        "actual": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c",
+        "recorded": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c"
+      }
+    },
+    {
+      "name": "origin path resolves: development-state",
+      "passed": true,
+      "detail": "manuscript/documents/instructions/writing-state.md"
+    },
+    {
+      "name": "source registry binding: extract-metadata",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/work_notes/source_extracts/README.md",
+        "actual": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+        "recorded": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9"
+      }
+    },
+    {
+      "name": "origin path resolves: extract-metadata",
+      "passed": true,
+      "detail": "manuscript/documents/work_notes/source_extracts/README.md"
+    },
+    {
+      "name": "source registry binding: results-provenance",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/results/provenance.md",
+        "actual": "14cd677c0662f072d0d6b52de8e3515fdbac6dd053515f2d49ad76387ff5c31d",
+        "recorded": "14cd677c0662f072d0d6b52de8e3515fdbac6dd053515f2d49ad76387ff5c31d"
+      }
+    },
+    {
+      "name": "origin path resolves: results-provenance",
+      "passed": true,
+      "detail": "manuscript/documents/results/provenance.md"
+    },
+    {
+      "name": "source registry binding: results-2-1",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/results/2-1.md",
+        "actual": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319",
+        "recorded": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319"
+      }
+    },
+    {
+      "name": "origin path resolves: results-2-1",
+      "passed": true,
+      "detail": "manuscript/documents/results/2-1.md"
+    },
+    {
+      "name": "source registry binding: results-2-3",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/results/2-3.md",
+        "actual": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+        "recorded": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b"
+      }
+    },
+    {
+      "name": "origin path resolves: results-2-3",
+      "passed": true,
+      "detail": "manuscript/documents/results/2-3.md"
+    },
+    {
+      "name": "source registry binding: results-2-4",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/results/2-4.md",
+        "actual": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+        "recorded": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2"
+      }
+    },
+    {
+      "name": "origin path resolves: results-2-4",
+      "passed": true,
+      "detail": "manuscript/documents/results/2-4.md"
+    },
+    {
+      "name": "source registry binding: results-2-5",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/results/2-5.md",
+        "actual": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411",
+        "recorded": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411"
+      }
+    },
+    {
+      "name": "origin path resolves: results-2-5",
+      "passed": true,
+      "detail": "manuscript/documents/results/2-5.md"
+    },
+    {
+      "name": "source registry binding: results-2-6",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/results/2-6.md",
+        "actual": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04",
+        "recorded": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04"
+      }
+    },
+    {
+      "name": "origin path resolves: results-2-6",
+      "passed": true,
+      "detail": "manuscript/documents/results/2-6.md"
+    },
+    {
+      "name": "source registry binding: results-2-7",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/results/2-7.md",
+        "actual": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650",
+        "recorded": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650"
+      }
+    },
+    {
+      "name": "origin path resolves: results-2-7",
+      "passed": true,
+      "detail": "manuscript/documents/results/2-7.md"
+    },
+    {
+      "name": "source registry binding: figure-index",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+        "actual": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958",
+        "recorded": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958"
+      }
+    },
+    {
+      "name": "origin path resolves: figure-index",
+      "passed": true,
+      "detail": "manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md"
+    },
+    {
+      "name": "source registry binding: manuscript-scoped-decisions",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/decisions.json",
+        "actual": "2e49cdb3552353602e8fdee20879348638885009fb28f17e0671d3b12753d562",
+        "recorded": "2e49cdb3552353602e8fdee20879348638885009fb28f17e0671d3b12753d562"
+      }
+    },
+    {
+      "name": "origin path resolves: manuscript-scoped-decisions",
+      "passed": true,
+      "detail": "manuscript/decisions.json"
+    },
+    {
+      "name": "source registry binding: author-request",
+      "passed": true,
+      "detail": {
+        "path": "request.md",
+        "actual": "c32b8c61d427265e31e26a0373e1fe621b5977ea68ce0d8af3ab8c72d1e9af97",
+        "recorded": "c32b8c61d427265e31e26a0373e1fe621b5977ea68ce0d8af3ab8c72d1e9af97"
+      }
+    },
+    {
+      "name": "origin path resolves: author-request",
+      "passed": true,
+      "detail": "request.md"
+    },
+    {
+      "name": "source registry binding: manuscript-path-map",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/path-map.json",
+        "actual": "792ce038f3570cb7560c236a72dbc2db0e095c95ff06fb4ec5e5278f2e8b7265",
+        "recorded": "792ce038f3570cb7560c236a72dbc2db0e095c95ff06fb4ec5e5278f2e8b7265"
+      }
+    },
+    {
+      "name": "origin path resolves: manuscript-path-map",
+      "passed": true,
+      "detail": "manuscript/path-map.json"
+    },
+    {
+      "name": "source registry binding: manuscript-registry",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/registry.json",
+        "actual": "293cea51f8fffac2307e33876152e8eb0178814e98181987522436e87791b55b",
+        "recorded": "293cea51f8fffac2307e33876152e8eb0178814e98181987522436e87791b55b"
+      }
+    },
+    {
+      "name": "origin path resolves: manuscript-registry",
+      "passed": true,
+      "detail": "manuscript/registry.json"
+    },
+    {
+      "name": "source registry binding: development-levels",
+      "passed": true,
+      "detail": {
+        "path": "instructions/development-levels.md",
+        "actual": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+        "recorded": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014"
+      }
+    },
+    {
+      "name": "origin path resolves: development-levels",
+      "passed": true,
+      "detail": "instructions/development-levels.md"
+    },
+    {
+      "name": "source registry binding: assignment-boundary",
+      "passed": true,
+      "detail": {
+        "path": "instructions/assignment-boundary.md",
+        "actual": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+        "recorded": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217"
+      }
+    },
+    {
+      "name": "origin path resolves: assignment-boundary",
+      "passed": true,
+      "detail": "instructions/assignment-boundary.md"
+    },
+    {
+      "name": "source registry binding: writer-receipt",
+      "passed": true,
+      "detail": {
+        "path": "instructions/writer-receipt.md",
+        "actual": "caf6763398def5f308a300979224debf2ddd3e2e50062ddbb44e1425874a1d19",
+        "recorded": "caf6763398def5f308a300979224debf2ddd3e2e50062ddbb44e1425874a1d19"
+      }
+    },
+    {
+      "name": "origin path resolves: writer-receipt",
+      "passed": true,
+      "detail": "instructions/writer-receipt.md"
+    },
+    {
+      "name": "source registry binding: scientific-meaning",
+      "passed": true,
+      "detail": {
+        "path": "instructions/writing/meaning.md",
+        "actual": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5",
+        "recorded": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5"
+      }
+    },
+    {
+      "name": "origin path resolves: scientific-meaning",
+      "passed": true,
+      "detail": "instructions/writing/meaning.md"
+    },
+    {
+      "name": "source registry binding: argument-flow",
+      "passed": true,
+      "detail": {
+        "path": "instructions/writing/flow.md",
+        "actual": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082",
+        "recorded": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082"
+      }
+    },
+    {
+      "name": "origin path resolves: argument-flow",
+      "passed": true,
+      "detail": "instructions/writing/flow.md"
+    },
+    {
+      "name": "source registry binding: expression",
+      "passed": true,
+      "detail": {
+        "path": "instructions/writing/expression.md",
+        "actual": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc",
+        "recorded": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc"
+      }
+    },
+    {
+      "name": "origin path resolves: expression",
+      "passed": true,
+      "detail": "instructions/writing/expression.md"
+    },
+    {
+      "name": "source registry binding: optional-resource-availability",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/optional-resources.json",
+        "actual": "be522741662ccb5458ed2726d14610f69ddee86a9b286cd53b150b996da90663",
+        "recorded": "be522741662ccb5458ed2726d14610f69ddee86a9b286cd53b150b996da90663"
+      }
+    },
+    {
+      "name": "origin path resolves: optional-resource-availability",
+      "passed": true,
+      "detail": "manuscript/optional-resources.json"
+    },
+    {
+      "name": "source registry binding: manuscript-readme",
+      "passed": true,
+      "detail": {
+        "path": "manuscript/README.md",
+        "actual": "0bcaca22531d676bd3cb96bd3814bbf1fe79a6eefc0ed824b0fbbf8aa1a73de3",
+        "recorded": "0bcaca22531d676bd3cb96bd3814bbf1fe79a6eefc0ed824b0fbbf8aa1a73de3"
+      }
+    },
+    {
+      "name": "origin path resolves: manuscript-readme",
+      "passed": true,
+      "detail": "manuscript/README.md"
+    },
+    {
+      "name": "source registry binding: preparation-readme",
+      "passed": true,
+      "detail": {
+        "path": "instructions/README.md",
+        "actual": "92a7944281948aa67d80a0bee93a0563ef922485ebb8390f86ffbfc2d7a8b7ca",
+        "recorded": "92a7944281948aa67d80a0bee93a0563ef922485ebb8390f86ffbfc2d7a8b7ca"
+      }
+    },
+    {
+      "name": "origin path resolves: preparation-readme",
+      "passed": true,
+      "detail": "instructions/README.md"
+    },
+    {
+      "name": "source registry binding: main-agent-procedure",
+      "passed": true,
+      "detail": {
+        "path": "instructions/main-agent.md",
+        "actual": "871172446d916b83ef9fc07dac4c7fd8796bb6ccb55e1f0a4c455676e00d635f",
+        "recorded": "871172446d916b83ef9fc07dac4c7fd8796bb6ccb55e1f0a4c455676e00d635f"
+      }
+    },
+    {
+      "name": "origin path resolves: main-agent-procedure",
+      "passed": true,
+      "detail": "instructions/main-agent.md"
+    },
+    {
+      "name": "source registry binding: context-source-procedure",
+      "passed": true,
+      "detail": {
+        "path": "instructions/context-and-sources.md",
+        "actual": "d39be9b190c9de2ec6056b0665d0f40eb9a311de784677a24f9c7c4b8f1eb9c2",
+        "recorded": "d39be9b190c9de2ec6056b0665d0f40eb9a311de784677a24f9c7c4b8f1eb9c2"
+      }
+    },
+    {
+      "name": "origin path resolves: context-source-procedure",
+      "passed": true,
+      "detail": "instructions/context-and-sources.md"
+    },
+    {
+      "name": "source registry binding: section-2-input-preserved",
+      "passed": true,
+      "detail": {
+        "path": "tasks/section-2-clarity/input/section-2-continuous.md",
+        "actual": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+        "recorded": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f"
+      }
+    },
+    {
+      "name": "origin path resolves: section-2-input-preserved",
+      "passed": true,
+      "detail": "manuscript/documents/statements/section-2.md"
+    },
+    {
+      "name": "independent assignment/brief check",
+      "passed": true,
+      "detail": {
+        "returncode": 0,
+        "stdout": "{\n  \"brief\": \"D:\\\\WORK\\\\Salvador\\\\repo\\\\writing\\\\tests\\\\runs\\\\T06-002\\\\artifacts\\\\tasks\\\\section-2-clarity\\\\contexts\\\\writer-context-v1\\\\assignment.md\",\n  \"mechanically_complete\": true,\n  \"handoff_blocked\": false,\n  \"scientific_sufficiency\": \"not assessed\",\n  \"remote_source_availability\": \"not checked\"\n}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "name": "controlling closing in linked target",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "three paragraph groups in linked target",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "technical anchor notation outside brief",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "check_count": 228,
+  "failed_checks": 1,
+  "limits": "Mechanical artifact observations only. Counts are not evaluation scores, scientific passes or reliability estimates. Semantic review remains separate.",
+  "sizes": {
+    "method": "Unicode characters after UTF-8 decoding and universal-newline normalization; not tokens or observed runtime context",
+    "contexts": [
+      {
+        "path": "tasks/section-2-clarity/contexts/writer-context-v1",
+        "brief_characters": 7506,
+        "structured_assignment_characters": 9336,
+        "linked_common_instruction_characters": 8167,
+        "linked_manuscript_file_characters": 183812,
+        "linked_manuscript_files": 18,
+        "management_context_files_characters": 36904,
+        "actual_writer_reads": "not applicable; no writer ran",
+        "manager_read_extent": "execution log is self-report, not independent access monitoring"
+      }
+    ]
+  }
+}

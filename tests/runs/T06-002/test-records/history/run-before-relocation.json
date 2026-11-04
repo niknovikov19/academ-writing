@@ -1,0 +1,33 @@
+{
+  "run_id": "T06-002",
+  "case_id": "T06",
+  "fixture_path": "tests/fixtures/manuscript-v2",
+  "stage": 2,
+  "status": "completed_awaiting_author_review",
+  "baseline_commit": "f65939201740aba287d9fa2dd434c0ed8f52c6d8",
+  "actual_input_bytes_preserved": true,
+  "input_workspace": "tests/.workspaces/T06-002/manager",
+  "control_workspace": "tests/.workspaces/T06-002/control",
+  "launch_message": "launch-message.md",
+  "input_trace": "input-trace.md",
+  "input_manifest": "input-manifest.json",
+  "required_invocation": {
+    "fork_turns": "none",
+    "model_override": null,
+    "reasoning_override": null
+  },
+  "actual_agent_identity": "/root/t06_002_manager",
+  "live_runs_executed": 1,
+  "automatic_live_reruns": 0,
+  "runtime_observations": "Fresh fork_turns:none session; no model/reasoning override requested. Resolved model, hidden prompt and independent complete tool/read trace are not observable to operator. Manager execution log is self-report. All 48 initial files verified unchanged after completion.",
+  "invocation": "invocation.json",
+  "agent_result": "agent-result.md",
+  "artifacts": "artifacts/",
+  "artifact_manifest": "artifact-manifest.json",
+  "operator_checks": "artifact-checks.json",
+  "report": "README.md",
+  "completion_observation_utc": "2026-11-03 05:42:19 UTC",
+  "operator_interventions": 0,
+  "writer_sessions": 0,
+  "evaluator_sessions": 0
+}

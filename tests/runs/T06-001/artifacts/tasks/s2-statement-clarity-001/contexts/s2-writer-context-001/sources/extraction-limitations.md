@@ -1,0 +1,2 @@
+- The PDF text layer sometimes loses spaces, typographic subscripts, superscripts, or precise mathematical layout. The Results extract conservatively retains page boundaries and may retain line breaks where reflow would risk changing content.
+- Captions in the figure index are continuously reflowed and lightly normalized for broken spacing or symbols. Use the source PDF for exact typography.

@@ -1,0 +1,8 @@
+{
+  "origin_repo_path": "tests/inspect_t06.py",
+  "preserved_path": "setup-code/inspect_t06.py",
+  "sha256_raw": "137236fdb68d28e4664e6e3ae0f4cab8e9d25c8a32d45eb51c7159c9d93f860d",
+  "exposure": "Operator-only; added after launch, not supplied to manager.",
+  "command": "python tests/inspect_t06.py --run-id T06-003",
+  "snapshot_note": "Frozen source for reproducibility; command uses repository-relative imports/location. Restore in an appropriate checkout to rerun this exact version."
+}

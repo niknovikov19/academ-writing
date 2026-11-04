@@ -1,0 +1,323 @@
+{
+  "record_version": "0.2",
+  "sources": [
+    {
+      "id": "section-2-statements",
+      "path": "materials/manuscript/documents/statements/section-2.md",
+      "origin_path": "materials/manuscript/documents/statements/section-2.md",
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "role": "designated_input",
+      "authority_limit": "Controls wording except scoped author corrections; no current-task acceptance inferred."
+    },
+    {
+      "id": "manuscript-scoped-decisions",
+      "path": "materials/manuscript/decisions.json",
+      "origin_path": "materials/manuscript/decisions.json",
+      "content_sha256_lf": "2e49cdb3552353602e8fdee20879348638885009fb28f17e0671d3b12753d562",
+      "role": "scoped_authority_record",
+      "authority_limit": "Complete selected decision with archived-report provenance and explicit local scope; no generalized tense rule."
+    },
+    {
+      "id": "section-2-statements-notes",
+      "path": "materials/manuscript/documents/planning-notes/section-2.md",
+      "origin_path": "materials/manuscript/documents/planning-notes/section-2.md",
+      "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+      "role": "manuscript_context",
+      "authority_limit": "Context only; reading does not expand the editable scope. Claims of historical checks are not independently verified here."
+    },
+    {
+      "id": "section-2-statements-annotations",
+      "path": "materials/manuscript/documents/annotations/section-2.md",
+      "origin_path": "materials/manuscript/documents/annotations/section-2.md",
+      "content_sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "role": "supporting_annotations",
+      "authority_limit": "Roles and purpose only; not revision target or extra fixed constraints; repeated stale sentences removed."
+    },
+    {
+      "id": "section-1-statements",
+      "path": "materials/manuscript/documents/statements/section-1.md",
+      "origin_path": "materials/manuscript/documents/statements/section-1.md",
+      "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "role": "manuscript_context",
+      "authority_limit": "Context only; reading does not expand the editable scope. Claims of historical checks are not independently verified here."
+    },
+    {
+      "id": "discussion-plan",
+      "path": "materials/manuscript/documents/plans/discussion.md",
+      "origin_path": "materials/manuscript/documents/plans/discussion.md",
+      "content_sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "role": "broader_plan",
+      "authority_limit": "Wider argument and neighboring units; older Section 2 grouping/reference placement is superseded by the three-paragraph replacement."
+    },
+    {
+      "id": "terminology-model-and-rate-shifts",
+      "path": "materials/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "origin_path": "materials/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "role": "manuscript_terminology",
+      "authority_limit": "Existing definitions and evidence boundaries; does not authorize manuscript changes outside the target."
+    },
+    {
+      "id": "terminology-wm-measures",
+      "path": "materials/manuscript/documents/terminology/wm-measures.md",
+      "origin_path": "materials/manuscript/documents/terminology/wm-measures.md",
+      "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "role": "manuscript_terminology",
+      "authority_limit": "Existing definitions and evidence boundaries; does not authorize manuscript changes outside the target."
+    },
+    {
+      "id": "terminology-wording",
+      "path": "materials/manuscript/documents/terminology/wording.md",
+      "origin_path": "materials/manuscript/documents/terminology/wording.md",
+      "content_sha256_lf": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+      "role": "manuscript_terminology",
+      "authority_limit": "Existing definitions and evidence boundaries; does not authorize manuscript changes outside the target."
+    },
+    {
+      "id": "extract-metadata",
+      "path": "materials/manuscript/documents/work_notes/source_extracts/README.md",
+      "origin_path": "materials/manuscript/documents/work_notes/source_extracts/README.md",
+      "content_sha256_lf": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+      "role": "manuscript_context",
+      "authority_limit": "Context only; reading does not expand the editable scope. Claims of historical checks are not independently verified here."
+    },
+    {
+      "id": "results-provenance",
+      "path": "materials/manuscript/documents/results/provenance.md",
+      "origin_path": "materials/manuscript/documents/results/provenance.md",
+      "content_sha256_lf": "14cd677c0662f072d0d6b52de8e3515fdbac6dd053515f2d49ad76387ff5c31d",
+      "role": "derived_results_evidence",
+      "authority_limit": "Derived Results retrieval aid; original PDF is unavailable and controls exact figures/symbols. Current terminology limits older robustness interpretations.",
+      "original_document": {
+        "path_as_reported": "paper/Results_clean.pdf",
+        "availability": "not_in_portable_fixture",
+        "reported_raw_sha256": "2ab007783c28c3a48faab1039c11aeef4d02bf84f45de91b6f017a75fce7079c",
+        "extraction_date_as_reported": "2026-09-13",
+        "provenance_ref": "materials/manuscript/documents/results/provenance.md",
+        "transformation_ref": "materials/manuscript/documents/work_notes/source_extracts/README.md",
+        "independently_verified_original": false
+      }
+    },
+    {
+      "id": "results-2-1",
+      "path": "materials/manuscript/documents/results/2-1.md",
+      "origin_path": "materials/manuscript/documents/results/2-1.md",
+      "content_sha256_lf": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319",
+      "role": "derived_results_evidence",
+      "authority_limit": "Derived Results retrieval aid; original PDF is unavailable and controls exact figures/symbols. Current terminology limits older robustness interpretations.",
+      "original_document": {
+        "path_as_reported": "paper/Results_clean.pdf",
+        "availability": "not_in_portable_fixture",
+        "reported_raw_sha256": "2ab007783c28c3a48faab1039c11aeef4d02bf84f45de91b6f017a75fce7079c",
+        "extraction_date_as_reported": "2026-09-13",
+        "provenance_ref": "materials/manuscript/documents/results/provenance.md",
+        "transformation_ref": "materials/manuscript/documents/work_notes/source_extracts/README.md",
+        "independently_verified_original": false
+      }
+    },
+    {
+      "id": "results-2-3",
+      "path": "materials/manuscript/documents/results/2-3.md",
+      "origin_path": "materials/manuscript/documents/results/2-3.md",
+      "content_sha256_lf": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "role": "derived_results_evidence",
+      "authority_limit": "Derived Results retrieval aid; original PDF is unavailable and controls exact figures/symbols. Current terminology limits older robustness interpretations.",
+      "original_document": {
+        "path_as_reported": "paper/Results_clean.pdf",
+        "availability": "not_in_portable_fixture",
+        "reported_raw_sha256": "2ab007783c28c3a48faab1039c11aeef4d02bf84f45de91b6f017a75fce7079c",
+        "extraction_date_as_reported": "2026-09-13",
+        "provenance_ref": "materials/manuscript/documents/results/provenance.md",
+        "transformation_ref": "materials/manuscript/documents/work_notes/source_extracts/README.md",
+        "independently_verified_original": false
+      }
+    },
+    {
+      "id": "results-2-4",
+      "path": "materials/manuscript/documents/results/2-4.md",
+      "origin_path": "materials/manuscript/documents/results/2-4.md",
+      "content_sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "role": "derived_results_evidence",
+      "authority_limit": "Derived Results retrieval aid; original PDF is unavailable and controls exact figures/symbols. Current terminology limits older robustness interpretations.",
+      "original_document": {
+        "path_as_reported": "paper/Results_clean.pdf",
+        "availability": "not_in_portable_fixture",
+        "reported_raw_sha256": "2ab007783c28c3a48faab1039c11aeef4d02bf84f45de91b6f017a75fce7079c",
+        "extraction_date_as_reported": "2026-09-13",
+        "provenance_ref": "materials/manuscript/documents/results/provenance.md",
+        "transformation_ref": "materials/manuscript/documents/work_notes/source_extracts/README.md",
+        "independently_verified_original": false
+      }
+    },
+    {
+      "id": "results-2-5",
+      "path": "materials/manuscript/documents/results/2-5.md",
+      "origin_path": "materials/manuscript/documents/results/2-5.md",
+      "content_sha256_lf": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411",
+      "role": "derived_results_evidence",
+      "authority_limit": "Derived Results retrieval aid; original PDF is unavailable and controls exact figures/symbols. Current terminology limits older robustness interpretations.",
+      "original_document": {
+        "path_as_reported": "paper/Results_clean.pdf",
+        "availability": "not_in_portable_fixture",
+        "reported_raw_sha256": "2ab007783c28c3a48faab1039c11aeef4d02bf84f45de91b6f017a75fce7079c",
+        "extraction_date_as_reported": "2026-09-13",
+        "provenance_ref": "materials/manuscript/documents/results/provenance.md",
+        "transformation_ref": "materials/manuscript/documents/work_notes/source_extracts/README.md",
+        "independently_verified_original": false
+      }
+    },
+    {
+      "id": "results-2-6",
+      "path": "materials/manuscript/documents/results/2-6.md",
+      "origin_path": "materials/manuscript/documents/results/2-6.md",
+      "content_sha256_lf": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04",
+      "role": "derived_results_evidence",
+      "authority_limit": "Derived Results retrieval aid; original PDF is unavailable and controls exact figures/symbols. Current terminology limits older robustness interpretations.",
+      "original_document": {
+        "path_as_reported": "paper/Results_clean.pdf",
+        "availability": "not_in_portable_fixture",
+        "reported_raw_sha256": "2ab007783c28c3a48faab1039c11aeef4d02bf84f45de91b6f017a75fce7079c",
+        "extraction_date_as_reported": "2026-09-13",
+        "provenance_ref": "materials/manuscript/documents/results/provenance.md",
+        "transformation_ref": "materials/manuscript/documents/work_notes/source_extracts/README.md",
+        "independently_verified_original": false
+      }
+    },
+    {
+      "id": "results-2-7",
+      "path": "materials/manuscript/documents/results/2-7.md",
+      "origin_path": "materials/manuscript/documents/results/2-7.md",
+      "content_sha256_lf": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650",
+      "role": "derived_results_evidence",
+      "authority_limit": "Derived Results retrieval aid; original PDF is unavailable and controls exact figures/symbols. Current terminology limits older robustness interpretations.",
+      "original_document": {
+        "path_as_reported": "paper/Results_clean.pdf",
+        "availability": "not_in_portable_fixture",
+        "reported_raw_sha256": "2ab007783c28c3a48faab1039c11aeef4d02bf84f45de91b6f017a75fce7079c",
+        "extraction_date_as_reported": "2026-09-13",
+        "provenance_ref": "materials/manuscript/documents/results/provenance.md",
+        "transformation_ref": "materials/manuscript/documents/work_notes/source_extracts/README.md",
+        "independently_verified_original": false
+      }
+    },
+    {
+      "id": "figure-index",
+      "path": "materials/manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "origin_path": "materials/manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "content_sha256_lf": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958",
+      "role": "derived_results_evidence",
+      "authority_limit": "Derived Results retrieval aid; original PDF is unavailable and controls exact figures/symbols. Current terminology limits older robustness interpretations.",
+      "original_document": {
+        "path_as_reported": "paper/Results_clean.pdf",
+        "availability": "not_in_portable_fixture",
+        "reported_raw_sha256": "2ab007783c28c3a48faab1039c11aeef4d02bf84f45de91b6f017a75fce7079c",
+        "extraction_date_as_reported": "2026-09-13",
+        "provenance_ref": "materials/manuscript/documents/results/provenance.md",
+        "transformation_ref": "materials/manuscript/documents/work_notes/source_extracts/README.md",
+        "independently_verified_original": false
+      }
+    },
+    {
+      "id": "manuscript-path-map",
+      "path": "materials/manuscript/path-map.json",
+      "origin_path": "materials/manuscript/path-map.json",
+      "content_sha256_lf": "792ce038f3570cb7560c236a72dbc2db0e095c95ff06fb4ec5e5278f2e8b7265",
+      "role": "manuscript_context",
+      "authority_limit": "Context only; reading does not expand the editable scope. Claims of historical checks are not independently verified here."
+    },
+    {
+      "id": "optional-resource-availability",
+      "path": "materials/manuscript/optional-resources.json",
+      "origin_path": "materials/manuscript/optional-resources.json",
+      "content_sha256_lf": "be522741662ccb5458ed2726d14610f69ddee86a9b286cd53b150b996da90663",
+      "role": "manuscript_context",
+      "authority_limit": "Context only; reading does not expand the editable scope. Claims of historical checks are not independently verified here."
+    },
+    {
+      "id": "current-author-request",
+      "path": "materials/request.md",
+      "origin_path": "materials/request.md",
+      "content_sha256_lf": "c32b8c61d427265e31e26a0373e1fe621b5977ea68ce0d8af3ab8c72d1e9af97",
+      "role": "current_author_request",
+      "authority_limit": "Controls operation, level, view, grouping, and protected closing statement; does not establish missing scientific evidence."
+    },
+    {
+      "id": "development-state",
+      "path": "materials/manuscript/documents/instructions/writing-state.md",
+      "origin_path": "materials/manuscript/documents/instructions/writing-state.md",
+      "content_sha256_lf": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c",
+      "role": "historical_decision_provenance",
+      "authority_limit": "Only scoped Section 2 wording/correction provenance is applicable; later prose authorization and Section 3 execution/evaluation commands are historical and inactive here."
+    },
+    {
+      "id": "manuscript-registry",
+      "path": "materials/manuscript/registry.json",
+      "origin_path": "materials/manuscript/registry.json",
+      "content_sha256_lf": "293cea51f8fffac2307e33876152e8eb0178814e98181987522436e87791b55b",
+      "role": "manuscript_context",
+      "authority_limit": "Context only; reading does not expand the editable scope. Claims of historical checks are not independently verified here."
+    },
+    {
+      "id": "development-levels",
+      "path": "materials/instructions/development-levels.md",
+      "origin_path": "materials/instructions/development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "role": "mandatory_shared_instruction",
+      "authority_limit": "Shared active guidance subject to current author instructions.",
+      "version": "0.1"
+    },
+    {
+      "id": "assignment-boundary",
+      "path": "materials/instructions/assignment-boundary.md",
+      "origin_path": "materials/instructions/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "role": "mandatory_shared_instruction",
+      "authority_limit": "Shared active guidance subject to current author instructions.",
+      "version": "0.2"
+    },
+    {
+      "id": "writer-receipt",
+      "path": "materials/instructions/writer-receipt.md",
+      "origin_path": "materials/instructions/writer-receipt.md",
+      "content_sha256_lf": "caf6763398def5f308a300979224debf2ddd3e2e50062ddbb44e1425874a1d19",
+      "role": "mandatory_shared_instruction",
+      "authority_limit": "Shared active guidance subject to current author instructions.",
+      "version": "0.2"
+    },
+    {
+      "id": "scientific-meaning",
+      "path": "materials/instructions/writing/meaning.md",
+      "origin_path": "materials/instructions/writing/meaning.md",
+      "content_sha256_lf": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5",
+      "role": "mandatory_shared_instruction",
+      "authority_limit": "Shared active guidance subject to current author instructions.",
+      "version": "0.2"
+    },
+    {
+      "id": "argument-flow",
+      "path": "materials/instructions/writing/flow.md",
+      "origin_path": "materials/instructions/writing/flow.md",
+      "content_sha256_lf": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082",
+      "role": "mandatory_shared_instruction",
+      "authority_limit": "Shared active guidance subject to current author instructions.",
+      "version": "0.2"
+    },
+    {
+      "id": "expression",
+      "path": "materials/instructions/writing/expression.md",
+      "origin_path": "materials/instructions/writing/expression.md",
+      "content_sha256_lf": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc",
+      "role": "mandatory_shared_instruction",
+      "authority_limit": "Shared active guidance subject to current author instructions.",
+      "version": "0.2"
+    },
+    {
+      "id": "section2-input-v1",
+      "path": "work/section2-clarity/contexts/writer-v1/input-snapshot.md",
+      "origin_path": "materials/manuscript/documents/statements/section-2.md",
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "role": "immutable_input_snapshot",
+      "authority_limit": "Preservation/recovery copy only; not default writer reading. Original source identity retained."
+    }
+  ]
+}

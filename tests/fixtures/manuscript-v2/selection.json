@@ -1,0 +1,36 @@
+{
+  "fixture_version": "0.2",
+  "base_fixture": "tests/fixtures/manuscript-discovery-v1",
+  "base_manifest_sha256_lf": "00b1b1fee9b17b7ab90288b7bde1ef1e1b8affe1a6487a6e43efe636522e13bc",
+  "preparation": "Preserve v1; split statements from annotations, add preceding Section 1 and broad paragraph plan, organize shared Results and terminology. Transformations are versioned in fixture_v2.py and output manifest.",
+  "additional_sources": [
+    {
+      "id": "section-1-statements",
+      "title": "Discussion Section 1 statement plan",
+      "document_type": "statement_plan",
+      "path": "unused.md",
+      "archive_path": "_old/work_notes/plan_4_4_section_1_statements.md",
+      "archive_sha256": "1e9804e4a2c399086ede9f164b96cde111546b792739ea53954358c1eb95cd27",
+      "span": {
+        "start": "# Discussion Section 1 — statement plan\n",
+        "end": null
+      },
+      "snapshot": "source-inputs/section-1-statements.md",
+      "snapshot_sha256_lf": "1e9804e4a2c399086ede9f164b96cde111546b792739ea53954358c1eb95cd27"
+    },
+    {
+      "id": "discussion-plan",
+      "title": "Discussion paragraph plan",
+      "document_type": "paragraph_plan",
+      "path": "documents/plans/discussion.md",
+      "archive_path": "_old/work_notes/plan_4_4_enriched.md",
+      "archive_sha256": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "span": {
+        "start": "# Plan 4.4 — Evidence-enriched Discussion paragraph plan\n",
+        "end": null
+      },
+      "snapshot": "source-inputs/discussion-plan.md",
+      "snapshot_sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "original_root": "/D:/WORK/Salvador/repo/wm_osc_paper/",
+  "files": {
+    "work_notes/main_terminology.md": [
+      "terms-model",
+      "terms-protection"
+    ],
+    "work_notes/source_extracts/Results_clean_text.md": [
+      "results-loading"
+    ],
+    "work_notes/source_extracts/README.md": [
+      "extract-limitations"
+    ],
+    "work_notes/plan_4_4_section_2_statements.md": [
+      "s2-continuous",
+      "s2-annotated-p3"
+    ],
+    "instructions/writing-state.md": [
+      "s2-edit-record"
+    ]
+  }
+}

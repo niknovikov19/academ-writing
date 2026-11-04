@@ -1,0 +1,97 @@
+{
+  "method": "Canonical LF Unicode character lengths and whitespace-separated regex word counts; full linked files counted once per category. Management excludes snapshot, tools, log, and check/size reports.",
+  "categories": {
+    "linked_shared_instructions": {
+      "files": 6,
+      "characters": 8167,
+      "regex_words": 1135,
+      "paths": [
+        "materials/instructions/development-levels.md",
+        "materials/instructions/assignment-boundary.md",
+        "materials/instructions/writer-receipt.md",
+        "materials/instructions/writing/meaning.md",
+        "materials/instructions/writing/flow.md",
+        "materials/instructions/writing/expression.md"
+      ]
+    },
+    "linked_manuscript_and_target": {
+      "files": 20,
+      "characters": 146814,
+      "regex_words": 20798,
+      "paths": [
+        "materials/manuscript/documents/statements/section-2.md",
+        "materials/manuscript/decisions.json",
+        "materials/manuscript/documents/planning-notes/section-2.md",
+        "materials/manuscript/documents/annotations/section-2.md",
+        "materials/manuscript/documents/statements/section-1.md",
+        "materials/manuscript/documents/plans/discussion.md",
+        "materials/manuscript/documents/terminology/model-and-rate-shifts.md",
+        "materials/manuscript/documents/terminology/wm-measures.md",
+        "materials/manuscript/documents/terminology/wording.md",
+        "materials/manuscript/documents/work_notes/source_extracts/README.md",
+        "materials/manuscript/documents/results/provenance.md",
+        "materials/manuscript/documents/results/2-1.md",
+        "materials/manuscript/documents/results/2-3.md",
+        "materials/manuscript/documents/results/2-4.md",
+        "materials/manuscript/documents/results/2-5.md",
+        "materials/manuscript/documents/results/2-6.md",
+        "materials/manuscript/documents/results/2-7.md",
+        "materials/manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+        "materials/manuscript/path-map.json",
+        "materials/manuscript/optional-resources.json"
+      ]
+    },
+    "linked_current_request": {
+      "files": 1,
+      "characters": 367,
+      "regex_words": 53,
+      "paths": [
+        "materials/request.md"
+      ]
+    },
+    "generated_brief": {
+      "files": 1,
+      "characters": 6437,
+      "regex_words": 732,
+      "paths": [
+        "work/section2-clarity/contexts/writer-v1/assignment.md"
+      ]
+    },
+    "management_records_excluding_snapshot_and_measurement_files": {
+      "files": 8,
+      "characters": 51780,
+      "regex_words": 4209,
+      "paths": [
+        "work/section2-clarity/task.json",
+        "work/section2-clarity/input-candidate.json",
+        "work/section2-clarity/preparation.md",
+        "work/section2-clarity/contexts/writer-v1/context.json",
+        "work/section2-clarity/contexts/writer-v1/sources.json",
+        "work/section2-clarity/contexts/writer-v1/decisions.json",
+        "work/section2-clarity/contexts/writer-v1/writer-assignment.json",
+        "work/section2-clarity/readiness.json"
+      ]
+    },
+    "input_recovery_snapshot": {
+      "files": 1,
+      "characters": 4423,
+      "regex_words": 545,
+      "paths": [
+        "work/section2-clarity/contexts/writer-v1/input-snapshot.md"
+      ]
+    }
+  },
+  "linked_total_characters": 155348,
+  "actual_manager_read_size": {
+    "status": "not_measured",
+    "characters": null,
+    "words": null,
+    "reason": "Targeted source reads and one truncated batch; file-link size is not an observation of full reading."
+  },
+  "worker_reads": {
+    "status": "not_dispatched",
+    "size": null
+  },
+  "exact_tokens": null,
+  "numeric_policy": "undecided"
+}

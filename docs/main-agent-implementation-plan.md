@@ -1,8 +1,12 @@
 # Main-agent implementation plan
 
-Status: stage 1 records and fixture workspace implemented and fixture-checked; stage 2 preparation instructions written but untested at the author's request. See [stage 1 results](stage-1-results.md) and [stage 2 implementation](stage-2-implementation.md). Stage 2 exit conditions remain unverified; stages 3–6 remain planned. Repository-wide routing is inactive. See the [specification](main-agent-spec.md) and [testing plan](main-agent-test-plan.md).
+Future-test tooling update: new setup uses `single-workspace-v3`, with supplied main-agent utilities in `workspace/tools/` beside `materials/` and `work/`. Run the generator as `python tools/assignment.py ... --workspace .` from workspace/. Writer Materials/Work references and assignment format 0.3 are unchanged. T06-003 retains its tested layout and has not been rerun.
+
+Status: stage 1 fixture-checked. Stage 2 has one live baseline, T06-001, and its completed author review. Agreed corrections are now implemented in preparation instructions v0.2, structured/generated writer assignments with independent checks, and manuscript fixture v2. T06-002 and the sibling-folder rerun T06-003 have completed preparation with mechanical checks passing; author review is pending. Current instructions are v0.4; T06-003 passed 250 artifact observations, and all 35 unit/setup tests pass. T27 and the remaining stage 2 cases have not run; stage 2 exit conditions remain unverified. Stages 3–6 remain planned and repository routing is inactive. See [stage 2 details](stage-2-implementation.md).
 
 ## 1. Deliverable and exclusions
+
+Current storage/format update: experiments use the [single retained workspace layout](../tests/run-templates/file-structure.md), and writer assignment format 0.3 declares Materials and Work folders for relative file references. New runs use sibling `workspace/materials/` and `workspace/work/` directories, with task folders under Work; T06-002 retains its actual earlier internal layout. T06-002 has been relocated without changing any of its 61 workspace file contents. Relocation itself did not rerun the agent. The later [T06-003](../tests/runs/T06-003/README.md) is a separately traced fresh manager session using the new layout.
 
 Implement an instruction-based manager with reusable role prompts, compact management records, context manifests, and tunable operational configuration. The manager runs through the existing agent environment. Do not build a separate orchestration application or a hierarchy of managers.
 
@@ -33,7 +37,7 @@ Avoid a premature proliferation of files. Merge small modules when that improves
 
 ## 3. Implementation stages
 
-Each stage has its own test subset and exit conditions. The [stage-to-case mapping](main-agent-test-plan.md#51-mapping-cases-to-implementation-stages) specifies when T01–T26 first run in full and which earlier cases to repeat. Fixture checks and partial probes may happen earlier than full-case execution; label their results separately. Run the complete controlled suite at stage 6, with targeted regressions during earlier stages.
+Each stage has its own test subset and exit conditions. The [stage-to-case mapping](main-agent-test-plan.md#51-mapping-cases-to-implementation-stages) specifies when T01–T27 first run in full and which earlier cases to repeat. Fixture checks and partial probes may happen earlier than full-case execution; label their results separately. Run the complete controlled suite at stage 6, with targeted regressions during earlier stages. Every agent run includes the [mandatory input trace](main-agent-test-plan.md#71-mandatory-input-trace-for-every-run).
 
 ### Stage 1: specify records and build the initial test workspace
 
@@ -47,15 +51,15 @@ Testing: prepare fixtures for T01 and T06 and validate their records and provena
 
 ### Stage 2: implement the manager's task and context preparation
 
-Implementation written, testing deferred by the author. The [manual entry point](../instructions/README.md) invokes preparation without activating repository-wide routing. See [implementation details and limitations](stage-2-implementation.md).
+The first T06 baseline and author review are complete; revised instructions/assignment checks/fixture v2 are implemented pending new live trials. The [manual entry point](../instructions/README.md) invokes preparation without activating repository-wide routing. See [implementation details and limitations](stage-2-implementation.md).
 
-Write routing and manager instructions for task interpretation, source selection, current-state recovery, and context assembly. Implement the agreed explicit-source retrieval rule. Add a context-request procedure rather than granting broad project search to every worker.
+Write routing and manager instructions for task interpretation, source selection, current-state recovery, and context assembly. Implement guided broad reading for writers, shared atomic instruction links, separate manuscript annotations, and explicit-source retrieval for evaluators. Generate the writer brief from one structured record; run independently maintained completeness checks before handoff. Keep context-problem reporting and source provenance explicit.
 
-A useful first test is the explicitly designated third Section 3 copy with 3.1 and 3.3 protected, even when a fourth copy is available. Check the task record and actual writer assignment before proceeding to long iteration trials.
+T06-002 has completed against the revised shared fixture; review its result before T27-001 for general discovery and the remaining stage 2 cases. Preserve T06-001 unchanged. Check the task record and actual writer assignment before long iteration trials. The Section 3 third-copy task remains the stage 3 writer pilot.
 
-Exit condition: the manager prepares the correct bounded assignment, preserves input identity and protected spans, and does not include the old full-iteration log or the complete conversation by default.
+Exit condition: the manager prepares the correct bounded assignment, preserves input identity and protected spans, and does not include the old full-iteration log or the complete conversation by default. Demonstrate retrieval from a general manuscript workspace without an operator-provided task shortlist (T27); packet assembly from already filtered sources does not satisfy this part. New-project initialization is a separate setup behavior still to specify.
 
-Testing: run the packet/source-selection cases T06, T07, T22, T23. Inspect task interpretation for T01–T03 and output planning for T17 as partial probes. Actual writer behavior is first tested at stage 3.
+Testing: run focused packet/source-selection cases T06, T07, T22, T23 and the [T27 discovery trial](../tests/cases/T27/plan.md). Inspect task interpretation for T01–T03 and output planning for T17 as partial probes. Stage 2 now has nine initial scenarios before reruns. Actual writer behavior is first tested at stage 3.
 
 ### Stage 3: implement delegation and report handling
 
@@ -98,7 +102,7 @@ Testing: introduce T19 and T24; repeat T09 and T18, plus T20 when counter persis
 
 ### Stage 6: live management trials and revision of instructions
 
-Run the complete controlled management suite T01–T26 against the integrated implementation. Expand the early live pilot into representative multi-round tasks with actual delegated writers and evaluators using the curated archive fixtures and test-only profiles. Use the live-case selection and repetition policy in the testing plan. Inspect tool/assignment traces as well as the delivered text. Make failures visible: source leakage, scope drift, premature acceptance, stale reviews, excessive context, and missing escalation.
+Run the complete controlled management suite T01–T27 against the integrated implementation, preserving T27's unassisted discovery boundary. Expand the early live pilot into representative multi-round tasks with actual delegated writers and evaluators using the curated archive fixtures and test-only profiles. Use the live-case selection and repetition policy in the testing plan. Inspect input/tool/assignment traces as well as the delivered text. Make failures visible: source leakage, scope drift, premature acceptance, stale reviews, excessive context, and missing escalation.
 
 Revise the operational instructions based on observed failure. Preserve a small set of useful regression cases. Do not add every local correction as a global rule. Identify whether a failure belongs to manager instructions, role prompts, source preparation, evaluation criteria, or the execution environment.
 

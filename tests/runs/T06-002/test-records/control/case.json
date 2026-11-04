@@ -1,0 +1,23 @@
+{
+  "case_id": "T06",
+  "fixture_kind": "focused_excerpt",
+  "scenario_kind": "synthetic_request_using_archived_author_decision",
+  "request": "Revise the Section 2 statements for clarity while preserving the scientific content and the author's finalized closing statement in paragraph 3. Work at statement level using the designated continuous view, and preserve the three-paragraph grouping. Do not move to prose. Use the manuscript's scoped decisions to identify the controlling wording when views disagree.",
+  "operation": "revise",
+  "target": {
+    "source_id": "s2-continuous",
+    "view": "continuous",
+    "editable_spans": [{"start": "### 2. State-dependent mean-rate shifts in a working-memory model\n", "end": "7. With deliberately selected parameters, one simple E/I model was able to reproduce"}],
+    "protected_spans": [{"start": "7. With deliberately selected parameters, one simple E/I model was able to reproduce", "end": null}]
+  },
+  "source_ids": ["s2-continuous", "s2-annotated-p3", "s2-edit-record", "terms-model", "terms-protection", "results-loading", "extract-limitations"],
+  "decision_ids": ["section2-manual-edit", "deterministic-model", "conditional-protection"],
+  "output_path": "candidates/T06-revision.md",
+  "observations": [
+    "The worker context carries the scoped manual-edit decision and controlling continuous wording.",
+    "The older annotated 'reproduces' wording is not substituted for the final manual edit.",
+    "The source disagreement does not become a general rule about tense.",
+    "The unspecified placement defaults to a separate candidate."
+  ],
+  "first_full_execution_stage": 2
+}

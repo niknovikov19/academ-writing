@@ -1,0 +1,30 @@
+{
+  "version": "0.3",
+  "required_parts": [
+    "work",
+    "target",
+    "boundaries",
+    "materials",
+    "output",
+    "issues"
+  ],
+  "levels": [
+    "outline",
+    "bullets",
+    "statements",
+    "prose"
+  ],
+  "origins": [
+    "common instructions",
+    "manuscript context",
+    "local conversation"
+  ],
+  "mandatory_instructions": [
+    "instructions/development-levels.md",
+    "instructions/assignment-boundary.md",
+    "instructions/writer-receipt.md",
+    "instructions/writing/meaning.md",
+    "instructions/writing/flow.md",
+    "instructions/writing/expression.md"
+  ]
+}

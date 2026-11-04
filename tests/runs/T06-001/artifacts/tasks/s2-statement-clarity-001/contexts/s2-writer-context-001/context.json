@@ -1,0 +1,171 @@
+{
+  "record_version": "0.1",
+  "record_type": "context",
+  "context_id": "s2-writer-context-001",
+  "task_id": "s2-statement-clarity-001",
+  "role": "writer",
+  "candidate_id": "s2-input-001",
+  "operation": "revise",
+  "output_level": "statements",
+  "scope_ref": "tasks/s2-statement-clarity-001/task.json#/target",
+  "guidance_refs": [
+    {
+      "module_id": "assignment-boundary",
+      "version": "0.1",
+      "path": "guidance/assignment-boundary.md",
+      "content_sha256_lf": "16793ae7f75b8c3e663c7f779c67537f16c2ce936392481b705a092b7478b764",
+      "reason": "Complete shared module required for bounded statement-level writer preparation."
+    },
+    {
+      "module_id": "development-levels",
+      "version": "0.1",
+      "path": "guidance/development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "reason": "Complete shared module required for bounded statement-level writer preparation."
+    },
+    {
+      "module_id": "context-request-format",
+      "version": "0.1",
+      "path": "guidance/context-request.md",
+      "content_sha256_lf": "0627615fc6e6c655cc57dd18a07a078095bd84ac0110522fc3013d589aac2f1a",
+      "reason": "Supplied request format for describing a gap to the main agent; not a writer execution contract."
+    }
+  ],
+  "entries": [
+    {
+      "source_id": "s2-continuous",
+      "span": null,
+      "reason": "Exact designated three-paragraph statement input, including the protected final statement.",
+      "content_sha256_lf": "fe39b4592b14dc0f3438653bcf9d224f032eed0b201da655b8b11d019d1f1e19",
+      "packet_path": "sources/s2-continuous.md"
+    },
+    {
+      "source_id": "s2-edit-record",
+      "span": {
+        "start": "The current continuous Section 2 view controls that final edit,",
+        "end": "The new prose has not yet been author-reviewed."
+      },
+      "reason": "Inspectable scoped provenance for the controlling manual closing edit; surrounding historical workflow state is omitted.",
+      "content_sha256_lf": "aaa64805af1c901cac058f94f2448267971ab45c4708cf081170c89b0d2bc16c",
+      "packet_path": "sources/s2-edit-decision-excerpt.md"
+    },
+    {
+      "source_id": "terms-model",
+      "span": null,
+      "reason": "Preserve deterministic equations, state/regime distinctions, natural state dependence, and the distinction between broad rate-shift behavior and deliberately tuned WM patterns.",
+      "content_sha256_lf": "cf21e327ef13c3d64203a84bb58c32e2821e9a36f25fbb7a05ee80e4ed4c52cc",
+      "packet_path": "sources/terms-model.md"
+    },
+    {
+      "source_id": "terms-protection",
+      "span": null,
+      "reason": "Bound loading/persistence wording so a clarity revision cannot introduce demonstrated competitive distractor protection.",
+      "content_sha256_lf": "ebf3bee0451077cbb641eb27b0bfb5c08f056b03060b31da302e69c596438a5a",
+      "packet_path": "sources/terms-protection.md"
+    },
+    {
+      "source_id": "results-loading",
+      "span": {
+        "start": "#### 2.6 Effects of alpha and gamma oscillations on loading of information into WM",
+        "end": "Figs. 7 A, D show the same diagram"
+      },
+      "reason": "Relevant evidence for loading and harmonic-balance interpretation in P2; retains stationary-regime and transient limitations and the simulation qualification.",
+      "content_sha256_lf": "01ef98f436419b5d345119686682f68e9f26520c402239dd4a4172c4e53ac5b6",
+      "packet_path": "sources/results-loading-method-excerpt.md"
+    },
+    {
+      "source_id": "extract-limitations",
+      "span": {
+        "start": "## Provenance",
+        "end": "## Authority and use"
+      },
+      "reason": "Preserve original-document identities and extraction provenance for the selected Results passage.",
+      "content_sha256_lf": "9902b00f46dc219ffdf833dfd7aa21dbb718145f971d5495b838ed7c64cd1b6f",
+      "packet_path": "sources/extraction-provenance.md"
+    },
+    {
+      "source_id": "extract-limitations",
+      "span": {
+        "start": "- The PDF text layer sometimes loses spaces, typographic subscripts, superscripts, or precise mathematical layout.",
+        "end": "- Page-spanning paragraphs remain split"
+      },
+      "reason": "Preserve relevant PDF typography/layout limitations; no access to originals is implied.",
+      "content_sha256_lf": "d3f74c0878acf7a097ef35c1ecd9700c93ffa11b1fc5d4d3577b71a5e79c901f",
+      "packet_path": "sources/extraction-limitations.md"
+    }
+  ],
+  "decision_ids": [
+    "deterministic-model",
+    "conditional-protection",
+    "section2-manual-edit"
+  ],
+  "allowed_sources": [
+    {
+      "source_id": "s2-continuous",
+      "span": null
+    },
+    {
+      "source_id": "s2-edit-record",
+      "span": {
+        "start": "The current continuous Section 2 view controls that final edit,",
+        "end": "The new prose has not yet been author-reviewed."
+      }
+    },
+    {
+      "source_id": "terms-model",
+      "span": null
+    },
+    {
+      "source_id": "terms-protection",
+      "span": null
+    },
+    {
+      "source_id": "results-loading",
+      "span": {
+        "start": "#### 2.6 Effects of alpha and gamma oscillations on loading of information into WM",
+        "end": "Figs. 7 A, D show the same diagram"
+      }
+    },
+    {
+      "source_id": "extract-limitations",
+      "span": {
+        "start": "## Provenance",
+        "end": "## Authority and use"
+      }
+    },
+    {
+      "source_id": "extract-limitations",
+      "span": {
+        "start": "- The PDF text layer sometimes loses spaces, typographic subscripts, superscripts, or precise mathematical layout.",
+        "end": "- Page-spanning paragraphs remain split"
+      }
+    }
+  ],
+  "exclusions": [
+    {
+      "material": "s2-annotated-p3 alternative view",
+      "reason": "Manager inspected the conflicting P3.7; the scoped manual-edit decision selects continuous wording. Supplying the older alternative is unnecessary for a clarity revision and could invite a regression."
+    },
+    {
+      "material": "Unselected Results passages and Figure 8 panel references",
+      "reason": "Not necessary to preserve this Section 2 wording. Source-level panel discrepancy cannot be resolved without the unavailable PDF and is not part of this assignment."
+    },
+    {
+      "material": "Surrounding historical state, earlier rounds, grades, original conversation, and archived procedures",
+      "reason": "Not task authority; retain only the controlling edit provenance sentence and selected scoped decisions."
+    },
+    {
+      "material": "Original PDFs/DOCX, primary-reference full texts, original absolute links, and unregistered parent plans",
+      "reason": "Not supplied as readable sources; do not retrieve or infer access. Current request itself fixes grouping and level."
+    },
+    {
+      "material": "Manager-only procedure modules, full registry/decision history, and optional availability/path-map records",
+      "reason": "Writer receives a self-contained selection and relevant limitations instead."
+    }
+  ],
+  "size": {
+    "method": "characters_lf_unicode_excluding_context_manifest",
+    "value": 31249,
+    "policy": "undecided"
+  }
+}

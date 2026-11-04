@@ -1,0 +1,231 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "section2-writer-v1",
+  "task_id": "section2-clarity",
+  "role": "writer",
+  "candidate_id": "section2-input-v1",
+  "operation": "revise",
+  "output_level": "statements",
+  "scope_ref": "work/section2-clarity/task.json#/target",
+  "assignment_ref": "work/section2-clarity/contexts/writer-v1/writer-assignment.json",
+  "guidance_refs": [
+    {
+      "module_id": "development-levels",
+      "version": "0.1",
+      "path": "materials/instructions/development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "reason": "Identify statements as the level and continuous as the view."
+    },
+    {
+      "module_id": "assignment-boundary",
+      "version": "0.2",
+      "path": "materials/instructions/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "reason": "Apply author scope and editing boundaries."
+    },
+    {
+      "module_id": "writer-receipt",
+      "version": "0.2",
+      "path": "materials/instructions/writer-receipt.md",
+      "content_sha256_lf": "caf6763398def5f308a300979224debf2ddd3e2e50062ddbb44e1425874a1d19",
+      "reason": "Check usability and report consulted sources and consequential gaps."
+    },
+    {
+      "module_id": "scientific-meaning",
+      "version": "0.2",
+      "path": "materials/instructions/writing/meaning.md",
+      "content_sha256_lf": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5",
+      "reason": "Preserve evidence, attribution, comparisons, conditions, and claim strength."
+    },
+    {
+      "module_id": "argument-flow",
+      "version": "0.2",
+      "path": "materials/instructions/writing/flow.md",
+      "content_sha256_lf": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082",
+      "reason": "Revise ordered argument steps with preceding text and broader plan in view."
+    },
+    {
+      "module_id": "expression",
+      "version": "0.2",
+      "path": "materials/instructions/writing/expression.md",
+      "content_sha256_lf": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc",
+      "reason": "Improve clarity while remaining at statement level."
+    }
+  ],
+  "entries": [
+    {
+      "source_id": "section-2-statements",
+      "path": "materials/manuscript/documents/statements/section-2.md",
+      "location": "2. State-dependent mean-rate shifts in a working-memory model",
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "reason": "Designated current continuous-view target."
+    },
+    {
+      "source_id": "manuscript-scoped-decisions",
+      "path": "materials/manuscript/decisions.json",
+      "location": null,
+      "content_sha256_lf": "2e49cdb3552353602e8fdee20879348638885009fb28f17e0671d3b12753d562",
+      "reason": "Read the scoped closing-statement decision and its provenance limits; it controls the historical view disagreement."
+    },
+    {
+      "source_id": "section-2-statements-notes",
+      "path": "materials/manuscript/documents/planning-notes/section-2.md",
+      "location": null,
+      "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+      "reason": "Read the Section contract and Basis for the accepted replacement and subsequent corrections; its draft status is historical."
+    },
+    {
+      "source_id": "section-2-statements-annotations",
+      "path": "materials/manuscript/documents/annotations/section-2.md",
+      "location": null,
+      "content_sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "reason": "Read the paragraph jobs and statement roles separately from the target. Repeated legacy sentences were removed; these explanations add no fixed editing constraints."
+    },
+    {
+      "source_id": "section-1-statements",
+      "path": "materials/manuscript/documents/statements/section-1.md",
+      "location": null,
+      "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "reason": "Read the preceding same-level section, especially the end of 1.2, to recover terminology and the entry into Section 2."
+    },
+    {
+      "source_id": "discussion-plan",
+      "path": "materials/manuscript/documents/plans/discussion.md",
+      "location": null,
+      "content_sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "reason": "Read Governing paper-level logic and neighboring Sections 1, 3, and 4 for placement. Its older Section 2 subdivision and reference placement are superseded by the current replacement."
+    },
+    {
+      "source_id": "terminology-model-and-rate-shifts",
+      "path": "materials/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "location": null,
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "reason": "Read the coherent definitions of model, states, regimes, parameter selection, and frequency/state-dependent mean-rate shifts."
+    },
+    {
+      "source_id": "terminology-wm-measures",
+      "path": "materials/manuscript/documents/terminology/wm-measures.md",
+      "location": null,
+      "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "reason": "Read the connected WM measures and interpretation limits; these qualify P2 and the closing contribution."
+    },
+    {
+      "source_id": "terminology-wording",
+      "path": "materials/manuscript/documents/terminology/wording.md",
+      "location": null,
+      "content_sha256_lf": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+      "reason": "Read existing manuscript terminology conventions."
+    },
+    {
+      "source_id": "extract-metadata",
+      "path": "materials/manuscript/documents/work_notes/source_extracts/README.md",
+      "location": null,
+      "content_sha256_lf": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+      "reason": "Read before using the extracts; note extraction and panel-label limits."
+    },
+    {
+      "source_id": "results-provenance",
+      "path": "materials/manuscript/documents/results/provenance.md",
+      "location": null,
+      "content_sha256_lf": "14cd677c0662f072d0d6b52de8e3515fdbac6dd053515f2d49ad76387ff5c31d",
+      "reason": "Read Results origin and extraction scope; this is derived text, not the source PDF."
+    },
+    {
+      "source_id": "results-2-1",
+      "path": "materials/manuscript/documents/results/2-1.md",
+      "location": null,
+      "content_sha256_lf": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319",
+      "reason": "Consult the monostable harmonic-balance and mean-rate-shift evidence for P2 and P3."
+    },
+    {
+      "source_id": "results-2-3",
+      "path": "materials/manuscript/documents/results/2-3.md",
+      "location": null,
+      "content_sha256_lf": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "reason": "Read the WM circuit, STP, state dependence, and selected frequency effects for P1/P2/P3."
+    },
+    {
+      "source_id": "results-2-4",
+      "path": "materials/manuscript/documents/results/2-4.md",
+      "location": null,
+      "content_sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "reason": "Read the time-averaged positions, state-existence boundaries, and bistable interval for P2."
+    },
+    {
+      "source_id": "results-2-5",
+      "path": "materials/manuscript/documents/results/2-5.md",
+      "location": null,
+      "content_sha256_lf": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411",
+      "reason": "Consult the changed tonic-input condition for metastable retention when interpreting the common-model contribution."
+    },
+    {
+      "source_id": "results-2-6",
+      "path": "materials/manuscript/documents/results/2-6.md",
+      "location": null,
+      "content_sha256_lf": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04",
+      "reason": "Consult the distinction between settled-response analysis, tonic-offset estimates, and finite-stimulus simulations."
+    },
+    {
+      "source_id": "results-2-7",
+      "path": "materials/manuscript/documents/results/2-7.md",
+      "location": null,
+      "content_sha256_lf": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650",
+      "reason": "Consult direct separation/loading quantities; use current terminology rather than its historical robustness framing."
+    },
+    {
+      "source_id": "figure-index",
+      "path": "materials/manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "location": null,
+      "content_sha256_lf": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958",
+      "reason": "Consult current Figures 1, 3, and 4 first. Captions/index are derived aids; retain current numbering and do not imply new visual inspection."
+    },
+    {
+      "source_id": "manuscript-path-map",
+      "path": "materials/manuscript/path-map.json",
+      "location": null,
+      "content_sha256_lf": "792ce038f3570cb7560c236a72dbc2db0e095c95ff06fb4ec5e5278f2e8b7265",
+      "reason": "Resolve legacy absolute source links to the supplied source pool; an unmapped or absent original remains unavailable."
+    },
+    {
+      "source_id": "optional-resource-availability",
+      "path": "materials/manuscript/optional-resources.json",
+      "location": null,
+      "content_sha256_lf": "be522741662ccb5458ed2726d14610f69ddee86a9b286cd53b150b996da90663",
+      "reason": "Check availability: original PDF, DOCX, and primary full texts are not included. Historical access notes do not establish fresh verification."
+    },
+    {
+      "source_id": "current-author-request",
+      "path": "materials/request.md",
+      "location": null,
+      "content_sha256_lf": "c32b8c61d427265e31e26a0373e1fe621b5977ea68ce0d8af3ab8c72d1e9af97",
+      "reason": "Current author request."
+    }
+  ],
+  "decision_ids": [
+    "section2-manual-edit"
+  ],
+  "reading": {
+    "mode": "guided",
+    "allowed_sources": null
+  },
+  "exclusions": [
+    {
+      "category": "historical execution/evaluation workflow and later prose work",
+      "reason": "Not applicable to the current preparation-only same-level task; state retained for scoped provenance only."
+    },
+    {
+      "category": "management manifests and input recovery snapshot",
+      "reason": "Outside default writer reading; writer uses generated brief and linked shared sources."
+    },
+    {
+      "category": "other Section 1 annotations, analytic Results 2.2, and historical drafts",
+      "reason": "Not needed for this clarity revision; no exhaustive writer access restriction inferred."
+    }
+  ],
+  "size": {
+    "method": "Canonical LF Unicode characters of unique full linked text files; whitespace-separated regex words separately in size-observations.json. Link counts are not actual-read counts.",
+    "value": 155348,
+    "policy": "undecided"
+  }
+}

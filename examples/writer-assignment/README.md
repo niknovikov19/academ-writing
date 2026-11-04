@@ -1,0 +1,5 @@
+# Writer assignment format example
+
+This is a hand-prepared format example using fixture v2 and T06's synthetic request. It is not a main-agent output, live trial, reference scientific answer, or passed management case. This standalone format example predates the live-run sibling layout; new runs use workspace/materials/ and workspace/work/. The generic checker permits these example roots. Format 0.3 declares Materials as this repository root and Work as this example's directory. Each file reference is then relative to Materials or Work. The generated brief uses readable paths instead of Markdown links containing parent-directory navigation. No writer candidate has been produced. The historical T06-002 brief retains the format actually generated during that trial.
+
+Build/check with `python tools/assignment.py build examples/writer-assignment/writer-assignment.json --workspace .` and the corresponding `check` command. Edit the JSON, then regenerate; do not edit assignment.md independently.

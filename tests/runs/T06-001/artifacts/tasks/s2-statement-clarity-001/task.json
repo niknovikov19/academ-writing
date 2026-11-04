@@ -1,0 +1,76 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "s2-statement-clarity-001",
+  "manuscript_id": "wm-osc-fixture",
+  "status": "preparing",
+  "preceding_task_id": null,
+  "request": "Revise the Section 2 statements for clarity while preserving the scientific content and the author's finalized closing statement in paragraph 3. Work at statement level using the designated continuous view, and preserve the three-paragraph grouping. Do not move to prose. Use the manuscript's scoped decisions to identify the controlling wording when views disagree.\n",
+  "operation": "revise",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "s2-continuous",
+    "view": "continuous",
+    "editable_spans": [
+      {
+        "start": "1. In the classical attractor approach to WM,",
+        "end": "### 2:P2"
+      },
+      {
+        "start": "1. Because population gains and STP-dependent effective recurrent weights differ",
+        "end": "### 2:P3"
+      },
+      {
+        "start": "1. To model rhythmic influences from the surrounding network,",
+        "end": "7. With deliberately selected parameters, one simple E/I model was able to reproduce several oscillation-related WM effects through a common mean-rate-shift mechanism."
+      }
+    ],
+    "protected_spans": [
+      {
+        "start": "7. With deliberately selected parameters, one simple E/I model was able to reproduce several oscillation-related WM effects through a common mean-rate-shift mechanism.",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "s2-continuous",
+      "s2-edit-record",
+      "terms-model",
+      "terms-protection"
+    ],
+    "decision_ids": [
+      "deterministic-model",
+      "conditional-protection",
+      "section2-manual-edit"
+    ],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "separate_candidate",
+    "path": "tasks/s2-statement-clarity-001/candidates/s2-statements-revised-001.md"
+  },
+  "context_ids": [
+    "s2-writer-context-001"
+  ],
+  "evaluation": {
+    "profile_refs": [],
+    "status": "not_configured"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "s2-input-001",
+    "writer_id": null,
+    "review_round": 0,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [
+      "Writing role/execution contract and additional writing guidance are not supplied.",
+      "Evaluation profile is unavailable; future evaluator also requires the actual revised candidate.",
+      "Operational configuration is unset; no iteration settings are inferred.",
+      "Original Results PDF and reference full texts are unavailable; no independent scientific or figure verification is claimed."
+    ],
+    "next_action": "Handoff prepared writer context for inspection only; stop preparation. Execution requires separately enabled role contract and relevant operational settings; future evaluator requires fixed revised candidate and applicable profile."
+  }
+}

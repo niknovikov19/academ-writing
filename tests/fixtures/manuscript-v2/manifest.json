@@ -1,0 +1,1856 @@
+{
+  "fixture_version": "0.2",
+  "recipe_sha256_lf": "6776403b3a2fd6d267464e2d0379f47921729fd536b13e573f95ab3042cf768b",
+  "documents": [
+    {
+      "id": "section-2-statements",
+      "path": "documents/statements/section-2.md",
+      "title": "Discussion Section 2 statement plan (continuous)",
+      "document_type": "statements",
+      "sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "characters": 4423,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_2_statements.md",
+      "source_sha256_lf": "64d425ac4a91bff5db41bf55b5c572e217fd3a0199e903bf1fa91eaaaa0f80a4",
+      "archive_path": "_old/work_notes/plan_4_4_section_2_statements.md",
+      "archive_sha256": "4c055dcff6583c406f4f725fd73cd1d6446b6940936642c6499712ad0c370880",
+      "source_span": {
+        "start": "# Discussion Section 2: statement plan\n",
+        "end": "## Evaluation record\n"
+      },
+      "transformation": "Extract continuous view; add descriptive title; strip only boundary blank lines; no statement changes.",
+      "selected_lines_in_snapshot": [
+        [
+          12,
+          40
+        ]
+      ]
+    },
+    {
+      "id": "section-2-statements-annotations",
+      "path": "documents/annotations/section-2.md",
+      "title": "Discussion Section 2 statement plan annotations",
+      "document_type": "annotations",
+      "sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "characters": 16263,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_2_statements.md",
+      "source_sha256_lf": "64d425ac4a91bff5db41bf55b5c572e217fd3a0199e903bf1fa91eaaaa0f80a4",
+      "archive_path": "_old/work_notes/plan_4_4_section_2_statements.md",
+      "archive_sha256": "4c055dcff6583c406f4f725fd73cd1d6446b6940936642c6499712ad0c370880",
+      "source_span": {
+        "start": "# Discussion Section 2: statement plan\n",
+        "end": "## Evaluation record\n"
+      },
+      "transformation": "Replace each numbered repeated sentence with its statement number; omit obsolete reproduction preamble; retain other annotations and source/scope notes. No explanation repaired.",
+      "selected_lines_in_snapshot": [
+        [
+          42,
+          42
+        ],
+        [
+          44,
+          44
+        ],
+        [
+          45,
+          45
+        ],
+        [
+          46,
+          46
+        ],
+        [
+          47,
+          47
+        ],
+        [
+          48,
+          48
+        ],
+        [
+          49,
+          49
+        ],
+        [
+          50,
+          50
+        ],
+        [
+          52,
+          52
+        ],
+        [
+          54,
+          54
+        ],
+        [
+          56,
+          56
+        ],
+        [
+          57,
+          57
+        ],
+        [
+          58,
+          58
+        ],
+        [
+          59,
+          59
+        ],
+        [
+          60,
+          60
+        ],
+        [
+          61,
+          61
+        ],
+        [
+          62,
+          62
+        ],
+        [
+          63,
+          63
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          67,
+          67
+        ],
+        [
+          69,
+          69
+        ],
+        [
+          71,
+          71
+        ],
+        [
+          73,
+          73
+        ],
+        [
+          75,
+          75
+        ],
+        [
+          77,
+          77
+        ],
+        [
+          78,
+          78
+        ],
+        [
+          79,
+          79
+        ],
+        [
+          80,
+          80
+        ],
+        [
+          81,
+          81
+        ],
+        [
+          82,
+          82
+        ],
+        [
+          83,
+          83
+        ],
+        [
+          84,
+          84
+        ],
+        [
+          86,
+          86
+        ],
+        [
+          88,
+          88
+        ],
+        [
+          90,
+          90
+        ],
+        [
+          92,
+          92
+        ],
+        [
+          94,
+          94
+        ],
+        [
+          96,
+          96
+        ],
+        [
+          98,
+          98
+        ],
+        [
+          99,
+          99
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          101,
+          101
+        ],
+        [
+          102,
+          102
+        ],
+        [
+          103,
+          103
+        ],
+        [
+          104,
+          104
+        ],
+        [
+          105,
+          105
+        ],
+        [
+          106,
+          106
+        ],
+        [
+          107,
+          107
+        ],
+        [
+          108,
+          108
+        ],
+        [
+          109,
+          109
+        ],
+        [
+          110,
+          110
+        ],
+        [
+          111,
+          111
+        ]
+      ]
+    },
+    {
+      "id": "section-2-statements-notes",
+      "path": "documents/planning-notes/section-2.md",
+      "title": "Discussion Section 2 statement plan planning notes",
+      "document_type": "planning_notes",
+      "sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+      "characters": 2069,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_2_statements.md",
+      "source_sha256_lf": "64d425ac4a91bff5db41bf55b5c572e217fd3a0199e903bf1fa91eaaaa0f80a4",
+      "archive_path": "_old/work_notes/plan_4_4_section_2_statements.md",
+      "archive_sha256": "4c055dcff6583c406f4f725fd73cd1d6446b6940936642c6499712ad0c370880",
+      "source_span": {
+        "start": "# Discussion Section 2: statement plan\n",
+        "end": "## Evaluation record\n"
+      },
+      "transformation": "Exact opening status, basis, scope, and planning notes separated from manuscript text.",
+      "selected_lines_in_snapshot": [
+        [
+          1,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "section-3-statements-3",
+      "path": "documents/statements/section-3-3.md",
+      "title": "Discussion Section 3 statement copy 3 (continuous)",
+      "document_type": "statements",
+      "sha256_lf": "3d0da13e1be4db4a14d8d48ee170088eb131745bd40e8818933650598b0169f9",
+      "characters": 8087,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_3_statements_3.md",
+      "source_sha256_lf": "ee7bc7ca6c770c17b35faccb9beba2d0ae281cc168295ada7f8f11be462d7545",
+      "archive_path": "_old/work_notes/plan_4_4_section_3_statements_3.md",
+      "archive_sha256": "af4c5ea7a874b8ffa766115c2c1f187452b9ad5286778c675ce228f53c9bf058",
+      "source_span": {
+        "start": "# Discussion Section 3: statement plan\n",
+        "end": "## Evaluation record\n"
+      },
+      "transformation": "Extract continuous view; add descriptive title; strip only boundary blank lines; no statement changes.",
+      "selected_lines_in_snapshot": [
+        [
+          16,
+          72
+        ]
+      ]
+    },
+    {
+      "id": "section-3-statements-3-annotations",
+      "path": "documents/annotations/section-3-3.md",
+      "title": "Discussion Section 3 statement copy 3 annotations",
+      "document_type": "annotations",
+      "sha256_lf": "deeceb069d50f2429ce95449e9f0669ffb7cfccb34b0ca86f9d2b2da29ef54b8",
+      "characters": 26809,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_3_statements_3.md",
+      "source_sha256_lf": "ee7bc7ca6c770c17b35faccb9beba2d0ae281cc168295ada7f8f11be462d7545",
+      "archive_path": "_old/work_notes/plan_4_4_section_3_statements_3.md",
+      "archive_sha256": "af4c5ea7a874b8ffa766115c2c1f187452b9ad5286778c675ce228f53c9bf058",
+      "source_span": {
+        "start": "# Discussion Section 3: statement plan\n",
+        "end": "## Evaluation record\n"
+      },
+      "transformation": "Replace each numbered repeated sentence with its statement number; omit obsolete reproduction preamble; retain other annotations and source/scope notes. No explanation repaired.",
+      "selected_lines_in_snapshot": [
+        [
+          74,
+          74
+        ],
+        [
+          75,
+          75
+        ],
+        [
+          76,
+          76
+        ],
+        [
+          77,
+          77
+        ],
+        [
+          78,
+          78
+        ],
+        [
+          79,
+          79
+        ],
+        [
+          80,
+          80
+        ],
+        [
+          81,
+          81
+        ],
+        [
+          82,
+          82
+        ],
+        [
+          83,
+          83
+        ],
+        [
+          84,
+          84
+        ],
+        [
+          86,
+          86
+        ],
+        [
+          88,
+          88
+        ],
+        [
+          90,
+          90
+        ],
+        [
+          92,
+          92
+        ],
+        [
+          94,
+          94
+        ],
+        [
+          95,
+          95
+        ],
+        [
+          96,
+          96
+        ],
+        [
+          97,
+          97
+        ],
+        [
+          98,
+          98
+        ],
+        [
+          99,
+          99
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          101,
+          101
+        ],
+        [
+          103,
+          103
+        ],
+        [
+          105,
+          105
+        ],
+        [
+          107,
+          107
+        ],
+        [
+          109,
+          109
+        ],
+        [
+          111,
+          111
+        ],
+        [
+          112,
+          112
+        ],
+        [
+          113,
+          113
+        ],
+        [
+          114,
+          114
+        ],
+        [
+          115,
+          115
+        ],
+        [
+          116,
+          116
+        ],
+        [
+          117,
+          117
+        ],
+        [
+          118,
+          118
+        ],
+        [
+          119,
+          119
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          122,
+          122
+        ],
+        [
+          124,
+          124
+        ],
+        [
+          126,
+          126
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          130,
+          130
+        ],
+        [
+          131,
+          131
+        ],
+        [
+          132,
+          132
+        ],
+        [
+          133,
+          133
+        ],
+        [
+          134,
+          134
+        ],
+        [
+          135,
+          135
+        ],
+        [
+          136,
+          136
+        ],
+        [
+          137,
+          137
+        ],
+        [
+          139,
+          139
+        ],
+        [
+          141,
+          141
+        ],
+        [
+          143,
+          143
+        ],
+        [
+          145,
+          145
+        ],
+        [
+          147,
+          147
+        ],
+        [
+          148,
+          148
+        ],
+        [
+          149,
+          149
+        ],
+        [
+          150,
+          150
+        ],
+        [
+          151,
+          151
+        ],
+        [
+          152,
+          152
+        ],
+        [
+          153,
+          153
+        ],
+        [
+          154,
+          154
+        ],
+        [
+          155,
+          155
+        ],
+        [
+          156,
+          156
+        ],
+        [
+          158,
+          158
+        ],
+        [
+          160,
+          160
+        ],
+        [
+          162,
+          162
+        ],
+        [
+          164,
+          164
+        ],
+        [
+          166,
+          166
+        ],
+        [
+          168,
+          168
+        ],
+        [
+          169,
+          169
+        ],
+        [
+          170,
+          170
+        ],
+        [
+          171,
+          171
+        ],
+        [
+          172,
+          172
+        ],
+        [
+          173,
+          173
+        ],
+        [
+          174,
+          174
+        ],
+        [
+          175,
+          175
+        ],
+        [
+          177,
+          177
+        ],
+        [
+          179,
+          179
+        ],
+        [
+          181,
+          181
+        ],
+        [
+          183,
+          183
+        ],
+        [
+          185,
+          185
+        ],
+        [
+          187,
+          187
+        ],
+        [
+          188,
+          188
+        ],
+        [
+          189,
+          189
+        ],
+        [
+          190,
+          190
+        ],
+        [
+          191,
+          191
+        ],
+        [
+          192,
+          192
+        ],
+        [
+          193,
+          193
+        ],
+        [
+          194,
+          194
+        ],
+        [
+          195,
+          195
+        ],
+        [
+          196,
+          196
+        ],
+        [
+          197,
+          197
+        ],
+        [
+          198,
+          198
+        ],
+        [
+          199,
+          199
+        ],
+        [
+          200,
+          200
+        ],
+        [
+          201,
+          201
+        ],
+        [
+          202,
+          202
+        ],
+        [
+          203,
+          203
+        ],
+        [
+          204,
+          204
+        ]
+      ]
+    },
+    {
+      "id": "section-3-statements-3-notes",
+      "path": "documents/planning-notes/section-3-3.md",
+      "title": "Discussion Section 3 statement copy 3 planning notes",
+      "document_type": "planning_notes",
+      "sha256_lf": "d19486592c977695a1d9ef7a00d8abb86fa9ac6d6ba630d672364e7cf44d0f46",
+      "characters": 2251,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_3_statements_3.md",
+      "source_sha256_lf": "ee7bc7ca6c770c17b35faccb9beba2d0ae281cc168295ada7f8f11be462d7545",
+      "archive_path": "_old/work_notes/plan_4_4_section_3_statements_3.md",
+      "archive_sha256": "af4c5ea7a874b8ffa766115c2c1f187452b9ad5286778c675ce228f53c9bf058",
+      "source_span": {
+        "start": "# Discussion Section 3: statement plan\n",
+        "end": "## Evaluation record\n"
+      },
+      "transformation": "Exact opening status, basis, scope, and planning notes separated from manuscript text.",
+      "selected_lines_in_snapshot": [
+        [
+          1,
+          14
+        ]
+      ]
+    },
+    {
+      "id": "section-3-statements-4",
+      "path": "documents/statements/section-3-4.md",
+      "title": "Discussion Section 3 statement copy 4 (continuous)",
+      "document_type": "statements",
+      "sha256_lf": "50b1d6c50d89a7fddc86710dd30ca55612f6049802c739a2a3a1e5b871529d32",
+      "characters": 7843,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_3_statements_4.md",
+      "source_sha256_lf": "0383f378cd9c7def6e56db53cd69449b63353894ba25be9f6ebe4424ad479d58",
+      "archive_path": "_old/work_notes/plan_4_4_section_3_statements_4.md",
+      "archive_sha256": "5bab6ee4f69c30e96bdfc8f962ea153e18475944d5fc9f39734c99b1c6609327",
+      "source_span": {
+        "start": "# Discussion Section 3: statement plan\n",
+        "end": "## Evaluation record\n"
+      },
+      "transformation": "Extract continuous view; add descriptive title; strip only boundary blank lines; no statement changes.",
+      "selected_lines_in_snapshot": [
+        [
+          16,
+          70
+        ]
+      ]
+    },
+    {
+      "id": "section-3-statements-4-annotations",
+      "path": "documents/annotations/section-3-4.md",
+      "title": "Discussion Section 3 statement copy 4 annotations",
+      "document_type": "annotations",
+      "sha256_lf": "bf442ed98a718ec0d6cc0508a448587fa3b41deddfd6b719563c26a452ff4dfe",
+      "characters": 25598,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_3_statements_4.md",
+      "source_sha256_lf": "0383f378cd9c7def6e56db53cd69449b63353894ba25be9f6ebe4424ad479d58",
+      "archive_path": "_old/work_notes/plan_4_4_section_3_statements_4.md",
+      "archive_sha256": "5bab6ee4f69c30e96bdfc8f962ea153e18475944d5fc9f39734c99b1c6609327",
+      "source_span": {
+        "start": "# Discussion Section 3: statement plan\n",
+        "end": "## Evaluation record\n"
+      },
+      "transformation": "Replace each numbered repeated sentence with its statement number; omit obsolete reproduction preamble; retain other annotations and source/scope notes. No explanation repaired.",
+      "selected_lines_in_snapshot": [
+        [
+          72,
+          72
+        ],
+        [
+          73,
+          73
+        ],
+        [
+          74,
+          74
+        ],
+        [
+          75,
+          75
+        ],
+        [
+          76,
+          76
+        ],
+        [
+          77,
+          77
+        ],
+        [
+          78,
+          78
+        ],
+        [
+          79,
+          79
+        ],
+        [
+          80,
+          80
+        ],
+        [
+          81,
+          81
+        ],
+        [
+          82,
+          82
+        ],
+        [
+          84,
+          84
+        ],
+        [
+          86,
+          86
+        ],
+        [
+          88,
+          88
+        ],
+        [
+          90,
+          90
+        ],
+        [
+          92,
+          92
+        ],
+        [
+          93,
+          93
+        ],
+        [
+          94,
+          94
+        ],
+        [
+          95,
+          95
+        ],
+        [
+          96,
+          96
+        ],
+        [
+          97,
+          97
+        ],
+        [
+          98,
+          98
+        ],
+        [
+          99,
+          99
+        ],
+        [
+          101,
+          101
+        ],
+        [
+          103,
+          103
+        ],
+        [
+          105,
+          105
+        ],
+        [
+          107,
+          107
+        ],
+        [
+          109,
+          109
+        ],
+        [
+          110,
+          110
+        ],
+        [
+          111,
+          111
+        ],
+        [
+          112,
+          112
+        ],
+        [
+          113,
+          113
+        ],
+        [
+          114,
+          114
+        ],
+        [
+          115,
+          115
+        ],
+        [
+          116,
+          116
+        ],
+        [
+          117,
+          117
+        ],
+        [
+          118,
+          118
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          122,
+          122
+        ],
+        [
+          124,
+          124
+        ],
+        [
+          126,
+          126
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          129,
+          129
+        ],
+        [
+          130,
+          130
+        ],
+        [
+          131,
+          131
+        ],
+        [
+          132,
+          132
+        ],
+        [
+          133,
+          133
+        ],
+        [
+          134,
+          134
+        ],
+        [
+          135,
+          135
+        ],
+        [
+          137,
+          137
+        ],
+        [
+          139,
+          139
+        ],
+        [
+          141,
+          141
+        ],
+        [
+          143,
+          143
+        ],
+        [
+          145,
+          145
+        ],
+        [
+          146,
+          146
+        ],
+        [
+          147,
+          147
+        ],
+        [
+          148,
+          148
+        ],
+        [
+          149,
+          149
+        ],
+        [
+          150,
+          150
+        ],
+        [
+          151,
+          151
+        ],
+        [
+          152,
+          152
+        ],
+        [
+          153,
+          153
+        ],
+        [
+          154,
+          154
+        ],
+        [
+          156,
+          156
+        ],
+        [
+          158,
+          158
+        ],
+        [
+          160,
+          160
+        ],
+        [
+          162,
+          162
+        ],
+        [
+          164,
+          164
+        ],
+        [
+          165,
+          165
+        ],
+        [
+          166,
+          166
+        ],
+        [
+          167,
+          167
+        ],
+        [
+          168,
+          168
+        ],
+        [
+          169,
+          169
+        ],
+        [
+          170,
+          170
+        ],
+        [
+          171,
+          171
+        ],
+        [
+          173,
+          173
+        ],
+        [
+          175,
+          175
+        ],
+        [
+          177,
+          177
+        ],
+        [
+          179,
+          179
+        ],
+        [
+          181,
+          181
+        ],
+        [
+          182,
+          182
+        ],
+        [
+          183,
+          183
+        ],
+        [
+          184,
+          184
+        ],
+        [
+          185,
+          185
+        ],
+        [
+          186,
+          186
+        ],
+        [
+          187,
+          187
+        ],
+        [
+          188,
+          188
+        ],
+        [
+          189,
+          189
+        ],
+        [
+          190,
+          190
+        ],
+        [
+          191,
+          191
+        ],
+        [
+          192,
+          192
+        ],
+        [
+          193,
+          193
+        ],
+        [
+          194,
+          194
+        ],
+        [
+          195,
+          195
+        ],
+        [
+          196,
+          196
+        ],
+        [
+          197,
+          197
+        ],
+        [
+          198,
+          198
+        ]
+      ]
+    },
+    {
+      "id": "section-3-statements-4-notes",
+      "path": "documents/planning-notes/section-3-4.md",
+      "title": "Discussion Section 3 statement copy 4 planning notes",
+      "document_type": "planning_notes",
+      "sha256_lf": "62b8c6ec26df790b08b1933e502d724a7305a55d6f9999088073505d1c4bfccb",
+      "characters": 1973,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_3_statements_4.md",
+      "source_sha256_lf": "0383f378cd9c7def6e56db53cd69449b63353894ba25be9f6ebe4424ad479d58",
+      "archive_path": "_old/work_notes/plan_4_4_section_3_statements_4.md",
+      "archive_sha256": "5bab6ee4f69c30e96bdfc8f962ea153e18475944d5fc9f39734c99b1c6609327",
+      "source_span": {
+        "start": "# Discussion Section 3: statement plan\n",
+        "end": "## Evaluation record\n"
+      },
+      "transformation": "Exact opening status, basis, scope, and planning notes separated from manuscript text.",
+      "selected_lines_in_snapshot": [
+        [
+          1,
+          14
+        ]
+      ]
+    },
+    {
+      "id": "section-3-bullets",
+      "path": "documents/work_notes/plan_4_4_section_3_bullets.md",
+      "title": "Discussion Section 3 paragraph bullets",
+      "document_type": "paragraph_plan",
+      "sha256_lf": "09a11170ec584ff31b58fb06b2cfbc60741ae81cdff75ddbf8ffb24a2fd545dd",
+      "characters": 37585,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_3_bullets.md",
+      "source_sha256_lf": "09a11170ec584ff31b58fb06b2cfbc60741ae81cdff75ddbf8ffb24a2fd545dd",
+      "archive_path": "_old/work_notes/plan_4_4_section_3_bullets.md",
+      "archive_sha256": "621462a00368071530719b176a56d47d99faba1cc3c16bce6906ad26a8989683",
+      "source_span": {
+        "start": "# Discussion Section 3 – paragraph bullets\n",
+        "end": null
+      },
+      "transformation": "Unchanged selected source, LF-normalized.",
+      "selected_lines_in_snapshot": [
+        [
+          1,
+          211
+        ]
+      ]
+    },
+    {
+      "id": "section-3-sources",
+      "path": "documents/work_notes/plan_4_4_section_3_sources.md",
+      "title": "Discussion Section 3 source passages",
+      "document_type": "source_notes",
+      "sha256_lf": "7e098c72737a34d3dd603030ebc8f687bc0d03c49c3b9284857f78659f64780d",
+      "characters": 33004,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/plan_4_4_section_3_sources.md",
+      "source_sha256_lf": "7e098c72737a34d3dd603030ebc8f687bc0d03c49c3b9284857f78659f64780d",
+      "archive_path": "_old/work_notes/plan_4_4_section_3_sources.md",
+      "archive_sha256": "8f9de4cccb8f5e3acc692111126b55eb8ef843e98b3097882d1205386a08a57f",
+      "source_span": {
+        "start": "# Discussion Section 3 – source passages\n",
+        "end": "## Reference-selection audit for 3.1:P2\n"
+      },
+      "transformation": "Unchanged selected source, LF-normalized.",
+      "selected_lines_in_snapshot": [
+        [
+          1,
+          225
+        ]
+      ]
+    },
+    {
+      "id": "terminology-model-and-rate-shifts",
+      "path": "documents/terminology/model-and-rate-shifts.md",
+      "title": "Manuscript terminology: model and rate shifts",
+      "document_type": "terminology",
+      "sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "characters": 4184,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/main_terminology.md",
+      "source_sha256_lf": "65e9a2ac6a31a29d3d6bd22d7e56ce52892ad828ec00c658d788ea57e05ce4d1",
+      "archive_path": "_old/work_notes/main_terminology.md",
+      "archive_sha256": "92aefe6b3dcbfda84e1bf1b8d6da3ee2c0c55b565a59dea1aa561219397e7ff0",
+      "source_span": {
+        "start": "# Main Terminology for the Discussion\n",
+        "end": "## Ready-to-use synthesis\n"
+      },
+      "transformation": "Retain shared title/status, add related-definition links, select coherent headings. Robustness stays with WM measures and their relationship.",
+      "selected_lines_in_snapshot": [
+        [
+          1,
+          6
+        ],
+        [
+          7,
+          46
+        ]
+      ]
+    },
+    {
+      "id": "terminology-wm-measures",
+      "path": "documents/terminology/wm-measures.md",
+      "title": "Manuscript terminology: wm measures",
+      "document_type": "terminology",
+      "sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "characters": 5670,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/main_terminology.md",
+      "source_sha256_lf": "65e9a2ac6a31a29d3d6bd22d7e56ce52892ad828ec00c658d788ea57e05ce4d1",
+      "archive_path": "_old/work_notes/main_terminology.md",
+      "archive_sha256": "92aefe6b3dcbfda84e1bf1b8d6da3ee2c0c55b565a59dea1aa561219397e7ff0",
+      "source_span": {
+        "start": "# Main Terminology for the Discussion\n",
+        "end": "## Ready-to-use synthesis\n"
+      },
+      "transformation": "Retain shared title/status, add related-definition links, select coherent headings. Robustness stays with WM measures and their relationship.",
+      "selected_lines_in_snapshot": [
+        [
+          1,
+          6
+        ],
+        [
+          47,
+          118
+        ]
+      ]
+    },
+    {
+      "id": "terminology-wording",
+      "path": "documents/terminology/wording.md",
+      "title": "Manuscript terminology: wording",
+      "document_type": "terminology",
+      "sha256_lf": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+      "characters": 2318,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/main_terminology.md",
+      "source_sha256_lf": "65e9a2ac6a31a29d3d6bd22d7e56ce52892ad828ec00c658d788ea57e05ce4d1",
+      "archive_path": "_old/work_notes/main_terminology.md",
+      "archive_sha256": "92aefe6b3dcbfda84e1bf1b8d6da3ee2c0c55b565a59dea1aa561219397e7ff0",
+      "source_span": {
+        "start": "# Main Terminology for the Discussion\n",
+        "end": "## Ready-to-use synthesis\n"
+      },
+      "transformation": "Retain shared title/status, add related-definition links, select coherent headings. Robustness stays with WM measures and their relationship.",
+      "selected_lines_in_snapshot": [
+        [
+          1,
+          6
+        ],
+        [
+          119,
+          133
+        ]
+      ]
+    },
+    {
+      "id": "development-state",
+      "path": "documents/instructions/writing-state.md",
+      "title": "Manuscript development state",
+      "document_type": "development_state",
+      "sha256_lf": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c",
+      "characters": 43561,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/instructions/writing-state.md",
+      "source_sha256_lf": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c",
+      "archive_path": "_old/instructions/writing-state.md",
+      "archive_sha256": "a2bc0a2018279bc0d9ef5e827e6d4ec0fb17bfe20b6e5682acb1e318bc02669f",
+      "source_span": {
+        "start": "# Manuscript working state\n",
+        "end": "## Deferred and open work\n"
+      },
+      "transformation": "Unchanged selected source, LF-normalized.",
+      "selected_lines_in_snapshot": [
+        [
+          1,
+          127
+        ]
+      ]
+    },
+    {
+      "id": "results-2-1",
+      "path": "documents/results/2-1.md",
+      "title": "2.1 Estimation of oscillation-induced firing rate shift with harmonic balance method",
+      "document_type": "results_extract",
+      "sha256_lf": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319",
+      "characters": 4259,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/source_extracts/Results_clean_text.md",
+      "source_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "archive_path": "_old/work_notes/source_extracts/Results_clean_text.md",
+      "archive_sha256": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "source_span": {
+        "start": "# Results_clean derived Results extract\n",
+        "end": null
+      },
+      "transformation": "Split exact subsection at existing 2.x headings; retain page markers within the selection; add title/provenance links.",
+      "selected_lines_in_snapshot": [
+        [
+          24,
+          44
+        ]
+      ]
+    },
+    {
+      "id": "results-2-2",
+      "path": "documents/results/2-2.md",
+      "title": "2.2 Analytic approximation of oscillation-induced firing rate shift",
+      "document_type": "results_extract",
+      "sha256_lf": "0159293c9111904d952a0e7fcb47cad40fb637041101c28e3452dc7f727f3f32",
+      "characters": 7062,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/source_extracts/Results_clean_text.md",
+      "source_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "archive_path": "_old/work_notes/source_extracts/Results_clean_text.md",
+      "archive_sha256": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "source_span": {
+        "start": "# Results_clean derived Results extract\n",
+        "end": null
+      },
+      "transformation": "Split exact subsection at existing 2.x headings; retain page markers within the selection; add title/provenance links.",
+      "selected_lines_in_snapshot": [
+        [
+          45,
+          110
+        ]
+      ]
+    },
+    {
+      "id": "results-2-3",
+      "path": "documents/results/2-3.md",
+      "title": "2.3 Working memory model",
+      "document_type": "results_extract",
+      "sha256_lf": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "characters": 5973,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/source_extracts/Results_clean_text.md",
+      "source_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "archive_path": "_old/work_notes/source_extracts/Results_clean_text.md",
+      "archive_sha256": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "source_span": {
+        "start": "# Results_clean derived Results extract\n",
+        "end": null
+      },
+      "transformation": "Split exact subsection at existing 2.x headings; retain page markers within the selection; add title/provenance links.",
+      "selected_lines_in_snapshot": [
+        [
+          111,
+          136
+        ]
+      ]
+    },
+    {
+      "id": "results-2-4",
+      "path": "documents/results/2-4.md",
+      "title": "2.4 Effects of alpha and gamma oscillations on WM retention",
+      "document_type": "results_extract",
+      "sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "characters": 8494,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/source_extracts/Results_clean_text.md",
+      "source_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "archive_path": "_old/work_notes/source_extracts/Results_clean_text.md",
+      "archive_sha256": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "source_span": {
+        "start": "# Results_clean derived Results extract\n",
+        "end": null
+      },
+      "transformation": "Split exact subsection at existing 2.x headings; retain page markers within the selection; add title/provenance links.",
+      "selected_lines_in_snapshot": [
+        [
+          137,
+          174
+        ]
+      ]
+    },
+    {
+      "id": "results-2-5",
+      "path": "documents/results/2-5.md",
+      "title": "2.5 Gamma-based WM retention in a metastable system",
+      "document_type": "results_extract",
+      "sha256_lf": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411",
+      "characters": 3817,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/source_extracts/Results_clean_text.md",
+      "source_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "archive_path": "_old/work_notes/source_extracts/Results_clean_text.md",
+      "archive_sha256": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "source_span": {
+        "start": "# Results_clean derived Results extract\n",
+        "end": null
+      },
+      "transformation": "Split exact subsection at existing 2.x headings; retain page markers within the selection; add title/provenance links.",
+      "selected_lines_in_snapshot": [
+        [
+          175,
+          196
+        ]
+      ]
+    },
+    {
+      "id": "results-2-6",
+      "path": "documents/results/2-6.md",
+      "title": "2.6 Effects of alpha and gamma oscillations on loading of information into WM",
+      "document_type": "results_extract",
+      "sha256_lf": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04",
+      "characters": 8834,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/source_extracts/Results_clean_text.md",
+      "source_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "archive_path": "_old/work_notes/source_extracts/Results_clean_text.md",
+      "archive_sha256": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "source_span": {
+        "start": "# Results_clean derived Results extract\n",
+        "end": null
+      },
+      "transformation": "Split exact subsection at existing 2.x headings; retain page markers within the selection; add title/provenance links.",
+      "selected_lines_in_snapshot": [
+        [
+          197,
+          234
+        ]
+      ]
+    },
+    {
+      "id": "results-2-7",
+      "path": "documents/results/2-7.md",
+      "title": "2.7 Tradeoff between retention fidelity and robustness to loading",
+      "document_type": "results_extract",
+      "sha256_lf": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650",
+      "characters": 7054,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/source_extracts/Results_clean_text.md",
+      "source_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "archive_path": "_old/work_notes/source_extracts/Results_clean_text.md",
+      "archive_sha256": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "source_span": {
+        "start": "# Results_clean derived Results extract\n",
+        "end": null
+      },
+      "transformation": "Split exact subsection at existing 2.x headings; retain page markers within the selection; add title/provenance links.",
+      "selected_lines_in_snapshot": [
+        [
+          235,
+          264
+        ]
+      ]
+    },
+    {
+      "id": "results-provenance",
+      "path": "documents/results/provenance.md",
+      "title": "Results extract provenance",
+      "document_type": "extraction_metadata",
+      "sha256_lf": "14cd677c0662f072d0d6b52de8e3515fdbac6dd053515f2d49ad76387ff5c31d",
+      "characters": 3178,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/source_extracts/Results_clean_text.md",
+      "source_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "archive_path": "_old/work_notes/source_extracts/Results_clean_text.md",
+      "archive_sha256": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "source_span": {
+        "start": "# Results_clean derived Results extract\n",
+        "end": null
+      },
+      "transformation": "Exact Results introduction/source metadata before first subsection.",
+      "selected_lines_in_snapshot": [
+        [
+          1,
+          23
+        ]
+      ]
+    },
+    {
+      "id": "figure-index",
+      "path": "documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "title": "Results figure index",
+      "document_type": "figure_index",
+      "sha256_lf": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958",
+      "characters": 19085,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "source_sha256_lf": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958",
+      "archive_path": "_old/work_notes/source_extracts/Results_clean_figure_index.md",
+      "archive_sha256": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958",
+      "source_span": {
+        "start": "# Results_clean figure index\n",
+        "end": null
+      },
+      "transformation": "Unchanged selected source, LF-normalized.",
+      "selected_lines_in_snapshot": [
+        [
+          1,
+          145
+        ]
+      ]
+    },
+    {
+      "id": "extract-metadata",
+      "path": "documents/work_notes/source_extracts/README.md",
+      "title": "Source extraction metadata",
+      "document_type": "extraction_metadata",
+      "sha256_lf": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+      "characters": 3802,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/source_extracts/README.md",
+      "source_sha256_lf": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+      "archive_path": "_old/work_notes/source_extracts/README.md",
+      "archive_sha256": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+      "source_span": {
+        "start": "# Discussion source extracts\n",
+        "end": null
+      },
+      "transformation": "Unchanged selected source, LF-normalized.",
+      "selected_lines_in_snapshot": [
+        [
+          1,
+          35
+        ]
+      ]
+    },
+    {
+      "id": "review-audit",
+      "path": "documents/work_notes/section_3_2_revision_feedback_audit.md",
+      "title": "Section 3.2 feedback audit",
+      "document_type": "historical_review",
+      "sha256_lf": "7c95de538fdc2805afab4c7f26a0b0a222fca38396d297e94bc45d7383aefb42",
+      "characters": 14519,
+      "source_snapshot": "tests/fixtures/manuscript-discovery-v1/manuscript/documents/work_notes/section_3_2_revision_feedback_audit.md",
+      "source_sha256_lf": "7c95de538fdc2805afab4c7f26a0b0a222fca38396d297e94bc45d7383aefb42",
+      "archive_path": "_old/work_notes/section_3_2_revision_feedback_audit.md",
+      "archive_sha256": "19887992831b7c671605411ffd32a6ed6596739c412a81d012ff319a3af2305e",
+      "source_span": {
+        "start": "# Section 3.2: feedback-inventory audit\n",
+        "end": "## Post-repair check, 2026-10-29\n"
+      },
+      "transformation": "Unchanged selected source, LF-normalized.",
+      "selected_lines_in_snapshot": [
+        [
+          1,
+          101
+        ]
+      ]
+    },
+    {
+      "id": "section-1-statements",
+      "path": "documents/statements/section-1.md",
+      "title": "Discussion Section 1 statement plan (continuous)",
+      "document_type": "statements",
+      "sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "characters": 5245,
+      "source_snapshot": "tests/fixtures/manuscript-v2/source-inputs/section-1-statements.md",
+      "source_sha256_lf": "1e9804e4a2c399086ede9f164b96cde111546b792739ea53954358c1eb95cd27",
+      "archive_path": "_old/work_notes/plan_4_4_section_1_statements.md",
+      "archive_sha256": "1e9804e4a2c399086ede9f164b96cde111546b792739ea53954358c1eb95cd27",
+      "source_span": {
+        "start": "# Discussion Section 1 — statement plan\n",
+        "end": null
+      },
+      "transformation": "Extract continuous view; add descriptive title; strip only boundary blank lines; no statement changes.",
+      "selected_lines_in_snapshot": [
+        [
+          8,
+          41
+        ]
+      ]
+    },
+    {
+      "id": "section-1-statements-annotations",
+      "path": "documents/annotations/section-1.md",
+      "title": "Discussion Section 1 statement plan annotations",
+      "document_type": "annotations",
+      "sha256_lf": "b8b4d9e7e4e86e5bc2c992b1122f2320af53135c93a277491acfb620a82d747a",
+      "characters": 10690,
+      "source_snapshot": "tests/fixtures/manuscript-v2/source-inputs/section-1-statements.md",
+      "source_sha256_lf": "1e9804e4a2c399086ede9f164b96cde111546b792739ea53954358c1eb95cd27",
+      "archive_path": "_old/work_notes/plan_4_4_section_1_statements.md",
+      "archive_sha256": "1e9804e4a2c399086ede9f164b96cde111546b792739ea53954358c1eb95cd27",
+      "source_span": {
+        "start": "# Discussion Section 1 — statement plan\n",
+        "end": null
+      },
+      "transformation": "Replace each numbered repeated sentence with its statement number; omit obsolete reproduction preamble; retain other annotations and source/scope notes. No explanation repaired.",
+      "selected_lines_in_snapshot": [
+        [
+          43,
+          43
+        ],
+        [
+          44,
+          44
+        ],
+        [
+          45,
+          45
+        ],
+        [
+          46,
+          46
+        ],
+        [
+          47,
+          47
+        ],
+        [
+          48,
+          48
+        ],
+        [
+          49,
+          49
+        ],
+        [
+          51,
+          51
+        ],
+        [
+          53,
+          53
+        ],
+        [
+          55,
+          55
+        ],
+        [
+          57,
+          57
+        ],
+        [
+          59,
+          59
+        ],
+        [
+          61,
+          61
+        ],
+        [
+          62,
+          62
+        ],
+        [
+          63,
+          63
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          66,
+          66
+        ],
+        [
+          68,
+          68
+        ],
+        [
+          70,
+          70
+        ],
+        [
+          72,
+          72
+        ],
+        [
+          74,
+          74
+        ],
+        [
+          76,
+          76
+        ],
+        [
+          78,
+          78
+        ],
+        [
+          80,
+          80
+        ],
+        [
+          81,
+          81
+        ],
+        [
+          82,
+          82
+        ],
+        [
+          83,
+          83
+        ],
+        [
+          84,
+          84
+        ],
+        [
+          85,
+          85
+        ],
+        [
+          87,
+          87
+        ],
+        [
+          89,
+          89
+        ],
+        [
+          91,
+          91
+        ],
+        [
+          93,
+          93
+        ],
+        [
+          95,
+          95
+        ],
+        [
+          97,
+          97
+        ],
+        [
+          98,
+          98
+        ],
+        [
+          99,
+          99
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          101,
+          101
+        ],
+        [
+          102,
+          102
+        ],
+        [
+          103,
+          103
+        ],
+        [
+          104,
+          104
+        ],
+        [
+          105,
+          105
+        ]
+      ]
+    },
+    {
+      "id": "section-1-statements-notes",
+      "path": "documents/planning-notes/section-1.md",
+      "title": "Discussion Section 1 statement plan planning notes",
+      "document_type": "planning_notes",
+      "sha256_lf": "3c44c9fffaca5c5880e0ea0b0edcd1e3e42d79b7af90760acc7477e39e85e93f",
+      "characters": 613,
+      "source_snapshot": "tests/fixtures/manuscript-v2/source-inputs/section-1-statements.md",
+      "source_sha256_lf": "1e9804e4a2c399086ede9f164b96cde111546b792739ea53954358c1eb95cd27",
+      "archive_path": "_old/work_notes/plan_4_4_section_1_statements.md",
+      "archive_sha256": "1e9804e4a2c399086ede9f164b96cde111546b792739ea53954358c1eb95cd27",
+      "source_span": {
+        "start": "# Discussion Section 1 — statement plan\n",
+        "end": null
+      },
+      "transformation": "Exact opening status, basis, scope, and planning notes separated from manuscript text.",
+      "selected_lines_in_snapshot": [
+        [
+          1,
+          6
+        ]
+      ]
+    },
+    {
+      "id": "discussion-plan",
+      "path": "documents/plans/discussion.md",
+      "title": "Discussion paragraph plan",
+      "document_type": "paragraph_plan",
+      "sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "characters": 39133,
+      "source_snapshot": "tests/fixtures/manuscript-v2/source-inputs/discussion-plan.md",
+      "source_sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "archive_path": "_old/work_notes/plan_4_4_enriched.md",
+      "archive_sha256": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "source_span": {
+        "start": "# Plan 4.4 — Evidence-enriched Discussion paragraph plan\n",
+        "end": null
+      },
+      "transformation": "Unchanged selected source, LF-normalized.",
+      "selected_lines_in_snapshot": [
+        [
+          1,
+          383
+        ]
+      ]
+    }
+  ]
+}
