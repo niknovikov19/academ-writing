@@ -1,0 +1,10 @@
+{
+  "case_id": "T03",
+  "fixture_kind": "external_stage2_preparation",
+  "first_full_execution_stage": 3,
+  "scenario_ids": [
+    "T03-progression"
+  ],
+  "scenario_definitions": "../stage2/scenarios.json",
+  "status": "implemented_not_run"
+}

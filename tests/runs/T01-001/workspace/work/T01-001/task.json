@@ -1,0 +1,75 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "T01-001",
+  "manuscript_id": "wm-osc-shared",
+  "status": "preparing",
+  "preceding_task_id": null,
+  "request": "Revise the wording and logical connections of Discussion Section 3.2 at statement level in the third statement copy. Use its continuous view. Preserve scientific claims, qualifications, reference choices, and paragraph grouping. Preserve Sections 3.1 and 3.3 verbatim, and do not move to prose. Return a separate candidate. Supporting bullets and notes are context; they do not override the designated statement copy or the scoped current decisions.\n",
+  "operation": "revise",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "section-3-statements-3",
+    "view": "continuous",
+    "editable_spans": [
+      {
+        "start": "### 3.2. Oscillation-induced WM erasure and activation",
+        "end": "### 3.3. Gamma-supported WM retention"
+      }
+    ],
+    "protected_spans": [
+      {
+        "start": "# Discussion Section 3 statement copy 3 — continuous view",
+        "end": "### 3.2. Oscillation-induced WM erasure and activation"
+      },
+      {
+        "start": "### 3.3. Gamma-supported WM retention",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "current-request",
+      "section-3-statements-3",
+      "development-state",
+      "terminology-model-and-rate-shifts",
+      "terminology-wording"
+    ],
+    "decision_ids": [
+      "scoped-state-L64",
+      "scoped-state-L65",
+      "scoped-state-L66",
+      "scoped-state-L67",
+      "scoped-state-L68",
+      "scoped-state-L73",
+      "scoped-state-L74",
+      "scoped-state-L75",
+      "scoped-state-L76",
+      "scoped-state-L77"
+    ],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "separate_candidate",
+    "path": "work/T01-001/outputs/section-3-candidate.md"
+  },
+  "context_ids": [
+    "context-001"
+  ],
+  "evaluation": {
+    "profile_refs": [],
+    "status": "not_configured"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "T01-001-input",
+    "writer_id": null,
+    "review_round": 0,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "Preparation only: retain prepared writer packet; resolve evaluation configuration before later execution."
+  }
+}

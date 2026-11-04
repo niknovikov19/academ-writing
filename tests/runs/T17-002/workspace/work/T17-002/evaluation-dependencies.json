@@ -1,0 +1,11 @@
+{
+  "packet_status": "blocked",
+  "candidate_id": null,
+  "profile_refs": [],
+  "dependencies": [
+    "A fixed later writer-output candidate",
+    "Applicable real evaluation profiles and dependencies",
+    "Execution configuration and authorized later-stage workflow"
+  ],
+  "next_action": "Obtain profiles and bind a fixed candidate before evaluator packet assembly; no evaluation performed."
+}

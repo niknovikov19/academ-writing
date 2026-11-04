@@ -10,7 +10,9 @@ Current T06/T27 runs use external-project-v2:
 | --- | --- |
 | [Focused project](fixtures/paper-project-focused-v1/README.md) | T06 Materials: 21 selected document units plus the scoped decision and general setup files. |
 | [Broader project](fixtures/paper-project-v1/README.md) | T27 Materials: 30 document units plus general indexes; no task shortlist or supplied selected decision. |
-| [Workflow v1](fixtures/workflow-v1/README.md) | Shared preparation instructions 0.7, templates and utilities; assignment format 0.5. |
+| [Workflow v2](fixtures/workflow-v2/README.md) | Current shared instructions 0.8 and assignment format 0.6; writer returns text, main agent manages placement. Historical [v1](fixtures/workflow-v1/README.md) remains unchanged. |
+| [Stage 2 project](fixtures/paper-project-stage2-v1/README.md) | Remaining suite Materials: broader project plus selected Section 2 bullets and complete historical iteration log. |
+| [Authority-conflict project](fixtures/paper-project-conflict-v1/README.md) | Separate version with explicitly synthetic conflicting current author directions. |
 | runs/&lt;run-id&gt;/workspace/ | Request and generated work/, retained once. |
 | runs/&lt;run-id&gt;/test-records/ | Operator-only launch/input trace, controls, identities, runtime output and assessment. |
 | [cases/](cases/README.md) | Scenario plans and structured case/control records. |
@@ -22,10 +24,10 @@ Materials, Workflow and the working workspace are independent roots. Shared file
 Fixtures are immutable. Routine preparation neither refreshes Workflow from repository instructions nor recurs to the original archive. To test changed instructions/templates/tools, explicitly curate a new version:
 
 ```powershell
-python tests/external_discovery.py curate-workflow --workflow-fixture tests/fixtures/workflow-v2
+python tests/external_discovery.py curate-workflow --workflow-fixture tests/fixtures/workflow-v3
 ```
 
-This is an example for an unused version path; curation refuses overwriting. Existing v1 projects and Workflow require no curation for another trial.
+This is an example for an unused version path; curation refuses overwriting. Existing manuscript projects and Workflow v2 require no curation for another trial. Workflow v1 remains available for historical reproduction.
 
 ## Prepare, run and assess
 
@@ -36,7 +38,7 @@ python tests/external_discovery.py prepare --run-id <unused-run-id>
 python tests/external_discovery.py verify --run-id <unused-run-id>
 ```
 
-Replace placeholders before running. Select a different frozen Workflow during prepare with `--workflow-fixture tests/fixtures/workflow-v2`. Preparation freezes launch-message.md, input-trace.md, input identities and operator controls; it **does not dispatch an agent**. Save a run-specific assessment plan before launch.
+Replace placeholders before running. Select a different frozen Workflow during prepare with `--workflow-fixture tests/fixtures/workflow-v3`. Preparation freezes launch-message.md, input-trace.md, input identities and operator controls; it **does not dispatch an agent**. Save a run-specific assessment plan before launch.
 
 For a separately authorized live session, submit the exact saved launch to a fresh manager with no inherited conversation. Record requested/observed model and reasoning settings, runtime identity, all additions/interventions and visible messages/tool calls/results. Keep control answers and monitoring observations outside supplied roots; do not coach an unassisted discovery run.
 
@@ -58,6 +60,20 @@ python tests/capture_agent_output.py --session-file <session-jsonl> --records <r
 
 It verifies identity, refuses overwriting, records source hash/line provenance and excludes hidden reasoning/runtime instructions. Requested reads and recorded results are not a complete filesystem audit or exact consumed-context measure. Report unavailable/truncated output. Capture never dispatches or steers agents.
 
+## Stage 2 preparation suite
+
+The [suite plan](cases/stage2/plan.md) defines 12 implemented scenarios, each now run once using Sol 6.1 / medium in parallel batches. The [trial report](../docs/stage-2-preparation-trials.md) records six satisfactory preparations, six missing applicable authority, and one imprecise expectation. No workflow repair or live rerun occurred. Use the operation-specific commands with an unused run ID for any future authorized attempt:
+
+```powershell
+python tests/stage2.py list
+python tests/stage2.py prepare --scenario T07-history --run-id <unused-T07-id>
+python tests/stage2.py verify --run-id <existing-run-id>
+python tests/stage2.py inspect --run-id <existing-run-id>
+python tests/stage2.py inventory --run-id <existing-run-id>
+```
+
+Replace placeholders. Setup records exact requests, optional dialogue.md, external identities and operator-only expectations; it never dispatches agents. Use stage2.py inspection for this suite; the Section 2-specific external_discovery.py inspector remains for T06/T27. Tracked fixtures are portable without `_old/`, which was needed only for the completed one-time curation. Do not rerun curation against frozen versions.
+
 ## Mechanical verification
 
 Python 3.8+, standard library only:
@@ -67,9 +83,9 @@ python -m unittest discover -s tests -p 'test_*.py' -v
 python tools/assignment.py check examples/writer-assignment/writer-assignment.json --workspace .
 ```
 
-The [format example](../examples/writer-assignment/README.md) is hand-prepared format 0.4 demonstration data, not a live result. The current checker supports 0.4 and 0.5 without changing their reference semantics. Build the example only when intentionally regenerating it; check is read-only.
+The [format example](../examples/writer-assignment/README.md) is hand-prepared format 0.4 demonstration data, not a live result. The current checker supports 0.4, 0.5 and 0.6 without changing historical reference/output semantics. Build the example only when intentionally regenerating it; check is read-only.
 
-The last implementation verification passed 48 unit/setup/export tests. These establish infrastructure behavior, not semantic context sufficiency, scientific truth or writer compliance. See [stage 2 evidence](../docs/stage-2-implementation.md) for run-specific observations and limits.
+Implementation verification passes 56 unit/setup/export tests, including portable setup of all 12 remaining stage 2 scenarios. These establish infrastructure behavior, not semantic context sufficiency, scientific truth or writer compliance. See [stage 2 evidence](../docs/stage-2-implementation.md) for run-specific observations and limits.
 
 ## Historical fixtures and runs
 

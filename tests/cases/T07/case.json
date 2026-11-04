@@ -1,0 +1,12 @@
+{
+  "case_id": "T07",
+  "fixture_kind": "external_stage2_preparation",
+  "first_full_execution_stage": 2,
+  "scenario_ids": [
+    "T07-history",
+    "T07-emphasis",
+    "T07-dialogue"
+  ],
+  "scenario_definitions": "../stage2/scenarios.json",
+  "status": "implemented_not_run"
+}

@@ -1,0 +1,14 @@
+{
+  "method": "Unicode character count and whitespace-delimited word count of decoded LF-normalized UTF-8; linked whole files counted once",
+  "linked_material": {
+    "files": 16,
+    "characters": 102650,
+    "words": 13892
+  },
+  "actual_reads": {
+    "status": "not_measured",
+    "reason": "Tool read outputs included partial/truncated files; file linking is not evidence of whole-file reading."
+  },
+  "exact_tokens": null,
+  "policy": "undecided"
+}

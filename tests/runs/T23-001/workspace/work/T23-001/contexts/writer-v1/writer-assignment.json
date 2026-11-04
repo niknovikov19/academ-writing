@@ -1,0 +1,130 @@
+{
+  "record_version": "0.6",
+  "folders": {
+    "materials": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project",
+    "workflow": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow",
+    "work": "work/T23-001"
+  },
+  "target": {
+    "title": "Discussion Section 3 statement copy 3, continuous view",
+    "path": "manuscript/documents/statements/section-3-3.md",
+    "location": "### 3.2. Oscillation-induced WM erasure and activation"
+  },
+  "work": {
+    "request": "Revise Discussion Section 3.2 for clarity in the third statement copy, continuous view.",
+    "development_level": "statements"
+  },
+  "boundaries": {
+    "may_change": [
+      "Section 3.2, paragraphs P1 and P2, at statement level in the continuous view."
+    ],
+    "must_stay": [
+      "Preserve Sections 3.1 and 3.3 verbatim."
+    ]
+  },
+  "output": {
+    "deliverable": "The complete continuous-view Section 3 statement copy, with revised 3.2 and verbatim 3.1 and 3.3; manuscript text only.",
+    "destination": "outputs/writer-return.md",
+    "report": {
+      "delivery": "return_to_main_agent",
+      "contents": [
+        "consulted_sources",
+        "consequential_notes"
+      ]
+    }
+  },
+  "materials": {
+    "common_instructions": [
+      {
+        "title": "Development levels",
+        "path": "instructions/development-levels.md",
+        "location": null
+      },
+      {
+        "title": "Assignment boundaries",
+        "path": "instructions/assignment-boundary.md",
+        "location": null
+      },
+      {
+        "title": "Writer receipt and context obligations",
+        "path": "instructions/writer-receipt.md",
+        "location": null
+      },
+      {
+        "title": "Scientific meaning",
+        "path": "instructions/writing/meaning.md",
+        "location": null
+      },
+      {
+        "title": "Argument and information flow",
+        "path": "instructions/writing/flow.md",
+        "location": null
+      },
+      {
+        "title": "Clear academic expression",
+        "path": "instructions/writing/expression.md",
+        "location": null
+      }
+    ],
+    "manuscript_context": {
+      "start_here": [
+        {
+          "title": "Discussion Section 2 statement plan (continuous)",
+          "path": "manuscript/documents/statements/section-2.md",
+          "location": null,
+          "pointer": "Read the established WM representation and state-dependent response context."
+        },
+        {
+          "title": "Discussion Section 3 statement copy 3 planning notes",
+          "path": "manuscript/documents/planning-notes/section-3-3.md",
+          "location": "**Section contract:**",
+          "pointer": null
+        },
+        {
+          "title": "Discussion Section 3 statement copy 3 annotations",
+          "path": "manuscript/documents/annotations/section-3-3.md",
+          "location": "### 3.2. Oscillation-induced WM erasure and activation",
+          "pointer": "Section 3.2 paragraph jobs and statement roles; the continuous target controls wording."
+        },
+        {
+          "title": "Discussion Section 3 paragraph bullets",
+          "path": "manuscript/documents/work_notes/plan_4_4_section_3_bullets.md",
+          "location": "## Section role and argument",
+          "pointer": "Use the section-wide argument and P1/P2 division; the later 3.2:P2 bullet reference selection predates the designated statement copy."
+        },
+        {
+          "title": "Manuscript terminology: model and rate shifts",
+          "path": "manuscript/documents/terminology/model-and-rate-shifts.md",
+          "location": "## Levels that must remain distinct",
+          "pointer": null
+        }
+      ],
+      "consult_as_needed": [
+        {
+          "title": "2.4 Effects of alpha and gamma oscillations on WM retention",
+          "path": "manuscript/documents/results/2-4.md",
+          "location": "#### 2.4 Effects of alpha and gamma oscillations on WM retention",
+          "pointer": "Model erasure/activation and Figures 4–5 descriptions. Derived text only; original PDF and figures are unavailable here."
+        },
+        {
+          "title": "Discussion Section 3 source passages",
+          "path": "manuscript/documents/work_notes/plan_4_4_section_3_sources.md",
+          "location": "## 3.2:P2",
+          "pointer": "Retained 3.2 passages are a historical reservoir with older wording and interpretations. Primary full texts are unavailable here; access notes are not new verification."
+        }
+      ]
+    },
+    "local_conversation": {
+      "links": [],
+      "notes": []
+    }
+  },
+  "management": {
+    "issues": [
+      {
+        "description": "Original Results PDF/figures and primary-reference full texts are unavailable. Supplied derived text and scoped annotations suffice for same-level clarity preparation; independent verification of new scientific claims is not established.",
+        "blocks_work": false
+      }
+    ]
+  }
+}

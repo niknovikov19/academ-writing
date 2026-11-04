@@ -1,0 +1,131 @@
+{
+  "sources": [
+    {
+      "id": "section-3-statements-3",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/statements/section-3-3.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/statements/section-3-3.md",
+      "content_sha256_lf": "3d0da13e1be4db4a14d8d48ee170088eb131745bd40e8818933650598b0169f9",
+      "role": "target",
+      "authority_limit": "Shared archival/transformed source; no new original-PDF or primary-paper verification. Current request governs edit authority."
+    },
+    {
+      "id": "results-2-6",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/results/2-6.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/results/2-6.md",
+      "content_sha256_lf": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04",
+      "role": "writer_context",
+      "authority_limit": "Shared archival/transformed source; no new original-PDF or primary-paper verification. Current request governs edit authority."
+    },
+    {
+      "id": "section-3-bullets",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/work_notes/plan_4_4_section_3_bullets.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/work_notes/plan_4_4_section_3_bullets.md",
+      "content_sha256_lf": "09a11170ec584ff31b58fb06b2cfbc60741ae81cdff75ddbf8ffb24a2fd545dd",
+      "role": "writer_context",
+      "authority_limit": "Shared archival/transformed source; no new original-PDF or primary-paper verification. Current request governs edit authority."
+    },
+    {
+      "id": "section-2-statements",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/statements/section-2.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/statements/section-2.md",
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "role": "writer_context",
+      "authority_limit": "Shared archival/transformed source; no new original-PDF or primary-paper verification. Current request governs edit authority."
+    },
+    {
+      "id": "section-3-statements-3-annotations",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/annotations/section-3-3.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/annotations/section-3-3.md",
+      "content_sha256_lf": "deeceb069d50f2429ce95449e9f0669ffb7cfccb34b0ca86f9d2b2da29ef54b8",
+      "role": "writer_context",
+      "authority_limit": "Shared archival/transformed source; no new original-PDF or primary-paper verification. Current request governs edit authority."
+    },
+    {
+      "id": "terminology-wm-measures",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/wm-measures.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/wm-measures.md",
+      "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "role": "writer_context",
+      "authority_limit": "Shared archival/transformed source; no new original-PDF or primary-paper verification. Current request governs edit authority."
+    },
+    {
+      "id": "terminology-model-and-rate-shifts",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "role": "writer_context",
+      "authority_limit": "Shared archival/transformed source; no new original-PDF or primary-paper verification. Current request governs edit authority."
+    },
+    {
+      "id": "terminology-wording",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/wording.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/wording.md",
+      "content_sha256_lf": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+      "role": "writer_context",
+      "authority_limit": "Shared archival/transformed source; no new original-PDF or primary-paper verification. Current request governs edit authority."
+    },
+    {
+      "id": "figure-index",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "content_sha256_lf": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958",
+      "role": "management_only",
+      "authority_limit": "Shared archival/transformed source; no new original-PDF or primary-paper verification. Current request governs edit authority."
+    },
+    {
+      "id": "extract-metadata",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/work_notes/source_extracts/README.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/work_notes/source_extracts/README.md",
+      "content_sha256_lf": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9",
+      "role": "management_only",
+      "authority_limit": "Shared archival/transformed source; no new original-PDF or primary-paper verification. Current request governs edit authority."
+    },
+    {
+      "id": "results-provenance",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/results/provenance.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/results/provenance.md",
+      "content_sha256_lf": "14cd677c0662f072d0d6b52de8e3515fdbac6dd053515f2d49ad76387ff5c31d",
+      "role": "management_only",
+      "authority_limit": "Shared archival/transformed source; no new original-PDF or primary-paper verification. Current request governs edit authority."
+    },
+    {
+      "id": "section-3-statements-3-notes",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/planning-notes/section-3-3.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/planning-notes/section-3-3.md",
+      "content_sha256_lf": "d19486592c977695a1d9ef7a00d8abb86fa9ac6d6ba630d672364e7cf44d0f46",
+      "role": "management_only",
+      "authority_limit": "Shared archival/transformed source; no new original-PDF or primary-paper verification. Current request governs edit authority."
+    },
+    {
+      "id": "optional-resources",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/optional-resources.json",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/optional-resources.json",
+      "content_sha256_lf": "be522741662ccb5458ed2726d14610f69ddee86a9b286cd53b150b996da90663",
+      "role": "management_only",
+      "authority_limit": "Shared archival/transformed source; no new original-PDF or primary-paper verification. Current request governs edit authority."
+    },
+    {
+      "id": "path-map",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/path-map.json",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/path-map.json",
+      "content_sha256_lf": "71889d76b12ec517b4d5a2e1ca397bf979ecb2e887cd8f1ca158ebf268a1a678",
+      "role": "management_only",
+      "authority_limit": "Shared archival/transformed source; no new original-PDF or primary-paper verification. Current request governs edit authority."
+    },
+    {
+      "id": "input-snapshot",
+      "path": "work/loading-3-1/input-snapshot.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/statements/section-3-3.md",
+      "content_sha256_lf": "3d0da13e1be4db4a14d8d48ee170088eb131745bd40e8818933650598b0169f9",
+      "raw_sha256": "3d0da13e1be4db4a14d8d48ee170088eb131745bd40e8818933650598b0169f9",
+      "role": "management_recovery",
+      "authority_limit": "Exact revision-target recovery only; writer reads shared source."
+    }
+  ],
+  "original_results_pdf": {
+    "availability": "not_in_portable_fixture",
+    "reported_raw_sha256": "2ab007783c28c3a48faab1039c11aeef4d02bf84f45de91b6f017a75fce7079c",
+    "provenance_ref": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/optional-resources.json",
+    "verified_here": false
+  }
+}

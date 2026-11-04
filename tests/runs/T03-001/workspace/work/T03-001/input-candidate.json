@@ -1,0 +1,16 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "T03-001-input",
+  "task_id": "T03-001",
+  "origin": "input_snapshot",
+  "parent_candidate_id": null,
+  "source_id": "section-2-bullets",
+  "path": "work/T03-001/input-snapshot.md",
+  "content_sha256_lf": "d7d267a5ecba1eef394c9588a730aee9dcca47d5b69571c3fb511bd48022059d",
+  "level": "bullets",
+  "view": "paragraph bullets",
+  "author_status": "unreviewed",
+  "substantive_changes": [],
+  "unresolved_issues": []
+}

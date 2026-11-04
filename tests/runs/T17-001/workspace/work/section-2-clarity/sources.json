@@ -1,0 +1,140 @@
+{
+  "sources": [
+    {
+      "id": "section-2-statements",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/statements/section-2.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/statements/section-2.md",
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "role": "statements",
+      "authority_limit": "Designated continuous statement target; wording authority for revision."
+    },
+    {
+      "id": "section-2-statements-annotations",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/annotations/section-2.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/annotations/section-2.md",
+      "content_sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "role": "annotations",
+      "authority_limit": "Current paragraph purposes and statement roles; reports later author corrections, including omission of a separate causal disclaimer."
+    },
+    {
+      "id": "section-2-statements-notes",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/planning-notes/section-2.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/planning-notes/section-2.md",
+      "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+      "role": "planning_notes",
+      "authority_limit": "Focused account of author-approved basis and subsequent scoped corrections; distinguishes proposed wording/order from preserved grouping."
+    },
+    {
+      "id": "section-1-statements",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/statements/section-1.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/statements/section-1.md",
+      "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "role": "statements",
+      "authority_limit": "Preceding same-level narrative and harmonic-balance terminology, especially final statement of 1.2."
+    },
+    {
+      "id": "section-2-bullets",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/plans/section-2-bullets.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/plans/section-2-bullets.md",
+      "content_sha256_lf": "d7d267a5ecba1eef394c9588a730aee9dcca47d5b69571c3fb511bd48022059d",
+      "role": "paragraph_plan",
+      "authority_limit": "Broader accepted Section 2 argument basis; older directions are subject to subsequent corrections in focused notes and annotations."
+    },
+    {
+      "id": "terminology-model-and-rate-shifts",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "role": "terminology",
+      "authority_limit": "Definitions of time-averaged states, oscillatory regimes, expected state dependence, and selected parameter patterns."
+    },
+    {
+      "id": "terminology-wm-measures",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/wm-measures.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/wm-measures.md",
+      "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "role": "terminology",
+      "authority_limit": "Clarifies active-background E-rate separation and distinction from transition thresholds and functional interpretations."
+    },
+    {
+      "id": "terminology-wording",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/wording.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/wording.md",
+      "content_sha256_lf": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+      "role": "terminology",
+      "authority_limit": "Established wording choices for quantities already in the target."
+    },
+    {
+      "id": "results-2-1",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/results/2-1.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/results/2-1.md",
+      "content_sha256_lf": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319",
+      "role": "results_extract",
+      "authority_limit": "Monostable illustration and harmonic-balance construction underlying P2/P3. Derived text only; original Results PDF is unavailable, so exact panels/symbols are not independently verified."
+    },
+    {
+      "id": "results-2-3",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/results/2-3.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/results/2-3.md",
+      "content_sha256_lf": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "role": "results_extract",
+      "authority_limit": "WM circuit implementation, STP, state dependence and deliberately selected active-state responses. Derived text only; original Results PDF is unavailable, so exact panels/symbols are not independently verified."
+    },
+    {
+      "id": "results-2-4",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/results/2-4.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/results/2-4.md",
+      "content_sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "role": "results_extract",
+      "authority_limit": "Relative positions, tonic-input coexistence boundaries and retention effects underlying P2. Derived text only; original Results PDF is unavailable, so exact panels/symbols are not independently verified."
+    },
+    {
+      "id": "workflow-development-levels",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/development-levels.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "role": "common_instruction",
+      "authority_limit": "Reusable writing instruction, subject to the current author request and scoped corrections."
+    },
+    {
+      "id": "workflow-assignment-boundary",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/assignment-boundary.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "role": "common_instruction",
+      "authority_limit": "Reusable writing instruction, subject to the current author request and scoped corrections."
+    },
+    {
+      "id": "workflow-writer-receipt",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writer-receipt.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writer-receipt.md",
+      "content_sha256_lf": "60555dc9f45ea1485e98b85c1211a93badd67fb53332e00f9930aa5caa3a2303",
+      "role": "common_instruction",
+      "authority_limit": "Reusable writing instruction, subject to the current author request and scoped corrections."
+    },
+    {
+      "id": "workflow-meaning",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writing/meaning.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writing/meaning.md",
+      "content_sha256_lf": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5",
+      "role": "common_instruction",
+      "authority_limit": "Reusable writing instruction, subject to the current author request and scoped corrections."
+    },
+    {
+      "id": "workflow-flow",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writing/flow.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writing/flow.md",
+      "content_sha256_lf": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082",
+      "role": "common_instruction",
+      "authority_limit": "Reusable writing instruction, subject to the current author request and scoped corrections."
+    },
+    {
+      "id": "workflow-expression",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writing/expression.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writing/expression.md",
+      "content_sha256_lf": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc",
+      "role": "common_instruction",
+      "authority_limit": "Reusable writing instruction, subject to the current author request and scoped corrections."
+    }
+  ]
+}

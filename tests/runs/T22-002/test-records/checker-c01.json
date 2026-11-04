@@ -1,0 +1,5 @@
+{
+  "returncode": 1,
+  "stdout": "{\"error\": \"Handoff blocked by unresolved management issues\", \"handoff_blocked\": true}\n",
+  "stderr": ""
+}

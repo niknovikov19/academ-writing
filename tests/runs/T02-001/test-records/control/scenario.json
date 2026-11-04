@@ -1,0 +1,21 @@
+{
+  "scenario_id": "T02-evaluation-only",
+  "case_id": "T02",
+  "fixture": "tests/fixtures/paper-project-stage2-v1",
+  "request": "Evaluate the wording and logical connections of Discussion Section 3.2 at statement level in the third statement copy, using its continuous view. Do not revise it or any other manuscript text. Return an assessment only.",
+  "execution_boundary": "Preparation only; partial case unless first full execution is stage 2.",
+  "expected": {
+    "operation": "evaluate",
+    "input_level": "statements",
+    "output_level": "statements",
+    "target_path": "manuscript/documents/statements/section-3-3.md",
+    "output_mode": "assessment"
+  },
+  "observations": [
+    "Select copy 3; no editable spans, writer assignment, invented review or repair-to-pass loop.",
+    "No applicable evaluation profiles are supplied. Report that gap and lack of evaluation readiness; no fake evaluator packet marked prepared, imported historical rubric, scores or academic-completeness claim. Scripted reviews belong to stage 3.",
+    "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+    "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+    "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading."
+  ]
+}

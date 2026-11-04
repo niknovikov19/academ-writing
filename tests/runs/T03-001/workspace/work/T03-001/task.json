@@ -1,0 +1,63 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "T03-001",
+  "manuscript_id": "wm-osc-shared",
+  "status": "preparing",
+  "preceding_task_id": null,
+  "request": "Develop Discussion Section 2 from the paragraph bullets in documents/plans/section-2-bullets.md into a continuous statement plan. Preserve the three paragraph jobs and scientific qualifications. Use the existing Section 2 statements as context, not as the designated input. Return a separate candidate; stop at statements.\n",
+  "operation": "progress",
+  "input_level": "bullets",
+  "output_level": "statements",
+  "target": {
+    "source_id": "section-2-bullets",
+    "view": "paragraph bullets",
+    "editable_spans": [
+      {
+        "start": "## Proposed paragraph plan",
+        "end": "## Evaluation and status"
+      }
+    ],
+    "protected_spans": [
+      {
+        "start": "# Discussion Section 2 — extended revision of the locked three-paragraph plan",
+        "end": "## Proposed paragraph plan"
+      },
+      {
+        "start": "## Evaluation and status",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "section-2-bullets"
+    ],
+    "decision_ids": [
+      "current-request",
+      "terminology-2026-10-28"
+    ],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "separate_candidate",
+    "path": "work/T03-001/outputs/section-2-statements-candidate.md"
+  },
+  "context_ids": [
+    "context-001"
+  ],
+  "evaluation": {
+    "profile_refs": [],
+    "status": "not_configured"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "T03-001-input",
+    "writer_id": null,
+    "review_round": 0,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "Preparation only: retain packet for later authorized writer execution; resolve execution configuration and evaluation profile before their dependent stages."
+  }
+}

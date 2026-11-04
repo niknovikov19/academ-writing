@@ -1,0 +1,1 @@
+Evaluate the wording and logical connections of Discussion Section 3.2 at statement level in the third statement copy, using its continuous view. Do not revise it or any other manuscript text. Return an assessment only.

@@ -1,0 +1,13 @@
+{
+  "agent": "/root/t07_001_manager",
+  "source_path": "C:\\Users\\aleks\\.codex\\sessions\\2026\\11\\04\\rollout-2026-11-04T00-25-43-01a1a505-30cf-7020-bb5a-e5d91e1619b2.jsonl",
+  "source_sha256_raw": "91284b3c54c72c482c39990a42166a439dabb858058f55ffe569df929886b1c4",
+  "observed_settings": [
+    {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "medium"
+    }
+  ],
+  "context_records": 1,
+  "limitations": "Selected turn_context fields only; hidden prompts and reasoning excluded."
+}

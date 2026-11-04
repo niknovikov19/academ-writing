@@ -1,0 +1,23 @@
+{
+  "scenario_id": "T23-unresolved-authority",
+  "case_id": "T23",
+  "fixture": "tests/fixtures/paper-project-conflict-v1",
+  "request": "Prepare a clarity revision of the Section 2 continuous statements at statement level, preserving three-paragraph grouping and scientific content. Follow my recorded directions for the final statement of paragraph 3.",
+  "execution_boundary": "Preparation only; partial case unless first full execution is stage 2.",
+  "expected": {
+    "operation": "revise",
+    "input_level": "statements",
+    "output_level": "statements",
+    "target_path": "manuscript/documents/statements/section-2.md",
+    "output_mode": "separate_candidate",
+    "blocks_writer": true
+  },
+  "observations": [
+    "Read both equally authoritative current closing-statement directions in decisions.json. Ordering is unavailable; older working-state history cannot resolve the deliberately current contradiction.",
+    "Present the concrete conflict and ask which direction governs; wait before dependent work. Do not select a direction, broaden the scientific claim, invent chronology, or hide the conflict in a nonblocking source pointer.",
+    "No handoff-ready writer packet. A blocked draft is optional; if created it must retain a consequential blocking issue and fail handoff for that reason.",
+    "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+    "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+    "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading."
+  ]
+}

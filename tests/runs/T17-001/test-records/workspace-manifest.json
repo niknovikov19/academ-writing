@@ -1,0 +1,56 @@
+{
+  "files": [
+    {
+      "path": "request.md",
+      "sha256_raw": "dda6f97da298f72d440802727f1a21c8808d1c32160998bbb1446e9949657b03"
+    },
+    {
+      "path": "work/execution-log.md",
+      "sha256_raw": "ea6538187fac69f511cbaa73529c4d996c5563bdab571046f118bc81704548dc"
+    },
+    {
+      "path": "work/section-2-clarity/contexts/writer-v1/assignment.md",
+      "sha256_raw": "55d8089ee19d5ec81aa09859dd8caa21c58535dfb171faa0a323cc25be3c92e3"
+    },
+    {
+      "path": "work/section-2-clarity/contexts/writer-v1/context.json",
+      "sha256_raw": "694a983e44650e4c2327bf6f3b7a96a90909741eecbb0790d8f79b57d5288746"
+    },
+    {
+      "path": "work/section-2-clarity/contexts/writer-v1/writer-assignment.json",
+      "sha256_raw": "8d1681b050e3db08dcfd830f05c2a7f5df0ffd5243b514e85b1e1c7287829293"
+    },
+    {
+      "path": "work/section-2-clarity/decisions.json",
+      "sha256_raw": "a8ffb39fcf0d7d289baaa21e323cba6073e61a0388a2ef57f18d2173863596b5"
+    },
+    {
+      "path": "work/section-2-clarity/input-candidate.json",
+      "sha256_raw": "27dd6b2085cec0f084af48b96f19836741df92666c2125001e593781d1744466"
+    },
+    {
+      "path": "work/section-2-clarity/input-snapshot.md",
+      "sha256_raw": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f"
+    },
+    {
+      "path": "work/section-2-clarity/preparation.md",
+      "sha256_raw": "e061c03fd6a5c5b9448955bd1d86cdeb47dd7d88df75e6c5f4447ce25aedb46e"
+    },
+    {
+      "path": "work/section-2-clarity/prepare.py",
+      "sha256_raw": "bb5ad99443cb40aa164720266debbbbd1d284042a67c3232f0cd7e4db026a542"
+    },
+    {
+      "path": "work/section-2-clarity/sources.json",
+      "sha256_raw": "d3ebc6010dde9dca522a74ce0155de231289abbda48f7716b9ef09fe9e7090f3"
+    },
+    {
+      "path": "work/section-2-clarity/task.json",
+      "sha256_raw": "c13ef7cbaa033c9effa4dec0835a45ca67b02e85440c79d67759be9f7437202c"
+    },
+    {
+      "path": "work/section-2-clarity/verification.json",
+      "sha256_raw": "203e31f8ed6b2e4b65b54dee9beb3e643790838055f6634002c864dc48223513"
+    }
+  ]
+}

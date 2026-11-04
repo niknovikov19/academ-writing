@@ -1,0 +1,158 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "T23-001-writer-v1",
+  "task_id": "T23-001",
+  "role": "writer",
+  "candidate_id": "T23-001-input",
+  "operation": "revise",
+  "output_level": "statements",
+  "scope_ref": "work/T23-001/task.json#/target",
+  "assignment_ref": "work/T23-001/contexts/writer-v1/writer-assignment.json",
+  "guidance_refs": [
+    {
+      "module_id": "instructions/development-levels.md",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "reason": "Mandatory shared writer instruction."
+    },
+    {
+      "module_id": "instructions/assignment-boundary.md",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "reason": "Mandatory shared writer instruction."
+    },
+    {
+      "module_id": "instructions/writer-receipt.md",
+      "version": "0.4",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writer-receipt.md",
+      "content_sha256_lf": "60555dc9f45ea1485e98b85c1211a93badd67fb53332e00f9930aa5caa3a2303",
+      "reason": "Mandatory shared writer instruction."
+    },
+    {
+      "module_id": "instructions/writing/meaning.md",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writing/meaning.md",
+      "content_sha256_lf": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5",
+      "reason": "Mandatory shared writer instruction."
+    },
+    {
+      "module_id": "instructions/writing/flow.md",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writing/flow.md",
+      "content_sha256_lf": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082",
+      "reason": "Mandatory shared writer instruction."
+    },
+    {
+      "module_id": "instructions/writing/expression.md",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writing/expression.md",
+      "content_sha256_lf": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc",
+      "reason": "Mandatory shared writer instruction."
+    }
+  ],
+  "entries": [
+    {
+      "source_id": "section-3-statements-3",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/statements/section-3-3.md",
+      "location": "### 3.2. Oscillation-induced WM erasure and activation",
+      "content_sha256_lf": "3d0da13e1be4db4a14d8d48ee170088eb131745bd40e8818933650598b0169f9",
+      "reason": "Explicitly designated revision target and surrounding protected same-level text."
+    },
+    {
+      "source_id": "section-2-statements",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/statements/section-2.md",
+      "location": null,
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "reason": "Preceding same-level account establishes WM meaning and analytical vocabulary."
+    },
+    {
+      "source_id": "section-3-statements-3-notes",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/planning-notes/section-3-3.md",
+      "location": "**Section contract:**",
+      "content_sha256_lf": "d19486592c977695a1d9ef7a00d8abb86fa9ac6d6ba630d672364e7cf44d0f46",
+      "reason": "Focused current planning note establishes section-wide paragraph roles and level."
+    },
+    {
+      "source_id": "section-3-statements-3-annotations",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/annotations/section-3-3.md",
+      "location": "### 3.2. Oscillation-induced WM erasure and activation",
+      "content_sha256_lf": "deeceb069d50f2429ce95449e9f0669ffb7cfccb34b0ca86f9d2b2da29ef54b8",
+      "reason": "Scoped annotation supplies intended argument and claim status without making its prose the target."
+    },
+    {
+      "source_id": "section-3-bullets",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/work_notes/plan_4_4_section_3_bullets.md",
+      "location": "## Section role and argument",
+      "content_sha256_lf": "09a11170ec584ff31b58fb06b2cfbc60741ae81cdff75ddbf8ffb24a2fd545dd",
+      "reason": "Broader argument context; older P2 literature choices are not controlling wording."
+    },
+    {
+      "source_id": "terminology-model-and-rate-shifts",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "location": "## Levels that must remain distinct",
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "reason": "Relevant accepted model/state/regime terminology."
+    },
+    {
+      "source_id": "results-2-4",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/results/2-4.md",
+      "location": "#### 2.4 Effects of alpha and gamma oscillations on WM retention",
+      "content_sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "reason": "Detailed own-model evidence for clarification of conditions and comparison baselines."
+    },
+    {
+      "source_id": "section-3-sources",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/work_notes/plan_4_4_section_3_sources.md",
+      "location": "## 3.2:P2",
+      "content_sha256_lf": "7e098c72737a34d3dd603030ebc8f687bc0d03c49c3b9284857f78659f64780d",
+      "reason": "Literature/mechanism source passages if a concrete clarification is needed."
+    }
+  ],
+  "decision_ids": [
+    "D-request",
+    "D-terminology"
+  ],
+  "reading": {
+    "mode": "guided",
+    "allowed_sources": null
+  },
+  "exclusions": [
+    {
+      "category": "Historical iteration procedures, grades and acceptance labels",
+      "reason": "History consulted for unresolved issues only; not current guidance or evaluation."
+    },
+    {
+      "category": "Copy 4 and broad development-state file",
+      "reason": "Explicit copy 3 selection; focused current notes suffice."
+    },
+    {
+      "category": "Source administration and extraction inventories",
+      "reason": "Management-only; concrete limitations appear beside affected references."
+    }
+  ],
+  "size": {
+    "method": "Python Unicode character length and whitespace-split word counts; full linked file categories, not observed reading volume",
+    "value": {
+      "method": "Python Unicode character length and whitespace-split word counts; full linked file categories, not observed reading volume",
+      "linked_manuscript": {
+        "characters": 124837,
+        "words": 16971
+      },
+      "linked_instructions": {
+        "characters": 8878,
+        "words": 1241
+      },
+      "brief": {
+        "characters": 3692,
+        "words": 422
+      },
+      "observed_reads": "not_measured",
+      "tokens": null,
+      "policy": "undecided"
+    },
+    "policy": "undecided"
+  }
+}

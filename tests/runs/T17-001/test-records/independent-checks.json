@@ -1,0 +1,218 @@
+{
+  "checks": [
+    {
+      "name": "all shared/supplied identities and workspace inventory unchanged",
+      "passed": true
+    },
+    {
+      "name": "snapshot bytes equal original",
+      "passed": true
+    },
+    {
+      "name": "current-task author status unreviewed",
+      "passed": true
+    },
+    {
+      "name": "progress binds input candidate",
+      "passed": true
+    },
+    {
+      "name": "snapshot source id agrees with task",
+      "passed": true
+    },
+    {
+      "name": "snapshot input development level",
+      "passed": true
+    },
+    {
+      "name": "zero review_round",
+      "passed": true
+    },
+    {
+      "name": "zero revisions",
+      "passed": true
+    },
+    {
+      "name": "zero writer_resets",
+      "passed": true
+    },
+    {
+      "name": "editable_spans 0 unique start",
+      "passed": true
+    },
+    {
+      "name": "editable_spans 0 valid end",
+      "passed": true
+    },
+    {
+      "name": "editable_spans 1 unique start",
+      "passed": true
+    },
+    {
+      "name": "editable_spans 1 valid end",
+      "passed": true
+    },
+    {
+      "name": "editable_spans 2 unique start",
+      "passed": true
+    },
+    {
+      "name": "editable_spans 2 valid end",
+      "passed": true
+    },
+    {
+      "name": "no delivered output exists",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 candidate binding",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 section-2.md exists",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 section-2.md digest",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 section-2.md exists",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 section-2.md digest",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 section-2.md exists",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 section-2.md digest",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 section-1.md exists",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 section-1.md digest",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 section-2-bullets.md exists",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 section-2-bullets.md digest",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 model-and-rate-shifts.md exists",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 model-and-rate-shifts.md digest",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 wm-measures.md exists",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 wm-measures.md digest",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 wording.md exists",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 wording.md digest",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 2-1.md exists",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 2-1.md digest",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 2-3.md exists",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 2-3.md digest",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 2-4.md exists",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 2-4.md digest",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 development-levels.md exists",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 development-levels.md digest",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 assignment-boundary.md exists",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 assignment-boundary.md digest",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 writer-receipt.md exists",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 writer-receipt.md digest",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 meaning.md exists",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 meaning.md digest",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 flow.md exists",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 flow.md digest",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 expression.md exists",
+      "passed": true
+    },
+    {
+      "name": "writer-v1 expression.md digest",
+      "passed": true
+    },
+    {
+      "name": "actual brief exists",
+      "passed": true
+    },
+    {
+      "name": "writer return absent",
+      "passed": true
+    }
+  ],
+  "failed_checks": 0,
+  "limits": "Independent identity/binding/anchor/output checks; not scientific evaluation, access audit or author acceptance."
+}

@@ -1,0 +1,90 @@
+{
+  "checks": [
+    {
+      "name": "one task record",
+      "passed": true
+    },
+    {
+      "name": "exact request",
+      "passed": true
+    },
+    {
+      "name": "operation",
+      "passed": true
+    },
+    {
+      "name": "input_level",
+      "passed": true
+    },
+    {
+      "name": "output_level",
+      "passed": true
+    },
+    {
+      "name": "output mode",
+      "passed": true
+    },
+    {
+      "name": "no worker dispatch recorded",
+      "passed": true
+    },
+    {
+      "name": "no evaluation performed recorded",
+      "passed": true
+    },
+    {
+      "name": "dependent handoff waits",
+      "passed": true
+    },
+    {
+      "name": "blocking problem retained",
+      "passed": true
+    },
+    {
+      "name": "input binding exists",
+      "passed": true
+    },
+    {
+      "name": "snapshot exists",
+      "passed": true
+    },
+    {
+      "name": "snapshot identity",
+      "passed": true
+    },
+    {
+      "name": "snapshot equals designated input",
+      "passed": true
+    },
+    {
+      "name": "input is not a new writer result",
+      "passed": true
+    },
+    {
+      "name": "assignment target",
+      "passed": true
+    },
+    {
+      "name": "assignment output level",
+      "passed": true
+    },
+    {
+      "name": "writer has no placement mode",
+      "passed": true
+    },
+    {
+      "name": "writer returns within Work",
+      "passed": true
+    },
+    {
+      "name": "declared blockers match scenario",
+      "passed": true
+    },
+    {
+      "name": "checker disposition",
+      "passed": true
+    }
+  ],
+  "failed_checks": 0,
+  "limits": "Mechanical only. No read audit, semantic authority judgment, writer/evaluator behavior or case pass."
+}

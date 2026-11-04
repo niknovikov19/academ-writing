@@ -1,0 +1,5 @@
+{
+  "returncode": 0,
+  "stdout": "{\n  \"brief\": \"D:\\\\WORK\\\\Salvador\\\\repo\\\\writing\\\\tests\\\\runs\\\\T23-001\\\\workspace\\\\work\\\\T23-001\\\\contexts\\\\writer-v1\\\\assignment.md\",\n  \"mechanically_complete\": true,\n  \"handoff_blocked\": false,\n  \"scientific_sufficiency\": \"not assessed\",\n  \"remote_source_availability\": \"not checked\"\n}\n",
+  "stderr": ""
+}

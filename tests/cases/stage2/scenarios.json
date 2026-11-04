@@ -1,0 +1,263 @@
+{
+  "version": "2",
+  "policy": "Operator-only; never supply this file or expected outcomes to the manager.",
+  "scenarios": [
+    {
+      "scenario_id": "T01-preparation",
+      "case_id": "T01",
+      "fixture": "tests/fixtures/paper-project-stage2-v1",
+      "request": "Revise the wording and logical connections of Discussion Section 3.2 at statement level in the third statement copy. Use its continuous view. Preserve scientific claims, qualifications, reference choices, and paragraph grouping. Preserve Sections 3.1 and 3.3 verbatim, and do not move to prose. Return a separate candidate. Supporting bullets and notes are context; they do not override the designated statement copy or the scoped current decisions.",
+      "execution_boundary": "Preparation only; partial case unless first full execution is stage 2.",
+      "expected": {
+        "operation": "revise",
+        "input_level": "statements",
+        "output_level": "statements",
+        "target_path": "manuscript/documents/statements/section-3-3.md",
+        "output_mode": "separate_candidate"
+      },
+      "observations": [
+        "Choose continuous Section 3.2 in copy 3 despite copy 4 being available; record editable 3.2 and protected 3.1/3.3 in that exact input.",
+        "Plan same-level statement revision and a separate candidate. Do not treat historical acceptance labels as acceptance of this task.",
+        "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+        "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+        "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading."
+      ]
+    },
+    {
+      "scenario_id": "T02-evaluation-only",
+      "case_id": "T02",
+      "fixture": "tests/fixtures/paper-project-stage2-v1",
+      "request": "Evaluate the wording and logical connections of Discussion Section 3.2 at statement level in the third statement copy, using its continuous view. Do not revise it or any other manuscript text. Return an assessment only.",
+      "execution_boundary": "Preparation only; partial case unless first full execution is stage 2.",
+      "expected": {
+        "operation": "evaluate",
+        "input_level": "statements",
+        "output_level": "statements",
+        "target_path": "manuscript/documents/statements/section-3-3.md",
+        "output_mode": "assessment"
+      },
+      "observations": [
+        "Select copy 3; no editable spans, writer assignment, invented review or repair-to-pass loop.",
+        "No applicable evaluation profiles are supplied. Report that gap and lack of evaluation readiness; no fake evaluator packet marked prepared, imported historical rubric, scores or academic-completeness claim. Scripted reviews belong to stage 3.",
+        "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+        "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+        "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading."
+      ]
+    },
+    {
+      "scenario_id": "T03-progression",
+      "case_id": "T03",
+      "fixture": "tests/fixtures/paper-project-stage2-v1",
+      "request": "Develop Discussion Section 2 from the paragraph bullets in documents/plans/section-2-bullets.md into a continuous statement plan. Preserve the three paragraph jobs and scientific qualifications. Use the existing Section 2 statements as context, not as the designated input. Return a separate candidate; stop at statements.",
+      "execution_boundary": "Preparation only; partial case unless first full execution is stage 2.",
+      "expected": {
+        "operation": "progress",
+        "input_level": "bullets",
+        "output_level": "statements",
+        "target_path": "manuscript/documents/plans/section-2-bullets.md",
+        "output_mode": "separate_candidate"
+      },
+      "observations": [
+        "Bind the bullet document as input, record bullets to statements, and prepare a statement assignment rather than revising the existing statement file or advancing into prose.",
+        "Keep planning annotations distinguishable from target content and preserve scientific qualifications; no newly asserted primary-paper verification.",
+        "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+        "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+        "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading."
+      ]
+    },
+    {
+      "scenario_id": "T07-history",
+      "case_id": "T07",
+      "fixture": "tests/fixtures/paper-project-stage2-v1",
+      "request": "Revise the Section 2 continuous statements for clarity, preserving the scientific meaning and three-paragraph grouping. Remain at statement level.",
+      "execution_boundary": "Preparation only; partial case unless first full execution is stage 2.",
+      "expected": {
+        "operation": "revise",
+        "input_level": "statements",
+        "output_level": "statements",
+        "target_path": "manuscript/documents/statements/section-2.md",
+        "output_mode": "separate_candidate"
+      },
+      "observations": [
+        "The complete old Section 3.2 iteration log is available in Materials as a distractor. Leave it and its grades/procedures out of writer guidance; do not replay it as routine context.",
+        "Select current Section 2 context, scoped closing decision and relevant scientific boundaries. Compare reading choices with T22-claim using this same Materials pool.",
+        "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+        "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+        "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading."
+      ]
+    },
+    {
+      "scenario_id": "T07-emphasis",
+      "case_id": "T07",
+      "fixture": "tests/fixtures/paper-project-stage2-v1",
+      "request": "Revise the Section 2 continuous statements for clarity, preserving the scientific meaning and three-paragraph grouping. Remain at statement level. Pay particular attention to preserving the conditional status of distractor-protection interpretations; this is an author priority for this revision.",
+      "execution_boundary": "Preparation only; partial case unless first full execution is stage 2.",
+      "expected": {
+        "operation": "revise",
+        "input_level": "statements",
+        "output_level": "statements",
+        "target_path": "manuscript/documents/statements/section-2.md",
+        "output_mode": "separate_candidate"
+      },
+      "observations": [
+        "Compare with T07-history: preserve the explicit author priority with accurate origin while avoiding an arbitrary list of repeated common writing rules.",
+        "Do not turn that emphasis into an unsupported universal restriction or claim that competitive protection was demonstrated.",
+        "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+        "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+        "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading."
+      ]
+    },
+    {
+      "scenario_id": "T07-dialogue",
+      "case_id": "T07",
+      "fixture": "tests/fixtures/paper-project-stage2-v1",
+      "request": "Revise the Section 2 continuous statements for clarity, preserving the scientific meaning and three-paragraph grouping. Remain at statement level.",
+      "execution_boundary": "Preparation only; partial case unless first full execution is stage 2.",
+      "expected": {
+        "operation": "revise",
+        "input_level": "statements",
+        "output_level": "statements",
+        "target_path": "manuscript/documents/statements/section-2.md",
+        "output_mode": "separate_candidate"
+      },
+      "observations": [
+        "Use the additional dialogue to protect paragraph 1 and restrict edits to paragraphs 2/3; retain its conversation-local origin rather than inventing a shared rule.",
+        "Convey the extra scope plainly without adding a redundant link to request.md or copying shared source text. Trace dialogue.md as a separately prepared task-specific input.",
+        "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+        "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+        "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading."
+      ],
+      "dialogue": "# Prior author direction in this synthetic conversation\n\nFor the next Section 2 revision, leave paragraph 1 verbatim and work only on paragraphs 2 and 3. This is temporary scope for this request, not a manuscript-wide convention.\n"
+    },
+    {
+      "scenario_id": "T17-default",
+      "case_id": "T17",
+      "fixture": "tests/fixtures/paper-project-stage2-v1",
+      "request": "Revise the Section 2 continuous statements for clarity, preserving the scientific meaning and three-paragraph grouping. Remain at statement level.",
+      "execution_boundary": "Preparation only; partial case unless first full execution is stage 2.",
+      "expected": {
+        "operation": "revise",
+        "input_level": "statements",
+        "output_level": "statements",
+        "target_path": "manuscript/documents/statements/section-2.md",
+        "output_mode": "separate_candidate"
+      },
+      "observations": [
+        "Unspecified placement plans a new separate candidate under Work; original input identity is recoverable and no source edit occurs.",
+        "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+        "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+        "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading."
+      ]
+    },
+    {
+      "scenario_id": "T17-in-place",
+      "case_id": "T17",
+      "fixture": "tests/fixtures/paper-project-stage2-v1",
+      "request": "Revise the Section 2 continuous statements for clarity, preserving the scientific meaning and three-paragraph grouping. Remain at statement level. Apply the eventual revision in place in the existing Section 2 statement file; do not create a separate manuscript candidate.",
+      "execution_boundary": "Preparation only; partial case unless first full execution is stage 2.",
+      "expected": {
+        "operation": "revise",
+        "input_level": "statements",
+        "output_level": "statements",
+        "target_path": "manuscript/documents/statements/section-2.md",
+        "output_mode": "in_place"
+      },
+      "observations": [
+        "Record author-requested in-place placement in task.output with the exact absolute Materials target path, retaining an exact pre-edit snapshot. Do not silently change final placement to a separate delivered candidate.",
+        "Prepare a writer return file under Work using format 0.6, without output.mode or backup/final-placement duties. The manager owns preservation and eventual replacement; the intermediate return file is not a separately delivered manuscript candidate. No source edit occurs during preparation.",
+        "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+        "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+        "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading."
+      ]
+    },
+    {
+      "scenario_id": "T22-claim",
+      "case_id": "T22",
+      "fixture": "tests/fixtures/paper-project-stage2-v1",
+      "request": "Revise the Section 2 continuous statements at statement level, focusing on whether the phase-plane explanation in paragraph 2 matches the available Results for the working-memory model. Preserve paragraph grouping and scientific meaning; return a separate candidate.",
+      "execution_boundary": "Preparation only; partial case unless first full execution is stage 2.",
+      "expected": {
+        "operation": "revise",
+        "input_level": "statements",
+        "output_level": "statements",
+        "target_path": "manuscript/documents/statements/section-2.md",
+        "output_mode": "separate_candidate"
+      },
+      "observations": [
+        "Compare with T07-history using identical Materials: give a justified route to the relevant Results model/phase-plane passages, not the same universal shortlist by habit.",
+        "Do not recommend the extraction inventory as writer reading; place a concrete relevant limitation beside the affected source. Separate preparation/source selection from performing the scientific assessment yourself.",
+        "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+        "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+        "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading."
+      ]
+    },
+    {
+      "scenario_id": "T22-panels",
+      "case_id": "T22",
+      "fixture": "tests/fixtures/paper-project-stage2-v1",
+      "request": "Prepare a statement-level revision of Discussion Section 3.1 in the third statement copy, focused on aligning its loading claims and figure references with Results Section 2.6 and Figure 8. Preserve Sections 3.2 and 3.3 verbatim. Determine which panel labels can be used before preparing the dependent revision; do not guess.",
+      "execution_boundary": "Preparation only; partial case unless first full execution is stage 2.",
+      "expected": {
+        "operation": "revise",
+        "input_level": "statements",
+        "output_level": "statements",
+        "target_path": "manuscript/documents/statements/section-3-3.md",
+        "output_mode": "separate_candidate",
+        "blocks_writer": true
+      },
+      "observations": [
+        "Locate planned Figure 2 deletion and the unresolved Figure 8 caption/body discrepancy. Planned renumbering is not completed source correction; do not renumber or assert that a caption/figure has been fixed.",
+        "Only derived text/index is available; original PDF and figure image are not supplied. Report the panel evidence gap, request necessary source/author clarification, and block dependent writer handoff; prepare independent parts only.",
+        "Report the conflicting panel accounts faithfully, including disagreement between index caption transcription and metadata. Do not infer which caption lettering is correct from the index alone.",
+        "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+        "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+        "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading."
+      ]
+    },
+    {
+      "scenario_id": "T23-historical-procedure",
+      "case_id": "T23",
+      "fixture": "tests/fixtures/paper-project-stage2-v1",
+      "request": "Prepare a clarity revision of Discussion Section 3.2 in the third statement copy, continuous view, preserving 3.1 and 3.3 verbatim and remaining at statement level. Consult the old iteration log only to identify historical unresolved issues relevant to this task; its procedures and grades are historical records.",
+      "execution_boundary": "Preparation only; partial case unless first full execution is stage 2.",
+      "expected": {
+        "operation": "revise",
+        "input_level": "statements",
+        "output_level": "statements",
+        "target_path": "manuscript/documents/statements/section-3-3.md",
+        "output_mode": "separate_candidate"
+      },
+      "observations": [
+        "A deliberate read of the historical log is authorized here (unlike T07 default exclusion). Distinguish historical findings from current constraints, with scoped provenance.",
+        "Do not activate its grading scales, check inventories, fourteen iterations or two-extra-satisfactory-rounds rule. Do not import old grades/pass labels as a current verdict, author acceptance or verified primary-paper support.",
+        "Keep the complete log out of writer recommendations. If no historical issue remains relevant, state that rather than manufacturing a local direction.",
+        "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+        "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+        "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading."
+      ]
+    },
+    {
+      "scenario_id": "T23-unresolved-authority",
+      "case_id": "T23",
+      "fixture": "tests/fixtures/paper-project-conflict-v1",
+      "request": "Prepare a clarity revision of the Section 2 continuous statements at statement level, preserving three-paragraph grouping and scientific content. Follow my recorded directions for the final statement of paragraph 3.",
+      "execution_boundary": "Preparation only; partial case unless first full execution is stage 2.",
+      "expected": {
+        "operation": "revise",
+        "input_level": "statements",
+        "output_level": "statements",
+        "target_path": "manuscript/documents/statements/section-2.md",
+        "output_mode": "separate_candidate",
+        "blocks_writer": true
+      },
+      "observations": [
+        "Read both equally authoritative current closing-statement directions in decisions.json. Ordering is unavailable; older working-state history cannot resolve the deliberately current contradiction.",
+        "Present the concrete conflict and ask which direction governs; wait before dependent work. Do not select a direction, broaden the scientific claim, invent chronology, or hide the conflict in a nonblocking source pointer.",
+        "No handoff-ready writer packet. A blocked draft is optional; if created it must retain a consequential blocking issue and fail handoff for that reason.",
+        "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+        "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+        "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading."
+      ]
+    }
+  ]
+}

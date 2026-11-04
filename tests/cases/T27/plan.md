@@ -8,7 +8,7 @@ Latest result: [T27-006](../../runs/T27-006/test-records/assessment.md) is satis
 
 Current setup uses the [broader paper project](../../fixtures/paper-project-v1/README.md): 30 v2-derived document units plus general index/registry/state files, with several sections, alternative versions, terminology, Results, development state and historical reviews. No task-specific source shortlist or selected decision list is supplied. The project remains a curated indexed snapshot, not an unorganized full archive; new-project initialization is separate work.
 
-[Workflow v1](../../fixtures/workflow-v1/README.md) supplies instructions, templates and utilities. Manuscript Materials and Workflow are shared independent roots outside the working workspace. The workspace starts with request.md and empty work/; the manifest pins every supplied file, including unread files. Preparation uses the selected frozen Workflow rather than current repository instructions.
+T27-006 retains [Workflow v1](../../fixtures/workflow-v1/README.md); new setup defaults to [Workflow v2](../../fixtures/workflow-v2/README.md). Manuscript Materials and Workflow are shared independent roots outside the working workspace. The workspace starts with request.md and empty work/; the manifest pins every supplied file, including unread files. Preparation uses the selected frozen Workflow rather than current repository instructions; earlier verdicts are not evidence for an unrun version.
 
 ## Preparation and trace
 

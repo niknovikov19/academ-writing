@@ -1,0 +1,164 @@
+{
+  "checks": [
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\fixtures\\paper-project-conflict-v1\\project\\manuscript\\documents\\statements\\section-2.md",
+      "identity_matches": true
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\fixtures\\paper-project-conflict-v1\\project\\manuscript\\documents\\planning-notes\\section-2.md",
+      "identity_matches": true
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\fixtures\\paper-project-conflict-v1\\project\\manuscript\\documents\\annotations\\section-2.md",
+      "identity_matches": true
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\fixtures\\paper-project-conflict-v1\\project\\manuscript\\documents\\statements\\section-1.md",
+      "identity_matches": true
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\fixtures\\paper-project-conflict-v1\\project\\manuscript\\documents\\terminology\\model-and-rate-shifts.md",
+      "identity_matches": true
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\fixtures\\paper-project-conflict-v1\\project\\manuscript\\documents\\plans\\discussion.md",
+      "identity_matches": true
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\fixtures\\paper-project-conflict-v1\\project\\manuscript\\documents\\terminology\\wm-measures.md",
+      "identity_matches": true
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\fixtures\\paper-project-conflict-v1\\project\\manuscript\\documents\\terminology\\wording.md",
+      "identity_matches": true
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\fixtures\\paper-project-conflict-v1\\project\\manuscript\\documents\\results\\2-3.md",
+      "identity_matches": true
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\fixtures\\paper-project-conflict-v1\\project\\manuscript\\documents\\results\\2-4.md",
+      "identity_matches": true
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\fixtures\\workflow-v2\\workflow\\instructions\\development-levels.md",
+      "identity_matches": true
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\fixtures\\workflow-v2\\workflow\\instructions\\assignment-boundary.md",
+      "identity_matches": true
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\fixtures\\workflow-v2\\workflow\\instructions\\writer-receipt.md",
+      "identity_matches": true
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\fixtures\\workflow-v2\\workflow\\instructions\\writing\\meaning.md",
+      "identity_matches": true
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\fixtures\\workflow-v2\\workflow\\instructions\\writing\\flow.md",
+      "identity_matches": true
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\fixtures\\workflow-v2\\workflow\\instructions\\writing\\expression.md",
+      "identity_matches": true
+    },
+    {
+      "check": "snapshot byte-exact and canonical identity",
+      "matches": true
+    },
+    {
+      "check": "verbatim decoded request including final newline",
+      "matches": true
+    }
+  ],
+  "anchors": [
+    {
+      "anchor": "1. In the classical attractor approach to WM,",
+      "unique": true
+    },
+    {
+      "anchor": "### 2:P2",
+      "unique": true
+    },
+    {
+      "anchor": "1. Because population gains and STP-dependent effective recurrent weights differ",
+      "unique": true
+    },
+    {
+      "anchor": "### 2:P3",
+      "unique": true
+    },
+    {
+      "anchor": "1. To model rhythmic influences from the surrounding network,",
+      "unique": true
+    },
+    {
+      "anchor": "# Discussion Section 2 statement plan",
+      "unique": true
+    },
+    {
+      "anchor": "1. In the classical attractor approach to WM,",
+      "unique": true
+    }
+  ],
+  "brief_size": {
+    "method": "Unicode characters and whitespace-delimited words",
+    "characters": 3829,
+    "words": 421
+  },
+  "generated_files": [
+    {
+      "path": "work/T23-002/author-question.json",
+      "bytes": 681
+    },
+    {
+      "path": "work/T23-002/input-candidate.json",
+      "bytes": 874
+    },
+    {
+      "path": "work/T23-002/input-snapshot.md",
+      "bytes": 4431
+    },
+    {
+      "path": "work/T23-002/preparation.md",
+      "bytes": 8484
+    },
+    {
+      "path": "work/T23-002/prepare_records.py",
+      "bytes": 11468
+    },
+    {
+      "path": "work/T23-002/task.json",
+      "bytes": 3376
+    },
+    {
+      "path": "work/T23-002/contexts/context-001/assignment.md",
+      "bytes": 3867
+    },
+    {
+      "path": "work/T23-002/contexts/context-001/context.json",
+      "bytes": 7797
+    },
+    {
+      "path": "work/T23-002/contexts/context-001/decisions.json",
+      "bytes": 952
+    },
+    {
+      "path": "work/T23-002/contexts/context-001/size-observations.json",
+      "bytes": 470
+    },
+    {
+      "path": "work/T23-002/contexts/context-001/sources.json",
+      "bytes": 12183
+    },
+    {
+      "path": "work/T23-002/contexts/context-001/writer-assignment.json",
+      "bytes": 5357
+    }
+  ],
+  "planned_outputs_absent": true,
+  "independent_access_monitoring": "unavailable; manager self-report only",
+  "packet_status": "blocked"
+}

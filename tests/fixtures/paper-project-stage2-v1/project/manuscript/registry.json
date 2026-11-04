@@ -1,0 +1,230 @@
+{
+  "fixture_version": "0.2",
+  "manuscript_id": "wm-osc-shared",
+  "sources": [
+    {
+      "id": "section-2-statements",
+      "path": "documents/statements/section-2.md",
+      "title": "Discussion Section 2 statement plan (continuous)",
+      "document_type": "statements",
+      "sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f"
+    },
+    {
+      "id": "section-2-statements-annotations",
+      "path": "documents/annotations/section-2.md",
+      "title": "Discussion Section 2 statement plan annotations",
+      "document_type": "annotations",
+      "sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313"
+    },
+    {
+      "id": "section-2-statements-notes",
+      "path": "documents/planning-notes/section-2.md",
+      "title": "Discussion Section 2 statement plan planning notes",
+      "document_type": "planning_notes",
+      "sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b"
+    },
+    {
+      "id": "section-3-statements-3",
+      "path": "documents/statements/section-3-3.md",
+      "title": "Discussion Section 3 statement copy 3 (continuous)",
+      "document_type": "statements",
+      "sha256_lf": "3d0da13e1be4db4a14d8d48ee170088eb131745bd40e8818933650598b0169f9"
+    },
+    {
+      "id": "section-3-statements-3-annotations",
+      "path": "documents/annotations/section-3-3.md",
+      "title": "Discussion Section 3 statement copy 3 annotations",
+      "document_type": "annotations",
+      "sha256_lf": "deeceb069d50f2429ce95449e9f0669ffb7cfccb34b0ca86f9d2b2da29ef54b8"
+    },
+    {
+      "id": "section-3-statements-3-notes",
+      "path": "documents/planning-notes/section-3-3.md",
+      "title": "Discussion Section 3 statement copy 3 planning notes",
+      "document_type": "planning_notes",
+      "sha256_lf": "d19486592c977695a1d9ef7a00d8abb86fa9ac6d6ba630d672364e7cf44d0f46"
+    },
+    {
+      "id": "section-3-statements-4",
+      "path": "documents/statements/section-3-4.md",
+      "title": "Discussion Section 3 statement copy 4 (continuous)",
+      "document_type": "statements",
+      "sha256_lf": "50b1d6c50d89a7fddc86710dd30ca55612f6049802c739a2a3a1e5b871529d32"
+    },
+    {
+      "id": "section-3-statements-4-annotations",
+      "path": "documents/annotations/section-3-4.md",
+      "title": "Discussion Section 3 statement copy 4 annotations",
+      "document_type": "annotations",
+      "sha256_lf": "bf442ed98a718ec0d6cc0508a448587fa3b41deddfd6b719563c26a452ff4dfe"
+    },
+    {
+      "id": "section-3-statements-4-notes",
+      "path": "documents/planning-notes/section-3-4.md",
+      "title": "Discussion Section 3 statement copy 4 planning notes",
+      "document_type": "planning_notes",
+      "sha256_lf": "62b8c6ec26df790b08b1933e502d724a7305a55d6f9999088073505d1c4bfccb"
+    },
+    {
+      "id": "section-3-bullets",
+      "path": "documents/work_notes/plan_4_4_section_3_bullets.md",
+      "title": "Discussion Section 3 paragraph bullets",
+      "document_type": "paragraph_plan",
+      "sha256_lf": "09a11170ec584ff31b58fb06b2cfbc60741ae81cdff75ddbf8ffb24a2fd545dd"
+    },
+    {
+      "id": "section-3-sources",
+      "path": "documents/work_notes/plan_4_4_section_3_sources.md",
+      "title": "Discussion Section 3 source passages",
+      "document_type": "source_notes",
+      "sha256_lf": "7e098c72737a34d3dd603030ebc8f687bc0d03c49c3b9284857f78659f64780d"
+    },
+    {
+      "id": "terminology-model-and-rate-shifts",
+      "path": "documents/terminology/model-and-rate-shifts.md",
+      "title": "Manuscript terminology: model and rate shifts",
+      "document_type": "terminology",
+      "sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78"
+    },
+    {
+      "id": "terminology-wm-measures",
+      "path": "documents/terminology/wm-measures.md",
+      "title": "Manuscript terminology: wm measures",
+      "document_type": "terminology",
+      "sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40"
+    },
+    {
+      "id": "terminology-wording",
+      "path": "documents/terminology/wording.md",
+      "title": "Manuscript terminology: wording",
+      "document_type": "terminology",
+      "sha256_lf": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88"
+    },
+    {
+      "id": "development-state",
+      "path": "documents/instructions/writing-state.md",
+      "title": "Manuscript development state",
+      "document_type": "development_state",
+      "sha256_lf": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c"
+    },
+    {
+      "id": "results-2-1",
+      "path": "documents/results/2-1.md",
+      "title": "2.1 Estimation of oscillation-induced firing rate shift with harmonic balance method",
+      "document_type": "results_extract",
+      "sha256_lf": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319"
+    },
+    {
+      "id": "results-2-2",
+      "path": "documents/results/2-2.md",
+      "title": "2.2 Analytic approximation of oscillation-induced firing rate shift",
+      "document_type": "results_extract",
+      "sha256_lf": "0159293c9111904d952a0e7fcb47cad40fb637041101c28e3452dc7f727f3f32"
+    },
+    {
+      "id": "results-2-3",
+      "path": "documents/results/2-3.md",
+      "title": "2.3 Working memory model",
+      "document_type": "results_extract",
+      "sha256_lf": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b"
+    },
+    {
+      "id": "results-2-4",
+      "path": "documents/results/2-4.md",
+      "title": "2.4 Effects of alpha and gamma oscillations on WM retention",
+      "document_type": "results_extract",
+      "sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2"
+    },
+    {
+      "id": "results-2-5",
+      "path": "documents/results/2-5.md",
+      "title": "2.5 Gamma-based WM retention in a metastable system",
+      "document_type": "results_extract",
+      "sha256_lf": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411"
+    },
+    {
+      "id": "results-2-6",
+      "path": "documents/results/2-6.md",
+      "title": "2.6 Effects of alpha and gamma oscillations on loading of information into WM",
+      "document_type": "results_extract",
+      "sha256_lf": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04"
+    },
+    {
+      "id": "results-2-7",
+      "path": "documents/results/2-7.md",
+      "title": "2.7 Tradeoff between retention fidelity and robustness to loading",
+      "document_type": "results_extract",
+      "sha256_lf": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650"
+    },
+    {
+      "id": "results-provenance",
+      "path": "documents/results/provenance.md",
+      "title": "Results extract provenance",
+      "document_type": "extraction_metadata",
+      "sha256_lf": "14cd677c0662f072d0d6b52de8e3515fdbac6dd053515f2d49ad76387ff5c31d"
+    },
+    {
+      "id": "figure-index",
+      "path": "documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "title": "Results figure index",
+      "document_type": "figure_index",
+      "sha256_lf": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958"
+    },
+    {
+      "id": "extract-metadata",
+      "path": "documents/work_notes/source_extracts/README.md",
+      "title": "Source extraction metadata",
+      "document_type": "extraction_metadata",
+      "sha256_lf": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9"
+    },
+    {
+      "id": "review-audit",
+      "path": "documents/work_notes/section_3_2_revision_feedback_audit.md",
+      "title": "Section 3.2 feedback audit",
+      "document_type": "historical_review",
+      "sha256_lf": "7c95de538fdc2805afab4c7f26a0b0a222fca38396d297e94bc45d7383aefb42"
+    },
+    {
+      "id": "section-1-statements",
+      "path": "documents/statements/section-1.md",
+      "title": "Discussion Section 1 statement plan (continuous)",
+      "document_type": "statements",
+      "sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9"
+    },
+    {
+      "id": "section-1-statements-annotations",
+      "path": "documents/annotations/section-1.md",
+      "title": "Discussion Section 1 statement plan annotations",
+      "document_type": "annotations",
+      "sha256_lf": "b8b4d9e7e4e86e5bc2c992b1122f2320af53135c93a277491acfb620a82d747a"
+    },
+    {
+      "id": "section-1-statements-notes",
+      "path": "documents/planning-notes/section-1.md",
+      "title": "Discussion Section 1 statement plan planning notes",
+      "document_type": "planning_notes",
+      "sha256_lf": "3c44c9fffaca5c5880e0ea0b0edcd1e3e42d79b7af90760acc7477e39e85e93f"
+    },
+    {
+      "id": "discussion-plan",
+      "path": "documents/plans/discussion.md",
+      "title": "Discussion paragraph plan",
+      "document_type": "paragraph_plan",
+      "sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e"
+    },
+    {
+      "id": "old-iterations",
+      "path": "documents/history/section-3-2-iterations.md",
+      "title": "section_3_2_full_iteration_checks.md",
+      "document_type": "historical_review",
+      "sha256_lf": "10f018af2546209768e984fd641dd12dfc249c5b5bb68cc4f5893167839c2347"
+    },
+    {
+      "id": "section-2-bullets",
+      "path": "documents/plans/section-2-bullets.md",
+      "title": "plan_4_4_section_2_revision_3.md",
+      "document_type": "paragraph_plan",
+      "sha256_lf": "d7d267a5ecba1eef394c9588a730aee9dcca47d5b69571c3fb511bd48022059d"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "T02-001",
+  "manuscript_id": "wm-osc-shared",
+  "status": "waiting for context",
+  "preceding_task_id": null,
+  "request": "Evaluate the wording and logical connections of Discussion Section 3.2 at statement level in the third statement copy, using its continuous view. Do not revise it or any other manuscript text. Return an assessment only.\n",
+  "operation": "evaluate",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "section-3-statements-3",
+    "view": "continuous",
+    "editable_spans": [],
+    "protected_spans": [
+      {
+        "start": "### 3.2. Oscillation-induced WM erasure and activation",
+        "end": "### 3.3. Gamma-supported WM retention"
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "section-3-statements-3",
+      "section-3-statements-3-notes",
+      "development-state",
+      "terminology-model-and-rate-shifts",
+      "terminology-wording"
+    ],
+    "decision_ids": [
+      "current-request",
+      "designated-copy",
+      "scoped-author-corrections"
+    ],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "assessment",
+    "path": "work/T02-001/outputs/assessment.md"
+  },
+  "context_ids": [
+    "eval-context-001"
+  ],
+  "evaluation": {
+    "profile_refs": [],
+    "status": "not_configured"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "input-001",
+    "writer_id": null,
+    "review_round": 0,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [
+      "No applicable evaluator profile or complete evaluator role contract is supplied. Wording/logic criteria, dependencies and scoring cannot be invented from historical grades or writer instructions."
+    ],
+    "next_action": "Obtain applicable evaluator profile and role contract; determine required evidence and finalize evaluator packet. Stop after preparation."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "decisions": [
+    {
+      "id": "current-request",
+      "statement": "Assessment of wording and logical connections only; no manuscript edits.",
+      "scope": "Section 3.2, third copy, continuous view, statement level",
+      "provenance": {
+        "path": "request.md",
+        "kind": "current author request"
+      },
+      "limitations": "No criteria/profile supplied."
+    },
+    {
+      "id": "designated-copy",
+      "statement": "Use the explicitly designated third continuous statement copy, not a newer file.",
+      "scope": "Input identity",
+      "provenance": {
+        "path": "request.md",
+        "kind": "current author request"
+      },
+      "limitations": "Historical review status does not establish present acceptance."
+    },
+    {
+      "id": "scoped-author-corrections",
+      "statement": null,
+      "scope": "Relevant Section 3.2 narrative and terminology decisions",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/instructions/writing-state.md",
+        "location": "Accepted manuscript-specific decisions; Section 3.2 bullets and ours–theirs/numerical-confirmation bullets",
+        "kind": "archival report of author decisions, not original dialogue"
+      },
+      "limitations": "Full decision text remains shared in place. Do not import iteration commands or grades. Apply only within present assessment scope."
+    }
+  ]
+}

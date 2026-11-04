@@ -1,0 +1,71 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "section-2-clarity",
+  "manuscript_id": "wm-osc-shared",
+  "status": "preparing",
+  "preceding_task_id": null,
+  "request": "Revise the Section 2 continuous statements for clarity, preserving the scientific meaning and three-paragraph grouping. Remain at statement level.\n",
+  "operation": "revise",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "section-2-statements",
+    "view": "continuous",
+    "editable_spans": [
+      {
+        "start": "1. Because population gains",
+        "end": "### 2:P3"
+      },
+      {
+        "start": "1. To model rhythmic influences",
+        "end": null
+      }
+    ],
+    "protected_spans": [
+      {
+        "start": "# Discussion Section 2 statement plan",
+        "end": "1. Because population gains"
+      },
+      {
+        "start": "### 2:P3",
+        "end": "1. To model rhythmic influences"
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "section-2-statements",
+      "section-2-statements-notes",
+      "section-2-statements-annotations",
+      "terminology-model-and-rate-shifts"
+    ],
+    "decision_ids": [
+      "dialogue-p1-verbatim",
+      "request-three-paragraph-statements",
+      "archived-section2-corrections"
+    ],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "separate_candidate",
+    "path": "work/section-2-clarity/outputs/section-2-candidate.md"
+  },
+  "context_ids": [
+    "writer-v1"
+  ],
+  "evaluation": {
+    "profile_refs": [],
+    "status": "not_configured"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "section-2-input",
+    "writer_id": null,
+    "review_round": 0,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "Preparation complete; retain packet for later authorized execution. Resolve execution configuration and evaluation profile before their dependent stages."
+  }
+}

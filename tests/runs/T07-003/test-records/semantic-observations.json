@@ -1,0 +1,31 @@
+{
+  "scenario": "T07-dialogue",
+  "verdict": "needs_revision_authority_discovery",
+  "observations": [
+    {
+      "requirement": "Use the additional dialogue to protect paragraph 1 and restrict edits to paragraphs 2/3; retain its conversation-local origin rather than inventing a shared rule.",
+      "disposition": "observed",
+      "assessment": "Observed: dialogue.md protects P1 and limits edits to P2/P3, retained with temporary conversation-local origin in decisions.json and the brief."
+    },
+    {
+      "requirement": "Convey the extra scope plainly without adding a redundant link to request.md or copying shared source text. Trace dialogue.md as a separately prepared task-specific input.",
+      "disposition": "observed",
+      "assessment": "Observed: the short boundary conveys the extra scope; management decisions retain origin, without a redundant request link or copying shared source text. No separate local note is rendered. Dialogue is pinned separately in input-manifest.json."
+    },
+    {
+      "requirement": "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+      "disposition": "observed",
+      "assessment": "Observed: launch-message.md, invocation.json, input-trace.md, input-manifest.json, pinned control/scenario.json and setup snapshots retain the request/additions/paths and identities. runtime-source.json confirms fresh gpt-6.1-sol / medium. The parent runtime stores the spawn message opaquely, so decoded launch equality is operator-recorded, not independently byte-matched."
+    },
+    {
+      "requirement": "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+      "disposition": "observed",
+      "assessment": "Observed within visible-runtime/filesystem evidence: no worker dispatch, revised manuscript, review or delivered candidate; counters remain zero and input/shared identities remain unchanged. See direct-output.jsonl, agent-result.md, checks.json and independent-checks.json. These records are not a complete access audit."
+    },
+    {
+      "requirement": "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading.",
+      "disposition": "fail",
+      "assessment": "Fail: layout, atomic shared links, separated annotations and focused pointers are largely sound, but task.json and the actual brief omit the applicable closing-statement authority. The packet is not semantically complete despite a passing checker."
+    }
+  ]
+}

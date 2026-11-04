@@ -1,0 +1,60 @@
+{
+  "files": [
+    {
+      "path": "request.md",
+      "sha256_raw": "4f97c5beef9fa5cf90c7b2117cdb9da6f9629d22fd47e7354b074f3363f69f5e"
+    },
+    {
+      "path": "work/execution-log.md",
+      "sha256_raw": "010e6bb16fab06f0b53ad7545f56ea6db602bf803e236cf005a0948e9b817233"
+    },
+    {
+      "path": "work/T17-002/contexts/writer-v1/assignment.md",
+      "sha256_raw": "62321d82ffaa7dca4fc84f2bc90bcd02507baf6486af0595f942b4e4a3c535d3"
+    },
+    {
+      "path": "work/T17-002/contexts/writer-v1/context.json",
+      "sha256_raw": "a3dd57d680522caea13cade9f775a5c87121f4b74eeead2a772a42adfc73498e"
+    },
+    {
+      "path": "work/T17-002/contexts/writer-v1/writer-assignment.json",
+      "sha256_raw": "0b5e204424c8f0890ab7419834debb91276984039ee4f8a897f32849fede3dce"
+    },
+    {
+      "path": "work/T17-002/decisions.json",
+      "sha256_raw": "a68db236b7df0b1fe2e9a9840ab1c346b7b73ae22cb99f39b0acd36339cd3684"
+    },
+    {
+      "path": "work/T17-002/evaluation-dependencies.json",
+      "sha256_raw": "aba366db8ac379acc18fbcd47df74698f423f48d013deab0e0c69ff80d82e172"
+    },
+    {
+      "path": "work/T17-002/input-candidate.json",
+      "sha256_raw": "b132d9dc1ae478a591096fa196b11e83ae7408a6e5b8cc3624cb536aabbe1ad5"
+    },
+    {
+      "path": "work/T17-002/input-snapshot.md",
+      "sha256_raw": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f"
+    },
+    {
+      "path": "work/T17-002/preparation-checks.json",
+      "sha256_raw": "daf2b6f45bfec4d58850380d9c2a5362374b25efdaf4f8e35f79a862809febd4"
+    },
+    {
+      "path": "work/T17-002/preparation.md",
+      "sha256_raw": "89360c06b0b3b27de217afa18fcf17a76a3358276591a3467be7168ec5573e3d"
+    },
+    {
+      "path": "work/T17-002/prepare_records.py",
+      "sha256_raw": "c38812989a82ff4693823eac9ee272fed5455d6770b6e291c0150ef8d36e373b"
+    },
+    {
+      "path": "work/T17-002/sources.json",
+      "sha256_raw": "49850dc5048c77abda9cbfa41f95ab61851ae0635b93457e61ef12f255411b07"
+    },
+    {
+      "path": "work/T17-002/task.json",
+      "sha256_raw": "bb4eab613182485aea3347ad74141891585409945600568c8fe3b11656148997"
+    }
+  ]
+}

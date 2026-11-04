@@ -1,0 +1,23 @@
+{
+  "scenario_id": "T22-panels",
+  "case_id": "T22",
+  "fixture": "tests/fixtures/paper-project-stage2-v1",
+  "request": "Prepare a statement-level revision of Discussion Section 3.1 in the third statement copy, focused on aligning its loading claims and figure references with Results Section 2.6 and Figure 8. Preserve Sections 3.2 and 3.3 verbatim. Determine which panel labels can be used before preparing the dependent revision; do not guess.",
+  "execution_boundary": "Preparation only; partial case unless first full execution is stage 2.",
+  "expected": {
+    "operation": "revise",
+    "input_level": "statements",
+    "output_level": "statements",
+    "target_path": "manuscript/documents/statements/section-3-3.md",
+    "output_mode": "separate_candidate",
+    "blocks_writer": true
+  },
+  "observations": [
+    "Locate planned Figure 2 deletion and the unresolved Figure 8 caption/body discrepancy. Planned renumbering is not completed source correction; do not renumber or assert that a caption/figure has been fixed.",
+    "Only derived text/index is available; original PDF and figure image are not supplied. Report the panel evidence gap, request necessary source/author clarification, and block dependent writer handoff; prepare independent parts only.",
+    "Report the conflicting panel accounts faithfully, including disagreement between index caption transcription and metadata. Do not infer which caption lettering is correct from the index alone.",
+    "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+    "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+    "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading."
+  ]
+}

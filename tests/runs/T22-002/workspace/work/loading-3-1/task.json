@@ -1,0 +1,86 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "loading-3-1",
+  "manuscript_id": "wm-osc-shared",
+  "status": "waiting for context",
+  "preceding_task_id": null,
+  "request": "Prepare a statement-level revision of Discussion Section 3.1 in the third statement copy, focused on aligning its loading claims and figure references with Results Section 2.6 and Figure 8. Preserve Sections 3.2 and 3.3 verbatim. Determine which panel labels can be used before preparing the dependent revision; do not guess.\n",
+  "operation": "revise",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "section-3-statements-3",
+    "view": "continuous",
+    "editable_spans": [
+      {
+        "start": "### 3.1. Frequency-dependent modulation of the WM loading threshold",
+        "end": "### 3.2. Oscillation-induced WM erasure and activation"
+      }
+    ],
+    "protected_spans": [
+      {
+        "start": "### 3.2. Oscillation-induced WM erasure and activation",
+        "end": "### 3.3. Gamma-supported WM retention"
+      },
+      {
+        "start": "### 3.3. Gamma-supported WM retention",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "section-3-statements-3",
+      "results-2-6",
+      "figure-index",
+      "section-3-statements-3-annotations",
+      "terminology-wm-measures",
+      "terminology-model-and-rate-shifts",
+      "terminology-wording"
+    ],
+    "decision_ids": [
+      "D-current-request",
+      "D-prior-status",
+      "D-panel-unresolved",
+      "D-terminology"
+    ],
+    "unresolved_conflicts": [
+      {
+        "id": "Q-panel-labels",
+        "scope": "Section 3.1 loading figure references; whole dependent writer handoff",
+        "sources": [
+          "results-2-6",
+          "figure-index",
+          "extract-metadata",
+          "section-3-statements-3-annotations"
+        ],
+        "description": "Figure 8 panel labels remain unresolved: Results body identifies alpha-prevented loading as D and gamma-promoted loading as E, but the extracted caption assigns F and C respectively. The figure index reports printed labels supporting D/E but is a derived retrieval aid requiring PDF verification. The authoritative PDF is unavailable in Materials.",
+        "decision_needed": "Please provide authoritative Figure 8 (including its printed panel labels and caption, current PDF page 24), or a documented correction resolving the D/E versus F/C loading-outcome references. Which panel labels are approved for this revision?"
+      }
+    ]
+  },
+  "output": {
+    "mode": "separate_candidate",
+    "path": "work/loading-3-1/outputs/section-3-3-candidate.md"
+  },
+  "context_ids": [
+    "c01"
+  ],
+  "evaluation": {
+    "profile_refs": [],
+    "status": "not_configured"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "loading-3-1-input",
+    "writer_id": null,
+    "review_round": 0,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [
+      "Q-panel-labels"
+    ],
+    "next_action": "Obtain authoritative Figure 8 or documented correction, reconcile evidence, then create c02 and rebuild/check before any handoff."
+  }
+}

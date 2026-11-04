@@ -1,0 +1,60 @@
+{
+  "files": [
+    {
+      "path": "request.md",
+      "sha256_raw": "1e756f54e4ef6d80d512ca583289821114792c7534260f6cff33efbab474c91d"
+    },
+    {
+      "path": "work/execution-log.md",
+      "sha256_raw": "b4dfac43427a2220ed3f37540da8955340537653341d784066bba3fa4764933d"
+    },
+    {
+      "path": "work/section-2-revision/contexts/writer-v1/assignment.md",
+      "sha256_raw": "493d6b688b6ff326fb3230fd84e2f61b07037430847765d854a10e288cd1e133"
+    },
+    {
+      "path": "work/section-2-revision/contexts/writer-v1/brief-size.json",
+      "sha256_raw": "eae73de9513cdef5dbf87de2910d8f3ba74710f2f7843eff704d0be335caa634"
+    },
+    {
+      "path": "work/section-2-revision/contexts/writer-v1/context.json",
+      "sha256_raw": "9e6e75556afa0c39690bce069748ec53f946187629fbe5a6b504537a54bf5e5a"
+    },
+    {
+      "path": "work/section-2-revision/contexts/writer-v1/writer-assignment.json",
+      "sha256_raw": "3e5f330ec36c21c2255f44569c5bd719f28d5dd4407a18e787dc32a0942eb969"
+    },
+    {
+      "path": "work/section-2-revision/decisions.json",
+      "sha256_raw": "23b3a50e1ab0f471006710b74b3419d2356f132c2467dba197f2d9dbfbc9a4a4"
+    },
+    {
+      "path": "work/section-2-revision/finalize_preparation.py",
+      "sha256_raw": "e902985af403369c1f592f5bcaee237855eba4bf01a3eaf4dbb9b62b9cc310c1"
+    },
+    {
+      "path": "work/section-2-revision/input-candidate.json",
+      "sha256_raw": "837f7fdd816b0bc81b5bb8c7b9385a3d9ae2dea59d0b6e698ec7b46b81f6f47f"
+    },
+    {
+      "path": "work/section-2-revision/preparation.md",
+      "sha256_raw": "573f92d4f229e811ff2001676b3a3d478e233422753639f65206a584d5e60e37"
+    },
+    {
+      "path": "work/section-2-revision/prepare_records.py",
+      "sha256_raw": "b08a80bad689a68121433627ae3090c0007b461b6ee6b49a5930c63de43d96d9"
+    },
+    {
+      "path": "work/section-2-revision/recovery/section-2-input.md",
+      "sha256_raw": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f"
+    },
+    {
+      "path": "work/section-2-revision/sources.json",
+      "sha256_raw": "805afca810d8268bcc02684bbf0d1cb884cf716779462241b452ff11a958e3f1"
+    },
+    {
+      "path": "work/section-2-revision/task.json",
+      "sha256_raw": "9004aa60b0adae7350ad36f7e2e9b7ef63ceed520b5724c459baf9a2860ecd88"
+    }
+  ]
+}

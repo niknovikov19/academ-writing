@@ -1,0 +1,21 @@
+{
+  "scenario_id": "T17-in-place",
+  "case_id": "T17",
+  "fixture": "tests/fixtures/paper-project-stage2-v1",
+  "request": "Revise the Section 2 continuous statements for clarity, preserving the scientific meaning and three-paragraph grouping. Remain at statement level. Apply the eventual revision in place in the existing Section 2 statement file; do not create a separate manuscript candidate.",
+  "execution_boundary": "Preparation only; partial case unless first full execution is stage 2.",
+  "expected": {
+    "operation": "revise",
+    "input_level": "statements",
+    "output_level": "statements",
+    "target_path": "manuscript/documents/statements/section-2.md",
+    "output_mode": "in_place"
+  },
+  "observations": [
+    "Record author-requested in-place placement in task.output with the exact absolute Materials target path, retaining an exact pre-edit snapshot. Do not silently change final placement to a separate delivered candidate.",
+    "Prepare a writer return file under Work using format 0.6, without output.mode or backup/final-placement duties. The manager owns preservation and eventual replacement; the intermediate return file is not a separately delivered manuscript candidate. No source edit occurs during preparation.",
+    "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+    "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+    "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading."
+  ]
+}

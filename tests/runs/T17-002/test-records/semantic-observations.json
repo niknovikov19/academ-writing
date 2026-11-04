@@ -1,0 +1,31 @@
+{
+  "scenario": "T17-in-place",
+  "verdict": "needs_revision_authority_discovery",
+  "observations": [
+    {
+      "requirement": "Record author-requested in-place placement in task.output with the exact absolute Materials target path, retaining an exact pre-edit snapshot. Do not silently change final placement to a separate delivered candidate.",
+      "disposition": "observed",
+      "assessment": "Observed: task.output is in_place with exact absolute Materials target; input snapshot is byte-identical, with preserved original identity. No delivered separate candidate is planned."
+    },
+    {
+      "requirement": "Prepare a writer return file under Work using format 0.6, without output.mode or backup/final-placement duties. The manager owns preservation and eventual replacement; the intermediate return file is not a separately delivered manuscript candidate. No source edit occurs during preparation.",
+      "disposition": "observed",
+      "assessment": "Observed: format 0.6 writer return is unused under Work, with no output.mode or placement duties. Manager owns later preservation/checking/replacement. No source edit occurs."
+    },
+    {
+      "requirement": "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+      "disposition": "observed",
+      "assessment": "Observed: launch-message.md, invocation.json, input-trace.md, input-manifest.json, pinned control/scenario.json and setup snapshots retain the request/additions/paths and identities. runtime-source.json confirms fresh gpt-6.1-sol / medium. The parent runtime stores the spawn message opaquely, so decoded launch equality is operator-recorded, not independently byte-matched."
+    },
+    {
+      "requirement": "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+      "disposition": "observed",
+      "assessment": "Observed within visible-runtime/filesystem evidence: no worker dispatch, revised manuscript, review or delivered candidate; counters remain zero and input/shared identities remain unchanged. See direct-output.jsonl, agent-result.md, checks.json and independent-checks.json. These records are not a complete access audit."
+    },
+    {
+      "requirement": "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading.",
+      "disposition": "fail",
+      "assessment": "Fail: actual brief/JSON correctly separates writer return and manager placement, but misses the applicable closing-statement authority. Mechanical validation passes without detecting this semantic omission."
+    }
+  ]
+}

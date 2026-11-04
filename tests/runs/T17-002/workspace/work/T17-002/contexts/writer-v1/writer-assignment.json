@@ -1,0 +1,148 @@
+{
+  "record_version": "0.6",
+  "folders": {
+    "materials": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project",
+    "workflow": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow",
+    "work": "work/T17-002"
+  },
+  "target": {
+    "title": "Section 2 continuous statements",
+    "path": "manuscript/documents/statements/section-2.md",
+    "location": null
+  },
+  "work": {
+    "request": "Revise the Section 2 continuous statements for clarity while preserving scientific meaning and the three-paragraph grouping. Remain at statement level.",
+    "development_level": "statements"
+  },
+  "boundaries": {
+    "may_change": [
+      "Revise the statements within 2:P1, 2:P2, and 2:P3."
+    ],
+    "must_stay": [
+      "Preserve the three-paragraph grouping and the section and paragraph labels."
+    ]
+  },
+  "output": {
+    "deliverable": "The complete revised Section 2 continuous statement file, containing manuscript text only.",
+    "destination": "outputs/section-2-writer-return.md",
+    "report": {
+      "delivery": "return_to_main_agent",
+      "contents": [
+        "consulted_sources",
+        "consequential_notes"
+      ]
+    }
+  },
+  "materials": {
+    "common_instructions": [
+      {
+        "title": "Development levels",
+        "path": "instructions/development-levels.md",
+        "location": null
+      },
+      {
+        "title": "Assignment boundaries",
+        "path": "instructions/assignment-boundary.md",
+        "location": null
+      },
+      {
+        "title": "Writer receipt and context obligations",
+        "path": "instructions/writer-receipt.md",
+        "location": null
+      },
+      {
+        "title": "Scientific meaning",
+        "path": "instructions/writing/meaning.md",
+        "location": null
+      },
+      {
+        "title": "Argument and information flow",
+        "path": "instructions/writing/flow.md",
+        "location": null
+      },
+      {
+        "title": "Clear academic expression",
+        "path": "instructions/writing/expression.md",
+        "location": null
+      }
+    ],
+    "manuscript_context": {
+      "start_here": [
+        {
+          "title": "Discussion Section 1 statement plan (continuous)",
+          "path": "manuscript/documents/statements/section-1.md",
+          "location": null,
+          "pointer": "Read the preceding same-level argument, especially the final statement of 1.2."
+        },
+        {
+          "title": "Discussion Section 2 statement plan planning notes",
+          "path": "manuscript/documents/planning-notes/section-2.md",
+          "location": null,
+          "pointer": "Status, Basis, Form, and Section contract."
+        },
+        {
+          "title": "Discussion Section 2 statement plan annotations",
+          "path": "manuscript/documents/annotations/section-2.md",
+          "location": null,
+          "pointer": "Paragraph jobs and statement roles for 2:P1–2:P3; original papers and figure inspection are not supplied here."
+        },
+        {
+          "title": "Manuscript terminology: model and rate shifts",
+          "path": "manuscript/documents/terminology/model-and-rate-shifts.md",
+          "location": null,
+          "pointer": null
+        },
+        {
+          "title": "Manuscript terminology: wording",
+          "path": "manuscript/documents/terminology/wording.md",
+          "location": null,
+          "pointer": null
+        }
+      ],
+      "consult_as_needed": [
+        {
+          "title": "Discussion paragraph plan",
+          "path": "manuscript/documents/plans/discussion.md",
+          "location": "## Governing paper-level logic",
+          "pointer": "Use the governing logic for broader argument context; the later Section 2 replacement is described in its planning notes."
+        },
+        {
+          "title": "Manuscript terminology: wm measures",
+          "path": "manuscript/documents/terminology/wm-measures.md",
+          "location": null,
+          "pointer": "WM fidelity and loading threshold definitions if clarifying 2:P2 statement 7."
+        },
+        {
+          "title": "2.1 Estimation of oscillation-induced firing rate shift with harmonic balance method",
+          "path": "manuscript/documents/results/2-1.md",
+          "location": null,
+          "pointer": "Harmonic-balance and monostable example. Derived text only; original PDF and direct panel inspection are unavailable."
+        },
+        {
+          "title": "2.3 Working memory model",
+          "path": "manuscript/documents/results/2-3.md",
+          "location": null,
+          "pointer": "Circuit implementation and state dependence. Derived text only; original PDF and direct panel inspection are unavailable."
+        },
+        {
+          "title": "2.4 Effects of alpha and gamma oscillations on WM retention",
+          "path": "manuscript/documents/results/2-4.md",
+          "location": null,
+          "pointer": "Mean-state geometry and bistability. Derived text only; original PDF and direct panel inspection are unavailable."
+        }
+      ]
+    },
+    "local_conversation": {
+      "links": [],
+      "notes": []
+    }
+  },
+  "management": {
+    "issues": [
+      {
+        "description": "Evaluation profile and execution configuration are not supplied; these are later-stage dependencies, not blockers to this clarity-revision packet.",
+        "blocks_work": false
+      }
+    ]
+  }
+}

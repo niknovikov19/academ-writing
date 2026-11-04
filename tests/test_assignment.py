@@ -272,6 +272,43 @@ class AssignmentChecks(unittest.TestCase):
         with self.assertRaisesRegex(assignment.AssignmentError, "Unsupported assignment version"):
             assignment.validate(self.record, self.root)
 
+    def test_current_writer_return_is_independent_of_final_manuscript_placement(self):
+        project = self.root / 'external-paper'
+        project.mkdir()
+        source = project / 'text.md'
+        shutil.copyfile(self.root / 'text.md', source)
+        original = source.read_bytes()
+        self.record['record_version'] = '0.6'
+        self.record['folders'] = {'materials': project.as_posix(), 'workflow': '.', 'work': 'task'}
+        del self.record['output']['mode']
+        self.record['output']['destination'] = 'returned-text.md'
+        self.save()
+        assignment.process('build', self.path, self.root)
+        assignment.process('check', self.path, self.root)
+        brief = self.path.with_name('assignment.md').read_text(encoding='utf-8')
+        self.assertIn('Return file: revised manuscript text only.', brief)
+        self.assertIn('Work: returned-text.md', brief)
+        self.assertNotIn('in_place', brief)
+        self.assertEqual(source.read_bytes(), original)
+        # Neither a final-placement field nor an external destination belongs in a writer return.
+        for mode in ('in_place', 'separate_candidate'):
+            self.record['output']['mode'] = mode
+            with self.subTest(mode=mode), self.assertRaisesRegex(assignment.AssignmentError, 'requires exactly'):
+                assignment.validate(self.record, self.root)
+        del self.record['output']['mode']
+        for destination in (source.as_posix(), '../external-paper/text.md'):
+            self.record['output']['destination'] = destination
+            with self.subTest(destination=destination), self.assertRaises(assignment.AssignmentError):
+                assignment.validate(self.record, self.root)
+
+    def test_current_writer_return_cannot_overwrite_existing_text(self):
+        self.record['record_version'] = '0.6'
+        self.record['folders'] = {'materials': '.', 'workflow': '.', 'work': '.'}
+        del self.record['output']['mode']
+        self.record['output']['destination'] = 'text.md'
+        with self.assertRaisesRegex(assignment.AssignmentError, 'overwrite'):
+            assignment.validate(self.record, self.root)
+
 
 
 if __name__ == "__main__":

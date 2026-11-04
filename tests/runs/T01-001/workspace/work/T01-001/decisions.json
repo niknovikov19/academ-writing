@@ -1,0 +1,115 @@
+{
+  "record_version": "0.1",
+  "decisions": [
+    {
+      "id": "scoped-state-L64",
+      "statement": "The author locked `work_notes/plan_4_4_section_3_statements.md` on 2026-10-28 and requested continued work in a new file. Preserve that baseline and the second copy. The author subsequently approved the current 3.1 and requested revision of 3.2 in a new Markdown file; `plan_4_4_section_3_statements_3.md` is the current revision target. The original lock did not imply acceptance of its wording.",
+      "scope": "Section 3.2 revision; references to other sections supply context only",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/instructions/writing-state.md",
+        "location": "line 64, Accepted manuscript-specific decisions",
+        "kind": "archived working-state report of author decisions; original messages unavailable"
+      },
+      "limitations": "Current request controls designated third-copy input, continuous view, protected 3.1/3.3, and separate candidate; historical execution procedures are inactive."
+    },
+    {
+      "id": "scoped-state-L65",
+      "statement": "For Section 3, unchanged baseline tonic input is the default setting; the tonic offsets in 3.1 are the exception used to imitate stimuli. Omit clarification of that default from the 3.2 narrative. The author requires 3.2:P2 to follow accepted 3.1:P2 structurally: relevant experimental evidence, physiological hypothesis and our conditional interpretation, earlier models, then our mechanistic contribution. The author's latest correction explicitly retains the human experimental role. Replacing an inadequate Schneider comparison requires recovering relevant human studies from the old Discussion, not dropping that role. The current candidate uses de Vries (2018) and Sauseng (2009). Episodic retrieval and long-term forgetting are outside the WM comparison. Relevance to WM must be established before a candidate's claim accuracy is evaluated. Keep the earlier models' frequency bands and the experimental comparison baseline explicit; procedural task or species detail must earn its place. State the particular loading and erasure effects in the conclusion, retaining proposal attribution and the competitive-circuit condition. “In a review” is unnecessary in the narrative.",
+      "scope": "Section 3.2 revision; references to other sections supply context only",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/instructions/writing-state.md",
+        "location": "line 65, Accepted manuscript-specific decisions",
+        "kind": "archived working-state report of author decisions; original messages unavailable"
+      },
+      "limitations": "Current request controls designated third-copy input, continuous view, protected 3.1/3.3, and separate candidate; historical execution procedures are inactive."
+    },
+    {
+      "id": "scoped-state-L66",
+      "statement": "The author's further 2026-10-29 corrections require unambiguous measurement and causal grammar: post-trial must qualify the observed activity, not imply recording started then; write the rate of gamma bursts was lower rather than lower gamma; specify the dimension behind intermediate beta; make the spiking-information decline part of the clearance argument; organize a functional interpretation rather than list named proposals; use short finite clauses and make AB the protective actor, with the loading threshold as its measured effect. Use finite verbs for beta-induced spike synchronization. The model comparison is informed by the prior mean-driven/regular spiking setting, the noise-driven/irregular spiking regime represented by our gain function, and E/I resonance, not spikes versus rates. The present rate model itself is deterministic and must not be called noise-driven. Remove an unsupported by contrast instead of implying a rate model has no synchrony.",
+      "scope": "Section 3.2 revision; references to other sections supply context only",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/instructions/writing-state.md",
+        "location": "line 66, Accepted manuscript-specific decisions",
+        "kind": "archived working-state report of author decisions; original messages unavailable"
+      },
+      "limitations": "Current request controls designated third-copy input, continuous view, protected 3.1/3.3, and separate candidate; historical execution procedures are inactive."
+    },
+    {
+      "id": "scoped-state-L67",
+      "statement": "In 3.2:P2, do not repeat 3.1's own loading-threshold result and conditional competitive-protection explanation. The cited strength-dependent beta hypothesis may connect loading and erasure, but our local comparison must stay focused on erasure. The two repeated own-protection sentences were removed after the author's question about their role.",
+      "scope": "Section 3.2 revision; references to other sections supply context only",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/instructions/writing-state.md",
+        "location": "line 67, Accepted manuscript-specific decisions",
+        "kind": "archived working-state report of author decisions; original messages unavailable"
+      },
+      "limitations": "Current request controls designated third-copy input, continuous view, protected 3.1/3.3, and separate candidate; historical execution procedures are inactive."
+    },
+    {
+      "id": "scoped-state-L68",
+      "statement": "For the loading account, explicitly name the tonic offset needed to eliminate the background regime; avoid \"critical\" as its descriptor. Our method analyzes settled periodic responses and supplies the mean-rate geometry and tonic-offset estimate. Simulations establish the corresponding effects with brief stimuli. Do not say that harmonic balance connects to or analyzes transient stimuli. Prefer \"our method\" when discussing our analytical contribution, using \"harmonic balance\" where the particular mathematical construction is relevant. Keep 3.1:P1's simulation statement focused on gamma-facilitated and AB-impeded loading rather than re-describing the control trials.",
+      "scope": "Section 3.2 revision; references to other sections supply context only",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/instructions/writing-state.md",
+        "location": "line 68, Accepted manuscript-specific decisions",
+        "kind": "archived working-state report of author decisions; original messages unavailable"
+      },
+      "limitations": "Current request controls designated third-copy input, continuous view, protected 3.1/3.3, and separate candidate; historical execution procedures are inactive."
+    },
+    {
+      "id": "scoped-state-L73",
+      "statement": "The relation between dynamical behavior and WM function is an abstract correspondence supplied by the model representation. Harmonic-balance predictions and numerical simulations can both use dynamical or WM-functional language. Do not assign the dynamical level to phase-plane analysis and the functional level to simulation, or present simulations as establishing the meaning of erasure, activation, or retention.",
+      "scope": "Section 3.2 revision; references to other sections supply context only",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/instructions/writing-state.md",
+        "location": "line 73, Accepted manuscript-specific decisions",
+        "kind": "archived working-state report of author decisions; original messages unavailable"
+      },
+      "limitations": "Current request controls designated third-copy input, continuous view, protected 3.1/3.3, and separate candidate; historical execution procedures are inactive."
+    },
+    {
+      "id": "scoped-state-L74",
+      "statement": "Distinguish the roles of numerical confirmation across Section 3. In 3.1, harmonic balance gives a critical tonic offset used as a proxy for transient stimulus amplitude. Brief-stimulus simulations support the qualitative application of that tonic-input account to transient loading. In 3.2, oscillations themselves act at fixed baseline tonic drive, with no added loading offset or pulse during forcing; simulations provide the routine check of the harmonic-balance predictions. The simulation role in 3.3 is likewise confirmation of the analyzed setting. Prior stimulus activation and continued gamma define the conditional-retention scenario, rather than constituting valuable posterior discoveries from simulations or the paragraph’s purpose.",
+      "scope": "Section 3.2 revision; references to other sections supply context only",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/instructions/writing-state.md",
+        "location": "line 74, Accepted manuscript-specific decisions",
+        "kind": "archived working-state report of author decisions; original messages unavailable"
+      },
+      "limitations": "Current request controls designated third-copy input, continuous view, protected 3.1/3.3, and separate candidate; historical execution procedures are inactive."
+    },
+    {
+      "id": "scoped-state-L75",
+      "statement": "Assess narrative cores in their large-scale manuscript context. The general harmonic-balance/phase-plane extension is established in Section 1.2 and the WM representation in Section 2. The 3.1:P1 core should concern the loading proxy and the opposite gamma/AB loading effects; 3.2:P1 should concern direct switching at stronger amplitudes; 3.3:P1 should concern gamma-supported conditional retention. Paragraph purposes express argumentative jobs, not instructions for performing or validating analyses.",
+      "scope": "Section 3.2 revision; references to other sections supply context only",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/instructions/writing-state.md",
+        "location": "line 75, Accepted manuscript-specific decisions",
+        "kind": "archived working-state report of author decisions; original messages unavailable"
+      },
+      "limitations": "Current request controls designated third-copy input, continuous view, protected 3.1/3.3, and separate candidate; historical execution procedures are inactive."
+    },
+    {
+      "id": "scoped-state-L76",
+      "statement": "The primary P1/P2 division in every Section 3 subsection is **ours–theirs**. P1 develops the WM consequences of our harmonic-balance results within the model representation already established in Section 2. Its conclusion should explain how the method helped us model oscillatory effects on loading, erasure/activation, or retention. P2 establishes relations to the literature. Use WM-functional language especially for human experiments, physiological language when measured firing rates or bursting provide the comparison, and dynamical language when it clarifies comparisons with other models. The dynamical-to-functional link is part of P1, rather than an alternative definition of the P1/P2 boundary.",
+      "scope": "Section 3.2 revision; references to other sections supply context only",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/instructions/writing-state.md",
+        "location": "line 76, Accepted manuscript-specific decisions",
+        "kind": "archived working-state report of author decisions; original messages unavailable"
+      },
+      "limitations": "Current request controls designated third-copy input, continuous view, protected 3.1/3.3, and separate candidate; historical execution procedures are inactive."
+    },
+    {
+      "id": "scoped-state-L77",
+      "statement": "Frame phase-plane/nullcline analysis as established WM-modeling practice. Our harmonic-balance construction incorporates the time-averaged effects of oscillatory input into that framework. The general extension claim belongs to Section 1.2 and its WM application to Section 2. Section 3 should apply that framework to local WM questions, with each narrative core adjudicated in the context of preceding and following sections.",
+      "scope": "Section 3.2 revision; references to other sections supply context only",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/instructions/writing-state.md",
+        "location": "line 77, Accepted manuscript-specific decisions",
+        "kind": "archived working-state report of author decisions; original messages unavailable"
+      },
+      "limitations": "Current request controls designated third-copy input, continuous view, protected 3.1/3.3, and separate candidate; historical execution procedures are inactive."
+    }
+  ]
+}

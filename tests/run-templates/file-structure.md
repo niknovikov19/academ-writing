@@ -2,6 +2,8 @@
 
 Current T06/T27 setup is **external-project-v2**. It has three independent roots: shared manuscript **Materials**, shared reusable **Workflow**, and a run's working **workspace**. Generated task **Work** is inside that workspace. No Materials or Workflow directory contains the working workspace.
 
+The [remaining stage 2 suite](../cases/stage2/plan.md) uses the same layout with paper-project-stage2-v1 or paper-project-conflict-v1 as Materials. Its optional additional author turn is supplied as workspace/dialogue.md and explicitly listed in the launch/input trace. It is a pinned supplied input, not generated Work. Operator controls remain adjacent in test-records/.
+
 ## Current shared inputs and run files
 
 ```text
@@ -17,7 +19,7 @@ tests/fixtures/paper-project-focused-v1/
   manifest.json                    Operator-only selection/identities
   README.md                        Operator-only fixture description
 
-tests/fixtures/workflow-v1/
+tests/fixtures/workflow-v2/        Current; workflow-v1 remains historical
   workflow/
     instructions/                  Shared reusable instructions
     templates/                     Shared record contracts
@@ -29,7 +31,8 @@ tests/runs/<run-id>/
   README.md                        Run summary and verdict
   file-structure.md                Actual run-specific directory map
   workspace/                       Tested working workspace, retained once
-    request.md                     Sole supplied local file
+    request.md                     Supplied author request
+    dialogue.md                    Only when explicitly supplied as additional dialogue
     work/
       execution-log.md             Generated manager self-report
       <task-id>/
@@ -102,9 +105,9 @@ Historical runs retain their actual files and path text. Their run-specific maps
 | single-workspace-v2 | T06-003 | Sibling materials/ and work/; tools were inside Materials as actually tested. |
 | single-workspace-v3 | T06-004, T06-005, T27-001 | Sibling materials/, tools/ and work/ inside workspace. |
 | external-project-v1 | T27-002 through T27-005 | External manuscript; local workspace/workflow/ instructions/templates, sibling tools/, request.md and work/. |
-| external-project-v2 | T06-006, T27-006 and current setup | External manuscript and Workflow; only request.md and work/ inside workspace. |
+| external-project-v2 | T06-006, T27-006 and current setup | External manuscript and Workflow; request.md and work/ inside workspace, plus explicitly supplied dialogue.md for the stage 2 dialogue variant. |
 
-Assignment format 0.4 retains common references under its Materials root; format 0.5 separates Workflow. Existing runs keep their frozen tools. Use the [historical utility mapping](../README.md#historical-fixtures-and-runs) for verification. Disposable tests/.workspaces/ is unrelated to retained live-run workspaces.
+Assignment format 0.4 retains common references under its Materials root; formats 0.5/0.6 separate Workflow. Current Workflow v2 freezes instructions 0.8 and assignment 0.6; v1 remains unchanged. Format 0.6 removes final placement from the writer output record; all writer returns stay in Work while task.output records the main agent’s placement plan. Existing runs keep their frozen tools. Use the [historical utility mapping](../README.md#historical-fixtures-and-runs) for verification. Disposable tests/.workspaces/ is unrelated to retained live-run workspaces.
 
 ## Direct runtime output
 

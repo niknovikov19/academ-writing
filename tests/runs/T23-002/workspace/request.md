@@ -1,0 +1,1 @@
+Prepare a clarity revision of the Section 2 continuous statements at statement level, preserving three-paragraph grouping and scientific content. Follow my recorded directions for the final statement of paragraph 3.

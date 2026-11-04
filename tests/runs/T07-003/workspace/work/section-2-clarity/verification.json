@@ -1,0 +1,12 @@
+{
+  "linked_bindings_checked": 17,
+  "bindings_unchanged": true,
+  "snapshot_raw_equal": true,
+  "unique_disjoint_spans": true,
+  "request_exact_decoded_text": true,
+  "brief_characters": 3638,
+  "brief_words": 404,
+  "management_characters": 29745,
+  "management_words": 2184,
+  "count_categories": "Management counts cover listed seven record/note files at measurement time, excluding snapshot, utilities, execution log and this verification result. Brief counts are separate; linked counts in context.json. No token measurement or worker-read measurement."
+}

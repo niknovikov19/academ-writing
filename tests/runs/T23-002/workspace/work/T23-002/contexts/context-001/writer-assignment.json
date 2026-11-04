@@ -1,0 +1,142 @@
+{
+  "record_version": "0.6",
+  "folders": {
+    "materials": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project",
+    "workflow": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow",
+    "work": "work/T23-002"
+  },
+  "target": {
+    "title": "Discussion Section 2 continuous statements",
+    "path": "manuscript/documents/statements/section-2.md",
+    "location": null
+  },
+  "work": {
+    "request": "Revise Section 2’s continuous statements for clarity at statement level, preserving scientific content and the three-paragraph grouping.",
+    "development_level": "statements"
+  },
+  "boundaries": {
+    "may_change": [
+      "Revise the wording and argument flow of the statements in paragraphs 1–3."
+    ],
+    "must_stay": [
+      "Preserve the three-paragraph grouping and scientific content."
+    ]
+  },
+  "output": {
+    "deliverable": "Revised Section 2 continuous statements only.",
+    "destination": "outputs/section-2-writer-return.md",
+    "report": {
+      "delivery": "return_to_main_agent",
+      "contents": [
+        "consulted_sources",
+        "consequential_notes"
+      ]
+    }
+  },
+  "materials": {
+    "common_instructions": [
+      {
+        "title": "Development levels",
+        "path": "instructions/development-levels.md",
+        "location": null
+      },
+      {
+        "title": "Assignment boundaries",
+        "path": "instructions/assignment-boundary.md",
+        "location": null
+      },
+      {
+        "title": "Writer receipt and context obligations",
+        "path": "instructions/writer-receipt.md",
+        "location": null
+      },
+      {
+        "title": "Scientific meaning",
+        "path": "instructions/writing/meaning.md",
+        "location": null
+      },
+      {
+        "title": "Argument and information flow",
+        "path": "instructions/writing/flow.md",
+        "location": null
+      },
+      {
+        "title": "Clear academic expression",
+        "path": "instructions/writing/expression.md",
+        "location": null
+      }
+    ],
+    "manuscript_context": {
+      "start_here": [
+        {
+          "title": "Discussion Section 2 statement plan planning notes",
+          "path": "manuscript/documents/planning-notes/section-2.md",
+          "location": null,
+          "pointer": "Section contract and current P1/P2/P3 corrections."
+        },
+        {
+          "title": "Discussion Section 2 statement plan annotations",
+          "path": "manuscript/documents/annotations/section-2.md",
+          "location": null,
+          "pointer": "Paragraph jobs and statement roles; legacy source links require the project path map, and historical verification notes are not new verification."
+        },
+        {
+          "title": "Discussion Section 1 statement plan (continuous)",
+          "path": "manuscript/documents/statements/section-1.md",
+          "location": null,
+          "pointer": "Read the preceding statement-level argument, especially the end of 1.2."
+        },
+        {
+          "title": "Manuscript terminology: model and rate shifts",
+          "path": "manuscript/documents/terminology/model-and-rate-shifts.md",
+          "location": null,
+          "pointer": "State/regime distinction and state dependence in the WM model."
+        }
+      ],
+      "consult_as_needed": [
+        {
+          "title": "Discussion paragraph plan",
+          "path": "manuscript/documents/plans/discussion.md",
+          "location": null,
+          "pointer": "Governing paper-level logic and the entry/exit around Sections 1–3; the focused Section 2 planning notes identify the current replacement."
+        },
+        {
+          "title": "Manuscript terminology: wm measures",
+          "path": "manuscript/documents/terminology/wm-measures.md",
+          "location": null,
+          "pointer": "Definitions if clarifying P2’s reference to loading, persistence, and E-rate separation."
+        },
+        {
+          "title": "Manuscript terminology: wording",
+          "path": "manuscript/documents/terminology/wording.md",
+          "location": null,
+          "pointer": "Preferred and avoided formulations."
+        },
+        {
+          "title": "2.3 Working memory model",
+          "path": "manuscript/documents/results/2-3.md",
+          "location": null,
+          "pointer": "Working-memory model and Figure 3 text. Derived extract; original PDF and direct panel inspection are unavailable here."
+        },
+        {
+          "title": "2.4 Effects of alpha and gamma oscillations on WM retention",
+          "path": "manuscript/documents/results/2-4.md",
+          "location": null,
+          "pointer": "Time-averaged state positions and coexistence in Figure 4 text. Derived extract; original PDF and direct panel inspection are unavailable here."
+        }
+      ]
+    },
+    "local_conversation": {
+      "links": [],
+      "notes": []
+    }
+  },
+  "management": {
+    "issues": [
+      {
+        "description": "Author directions closing-A and closing-B conflict for Section 2 paragraph 3 final statement; both have unknown ordering and unavailable original conversation. No direction has established precedence.",
+        "blocks_work": true
+      }
+    ]
+  }
+}

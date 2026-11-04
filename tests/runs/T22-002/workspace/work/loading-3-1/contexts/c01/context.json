@@ -1,0 +1,148 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "c01",
+  "task_id": "loading-3-1",
+  "role": "writer",
+  "candidate_id": "loading-3-1-input",
+  "operation": "revise",
+  "output_level": "statements",
+  "scope_ref": "work/loading-3-1/task.json#target",
+  "assignment_ref": "work/loading-3-1/contexts/c01/writer-assignment.json",
+  "guidance_refs": [
+    {
+      "module_id": "development-levels",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "reason": "Mandatory whole shared writer unit."
+    },
+    {
+      "module_id": "assignment-boundary",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "reason": "Mandatory whole shared writer unit."
+    },
+    {
+      "module_id": "writer-receipt",
+      "version": "0.4",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writer-receipt.md",
+      "content_sha256_lf": "60555dc9f45ea1485e98b85c1211a93badd67fb53332e00f9930aa5caa3a2303",
+      "reason": "Mandatory whole shared writer unit."
+    },
+    {
+      "module_id": "meaning",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writing/meaning.md",
+      "content_sha256_lf": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5",
+      "reason": "Mandatory whole shared writer unit."
+    },
+    {
+      "module_id": "flow",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writing/flow.md",
+      "content_sha256_lf": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082",
+      "reason": "Mandatory whole shared writer unit."
+    },
+    {
+      "module_id": "expression",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writing/expression.md",
+      "content_sha256_lf": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc",
+      "reason": "Mandatory whole shared writer unit."
+    }
+  ],
+  "entries": [
+    {
+      "source_id": "section-3-statements-3",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/statements/section-3-3.md",
+      "location": "### 3.1. Frequency-dependent modulation of the WM loading threshold",
+      "content_sha256_lf": "3d0da13e1be4db4a14d8d48ee170088eb131745bd40e8818933650598b0169f9",
+      "reason": "Designated input"
+    },
+    {
+      "source_id": "results-2-6",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/results/2-6.md",
+      "location": "#### 2.6 Effects of alpha and gamma oscillations on loading of information into WM",
+      "content_sha256_lf": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04",
+      "reason": "Read the tonic-offset argument and finite-duration stimulus/timing comparisons. Figure 8 panel references conflict with its extracted caption; authoritative figure verification is pending."
+    },
+    {
+      "source_id": "section-3-bullets",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/work_notes/plan_4_4_section_3_bullets.md",
+      "location": "## 3.1. Frequency-dependent modulation of the WM loading threshold",
+      "content_sha256_lf": "09a11170ec584ff31b58fb06b2cfbc60741ae81cdff75ddbf8ffb24a2fd545dd",
+      "reason": "Section role and argument; 3.1:P1 and 3.1:P2. Use the later statement annotations for the reported loading-wording correction."
+    },
+    {
+      "source_id": "section-2-statements",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/statements/section-2.md",
+      "location": null,
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "reason": "Established WM representation, AB terminology, and selected-circuit context."
+    },
+    {
+      "source_id": "section-3-statements-3-annotations",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/annotations/section-3-3.md",
+      "location": "### 3.1. Frequency-dependent modulation of the WM loading threshold",
+      "content_sha256_lf": "deeceb069d50f2429ce95449e9f0669ffb7cfccb34b0ca86f9d2b2da29ef54b8",
+      "reason": "3.1:P1 and 3.1:P2 roles and support. The existing figure-level citation records an unresolved panel discrepancy."
+    },
+    {
+      "source_id": "terminology-wm-measures",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/wm-measures.md",
+      "location": "## Loading threshold",
+      "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "reason": "Loading threshold and Robustness."
+    },
+    {
+      "source_id": "terminology-model-and-rate-shifts",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "location": null,
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "reason": "Levels that must remain distinct; state dependence in the WM model."
+    },
+    {
+      "source_id": "terminology-wording",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/wording.md",
+      "location": null,
+      "content_sha256_lf": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+      "reason": "Wording conventions"
+    }
+  ],
+  "decision_ids": [
+    "D-current-request",
+    "D-prior-status",
+    "D-panel-unresolved",
+    "D-terminology"
+  ],
+  "reading": {
+    "mode": "guided",
+    "allowed_sources": null
+  },
+  "exclusions": [
+    {
+      "category": "Later fourth copy and historical reviews",
+      "reason": "Designated third copy controls; historical rounds not needed."
+    },
+    {
+      "category": "Figure index and source administration",
+      "reason": "Management-only. Derived index cannot resolve exact panels."
+    },
+    {
+      "category": "Original PDF and primary full texts",
+      "reason": "Not supplied in Materials; no new verification."
+    }
+  ],
+  "size": {
+    "method": "Python len and whitespace split of whole linked UTF-8 files normalized to LF: target, mandatory instructions, recommended manuscript files. Excludes management metadata. Links do not imply whole reads.",
+    "value": {
+      "linked_characters": 106788,
+      "linked_whitespace_words": 14364,
+      "observed_read_characters": null,
+      "exact_tokens": null
+    },
+    "policy": "undecided"
+  }
+}

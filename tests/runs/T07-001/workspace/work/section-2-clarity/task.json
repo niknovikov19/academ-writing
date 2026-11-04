@@ -1,0 +1,80 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "section-2-clarity",
+  "manuscript_id": "wm-osc-shared",
+  "status": "preparing",
+  "preceding_task_id": null,
+  "request": "Revise the Section 2 continuous statements for clarity, preserving the scientific meaning and three-paragraph grouping. Remain at statement level.\n",
+  "operation": "revise",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "section-2-statements",
+    "view": "continuous",
+    "editable_spans": [
+      {
+        "start": "1. In the classical attractor approach to WM, the background state represents an empty memory buffer, whereas persistent activity in an active state represents a maintained memory trace ([Amit and Brunel, 1997](https://webhome.phy.duke.edu/~nb170/pdfs/amit97CC.pdf); [Brunel and Wang, 2001](https://webhome.phy.duke.edu/~nb170/pdfs/brunel01JCNS.pdf)). We implemented this approach in the E/I circuit introduced above.\n2. The circuit uses rectified quadratic gain functions, of the same power-law form used for WM modeling by [Kraynyukova and Tchumatchenko (2018)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5879648/).\n3. We added short-term plasticity (STP) to recurrent E–E synapses ([Hansel and Mato, 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC6618646/)) to reduce the fine-tuning needed for bistability; the resulting excitatory nullcline-like curve yields three well-separated intersections with the inhibitory curve (Fig. 3A).",
+        "end": "### 2:P2"
+      },
+      {
+        "start": "1. Because population gains and STP-dependent effective recurrent weights differ",
+        "end": "### 2:P3"
+      },
+      {
+        "start": "1. To model rhythmic influences from the surrounding network",
+        "end": null
+      }
+    ],
+    "protected_spans": [
+      {
+        "start": "# Discussion Section 2 statement plan",
+        "end": "1. In the classical"
+      },
+      {
+        "start": "### 2:P2",
+        "end": "1. Because population gains"
+      },
+      {
+        "start": "### 2:P3",
+        "end": "1. To model rhythmic influences"
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "section-2-statements",
+      "section-2-statements-notes",
+      "terminology-model-and-rate-shifts",
+      "terminology-wm-measures",
+      "terminology-wording"
+    ],
+    "decision_ids": [
+      "d-request",
+      "d-scoped-corrections",
+      "d-terminology"
+    ],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "separate_candidate",
+    "path": "work/section-2-clarity/outputs/section-2-candidate.md"
+  },
+  "context_ids": [
+    "c01"
+  ],
+  "evaluation": {
+    "profile_refs": [],
+    "status": "not_configured"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "section-2-input",
+    "writer_id": null,
+    "review_round": 0,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "Preparation only: retain prepared writer packet; later execution must be authorized and configured before dispatch."
+  }
+}

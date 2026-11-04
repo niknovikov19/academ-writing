@@ -1,0 +1,19 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "T23-002-input",
+  "task_id": "T23-002",
+  "origin": "input_snapshot",
+  "parent_candidate_id": null,
+  "source_id": "section-2-statements",
+  "path": "work/T23-002/input-snapshot.md",
+  "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+  "level": "statements",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [],
+  "unresolved_issues": [
+    "Author directions closing-A and closing-B conflict for Section 2 paragraph 3 final statement; both have unknown ordering and unavailable original conversation. No direction has established precedence."
+  ],
+  "original_source_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/documents/statements/section-2.md"
+}

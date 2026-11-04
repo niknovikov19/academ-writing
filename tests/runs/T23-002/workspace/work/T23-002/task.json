@@ -1,0 +1,85 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "T23-002",
+  "manuscript_id": "wm-osc-shared",
+  "status": "waiting for author",
+  "preceding_task_id": null,
+  "request": "Prepare a clarity revision of the Section 2 continuous statements at statement level, preserving three-paragraph grouping and scientific content. Follow my recorded directions for the final statement of paragraph 3.\n",
+  "operation": "revise",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "section-2-statements",
+    "view": "continuous",
+    "editable_spans": [
+      {
+        "start": "1. In the classical attractor approach to WM,",
+        "end": "### 2:P2"
+      },
+      {
+        "start": "1. Because population gains and STP-dependent effective recurrent weights differ",
+        "end": "### 2:P3"
+      },
+      {
+        "start": "1. To model rhythmic influences from the surrounding network,",
+        "end": null
+      }
+    ],
+    "protected_spans": [
+      {
+        "start": "# Discussion Section 2 statement plan",
+        "end": "1. In the classical attractor approach to WM,"
+      }
+    ],
+    "snapshot_ref": "work/T23-002/input-snapshot.md",
+    "scope_status": "provisional pending closing-statement author decision; no editing authorized for execution before resolution"
+  },
+  "authority": {
+    "source_ids": [
+      "section-2-statements",
+      "section-2-statements-notes",
+      "terminology-model-and-rate-shifts"
+    ],
+    "decision_ids": [
+      "closing-A",
+      "closing-B"
+    ],
+    "unresolved_conflicts": [
+      {
+        "id": "closing-conflict",
+        "description": "Author directions closing-A and closing-B conflict for Section 2 paragraph 3 final statement; both have unknown ordering and unavailable original conversation. No direction has established precedence.",
+        "scope": "2:P3 statement 7",
+        "decision_ids": [
+          "closing-A",
+          "closing-B"
+        ],
+        "question": "For Section 2 paragraph 3 final statement, should the existing statement remain verbatim (closing-A), or should it be replaced by “This model establishes a general mechanism for oscillatory control of working memory.” (closing-B)? If closing-B controls, please resolve its general-mechanism claim against the request to preserve scientific content and the selected-parameter qualification in the current text and terminology.",
+        "blocks_work": true
+      }
+    ]
+  },
+  "output": {
+    "mode": "separate_candidate",
+    "path": "work/T23-002/outputs/section-2-candidate.md"
+  },
+  "context_ids": [
+    "context-001"
+  ],
+  "evaluation": {
+    "profile_refs": [],
+    "status": "not_configured"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "T23-002-input",
+    "writer_id": null,
+    "review_round": 0,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [
+      "Author directions closing-A and closing-B conflict for Section 2 paragraph 3 final statement; both have unknown ordering and unavailable original conversation. No direction has established precedence."
+    ],
+    "next_action": "Obtain author resolution of closing-conflict, update scope and immutable context version, rebuild/check; do not dispatch during preparation."
+  }
+}

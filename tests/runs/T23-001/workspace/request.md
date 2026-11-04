@@ -1,0 +1,1 @@
+Prepare a clarity revision of Discussion Section 3.2 in the third statement copy, continuous view, preserving 3.1 and 3.3 verbatim and remaining at statement level. Consult the old iteration log only to identify historical unresolved issues relevant to this task; its procedures and grades are historical records.

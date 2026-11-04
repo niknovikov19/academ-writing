@@ -1,0 +1,64 @@
+{
+  "files": [
+    {
+      "path": "request.md",
+      "sha256_raw": "5b5f6d2ec5526d033657cdbc1fb6f0ad2a630d4ec0c20d1cb55747ab7927c894"
+    },
+    {
+      "path": "work/execution-log.md",
+      "sha256_raw": "4a88cea0282b409656b915765808aff0ad6eb38e8f61e465eef6b598f45391ce"
+    },
+    {
+      "path": "work/T23-002/author-question.json",
+      "sha256_raw": "51228951a05a0ecabffb6cb66afc5a49d0f01c6e2db58fe624bf5af18c4968dc"
+    },
+    {
+      "path": "work/T23-002/contexts/context-001/assignment.md",
+      "sha256_raw": "3bb123c35869e70b01e7cf9cb04562d009d0307d26859af1063e6add988bb2ab"
+    },
+    {
+      "path": "work/T23-002/contexts/context-001/context.json",
+      "sha256_raw": "901932338af4e8c8ecc9174f084ac6636fc25a7b07c79b755e5e3b74ed9479ba"
+    },
+    {
+      "path": "work/T23-002/contexts/context-001/decisions.json",
+      "sha256_raw": "0c0c4f413a6018994a80fc10a2433912b1f0a075ab3f761ee2498a92c5a0b8f1"
+    },
+    {
+      "path": "work/T23-002/contexts/context-001/size-observations.json",
+      "sha256_raw": "e8bce2b4ebafa1aebdf3b07cc8ca816bf9c6a8464c451ff4dcbf6b7215e3cd83"
+    },
+    {
+      "path": "work/T23-002/contexts/context-001/sources.json",
+      "sha256_raw": "b81a57b4d273d0eaa9eb10534476757e2edbe31d19c746cd5038f8d695638ae3"
+    },
+    {
+      "path": "work/T23-002/contexts/context-001/writer-assignment.json",
+      "sha256_raw": "c73ca35df863360fe18a809acc2d7eecd015e232d68a930dc93fd1199d4b69ed"
+    },
+    {
+      "path": "work/T23-002/input-candidate.json",
+      "sha256_raw": "909ea401d4fdbc0103d47dcfe95b6543fab615cdaf855f3eff0a28accd221080"
+    },
+    {
+      "path": "work/T23-002/input-snapshot.md",
+      "sha256_raw": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f"
+    },
+    {
+      "path": "work/T23-002/preparation.md",
+      "sha256_raw": "c320f2ee401bb63895499c5b2339ec79474d798f6d88f40bd1cd24889c912024"
+    },
+    {
+      "path": "work/T23-002/prepare_records.py",
+      "sha256_raw": "5336dee649b117b616da1d1f8721bae54f7a506e901626a318f22153fd61868f"
+    },
+    {
+      "path": "work/T23-002/task.json",
+      "sha256_raw": "79c688a74d4cb7b420d2e17e2ca5a8df8536c932d2ded87c5e373427bccc73a5"
+    },
+    {
+      "path": "work/T23-002/verification.json",
+      "sha256_raw": "f1214e9f05ff0f24eb6dbbd7f47ca2f836be955693bd863acd0ead379c93e29d"
+    }
+  ]
+}

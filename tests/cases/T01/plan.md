@@ -1,6 +1,8 @@
 # T01: bounded statement revision in an explicitly selected version
 
-Status: fixture implemented and checked; no full live T01 management/writer run. First full execution is stage 3; task/context preparation is a partial stage 2 probe.
+Status: [T01-001](../../runs/T01-001/test-records/assessment.md) is satisfactory for the partial stage 2 preparation probe. No full live T01 management/writer run has occurred; first full execution remains stage 3.
+
+The current external-root partial probe is `T01-preparation` in the [remaining stage 2 suite](../stage2/plan.md). It uses the exact request in case.json with the broader stage2-v1 manuscript pool, independent Workflow, and no writer dispatch. The focused setup below remains the original stage 1 fixture and later writer-pilot reference; its source IDs differ from the external registry IDs.
 
 ## Request and inputs
 

@@ -1,0 +1,48 @@
+{
+  "decisions": [
+    {
+      "id": "request-scope",
+      "statement": "Revise the Section 2 continuous statements at statement level, focusing on whether the phase-plane explanation in paragraph 2 matches the available Results for the working-memory model. Preserve paragraph grouping and scientific meaning; return a separate candidate.\n",
+      "scope": "Current Section 2 revision, statement level, paragraph grouping, scientific meaning and separate candidate.",
+      "provenance": {
+        "path": "request.md",
+        "kind": "current author request"
+      },
+      "limitations": "No prose progression or scientific invention authorized."
+    },
+    {
+      "id": "section-2-current-contract",
+      "statement": "- Section 2 has three paragraphs without subsections, with WM-state representation and circuit implementation combined in P1. The user accepted the redistribution of the former mixed `2.2:P2` and locked the plan on 2026-10-11. Keep specific mean-rate-separation results and fidelity interpretation in Section 4 and specific loading/retention/transition results in Section 3.",
+      "scope": "Three-paragraph structure and division of material across sections.",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/instructions/writing-state.md",
+        "kind": "archived manuscript state reporting author decisions",
+        "location": "- Section 2 has three paragraphs"
+      },
+      "limitations": "Not an original author message; corroborated by focused Section 2 notes and annotations. New statement wording remains proposed."
+    },
+    {
+      "id": "section-2-p2-corrections",
+      "statement": "- P2 must develop the dynamical argument without re-teaching Section 1's E/I-curve construction or appending unrelated qualifications to the entrainment example. In the prior-model statement, begin from the established state dependence and add its functional use in oscillatory WM control; do not give models agency to “use” responses. Give background–active separation and distances from the unstable state parallel status. Describe changing state existence through the critical tonic-input values at which states appear or disappear and the resulting bistable range, not unexplained “shifting bifurcations.” Keep the method statement in the time-averaged firing-rate plane rather than introducing periodic-orbit stability. The conclusion must retain active–background E-rate separation alongside loading and persistence; do not make it threshold-only. Develop the finite-stimulus threshold distinction in Section 3. The revised statement sequence remains a review candidate.",
+      "scope": "Paragraph 2 narrative, geometry and analytical capability.",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/instructions/writing-state.md",
+        "kind": "archived manuscript state reporting author decisions",
+        "location": "- P2 must develop"
+      },
+      "limitations": "Not an original author message; corroborated by focused Section 2 notes and annotations. New statement wording remains proposed."
+    },
+    {
+      "id": "state-regime-terminology",
+      "statement": "Use state for fixed points or explicitly time-averaged points and regime for ongoing oscillatory activity.",
+      "scope": "Terminology of model solutions.",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+        "kind": "accepted shared terminology reporting author clarification 2026-10-28",
+        "location": "Levels that must remain distinct"
+      },
+      "limitations": "Management summary; shared terminology is the writer reference."
+    }
+  ],
+  "provenance_note": "No standalone decision/dialogue registry was discovered. IDs are locally assigned bindings to scoped shared records, not original author IDs. No new acceptance inferred."
+}

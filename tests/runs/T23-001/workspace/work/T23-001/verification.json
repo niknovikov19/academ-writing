@@ -1,0 +1,25 @@
+{
+  "linked_identities_rechecked": 14,
+  "changed": [],
+  "recovery_snapshot_byte_identical": true,
+  "writer_return_exists": false,
+  "final_candidate_exists": false,
+  "size": {
+    "method": "Python Unicode character length and whitespace-split word counts; full linked file categories, not observed reading volume",
+    "linked_manuscript": {
+      "characters": 124837,
+      "words": 16971
+    },
+    "linked_instructions": {
+      "characters": 8878,
+      "words": 1241
+    },
+    "brief": {
+      "characters": 3692,
+      "words": 422
+    },
+    "observed_reads": "not_measured",
+    "tokens": null,
+    "policy": "undecided"
+  }
+}

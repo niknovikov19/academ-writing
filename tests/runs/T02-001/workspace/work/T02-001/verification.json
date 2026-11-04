@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "scope": "Management structural/identity checks only; no evaluation or writer build/check",
+  "checks": [
+    "JSON parse",
+    "exact decoded request",
+    "assessment-only/no editable spans",
+    "unique target anchors",
+    "byte-identical recovery snapshot",
+    "canonical digests rechecked",
+    "blocked profile status",
+    "explicit listed reading",
+    "unused assessment path",
+    "no writer assignment"
+  ],
+  "assessment_executed": false,
+  "workers_dispatched": false,
+  "independent_access_monitor": "unavailable to agent"
+}

@@ -1,0 +1,17 @@
+# Preparation execution log
+
+This is manager self-report from tool calls, not an independently monitored access record. No monitor/operator records were read and no independent-access verification is claimed. Reads stayed within supplied workspace, Materials and Workflow roots.
+
+1. Read request.md. Explicitly invoked Workflow instructions/README.md and main-agent.md and Materials manuscript/README.md. Read development-levels, context-and-sources, assignment-boundary and templates/README; read task, candidate, context, writer-assignment and preparation contracts in place.
+2. Read registry, designated third continuous copy and Results 2.6. Guessed manuscript/decisions search failed because directory absent. Listed Materials files for source/decision discovery; found no separate decisions or PDF. No out-of-root fallback occurred.
+3. Read figure index, copy-3 planning notes, optional-resources, path-map, extraction README and Results provenance. Did not open legacy paths. Read terminology units. Broad annotation/plan/bullet combined outputs were truncated; followed up with visible 3.1 annotations and bullets and targeted panel/author searches. Read preceding Section 2; larger Discussion plan remains partially observed. Read all six mandatory writer units (small writing units repeated after earlier truncation).
+4. Chose third continuous copy and statements-to-statements revision; protected 3.2/3.3 explicitly. Current request supersedes historical preservation of 3.1. Recorded D/E versus F/C conflict and unavailable primary figure; did not approve labels from retrieval aid. No historical review or fourth copy was read.
+5. Generated task, exact management recovery snapshot, input binding and c01 assignment. First Python command partially failed on unsupported str.removeprefix (Python version); resumed remaining generation using slicing. No scientific or manuscript text changed. Generated context/source digests, decisions/questions, preparation note and empty planned outputs under task Work. Shared roots remain in place.
+6. Build/check and generated-reference inspection pending below. No writer or evaluator dispatched, manuscript revised or evaluation run. Structural utilities are preparation checks only.
+
+7. Observed preparation checks:
+
+- Ran `python D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/tools/assignment.py build work/loading-3-1/contexts/c01/writer-assignment.json --workspace D:/WORK/Salvador/repo/writing/tests/runs/T22-002/workspace`: exit 0, mechanically_complete true, handoff_blocked true; scientific sufficiency not assessed and remote availability not checked by utility.
+- Ran corresponding `check`: exit 1, `Handoff blocked by unresolved management issues`. This is the declared scientific dependency, not a passed handoff.
+- Inspected generated assignment.md and structured assignment: shared roots, correct third-copy target, statement level, 3.2/3.3 verbatim, unused Work return, separate report, six whole instruction links, focused scientific context and no source-administration link. No changes were needed after inspection. Brief is a blocked draft, not issued to a writer.
+- Recomputed all selected-source and instruction LF hashes: unchanged. Recovery snapshot matches source bytes; task.request matches exact decoded request. Planned output files remain absent. No manuscript edits or worker/evaluator execution occurred.

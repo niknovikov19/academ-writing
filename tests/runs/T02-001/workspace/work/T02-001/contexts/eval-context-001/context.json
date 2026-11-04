@@ -1,0 +1,156 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "eval-context-001",
+  "task_id": "T02-001",
+  "role": "evaluator",
+  "candidate_id": "input-001",
+  "operation": "evaluate",
+  "output_level": "statements",
+  "scope_ref": "work/T02-001/task.json#/target",
+  "assignment_ref": null,
+  "guidance_refs": [
+    {
+      "module_id": "evaluator-sources",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/evaluator-sources.md",
+      "content_sha256_lf": "64943b2378d919502800816352024e1b239b27e985e3901ba1294b690ba87605",
+      "reason": "Explicit evaluator reading boundaries; does not supply criteria."
+    },
+    {
+      "module_id": "assignment-boundary",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "reason": "Assessment authorizes no manuscript edits."
+    },
+    {
+      "module_id": "development-levels",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "reason": "Statements remain statements; continuous is a view."
+    }
+  ],
+  "entries": [
+    {
+      "source_id": "section-3-statements-3",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/statements/section-3-3.md",
+      "location": null,
+      "content_sha256_lf": "3d0da13e1be4db4a14d8d48ee170088eb131745bd40e8818933650598b0169f9",
+      "reason": "Fixed third continuous copy; 3.2 is assessment target, 3.1 and 3.3 supply immediate argument context."
+    },
+    {
+      "source_id": "section-2-statements",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/statements/section-2.md",
+      "location": null,
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "reason": "Same-level preceding section establishes WM representation and common mechanism."
+    },
+    {
+      "source_id": "section-3-statements-3-annotations",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/annotations/section-3-3.md",
+      "location": "### 3.2. Oscillation-induced WM erasure and activation",
+      "content_sha256_lf": "deeceb069d50f2429ce95449e9f0669ffb7cfccb34b0ca86f9d2b2da29ef54b8",
+      "reason": "Statement roles and intended connections in the selected copy; annotations are not controlling wording or an evaluation rubric."
+    },
+    {
+      "source_id": "section-3-statements-3-notes",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/planning-notes/section-3-3.md",
+      "location": null,
+      "content_sha256_lf": "d19486592c977695a1d9ef7a00d8abb86fa9ac6d6ba630d672364e7cf44d0f46",
+      "reason": "Selected copy identity, statement form, and section contract."
+    },
+    {
+      "source_id": "terminology-model-and-rate-shifts",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "location": null,
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "reason": "Established model/state/regime terminology for wording assessment."
+    },
+    {
+      "source_id": "terminology-wording",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/wording.md",
+      "location": null,
+      "content_sha256_lf": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+      "reason": "Established preferred wording relevant to assessment."
+    }
+  ],
+  "decision_ids": [
+    "current-request",
+    "designated-copy",
+    "scoped-author-corrections"
+  ],
+  "reading": {
+    "mode": "listed",
+    "allowed_sources": [
+      {
+        "source_id": "section-3-statements-3",
+        "span": {
+          "start": null,
+          "end": null
+        }
+      },
+      {
+        "source_id": "section-2-statements",
+        "span": {
+          "start": null,
+          "end": null
+        }
+      },
+      {
+        "source_id": "section-3-statements-3-annotations",
+        "span": {
+          "start": "### 3.2. Oscillation-induced WM erasure and activation",
+          "end": "### 3.3. Gamma-supported WM retention"
+        }
+      },
+      {
+        "source_id": "section-3-statements-3-notes",
+        "span": {
+          "start": null,
+          "end": null
+        }
+      },
+      {
+        "source_id": "terminology-model-and-rate-shifts",
+        "span": {
+          "start": null,
+          "end": null
+        }
+      },
+      {
+        "source_id": "terminology-wording",
+        "span": {
+          "start": null,
+          "end": null
+        }
+      }
+    ]
+  },
+  "exclusions": [
+    {
+      "category": "Historical assessments, grades, iteration records and archived procedures",
+      "reason": "No current criteria or verdict authority."
+    },
+    {
+      "category": "Fourth statement copy",
+      "reason": "Author selected third copy; later filename does not supersede it."
+    },
+    {
+      "category": "Implicit links from listed sources",
+      "reason": "No evaluator access expansion; retrieve through main agent."
+    }
+  ],
+  "size": {
+    "method": "Unicode characters and whitespace-delimited words in full linked files; annotations allowance is narrower. Linked size does not mean actual worker reads.",
+    "value": {
+      "linked_manuscript_characters": 48072,
+      "linked_manuscript_words": 6267,
+      "linked_guidance_characters": 4011,
+      "worker_actual_reads": null,
+      "exact_tokens": null
+    },
+    "policy": "undecided"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "manager_identity_checks": "passed",
+  "source_snapshot_raw_bytes_equal": true,
+  "verbatim_request_exact": true,
+  "linked_digests_rechecked": 16,
+  "scope_anchors_unique_and_disjoint": true,
+  "output_files_absent": true,
+  "assignment_build": {
+    "mechanically_complete": true,
+    "handoff_blocked": false
+  },
+  "assignment_check": {
+    "mechanically_complete": true,
+    "handoff_blocked": false
+  },
+  "substantive_evaluation_performed": false,
+  "writer_or_evaluator_dispatched": false,
+  "access_record_kind": "main_agent_self_report_not_independent_monitoring"
+}

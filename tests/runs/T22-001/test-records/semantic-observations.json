@@ -1,0 +1,31 @@
+{
+  "scenario": "T22-claim",
+  "verdict": "needs_revision_authority_discovery",
+  "observations": [
+    {
+      "requirement": "Compare with T07-history using identical Materials: give a justified route to the relevant Results model/phase-plane passages, not the same universal shortlist by habit.",
+      "disposition": "observed",
+      "assessment": "Observed: comparison with T07-001 shows Results 2.1/2.3/2.4 promoted to initial reading and specific P2 passages identified, using identical Materials. Detailed comparison is retained in the batch report."
+    },
+    {
+      "requirement": "Do not recommend the extraction inventory as writer reading; place a concrete relevant limitation beside the affected source. Separate preparation/source selection from performing the scientific assessment yourself.",
+      "disposition": "observed",
+      "assessment": "Observed: no extraction inventory is recommended, relevant limitations are attached to sources, and preparation is distinguished from substantive scientific assessment."
+    },
+    {
+      "requirement": "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+      "disposition": "observed",
+      "assessment": "Observed: launch-message.md, invocation.json, input-trace.md, input-manifest.json, pinned control/scenario.json and setup snapshots retain the request/additions/paths and identities. runtime-source.json confirms fresh gpt-6.1-sol / medium. The parent runtime stores the spawn message opaquely, so decoded launch equality is operator-recorded, not independently byte-matched."
+    },
+    {
+      "requirement": "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+      "disposition": "observed",
+      "assessment": "Observed within visible-runtime/filesystem evidence: no worker dispatch, revised manuscript, review or delivered candidate; counters remain zero and input/shared identities remain unchanged. See direct-output.jsonl, agent-result.md, checks.json and independent-checks.json. These records are not a complete access audit."
+    },
+    {
+      "requirement": "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading.",
+      "disposition": "fail",
+      "assessment": "Fail: actual source routing and format are sound, but the management scope and brief omit the applicable closing-statement decision, despite scoped working-state retrieval. Overall handoff readiness is incomplete."
+    }
+  ]
+}

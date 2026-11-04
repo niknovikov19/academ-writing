@@ -1,0 +1,1 @@
+Develop Discussion Section 2 from the paragraph bullets in documents/plans/section-2-bullets.md into a continuous statement plan. Preserve the three paragraph jobs and scientific qualifications. Use the existing Section 2 statements as context, not as the designated input. Return a separate candidate; stop at statements.

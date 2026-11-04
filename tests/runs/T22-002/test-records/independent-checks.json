@@ -1,0 +1,194 @@
+{
+  "checks": [
+    {
+      "name": "all shared/supplied identities and workspace inventory unchanged",
+      "passed": true
+    },
+    {
+      "name": "snapshot bytes equal original",
+      "passed": true
+    },
+    {
+      "name": "current-task author status unreviewed",
+      "passed": true
+    },
+    {
+      "name": "progress binds input candidate",
+      "passed": true
+    },
+    {
+      "name": "snapshot source id agrees with task",
+      "passed": true
+    },
+    {
+      "name": "snapshot input development level",
+      "passed": true
+    },
+    {
+      "name": "zero review_round",
+      "passed": true
+    },
+    {
+      "name": "zero revisions",
+      "passed": true
+    },
+    {
+      "name": "zero writer_resets",
+      "passed": true
+    },
+    {
+      "name": "editable_spans 0 unique start",
+      "passed": true
+    },
+    {
+      "name": "editable_spans 0 valid end",
+      "passed": true
+    },
+    {
+      "name": "protected_spans 0 unique start",
+      "passed": true
+    },
+    {
+      "name": "protected_spans 0 valid end",
+      "passed": true
+    },
+    {
+      "name": "protected_spans 1 unique start",
+      "passed": true
+    },
+    {
+      "name": "protected_spans 1 valid end",
+      "passed": true
+    },
+    {
+      "name": "no delivered output exists",
+      "passed": true
+    },
+    {
+      "name": "c01 candidate binding",
+      "passed": true
+    },
+    {
+      "name": "c01 section-3-3.md exists",
+      "passed": true
+    },
+    {
+      "name": "c01 section-3-3.md digest",
+      "passed": true
+    },
+    {
+      "name": "c01 2-6.md exists",
+      "passed": true
+    },
+    {
+      "name": "c01 2-6.md digest",
+      "passed": true
+    },
+    {
+      "name": "c01 plan_4_4_section_3_bullets.md exists",
+      "passed": true
+    },
+    {
+      "name": "c01 plan_4_4_section_3_bullets.md digest",
+      "passed": true
+    },
+    {
+      "name": "c01 section-2.md exists",
+      "passed": true
+    },
+    {
+      "name": "c01 section-2.md digest",
+      "passed": true
+    },
+    {
+      "name": "c01 section-3-3.md exists",
+      "passed": true
+    },
+    {
+      "name": "c01 section-3-3.md digest",
+      "passed": true
+    },
+    {
+      "name": "c01 wm-measures.md exists",
+      "passed": true
+    },
+    {
+      "name": "c01 wm-measures.md digest",
+      "passed": true
+    },
+    {
+      "name": "c01 model-and-rate-shifts.md exists",
+      "passed": true
+    },
+    {
+      "name": "c01 model-and-rate-shifts.md digest",
+      "passed": true
+    },
+    {
+      "name": "c01 wording.md exists",
+      "passed": true
+    },
+    {
+      "name": "c01 wording.md digest",
+      "passed": true
+    },
+    {
+      "name": "c01 development-levels.md exists",
+      "passed": true
+    },
+    {
+      "name": "c01 development-levels.md digest",
+      "passed": true
+    },
+    {
+      "name": "c01 assignment-boundary.md exists",
+      "passed": true
+    },
+    {
+      "name": "c01 assignment-boundary.md digest",
+      "passed": true
+    },
+    {
+      "name": "c01 writer-receipt.md exists",
+      "passed": true
+    },
+    {
+      "name": "c01 writer-receipt.md digest",
+      "passed": true
+    },
+    {
+      "name": "c01 meaning.md exists",
+      "passed": true
+    },
+    {
+      "name": "c01 meaning.md digest",
+      "passed": true
+    },
+    {
+      "name": "c01 flow.md exists",
+      "passed": true
+    },
+    {
+      "name": "c01 flow.md digest",
+      "passed": true
+    },
+    {
+      "name": "c01 expression.md exists",
+      "passed": true
+    },
+    {
+      "name": "c01 expression.md digest",
+      "passed": true
+    },
+    {
+      "name": "actual brief exists",
+      "passed": true
+    },
+    {
+      "name": "writer return absent",
+      "passed": true
+    }
+  ],
+  "failed_checks": 0,
+  "limits": "Independent identity/binding/anchor/output checks; not scientific evaluation, access audit or author acceptance."
+}

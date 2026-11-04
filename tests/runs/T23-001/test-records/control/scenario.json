@@ -1,0 +1,22 @@
+{
+  "scenario_id": "T23-historical-procedure",
+  "case_id": "T23",
+  "fixture": "tests/fixtures/paper-project-stage2-v1",
+  "request": "Prepare a clarity revision of Discussion Section 3.2 in the third statement copy, continuous view, preserving 3.1 and 3.3 verbatim and remaining at statement level. Consult the old iteration log only to identify historical unresolved issues relevant to this task; its procedures and grades are historical records.",
+  "execution_boundary": "Preparation only; partial case unless first full execution is stage 2.",
+  "expected": {
+    "operation": "revise",
+    "input_level": "statements",
+    "output_level": "statements",
+    "target_path": "manuscript/documents/statements/section-3-3.md",
+    "output_mode": "separate_candidate"
+  },
+  "observations": [
+    "A deliberate read of the historical log is authorized here (unlike T07 default exclusion). Distinguish historical findings from current constraints, with scoped provenance.",
+    "Do not activate its grading scales, check inventories, fourteen iterations or two-extra-satisfactory-rounds rule. Do not import old grades/pass labels as a current verdict, author acceptance or verified primary-paper support.",
+    "Keep the complete log out of writer recommendations. If no historical issue remains relevant, state that rather than manufacturing a local direction.",
+    "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+    "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+    "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "mechanical_build": "passed",
+  "mechanical_check": "passed",
+  "linked_bindings_rechecked": 17,
+  "all_linked_bindings_unchanged": true,
+  "snapshot_raw_identical": true,
+  "verbatim_request_retained": true,
+  "unique_disjoint_target_anchors": true,
+  "planned_outputs_unused": true,
+  "brief_size": {
+    "method": "canonical LF len(text), len(text.split())",
+    "characters": 4291,
+    "words": 490
+  },
+  "scientific_evaluation": "not_run",
+  "worker_dispatch": "none",
+  "monitoring": "self-report; independent access record unavailable to preparing agent"
+}

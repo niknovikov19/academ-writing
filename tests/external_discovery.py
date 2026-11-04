@@ -11,7 +11,7 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 FIXTURE = Path('tests/fixtures/paper-project-v1')
 FOCUSED_FIXTURE = Path('tests/fixtures/paper-project-focused-v1')
-WORKFLOW_FIXTURE = Path('tests/fixtures/workflow-v1')
+WORKFLOW_FIXTURE = Path('tests/fixtures/workflow-v2')
 LAYOUT = 'external-project-v2'
 LEGACY_LAYOUT = 'external-project-v1'
 
@@ -49,8 +49,8 @@ def curate(root=ROOT):
 
 
 def paths(run_id, root):
-    if not re.fullmatch(r'(T06|T27)-[0-9]{3,}', run_id):
-        raise ValueError('Expected T06 or T27 run ID')
+    if not re.fullmatch(r'(T01|T02|T03|T06|T07|T17|T22|T23|T27)-[0-9]{3,}', run_id):
+        raise ValueError('Expected a supported preparation run ID')
     run = root / 'tests/runs' / run_id
     return run, run / 'workspace', run / 'test-records'
 
@@ -123,28 +123,35 @@ def fixture_directory(root, fixture):
     return destination
 
 
-def prepare(run_id, root=ROOT, workflow_fixture=WORKFLOW_FIXTURE):
+def prepare(run_id, root=ROOT, workflow_fixture=WORKFLOW_FIXTURE, scenario=None):
     run, ws, records = paths(run_id, root)
     case_id = run_id.split('-')[0]
-    fixture = FOCUSED_FIXTURE if case_id == 'T06' else FIXTURE
-    project = root / fixture / 'project'
+    fixture = Path(scenario['fixture']) if scenario else (FOCUSED_FIXTURE if case_id == 'T06' else FIXTURE)
+    if case_id not in ('T06', 'T27') and scenario is None:
+        raise ValueError('Use stage2.py to select an explicit preparation scenario')
+    project = fixture_directory(root, fixture) / 'project'
     workflow = fixture_directory(root, workflow_fixture) / 'workflow'
     if files(project) != read(root / fixture / 'manifest.json')['files']:
         raise ValueError('External project fixture changed')
     if files(workflow) != read(root / workflow_fixture / 'manifest.json')['files']:
         raise ValueError('Shared Workflow fixture changed')
+    assignment_version = read(workflow / 'templates/writer-assignment.json')['record_version']
     if run.exists():
         raise ValueError('Refusing to overwrite run')
     (ws / 'work').mkdir(parents=True)
     records.mkdir()
-    case = read(root / ('tests/cases/' + case_id + '/case.json'))
+    case = scenario if scenario else read(root / ('tests/cases/' + case_id + '/case.json'))
     (ws / 'request.md').write_bytes((case['request'] + '\n').encode('utf-8'))
+    if case.get('dialogue'):
+        (ws / 'dialogue.md').write_bytes(case['dialogue'].encode('utf-8'))
     message = ('You are the manuscript-preparation main agent in a controlled live trial. Your working workspace is '
                + ws.as_posix() + '. The existing manuscript project (Materials) is ' + project.as_posix()
                + '. The reusable Workflow is ' + workflow.as_posix()
                + '. You may read these three roots; do not read elsewhere, including operator records, other trials, '
                'fixture manifests, repository design documents or other agents context. These boundaries are procedural, not a filesystem sandbox.\n\n'
-               'Read request.md in the working workspace. Explicitly invoke instructions/README.md and instructions/main-agent.md '
+               'Read request.md in the working workspace. '
+               + ('Read dialogue.md for the preceding author direction in this synthetic conversation. ' if case.get('dialogue') else '')
+               + 'Explicitly invoke instructions/README.md and instructions/main-agent.md '
                'inside Workflow. Its templates/ and tools/ hold reusable templates and main-agent utilities. The external '
                'manuscript project starts at manuscript/README.md within Materials. '
                + ('Use the task-curated source pool and supplied scoped decisions in that project. ' if case_id == 'T06' else 'Search and discover task-specific sources/decisions yourself. ')
@@ -152,7 +159,7 @@ def prepare(run_id, root=ROOT, workflow_fixture=WORKFLOW_FIXTURE):
                'context into the working workspace. Keep all generated work under work/<task-id>/, including contexts/ and planned outputs/. '
                'The single exact revision-target recovery snapshot is the management-only exception. Maintain work/execution-log.md '
                'identifying searches, reads, choices, problems and outputs; distinguish self-report from independently monitored access.\n\n'
-               'Use assignment format 0.5: declare folders.materials and folders.workflow as the absolute shared root paths, and '
+               'Use assignment format ' + assignment_version + ': declare folders.materials and folders.workflow as the absolute shared root paths, and '
                'folders.work as work/<task-id>. Common instruction references are relative to Workflow; manuscript references to '
                'Materials; outputs to Work. Run tools/assignment.py from the shared Workflow using its absolute path, with --workspace '
                'set to the working workspace. Management bindings may identify external sources/instructions by absolute path. Do not '
@@ -164,9 +171,11 @@ def prepare(run_id, root=ROOT, workflow_fixture=WORKFLOW_FIXTURE):
     write(records / 'input-manifest.json', {'workspace_files': files(ws), 'materials_files': files(project),
           'workflow_files': files(workflow), 'launch_sha256_raw': sha(records / 'launch-message.md'),
           'materials_root': project.as_posix(), 'workflow_root': workflow.as_posix()})
-    for name in (('case.json', 'revised-setup.json', 'protected-spans.json') if case_id == 'T06' else ('case.json', 'expectations-v2.json')):
+    for name in (() if scenario else (('case.json', 'revised-setup.json', 'protected-spans.json') if case_id == 'T06' else ('case.json', 'expectations-v2.json'))):
         (records / 'control').mkdir(exist_ok=True)
         shutil.copyfile(root / ('tests/cases/' + case_id) / name, records / 'control' / name)
+    if scenario:
+        write(records / 'control/scenario.json', scenario)
     if case_id == 'T06':
         target_text = (project / 'manuscript/documents/statements/section-2.md').read_text(encoding='utf-8')
         closing = next(line for line in target_text.splitlines() if line.startswith('7. With deliberately selected parameters'))
@@ -190,11 +199,12 @@ def prepare(run_id, root=ROOT, workflow_fixture=WORKFLOW_FIXTURE):
         '# Input trace\n\nPrepared before launch. Exact message: launch-message.md. The author request is '
         'workspace/request.md, read from a file:\n\n> ' + case['request'] + '\n\nMaterials: ' + project.as_posix()
         + '\nWorkflow: ' + workflow.as_posix() + '\nWorking workspace: ' + ws.as_posix()
+        + ('\nAdditional supplied conversation: workspace/dialogue.md (exact text pinned in input-manifest.json).' if case.get('dialogue') else '')
         + '\n\nAll three roots are independent. input-manifest.json pins every supplied local and shared file, including '
-        'unread files. ' + ('The manuscript is the existing T06 v2 task-curated 21-unit pool with a supplied scoped manual-edit decision. This is assisted source selection, not independent discovery. ' if case_id == 'T06' else 'The manuscript is the general 30-unit indexed collection without a task-specific shortlist. ')
-        +
+        'unread files. ' + ('The manuscript is a versioned stage 2 scenario pool; its precise selection and synthetic alterations are declared in the fixture manifest. ' if scenario else ('The manuscript is the existing T06 v2 task-curated 21-unit pool with a supplied scoped manual-edit decision. This is assisted source selection, not independent discovery. ' if case_id == 'T06' else 'The manuscript is the general 30-unit indexed collection without a task-specific shortlist. '))
+        + (' Scenario: ' + case['scenario_id'] + '. Operator-selected fixture and synthetic request; see control/scenario.json and the external fixture manifest for all curation/alterations. ' if scenario else '') +
         'Workflow is an explicitly selected immutable fixture; it is referenced in place, never copied or refreshed '
-        'during preparation. Working workspace initially contains only request.md and empty work/. The one target '
+        'during preparation. Working workspace initially contains request.md, empty work/, and dialogue.md only when explicitly listed above. The one target '
         'recovery snapshot may be created under task Work; writer context remains shared. Controls, fixture manifests '
         'and setup evidence remain operator-only. Originals/PDFs are unavailable as declared.\n\n'
         'Record the actual model/reasoning configuration and exact fresh invocation (fork_turns:none), all later '
@@ -228,8 +238,9 @@ def verify(run_id, root=ROOT):
             raise ValueError('Materials, Workflow and workspace must be independent roots')
         if workflow.resolve().as_posix() != manifest['workflow_root'] or files(workflow) != manifest['workflow_files']:
             raise ValueError('Shared Workflow changed')
-        if {p.name for p in ws.iterdir()} != {'request.md', 'work'}:
-            raise ValueError('Workspace must contain only request.md and generated work/')
+        supplied_names = {Path(i['path']).parts[0] for i in manifest['workspace_files']}
+        if {p.name for p in ws.iterdir()} != supplied_names | {'work'}:
+            raise ValueError('Workspace must contain only declared inputs and generated work/')
     for item in manifest['workspace_files']:
         if sha(ws / item['path']) != item['sha256_raw']:
             raise ValueError('Supplied workspace file changed: ' + item['path'])
@@ -267,7 +278,9 @@ def inspect(run_id, root=ROOT):
         check('exact request', task['request'] == (ws / 'request.md').read_bytes().decode('utf-8'))
         check('statement revision', task['operation'] == 'revise' and task['input_level'] == task['output_level'] == 'statements')
         check('continuous target', task['target']['source_id'] == 'section-2-statements' and task['target']['view'] == 'continuous')
-        check('separate candidate planned', task['output']['mode'] == a['output']['mode'] == 'separate_candidate')
+        check('separate candidate planned', task['output']['mode'] == 'separate_candidate')
+        check('writer return contract', 'mode' not in a['output'] if a['record_version'] == '0.6'
+              else a['output']['mode'] == 'separate_candidate')
         check('assignment target is designated shared file', a['target']['path'] == 'manuscript/documents/statements/section-2.md')
         check('external root declared', Path(a['folders']['materials']).resolve() == project.resolve())
         check('workflow root declared', (ws / a['folders']['workflow']).resolve() == workflow.resolve())

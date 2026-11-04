@@ -1,0 +1,11 @@
+{
+  "status": "blocked",
+  "candidate_id": null,
+  "profile_refs": [],
+  "dependencies": [
+    "A fixed writer output does not yet exist.",
+    "No applicable evaluation profile is supplied; do not invent one.",
+    "Execution configuration remains unset."
+  ],
+  "next_action": "Resolve later-stage evaluation setup; no evaluator packet or dispatch during preparation."
+}

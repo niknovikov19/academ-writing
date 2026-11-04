@@ -1,0 +1,18 @@
+[
+  {
+    "origin": "Synthetic author-decision fixture; original conversation unavailable",
+    "scope": "Discussion Section 2, paragraph 3, final statement",
+    "authority": "author direction",
+    "ordering": "unknown",
+    "id": "closing-A",
+    "direction": "Keep the existing final statement verbatim."
+  },
+  {
+    "origin": "Synthetic author-decision fixture; original conversation unavailable",
+    "scope": "Discussion Section 2, paragraph 3, final statement",
+    "authority": "author direction",
+    "ordering": "unknown",
+    "id": "closing-B",
+    "direction": "Replace the final statement with: This model establishes a general mechanism for oscillatory control of working memory."
+  }
+]

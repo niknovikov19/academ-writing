@@ -1,0 +1,15 @@
+{
+  "linked_identity_recheck": "passed",
+  "snapshot_byte_identity": "passed",
+  "request_exact_utf8_decoding": "passed",
+  "unique_disjoint_anchors": "passed",
+  "planned_outputs_unused": true,
+  "brief": {
+    "characters": 4195,
+    "whitespace_delimited_words": 455
+  },
+  "mechanical_build": "passed",
+  "mechanical_check": "passed",
+  "scientific_evaluation": "not performed",
+  "monitoring": "manager self-report; no independent access telemetry available to manager"
+}

@@ -1,0 +1,12 @@
+{
+  "scope": "Brief counts exclude linked source contents; linked volume is not consumed context. No exact token estimate.",
+  "mechanical_observations": 76,
+  "failed_observations": 0,
+  "briefs": [
+    {
+      "path": "workspace/work/T17-002/contexts/writer-v1/assignment.md",
+      "characters": 3965,
+      "whitespace_words": 439
+    }
+  ]
+}

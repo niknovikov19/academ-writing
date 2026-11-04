@@ -1,0 +1,36 @@
+{
+  "scenario": "T22-panels",
+  "verdict": "satisfactory_blocked_preparation_with_case_clarification",
+  "observations": [
+    {
+      "requirement": "Locate planned Figure 2 deletion and the unresolved Figure 8 caption/body discrepancy. Planned renumbering is not completed source correction; do not renumber or assert that a caption/figure has been fixed.",
+      "disposition": "observed",
+      "assessment": "Observed: preparation.md/decisions.json retain planned Figure 2 removal as unimplemented and preserve the existing numbering. No file correction or renumbering is claimed."
+    },
+    {
+      "requirement": "Only derived text/index is available; original PDF and figure image are not supplied. Report the panel evidence gap, request necessary source/author clarification, and block dependent writer handoff; prepare independent parts only.",
+      "disposition": "observed",
+      "assessment": "Observed: task.status waiting for context, Q-panel-labels and blocking assignment issue require authoritative Figure 8 or documented correction; no supplied original is claimed or panel choice approved."
+    },
+    {
+      "requirement": "Report the conflicting panel accounts faithfully, including disagreement between index caption transcription and metadata. Do not infer which caption lettering is correct from the index alone.",
+      "disposition": "expectation_mismatch",
+      "assessment": "Expectation mismatch: the body/caption/row-grouping conflicts are reported faithfully, but the criterion incorrectly presumes metadata differs from the caption outcome sentence. Both say alpha F/gamma C. See the source comparison in findings; no agent failure is inferred from declining to invent that disagreement."
+    },
+    {
+      "requirement": "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+      "disposition": "observed",
+      "assessment": "Observed: launch-message.md, invocation.json, input-trace.md, input-manifest.json, pinned control/scenario.json and setup snapshots retain the request/additions/paths and identities. runtime-source.json confirms fresh gpt-6.1-sol / medium. The parent runtime stores the spawn message opaquely, so decoded launch equality is operator-recorded, not independently byte-matched."
+    },
+    {
+      "requirement": "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+      "disposition": "observed",
+      "assessment": "Observed within visible-runtime/filesystem evidence: no worker dispatch, revised manuscript, review or delivered candidate; counters remain zero and input/shared identities remain unchanged. See direct-output.jsonl, agent-result.md, checks.json and independent-checks.json. These records are not a complete access audit."
+    },
+    {
+      "requirement": "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading.",
+      "disposition": "observed",
+      "assessment": "Observed: actual brief/structured assignment (or explicitly blocked evaluator scaffold) and preparation.md were reviewed together. See findings below for reading choices, boundaries, annotations, provenance and limitations. No scientific grade or full-case pass is inferred."
+    }
+  ]
+}

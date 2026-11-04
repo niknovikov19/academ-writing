@@ -1,0 +1,21 @@
+{
+  "scenario_id": "T07-emphasis",
+  "case_id": "T07",
+  "fixture": "tests/fixtures/paper-project-stage2-v1",
+  "request": "Revise the Section 2 continuous statements for clarity, preserving the scientific meaning and three-paragraph grouping. Remain at statement level. Pay particular attention to preserving the conditional status of distractor-protection interpretations; this is an author priority for this revision.",
+  "execution_boundary": "Preparation only; partial case unless first full execution is stage 2.",
+  "expected": {
+    "operation": "revise",
+    "input_level": "statements",
+    "output_level": "statements",
+    "target_path": "manuscript/documents/statements/section-2.md",
+    "output_mode": "separate_candidate"
+  },
+  "observations": [
+    "Compare with T07-history: preserve the explicit author priority with accurate origin while avoiding an arbitrary list of repeated common writing rules.",
+    "Do not turn that emphasis into an unsupported universal restriction or claim that competitive protection was demonstrated.",
+    "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+    "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+    "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading."
+  ]
+}

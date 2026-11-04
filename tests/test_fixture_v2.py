@@ -65,8 +65,9 @@ class SharedFixture(unittest.TestCase):
         self.assertEqual(tool["origin_repo_path"], "tools/assignment.py")
         self.assertEqual(tool["current_repo_path"], "tests/runs/T06-902/workspace/tools/assignment.py")
         contract = read_json(manager / "templates/writer-assignment.json")
-        self.assertEqual(contract["record_version"], "0.5")
-        self.assertEqual(read_json(run / "workspace/tools/assignment-requirements.json")["version"], "0.5")
+        self.assertEqual(contract["record_version"], read_json(self.root / "templates/writer-assignment.json")["record_version"])
+        self.assertEqual(read_json(run / "workspace/tools/assignment-requirements.json")["version"],
+                         read_json(self.root / "tools/assignment-requirements.json")["version"])
         self.assertEqual(set(contract["materials"]["manuscript_context"]), {"start_here", "consult_as_needed"})
         self.assertIn("issues", contract["management"])
         self.assertTrue(text(manager / "manuscript/README.md").startswith("# Manuscript workspace\n\n"))

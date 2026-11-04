@@ -1,0 +1,1 @@
+Prepare a statement-level revision of Discussion Section 3.1 in the third statement copy, focused on aligning its loading claims and figure references with Results Section 2.6 and Figure 8. Preserve Sections 3.2 and 3.3 verbatim. Determine which panel labels can be used before preparing the dependent revision; do not guess.

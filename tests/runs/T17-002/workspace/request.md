@@ -1,0 +1,1 @@
+Revise the Section 2 continuous statements for clarity, preserving the scientific meaning and three-paragraph grouping. Remain at statement level. Apply the eventual revision in place in the existing Section 2 statement file; do not create a separate manuscript candidate.

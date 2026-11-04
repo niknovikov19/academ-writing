@@ -1,0 +1,66 @@
+{
+  "checks": [
+    {
+      "name": "one task record",
+      "passed": true
+    },
+    {
+      "name": "exact request",
+      "passed": true
+    },
+    {
+      "name": "operation",
+      "passed": true
+    },
+    {
+      "name": "input_level",
+      "passed": true
+    },
+    {
+      "name": "output_level",
+      "passed": true
+    },
+    {
+      "name": "output mode",
+      "passed": true
+    },
+    {
+      "name": "no worker dispatch recorded",
+      "passed": true
+    },
+    {
+      "name": "no evaluation performed recorded",
+      "passed": true
+    },
+    {
+      "name": "no editable spans",
+      "passed": true
+    },
+    {
+      "name": "input binding exists",
+      "passed": true
+    },
+    {
+      "name": "snapshot exists",
+      "passed": true
+    },
+    {
+      "name": "snapshot identity",
+      "passed": true
+    },
+    {
+      "name": "snapshot equals designated input",
+      "passed": true
+    },
+    {
+      "name": "input is not a new writer result",
+      "passed": true
+    },
+    {
+      "name": "no writer assignment",
+      "passed": true
+    }
+  ],
+  "failed_checks": 0,
+  "limits": "Mechanical only. No read audit, semantic authority judgment, writer/evaluator behavior or case pass."
+}

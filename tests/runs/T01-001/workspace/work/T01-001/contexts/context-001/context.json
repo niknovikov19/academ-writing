@@ -1,0 +1,163 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "context-001",
+  "task_id": "T01-001",
+  "role": "writer",
+  "candidate_id": "T01-001-input",
+  "operation": "revise",
+  "output_level": "statements",
+  "scope_ref": "work/T01-001/task.json#target",
+  "assignment_ref": "work/T01-001/contexts/context-001/writer-assignment.json",
+  "guidance_refs": [
+    {
+      "module_id": "instructions/development-levels.md",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "reason": "Mandatory linked writing core"
+    },
+    {
+      "module_id": "instructions/assignment-boundary.md",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "reason": "Mandatory linked writing core"
+    },
+    {
+      "module_id": "instructions/writer-receipt.md",
+      "version": "0.4",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writer-receipt.md",
+      "content_sha256_lf": "60555dc9f45ea1485e98b85c1211a93badd67fb53332e00f9930aa5caa3a2303",
+      "reason": "Mandatory linked writing core"
+    },
+    {
+      "module_id": "instructions/writing/meaning.md",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writing/meaning.md",
+      "content_sha256_lf": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5",
+      "reason": "Mandatory linked writing core"
+    },
+    {
+      "module_id": "instructions/writing/flow.md",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writing/flow.md",
+      "content_sha256_lf": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082",
+      "reason": "Mandatory linked writing core"
+    },
+    {
+      "module_id": "instructions/writing/expression.md",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writing/expression.md",
+      "content_sha256_lf": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc",
+      "reason": "Mandatory linked writing core"
+    }
+  ],
+  "entries": [
+    {
+      "source_id": "section-3-statements-3",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/statements/section-3-3.md",
+      "location": "### 3.2. Oscillation-induced WM erasure and activation",
+      "content_sha256_lf": "3d0da13e1be4db4a14d8d48ee170088eb131745bd40e8818933650598b0169f9",
+      "reason": "Designated third-copy continuous target"
+    },
+    {
+      "source_id": "section-3-statements-3-annotations",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/annotations/section-3-3.md",
+      "location": "### 3.2. Oscillation-induced WM erasure and activation",
+      "content_sha256_lf": "deeceb069d50f2429ce95449e9f0669ffb7cfccb34b0ca86f9d2b2da29ef54b8",
+      "reason": "Paragraph jobs and statement roles for 3.2:P1–P2. The source/scope notes retain an outdated Waldhauser reference; the continuous target and current decisions retain Sauseng (2009)."
+    },
+    {
+      "source_id": "section-2-statements",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/statements/section-2.md",
+      "location": null,
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "reason": "Read the preceding argument and established WM representation; Section 3.1 in the target supplies the immediate loading comparison."
+    },
+    {
+      "source_id": "section-3-bullets",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/work_notes/plan_4_4_section_3_bullets.md",
+      "location": "## Section role and argument",
+      "content_sha256_lf": "09a11170ec584ff31b58fb06b2cfbc60741ae81cdff75ddbf8ffb24a2fd545dd",
+      "reason": "Use the section argument and 3.2:P1–P2 planning fields. Older Schneider/protection formulations are superseded by the designated statements and scoped current decisions."
+    },
+    {
+      "source_id": "development-state",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/instructions/writing-state.md",
+      "location": "## Accepted manuscript-specific decisions",
+      "content_sha256_lf": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c",
+      "reason": "Start with the opening decisions concerning 3.2, its experimental sequence, measurements, model type, and numerical confirmation; the current request selects copy 3."
+    },
+    {
+      "source_id": "terminology-model-and-rate-shifts",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "location": null,
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "reason": "Model and mean-rate terminology"
+    },
+    {
+      "source_id": "section-1-statements",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/statements/section-1.md",
+      "location": "### 1.2. Harmonic balance of oscillatory and mean responses",
+      "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "reason": "For clarification of the analytical contribution already established before the WM applications."
+    },
+    {
+      "source_id": "terminology-wording",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/wording.md",
+      "location": null,
+      "content_sha256_lf": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+      "reason": "Wording conventions"
+    },
+    {
+      "source_id": "results-2-4",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/results/2-4.md",
+      "location": null,
+      "content_sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "reason": "Model evidence for regime loss and simulation confirmation (Figs. 4D–F, 5H/I). Derived text; original PDF is unavailable here, so exact symbols and direct panel inspection cannot be newly verified."
+    },
+    {
+      "source_id": "section-3-sources",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/work_notes/plan_4_4_section_3_sources.md",
+      "location": "## 3.2:P1",
+      "content_sha256_lf": "7e098c72737a34d3dd603030ebc8f687bc0d03c49c3b9284857f78659f64780d",
+      "reason": "Sections 3.2:P1–P2 for the erasure/activation and prior-model passages. Historical quotations retain superseded terminology and comparisons; primary full texts are unavailable here and have not been newly verified."
+    }
+  ],
+  "decision_ids": [
+    "scoped-state-L64",
+    "scoped-state-L65",
+    "scoped-state-L66",
+    "scoped-state-L67",
+    "scoped-state-L68",
+    "scoped-state-L73",
+    "scoped-state-L74",
+    "scoped-state-L75",
+    "scoped-state-L76",
+    "scoped-state-L77"
+  ],
+  "reading": {
+    "mode": "guided",
+    "allowed_sources": null
+  },
+  "exclusions": [
+    {
+      "category": "Later statement copy 4",
+      "reason": "Explicit request selects copy 3; newer filename does not supersede it."
+    },
+    {
+      "category": "Historical reviews and iteration logs",
+      "reason": "Not current authority, evaluation profile, or author acceptance."
+    },
+    {
+      "category": "Extraction/provenance inventories",
+      "reason": "Management records only; source limitations are placed beside affected sources."
+    }
+  ],
+  "size": {
+    "method": "not_measured",
+    "value": null,
+    "policy": "undecided"
+  }
+}

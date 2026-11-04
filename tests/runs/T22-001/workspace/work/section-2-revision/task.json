@@ -1,0 +1,68 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "section-2-revision",
+  "manuscript_id": "wm-osc-shared",
+  "status": "preparing",
+  "preceding_task_id": null,
+  "request": "Revise the Section 2 continuous statements at statement level, focusing on whether the phase-plane explanation in paragraph 2 matches the available Results for the working-memory model. Preserve paragraph grouping and scientific meaning; return a separate candidate.\n",
+  "operation": "revise",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "section-2-statements",
+    "view": "continuous",
+    "editable_spans": [
+      {
+        "start": "1. In the classical attractor approach to WM,",
+        "end": null
+      }
+    ],
+    "protected_spans": [
+      {
+        "start": "# Discussion Section 2 statement plan",
+        "end": "1. In the classical attractor approach to WM,"
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "section-2-statements",
+      "section-2-statements-notes",
+      "section-2-statements-annotations",
+      "development-state",
+      "terminology-model-and-rate-shifts",
+      "results-2-1",
+      "results-2-3",
+      "results-2-4"
+    ],
+    "decision_ids": [
+      "request-scope",
+      "section-2-current-contract",
+      "section-2-p2-corrections",
+      "state-regime-terminology"
+    ],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "separate_candidate",
+    "path": "work/section-2-revision/outputs/section-2-candidate.md"
+  },
+  "context_ids": [
+    "section-2-writer-v1"
+  ],
+  "evaluation": {
+    "profile_refs": [],
+    "status": "not_configured"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "section-2-input-001",
+    "writer_id": null,
+    "review_round": 0,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "Preparation only; no dispatch. Later execution can use the prepared brief. Evaluation requires an applicable profile, execution configuration and fixed candidate."
+  }
+}

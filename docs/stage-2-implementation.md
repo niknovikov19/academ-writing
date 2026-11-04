@@ -1,21 +1,23 @@
 # Stage 2: task and context preparation
 
-Preparation is implemented, with satisfactory T06-006 and T27-006 observations. Stage 2 coverage is incomplete; no writer or evaluator has run. The [implementation plan](main-agent-implementation-plan.md#current-status) owns overall progress and next steps; this document describes the implemented preparation behavior and its evidence.
+Preparation is implemented and trialled. The [12-scenario batch](stage-2-preparation-trials.md) found six satisfactory preparations and six missing applicable authority; stage 2 exit conditions remain unmet. Earlier T06-006/T27-006 evidence is retained. No writer or evaluator has run. The [implementation plan](main-agent-implementation-plan.md#current-status) owns overall progress and next steps.
 
 ## Current implementation
 
-- [Preparation instructions 0.7](../instructions/README.md) interpret the request, recover relevant authority, select shared context and prepare management records. Manual invocation is required; repository routing is inactive.
-- [Assignment format 0.5](../templates/README.md#structured-writer-assignment-and-generated-brief) and the [generator/checker](../tools/assignment.py) produce one readable brief from one structured record. The fixed order is target, requested work, boundaries, output, then instructions/context. Common instructions have titles and links; manuscript references have short pointers in Start here and Consult as needed.
+- [Preparation instructions 0.8](../instructions/README.md) interpret the request, recover relevant authority, select shared context and prepare management records. Manual invocation is required; repository routing is inactive.
+- [Assignment format 0.6](../templates/README.md#structured-writer-assignment-and-generated-brief) and the [generator/checker](../tools/assignment.py) produce one readable brief from one structured record. The fixed order is target, requested work, boundaries, output, then instructions/context. Common instructions have titles and links; manuscript references have short pointers in Start here and Consult as needed.
 - Boundaries require an author/source basis and plain wording. Shared atomic instructions remain linked in place. Manuscript annotations stay separate from target text; genuine conversation-local directions retain their origin. Avoid redundant requests, shared rules, boundary history and irrelevant source warnings.
 - Required management issue state stays outside the default writer brief; declared blocking issues prevent successful handoff checks. The checker does not independently detect or settle scientific problems.
 - Writers receive guided broad reading, including preceding same-level text and a broad plan where relevant. Recommendations are not an access whitelist. Evaluator retrieval retains its separate explicit-source policy; actual worker behavior is later-stage work.
 - Candidate manuscript text and the writer's consulted-source/consequential-notes report have separate destinations. Stage 2 checks the plan, without creating a candidate or dispatching a worker.
-- [External-project-v2 setup](../tests/run-templates/file-structure.md) reads shared Materials and Workflow in place. The working workspace initially contains only request.md and empty work/. One exact target snapshot under generated Work supports management recovery; the writer reads the shared target.
-- [Workflow v1](../tests/fixtures/workflow-v1/README.md) freezes instructions, templates and utilities. T06 uses the [focused project](../tests/fixtures/paper-project-focused-v1/README.md), with 21 selected units and a supplied scoped decision. T27 uses the [broader project](../tests/fixtures/paper-project-v1/README.md), with 30 units and no task-specific shortlist. Preparation pins shared inputs and never refreshes a fixture from repository files.
+- [External-project-v2 setup](../tests/run-templates/file-structure.md) reads shared Materials and Workflow in place. T06/T27 workspaces initially contain request.md and empty work/; the new dialogue variant also supplies a pinned dialogue.md. One exact target snapshot under generated Work supports management recovery; the writer reads the shared target.
+- [Workflow v2](../tests/fixtures/workflow-v2/README.md) freezes the current 0.8 preparation instructions and 0.6 assignment contract. Historical T06/T27 runs retain [Workflow v1](../tests/fixtures/workflow-v1/README.md), the focused/general projects and their recorded layouts. The new scenarios use the versioned stage-2/conflict manuscript pools. Preparation pins shared inputs and never refreshes a fixture from repository files.
 
 ## Latest evidence
 
-Both runs below used fresh **gpt-6.1-sol / medium** sessions concurrently, with no hints, repair feedback or worker dispatch. Shared manuscript and Workflow files remained unchanged. The last implementation verification passed **48 unit/setup/export tests**.
+The latest [12 trials](stage-2-preparation-trials.md) each ran once using fresh **gpt-6.1-sol / medium** sessions in parallel batches. No workflow changes, hints, live retries or worker dispatch occurred. Six trials meet their preparation scope; six omit the established Section 2 closing-statement authority despite passing mechanical checks. Both T17 placement branches work, and evidence/authority conflicts block handoff correctly. One panel criterion needs wording clarification. Direct-output assessment also finds excessive bulk reads/truncation and recovered tool errors. All supplied/shared identities remain unchanged. Infrastructure verification passes **56 tests**.
+
+Earlier T06/T27 evidence below used Workflow v1. Verification at that implementation passed 48 unit/setup/export tests. These results are preserved, not silently regraded as trials of v2:
 
 | Run | Operator assessment | Mechanical observations | Brief | Direct-output findings |
 | --- | --- | --- | --- | --- |
@@ -41,9 +43,11 @@ Historical inputs, outputs, verdicts and layouts remain in each run directory. T
 
 V2-derived fixtures omit the original duplicate stale sentence in annotations. Current runs preserve the historically reported scoped manual edit; they do not repeat the original direct competing-text condition unchanged. No preparation result establishes actual writer compliance or author acceptance.
 
-## Remaining verification
+## Verification and remaining repair
 
-Complete **T07, T22 and T23**, plus partial preparation probes of **T01–T03 and T17**, before assessing stage 2 exit. Integrate the relevant [semantic variants](assignment-review-implementation.md#behavioral-verification-still-required) into those preparations: redundancy versus deliberate author emphasis, task-sensitive source priority, additional dialogue and consequential limitations. Select concrete inputs before execution; do not infer these variants passed from an ordinary clarity task.
+The [12-scenario suite](../tests/cases/stage2/plan.md) has now run and been assessed. It covers T07/T22/T23 plus partial probes of T01–T03/T17; later full-case mappings remain unchanged. See the [results and targeted next work](stage-2-preparation-trials.md). Applicable-decision discovery needs repair before stage 2 exit; setup/checker success does not establish semantic completeness. No workflow repair or rerun was performed in this batch.
+
+Preparing T17-in-place exposed a misplaced responsibility: writer output mixed a Work return path with final source placement. Format 0.6 removes writer placement mode. The manager records the author’s final-placement choice in task.output, preserves the input, and prepares an independent writer return file in Work. T17-in-place now expects a prepared writer packet and an in-place management plan, without source edits during preparation. Workflow v2 freezes the revised instructions/contracts; v1 and historical records remain unchanged. Actual writer-return handling and source replacement remain later-stage work.
 
 Stage 3 introduces role contracts/report handling and the T01 live writer pilot. It must test context usability, actual retrieval, scope preservation and separate candidate/report returns. Repeated-run reliability, scientific correctness, full citation verification and academic quality remain unestablished. New-project initialization, substantive evaluation inventory, general claim-verification policy and numeric operational defaults remain deferred.
 

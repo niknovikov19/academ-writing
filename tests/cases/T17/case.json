@@ -1,0 +1,11 @@
+{
+  "case_id": "T17",
+  "fixture_kind": "external_stage2_preparation",
+  "first_full_execution_stage": 4,
+  "scenario_ids": [
+    "T17-default",
+    "T17-in-place"
+  ],
+  "scenario_definitions": "../stage2/scenarios.json",
+  "status": "implemented_not_run"
+}

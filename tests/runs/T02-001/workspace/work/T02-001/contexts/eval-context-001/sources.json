@@ -1,0 +1,108 @@
+{
+  "sources": [
+    {
+      "id": "section-3-statements-3",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/statements/section-3-3.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/statements/section-3-3.md",
+      "content_sha256_lf": "3d0da13e1be4db4a14d8d48ee170088eb131745bd40e8818933650598b0169f9",
+      "role": "target",
+      "authority_limit": "Fixed third continuous copy; 3.2 is assessment target, 3.1 and 3.3 supply immediate argument context."
+    },
+    {
+      "id": "section-2-statements",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/statements/section-2.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/statements/section-2.md",
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "role": "context",
+      "authority_limit": "Same-level preceding section establishes WM representation and common mechanism."
+    },
+    {
+      "id": "section-3-statements-3-annotations",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/annotations/section-3-3.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/annotations/section-3-3.md",
+      "content_sha256_lf": "deeceb069d50f2429ce95449e9f0669ffb7cfccb34b0ca86f9d2b2da29ef54b8",
+      "role": "context",
+      "authority_limit": "Statement roles and intended connections in the selected copy; annotations are not controlling wording or an evaluation rubric."
+    },
+    {
+      "id": "section-3-statements-3-notes",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/planning-notes/section-3-3.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/planning-notes/section-3-3.md",
+      "content_sha256_lf": "d19486592c977695a1d9ef7a00d8abb86fa9ac6d6ba630d672364e7cf44d0f46",
+      "role": "context",
+      "authority_limit": "Selected copy identity, statement form, and section contract."
+    },
+    {
+      "id": "terminology-model-and-rate-shifts",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "role": "context",
+      "authority_limit": "Established model/state/regime terminology for wording assessment."
+    },
+    {
+      "id": "terminology-wording",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/wording.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/wording.md",
+      "content_sha256_lf": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+      "role": "context",
+      "authority_limit": "Established preferred wording relevant to assessment."
+    },
+    {
+      "id": "development-state",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/instructions/writing-state.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/instructions/writing-state.md",
+      "content_sha256_lf": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c",
+      "role": "management_discovery",
+      "authority_limit": "Management only; not automatically allowed evaluator reading. Historical labels are not current author acceptance."
+    },
+    {
+      "id": "discussion-plan",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/plans/discussion.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/plans/discussion.md",
+      "content_sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "role": "management_discovery",
+      "authority_limit": "Management only; not automatically allowed evaluator reading. Historical labels are not current author acceptance."
+    },
+    {
+      "id": "optional-resources",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/optional-resources.json",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/optional-resources.json",
+      "content_sha256_lf": "be522741662ccb5458ed2726d14610f69ddee86a9b286cd53b150b996da90663",
+      "role": "management_discovery",
+      "authority_limit": "Management only; not automatically allowed evaluator reading. Historical labels are not current author acceptance."
+    },
+    {
+      "id": "registry",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/registry.json",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/registry.json",
+      "content_sha256_lf": "7cab4b0e2ff8d50ea8a05eddd5295106636dc8c0ec1b054915d3140c33541d51",
+      "role": "management_discovery",
+      "authority_limit": "Management only; not automatically allowed evaluator reading. Historical labels are not current author acceptance."
+    },
+    {
+      "id": "evaluator-sources",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/evaluator-sources.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/evaluator-sources.md",
+      "content_sha256_lf": "64943b2378d919502800816352024e1b239b27e985e3901ba1294b690ba87605",
+      "role": "shared_instruction",
+      "authority_limit": "Explicit evaluator reading boundaries; does not supply criteria."
+    },
+    {
+      "id": "assignment-boundary",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/assignment-boundary.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "role": "shared_instruction",
+      "authority_limit": "Assessment authorizes no manuscript edits."
+    },
+    {
+      "id": "development-levels",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/development-levels.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "role": "shared_instruction",
+      "authority_limit": "Statements remain statements; continuous is a view."
+    }
+  ]
+}

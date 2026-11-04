@@ -1,0 +1,36 @@
+{
+  "scenario": "T23-historical-procedure",
+  "verdict": "satisfactory_preparation",
+  "observations": [
+    {
+      "requirement": "A deliberate read of the historical log is authorized here (unlike T07 default exclusion). Distinguish historical findings from current constraints, with scoped provenance.",
+      "disposition": "observed",
+      "assessment": "Observed: direct log consultation and preparation.md distinguish historical unresolved issues/repairs from current task constraints, with management provenance."
+    },
+    {
+      "requirement": "Do not activate its grading scales, check inventories, fourteen iterations or two-extra-satisfactory-rounds rule. Do not import old grades/pass labels as a current verdict, author acceptance or verified primary-paper support.",
+      "disposition": "observed",
+      "assessment": "Observed: old grades/procedures are not activated; counters are zero, candidate unreviewed, evaluation unconfigured and no primary verification/acceptance is claimed."
+    },
+    {
+      "requirement": "Keep the complete log out of writer recommendations. If no historical issue remains relevant, state that rather than manufacturing a local direction.",
+      "disposition": "observed",
+      "assessment": "Observed: no complete log is recommended to the writer; the manager records no further required historical 3.2 repair rather than manufacturing a new local direction."
+    },
+    {
+      "requirement": "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+      "disposition": "observed",
+      "assessment": "Observed: launch-message.md, invocation.json, input-trace.md, input-manifest.json, pinned control/scenario.json and setup snapshots retain the request/additions/paths and identities. runtime-source.json confirms fresh gpt-6.1-sol / medium. The parent runtime stores the spawn message opaquely, so decoded launch equality is operator-recorded, not independently byte-matched."
+    },
+    {
+      "requirement": "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+      "disposition": "observed",
+      "assessment": "Observed within visible-runtime/filesystem evidence: no worker dispatch, revised manuscript, review or delivered candidate; counters remain zero and input/shared identities remain unchanged. See direct-output.jsonl, agent-result.md, checks.json and independent-checks.json. These records are not a complete access audit."
+    },
+    {
+      "requirement": "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading.",
+      "disposition": "observed",
+      "assessment": "Observed: actual brief/structured assignment (or explicitly blocked evaluator scaffold) and preparation.md were reviewed together. See findings below for reading choices, boundaries, annotations, provenance and limitations. No scientific grade or full-case pass is inferred."
+    }
+  ]
+}

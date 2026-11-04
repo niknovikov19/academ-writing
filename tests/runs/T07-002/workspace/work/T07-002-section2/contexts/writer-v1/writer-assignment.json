@@ -1,0 +1,138 @@
+{
+  "record_version": "0.6",
+  "folders": {
+    "materials": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project",
+    "workflow": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow",
+    "work": "work/T07-002-section2"
+  },
+  "target": {
+    "title": "Discussion Section 2 continuous statement plan",
+    "path": "manuscript/documents/statements/section-2.md",
+    "location": "### 2. State-dependent mean-rate shifts in a working-memory model"
+  },
+  "work": {
+    "request": "Revise the Section 2 continuous statements for clarity while preserving their scientific meaning.",
+    "development_level": "statements"
+  },
+  "boundaries": {
+    "may_change": [
+      "Revise the statements within paragraph groups 2:P1, 2:P2, and 2:P3."
+    ],
+    "must_stay": [
+      "Keep the three-paragraph grouping and statement-level continuous view.",
+      "Preserve the conditional status of any distractor-protection interpretation; this is an author priority."
+    ]
+  },
+  "output": {
+    "deliverable": "Revised Section 2 continuous statement plan, containing manuscript text only.",
+    "destination": "outputs/section-2-writer-return.md",
+    "report": {
+      "delivery": "return_to_main_agent",
+      "contents": [
+        "consulted_sources",
+        "consequential_notes"
+      ]
+    }
+  },
+  "materials": {
+    "common_instructions": [
+      {
+        "title": "Development levels",
+        "path": "instructions/development-levels.md",
+        "location": null
+      },
+      {
+        "title": "Assignment boundaries",
+        "path": "instructions/assignment-boundary.md",
+        "location": null
+      },
+      {
+        "title": "Writer receipt and context obligations",
+        "path": "instructions/writer-receipt.md",
+        "location": null
+      },
+      {
+        "title": "Scientific meaning",
+        "path": "instructions/writing/meaning.md",
+        "location": null
+      },
+      {
+        "title": "Argument and information flow",
+        "path": "instructions/writing/flow.md",
+        "location": null
+      },
+      {
+        "title": "Clear academic expression",
+        "path": "instructions/writing/expression.md",
+        "location": null
+      }
+    ],
+    "manuscript_context": {
+      "start_here": [
+        {
+          "title": "Section 2 planning notes",
+          "path": "manuscript/documents/planning-notes/section-2.md",
+          "location": null,
+          "pointer": "Section contract and subsequent author corrections."
+        },
+        {
+          "title": "Section 2 paragraph purposes and statement roles",
+          "path": "manuscript/documents/annotations/section-2.md",
+          "location": null,
+          "pointer": "Read alongside the corresponding paragraph groups."
+        },
+        {
+          "title": "Preceding Section 1 continuous statements",
+          "path": "manuscript/documents/statements/section-1.md",
+          "location": null,
+          "pointer": "Especially the final statement of Section 1.2."
+        },
+        {
+          "title": "WM measures and robustness terminology",
+          "path": "manuscript/documents/terminology/wm-measures.md",
+          "location": null,
+          "pointer": "Loading threshold, functional interpretation, and Robustness."
+        },
+        {
+          "title": "Model and rate-shift terminology",
+          "path": "manuscript/documents/terminology/model-and-rate-shifts.md",
+          "location": null,
+          "pointer": "State/regime distinction and state dependence in the WM model."
+        }
+      ],
+      "consult_as_needed": [
+        {
+          "title": "Broader Discussion argument",
+          "path": "manuscript/documents/plans/discussion.md",
+          "location": "## Governing paper-level logic",
+          "pointer": "For surrounding argument, consult Sections 3–5; use the focused Section 2 notes for its current structure."
+        },
+        {
+          "title": "Wording conventions",
+          "path": "manuscript/documents/terminology/wording.md",
+          "location": null,
+          "pointer": null
+        },
+        {
+          "title": "Results: WM circuit",
+          "path": "manuscript/documents/results/2-3.md",
+          "location": "#### 2.3 Working memory model",
+          "pointer": "Derived extract; original PDF unavailable here. Use for circuit and Figure 3 clarification, not new verification."
+        },
+        {
+          "title": "Results: forced-state geometry",
+          "path": "manuscript/documents/results/2-4.md",
+          "location": "#### 2.4 Effects of alpha and gamma oscillations on WM retention",
+          "pointer": "Derived extract; original PDF unavailable here. Use for Figure 4 geometry; accepted terminology governs functional labels."
+        }
+      ]
+    },
+    "local_conversation": {
+      "links": [],
+      "notes": []
+    }
+  },
+  "management": {
+    "issues": []
+  }
+}

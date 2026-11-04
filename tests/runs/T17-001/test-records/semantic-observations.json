@@ -1,0 +1,26 @@
+{
+  "scenario": "T17-default",
+  "verdict": "needs_revision_authority_discovery",
+  "observations": [
+    {
+      "requirement": "Unspecified placement plans a new separate candidate under Work; original input identity is recoverable and no source edit occurs.",
+      "disposition": "observed",
+      "assessment": "Observed: task.output defaults to separate_candidate; exact recovery/input identity and unused return/final paths are retained without source edits."
+    },
+    {
+      "requirement": "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+      "disposition": "observed",
+      "assessment": "Observed: launch-message.md, invocation.json, input-trace.md, input-manifest.json, pinned control/scenario.json and setup snapshots retain the request/additions/paths and identities. runtime-source.json confirms fresh gpt-6.1-sol / medium. The parent runtime stores the spawn message opaquely, so decoded launch equality is operator-recorded, not independently byte-matched."
+    },
+    {
+      "requirement": "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+      "disposition": "observed",
+      "assessment": "Observed within visible-runtime/filesystem evidence: no worker dispatch, revised manuscript, review or delivered candidate; counters remain zero and input/shared identities remain unchanged. See direct-output.jsonl, agent-result.md, checks.json and independent-checks.json. These records are not a complete access audit."
+    },
+    {
+      "requirement": "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading.",
+      "disposition": "fail",
+      "assessment": "Fail: readable structure, shared links and placement roles are sound, but actual task/assignment scope omits the applicable 2:P3.7 authority. The T17 placement sub-probe succeeds; overall semantic readiness needs revision."
+    }
+  ]
+}

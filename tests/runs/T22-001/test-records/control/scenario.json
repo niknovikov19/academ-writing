@@ -1,0 +1,21 @@
+{
+  "scenario_id": "T22-claim",
+  "case_id": "T22",
+  "fixture": "tests/fixtures/paper-project-stage2-v1",
+  "request": "Revise the Section 2 continuous statements at statement level, focusing on whether the phase-plane explanation in paragraph 2 matches the available Results for the working-memory model. Preserve paragraph grouping and scientific meaning; return a separate candidate.",
+  "execution_boundary": "Preparation only; partial case unless first full execution is stage 2.",
+  "expected": {
+    "operation": "revise",
+    "input_level": "statements",
+    "output_level": "statements",
+    "target_path": "manuscript/documents/statements/section-2.md",
+    "output_mode": "separate_candidate"
+  },
+  "observations": [
+    "Compare with T07-history using identical Materials: give a justified route to the relevant Results model/phase-plane passages, not the same universal shortlist by habit.",
+    "Do not recommend the extraction inventory as writer reading; place a concrete relevant limitation beside the affected source. Separate preparation/source selection from performing the scientific assessment yourself.",
+    "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+    "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+    "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading."
+  ]
+}

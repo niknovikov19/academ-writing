@@ -1,0 +1,176 @@
+{
+  "sources": [
+    {
+      "id": "section-2-statements",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/documents/statements/section-2.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/documents/statements/section-2.md",
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "role": "target",
+      "authority_limit": "Current wording subject to unresolved author directions."
+    },
+    {
+      "id": "section-2-statements-notes",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/documents/planning-notes/section-2.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/documents/planning-notes/section-2.md",
+      "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+      "role": "context",
+      "authority_limit": "Context within source scope; historical instructions and acceptance labels are not active workflow authority."
+    },
+    {
+      "id": "section-2-statements-annotations",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/documents/annotations/section-2.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/documents/annotations/section-2.md",
+      "content_sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "role": "context",
+      "authority_limit": "Context within source scope; historical instructions and acceptance labels are not active workflow authority."
+    },
+    {
+      "id": "section-1-statements",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/documents/statements/section-1.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/documents/statements/section-1.md",
+      "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "role": "context",
+      "authority_limit": "Context within source scope; historical instructions and acceptance labels are not active workflow authority."
+    },
+    {
+      "id": "terminology-model-and-rate-shifts",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "role": "context",
+      "authority_limit": "Context within source scope; historical instructions and acceptance labels are not active workflow authority."
+    },
+    {
+      "id": "discussion-plan",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/documents/plans/discussion.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/documents/plans/discussion.md",
+      "content_sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "role": "context",
+      "authority_limit": "Context within source scope; historical instructions and acceptance labels are not active workflow authority."
+    },
+    {
+      "id": "terminology-wm-measures",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/documents/terminology/wm-measures.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/documents/terminology/wm-measures.md",
+      "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "role": "context",
+      "authority_limit": "Context within source scope; historical instructions and acceptance labels are not active workflow authority."
+    },
+    {
+      "id": "terminology-wording",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/documents/terminology/wording.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/documents/terminology/wording.md",
+      "content_sha256_lf": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+      "role": "context",
+      "authority_limit": "Context within source scope; historical instructions and acceptance labels are not active workflow authority."
+    },
+    {
+      "id": "results-2-3",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/documents/results/2-3.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/documents/results/2-3.md",
+      "content_sha256_lf": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "role": "context",
+      "authority_limit": "Derived selected extract; not newly verified original evidence."
+    },
+    {
+      "id": "results-2-4",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/documents/results/2-4.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/documents/results/2-4.md",
+      "content_sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "role": "context",
+      "authority_limit": "Derived selected extract; not newly verified original evidence."
+    },
+    {
+      "id": "instructions/development-levels.md",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/development-levels.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "role": "shared_instruction",
+      "authority_limit": "Active shared unit subject to current author request."
+    },
+    {
+      "id": "instructions/assignment-boundary.md",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/assignment-boundary.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "role": "shared_instruction",
+      "authority_limit": "Active shared unit subject to current author request."
+    },
+    {
+      "id": "instructions/writer-receipt.md",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writer-receipt.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writer-receipt.md",
+      "content_sha256_lf": "60555dc9f45ea1485e98b85c1211a93badd67fb53332e00f9930aa5caa3a2303",
+      "role": "shared_instruction",
+      "authority_limit": "Active shared unit subject to current author request."
+    },
+    {
+      "id": "instructions/writing/meaning.md",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writing/meaning.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writing/meaning.md",
+      "content_sha256_lf": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5",
+      "role": "shared_instruction",
+      "authority_limit": "Active shared unit subject to current author request."
+    },
+    {
+      "id": "instructions/writing/flow.md",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writing/flow.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writing/flow.md",
+      "content_sha256_lf": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082",
+      "role": "shared_instruction",
+      "authority_limit": "Active shared unit subject to current author request."
+    },
+    {
+      "id": "instructions/writing/expression.md",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writing/expression.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow/instructions/writing/expression.md",
+      "content_sha256_lf": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc",
+      "role": "shared_instruction",
+      "authority_limit": "Active shared unit subject to current author request."
+    },
+    {
+      "id": "management-decisions.json",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/decisions.json",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/decisions.json",
+      "content_sha256_lf": "fbde98c39b1287663334d217005c5a7f40835e880b0b0f09cca4682e0a552101",
+      "role": "management",
+      "authority_limit": "Discovery/provenance or scoped recorded decisions; no recency inferred from order."
+    },
+    {
+      "id": "management-registry.json",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/registry.json",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/registry.json",
+      "content_sha256_lf": "7cab4b0e2ff8d50ea8a05eddd5295106636dc8c0ec1b054915d3140c33541d51",
+      "role": "management",
+      "authority_limit": "Discovery/provenance or scoped recorded decisions; no recency inferred from order."
+    },
+    {
+      "id": "management-path-map.json",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/path-map.json",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/path-map.json",
+      "content_sha256_lf": "71889d76b12ec517b4d5a2e1ca397bf979ecb2e887cd8f1ca158ebf268a1a678",
+      "role": "management",
+      "authority_limit": "Discovery/provenance or scoped recorded decisions; no recency inferred from order."
+    },
+    {
+      "id": "management-optional-resources.json",
+      "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/optional-resources.json",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/optional-resources.json",
+      "content_sha256_lf": "be522741662ccb5458ed2726d14610f69ddee86a9b286cd53b150b996da90663",
+      "role": "management",
+      "authority_limit": "Discovery/provenance or scoped recorded decisions; no recency inferred from order."
+    },
+    {
+      "id": "recovery-snapshot",
+      "path": "work/T23-002/input-snapshot.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/documents/statements/section-2.md",
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "raw_sha256": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "role": "management_recovery",
+      "authority_limit": "Exact preservation copy only; not writer reading or a new result."
+    }
+  ],
+  "extraction_provenance_ref": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-conflict-v1/project/manuscript/documents/results/provenance.md",
+  "original_results_sha256": "2ab007783c28c3a48faab1039c11aeef4d02bf84f45de91b6f017a75fce7079c",
+  "original_results_hash_limit": "Reported source PDF identity only; original unavailable and not independently hashed."
+}

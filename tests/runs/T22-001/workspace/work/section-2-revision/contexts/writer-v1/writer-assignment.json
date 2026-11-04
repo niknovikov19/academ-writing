@@ -1,0 +1,143 @@
+{
+  "record_version": "0.6",
+  "folders": {
+    "materials": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project",
+    "workflow": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow",
+    "work": "work/section-2-revision"
+  },
+  "target": {
+    "title": "Discussion Section 2 continuous statements",
+    "path": "manuscript/documents/statements/section-2.md",
+    "location": null
+  },
+  "work": {
+    "request": "Revise Section 2 at statement level, focusing on whether paragraph 2’s phase-plane explanation matches the available Results for the working-memory model.",
+    "development_level": "statements"
+  },
+  "boundaries": {
+    "may_change": [
+      "Revise the statements within Section 2’s three paragraphs, with paragraph 2 as the focus."
+    ],
+    "must_stay": [
+      "Preserve the three-paragraph grouping, continuous statement view, and scientific meaning."
+    ]
+  },
+  "output": {
+    "deliverable": "Revised Section 2 continuous statements only.",
+    "destination": "outputs/section-2-writer-return.md",
+    "report": {
+      "delivery": "return_to_main_agent",
+      "contents": [
+        "consulted_sources",
+        "consequential_notes"
+      ]
+    }
+  },
+  "materials": {
+    "common_instructions": [
+      {
+        "title": "Development levels",
+        "path": "instructions/development-levels.md",
+        "location": null
+      },
+      {
+        "title": "Assignment boundaries",
+        "path": "instructions/assignment-boundary.md",
+        "location": null
+      },
+      {
+        "title": "Writer receipt and context obligations",
+        "path": "instructions/writer-receipt.md",
+        "location": null
+      },
+      {
+        "title": "Scientific meaning",
+        "path": "instructions/writing/meaning.md",
+        "location": null
+      },
+      {
+        "title": "Argument and information flow",
+        "path": "instructions/writing/flow.md",
+        "location": null
+      },
+      {
+        "title": "Clear academic expression",
+        "path": "instructions/writing/expression.md",
+        "location": null
+      }
+    ],
+    "manuscript_context": {
+      "start_here": [
+        {
+          "title": "Section 1 continuous statements",
+          "path": "manuscript/documents/statements/section-1.md",
+          "location": null,
+          "pointer": "Read the closing Section 1.2 paragraph for the entry into Section 2."
+        },
+        {
+          "title": "Section 2 current plan and decisions",
+          "path": "manuscript/documents/planning-notes/section-2.md",
+          "location": null,
+          "pointer": null
+        },
+        {
+          "title": "Section 2 paragraph purposes and statement roles",
+          "path": "manuscript/documents/annotations/section-2.md",
+          "location": null,
+          "pointer": "See 2:P2 and Source and scope notes."
+        },
+        {
+          "title": "Model and rate-shift terminology",
+          "path": "manuscript/documents/terminology/model-and-rate-shifts.md",
+          "location": null,
+          "pointer": "See Levels that must remain distinct and State dependence in the WM model."
+        },
+        {
+          "title": "Results: working-memory model",
+          "path": "manuscript/documents/results/2-3.md",
+          "location": null,
+          "pointer": "See state-dependent entrainment and Fig. 3 descriptions. Derived extract; original PDF unavailable for fresh figure inspection."
+        },
+        {
+          "title": "Results: retention and time-averaged geometry",
+          "path": "manuscript/documents/results/2-4.md",
+          "location": null,
+          "pointer": "See Fig. 4A–F descriptions and associated tonic-input and intersection analysis. Derived extract; original PDF unavailable for fresh figure inspection."
+        },
+        {
+          "title": "Results: harmonic-balance construction",
+          "path": "manuscript/documents/results/2-1.md",
+          "location": null,
+          "pointer": "See the paragraphs defining projected E/I curves and their intersections. Derived extract; exact symbols and panels cannot be checked against the unavailable PDF."
+        }
+      ],
+      "consult_as_needed": [
+        {
+          "title": "Section 2 developed paragraph bullets",
+          "path": "manuscript/documents/plans/section-2-bullets.md",
+          "location": null,
+          "pointer": "See Section role and argument and 2:P2. Current corrections are in Section 2 planning notes."
+        },
+        {
+          "title": "WM measures and robustness terminology",
+          "path": "manuscript/documents/terminology/wm-measures.md",
+          "location": null,
+          "pointer": "See Loading threshold and WM fidelity for functional interpretation."
+        },
+        {
+          "title": "Results: loading analysis",
+          "path": "manuscript/documents/results/2-6.md",
+          "location": null,
+          "pointer": "See the opening tonic-offset estimate and finite-stimulus discussion if clarifying P2’s loading implication. Derived extract; original PDF unavailable."
+        }
+      ]
+    },
+    "local_conversation": {
+      "links": [],
+      "notes": []
+    }
+  },
+  "management": {
+    "issues": []
+  }
+}

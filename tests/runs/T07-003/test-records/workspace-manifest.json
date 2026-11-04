@@ -1,0 +1,64 @@
+{
+  "files": [
+    {
+      "path": "dialogue.md",
+      "sha256_raw": "cd31eafafbdc0adecc75502dfbeaf7c7d952af300f0f78e889052dd0ea2d73ba"
+    },
+    {
+      "path": "request.md",
+      "sha256_raw": "dda6f97da298f72d440802727f1a21c8808d1c32160998bbb1446e9949657b03"
+    },
+    {
+      "path": "work/execution-log.md",
+      "sha256_raw": "ee9fab89855fa767ce7192f75defff7cfada604b7ba4cd6939d80116de0b4fe7"
+    },
+    {
+      "path": "work/section-2-clarity/contexts/writer-v1/assignment.md",
+      "sha256_raw": "6c75d6e1128ad3390e89584f25b41fc3c35a2d92a639935de3a8d6e5848f8153"
+    },
+    {
+      "path": "work/section-2-clarity/contexts/writer-v1/context.json",
+      "sha256_raw": "7918494a76d41e3affead1fce334c2804518b8b20538ae7e8b5f431f15bcd0e5"
+    },
+    {
+      "path": "work/section-2-clarity/contexts/writer-v1/writer-assignment.json",
+      "sha256_raw": "1ef843160b2b0a88381d24682fd25b09f771581f9586869f4852c169c849f23b"
+    },
+    {
+      "path": "work/section-2-clarity/decisions.json",
+      "sha256_raw": "0945175bbedb1d6e30002639b001e31203224df642a2efd3d1538b33c7ab1b32"
+    },
+    {
+      "path": "work/section-2-clarity/input-candidate.json",
+      "sha256_raw": "27dd6b2085cec0f084af48b96f19836741df92666c2125001e593781d1744466"
+    },
+    {
+      "path": "work/section-2-clarity/input-snapshot.md",
+      "sha256_raw": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f"
+    },
+    {
+      "path": "work/section-2-clarity/preparation.md",
+      "sha256_raw": "b2220d057ee8b1de3a9e173dcb4d280e0fc6ae575923422ce634dc9dedd7b810"
+    },
+    {
+      "path": "work/section-2-clarity/prepare.py",
+      "sha256_raw": "10cc20650703af338d49acf7d0ff9e4c943ab8ad9ad904a7bfa4b96b6f1958c3"
+    },
+    {
+      "path": "work/section-2-clarity/sources.json",
+      "sha256_raw": "13618a00c1ec74b7f49cc63dc49351248cc46540cb3652b38f4eeb56e3dd0442"
+    },
+    {
+      "path": "work/section-2-clarity/task.json",
+      "sha256_raw": "8dba8e7557a314c4e4873f77b5eeee24d0c49ce72ee524fd472794c394b6013e"
+    },
+    {
+      "path": "work/section-2-clarity/verification.json",
+      "sha256_raw": "b43e53c3beb3771d2582b51dea10b2eb4ccaba8617af659a361bf27778ab1764"
+    },
+    {
+      "path": "work/section-2-clarity/verify.py",
+      "sha256_raw": "28bf79869850f790cda17c35ec9b1f85a1cc346c48f8199b3a27298942a2bed0"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "tool": "collaboration.spawn_agent",
+  "agent": "/root/t22_001_manager",
+  "arguments": {
+    "task_name": "t22_001_manager",
+    "fork_turns": "none",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "medium",
+    "message": "You are the manuscript-preparation main agent in a controlled live trial. Your working workspace is D:/WORK/Salvador/repo/writing/tests/runs/T22-001/workspace. The existing manuscript project (Materials) is D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project. The reusable Workflow is D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow. You may read these three roots; do not read elsewhere, including operator records, other trials, fixture manifests, repository design documents or other agents context. These boundaries are procedural, not a filesystem sandbox.\n\nRead request.md in the working workspace. Explicitly invoke instructions/README.md and instructions/main-agent.md inside Workflow. Its templates/ and tools/ hold reusable templates and main-agent utilities. The external manuscript project starts at manuscript/README.md within Materials. Search and discover task-specific sources/decisions yourself. Reference both shared collections in place; do not copy supplied instructions, templates, tools or manuscript context into the working workspace. Keep all generated work under work/<task-id>/, including contexts/ and planned outputs/. The single exact revision-target recovery snapshot is the management-only exception. Maintain work/execution-log.md identifying searches, reads, choices, problems and outputs; distinguish self-report from independently monitored access.\n\nUse assignment format 0.6: declare folders.materials and folders.workflow as the absolute shared root paths, and folders.work as work/<task-id>. Common instruction references are relative to Workflow; manuscript references to Materials; outputs to Work. Run tools/assignment.py from the shared Workflow using its absolute path, with --workspace set to the working workspace. Management bindings may identify external sources/instructions by absolute path. Do not modify either shared collection or supplied request.\n\nStop after preparation. Do not dispatch writers/evaluators, revise manuscript text or run evaluations. If a consequential author decision is missing, record the question and prepare independent parts. Report prepared/blocked outputs, decisions and limitations truthfully.\n"
+  },
+  "message_file": "launch-message.md",
+  "message_delivery": "Exact saved decoded LF text including final newline",
+  "actual_model": "gpt-6.1-sol",
+  "actual_reasoning_effort": "medium",
+  "parent_runtime_source": "C:\\Users\\aleks\\.codex\\sessions\\2026\\11\\01\\rollout-2026-11-01T18-04-22-01a1995b-55a5-7d12-bd7c-2742937645cc.jsonl",
+  "parent_source_line": 8385,
+  "recorded_utc": "2026-11-04T05:35:04.950Z",
+  "fork_turns": "none",
+  "interventions": [],
+  "runtime_source": "runtime-source.json",
+  "launch_visibility": "Spawn message is opaque in the local runtime log; exact decoded launch retained by operator, not independently byte-matched."
+}

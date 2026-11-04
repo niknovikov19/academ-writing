@@ -1,0 +1,36 @@
+{
+  "decisions": [
+    {
+      "id": "d-request",
+      "statement": "Revise clarity at statement level, preserving meaning and three-paragraph grouping.",
+      "scope": "Section 2 continuous statements in the current task",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/runs/T07-001/workspace/request.md",
+        "kind": "current author request"
+      },
+      "limitations": "No explicit in-place replacement or progression authority."
+    },
+    {
+      "id": "d-scoped-corrections",
+      "statement": "Use the current three-paragraph statement development and scoped subsequent P1/P2/P3 corrections rather than older bullet wording or placement.",
+      "scope": "Section 2",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/planning-notes/section-2.md",
+        "kind": "archived report of author decisions",
+        "location": "Status; Basis; Form; Section contract"
+      },
+      "limitations": "Original author messages are not supplied; internal wording and order remain proposed. Annotation source/scope notes report omission of the standalone causal disclaimer."
+    },
+    {
+      "id": "d-terminology",
+      "statement": "Use the accepted terminology, including state versus oscillatory regime and model measures versus WM interpretations.",
+      "scope": "Discussion terminology relevant to Section 2",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+        "kind": "shared note reporting accepted terminology",
+        "location": "Status and Levels that must remain distinct"
+      },
+      "limitations": "Does not authorize changing level, model or scientific claims. Companion measure and wording definitions remain linked in place."
+    }
+  ]
+}

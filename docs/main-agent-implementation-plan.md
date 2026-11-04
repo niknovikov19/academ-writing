@@ -1,5 +1,7 @@
 # Main-agent implementation plan
 
+**Superseded development plan.** Use the three short plans linked from [README](../README.md). The six-failure classification below is withdrawn because it applied a restriction from earlier test requests to different requests. Reassessment and archive cleanup remain pending. Do not use the old stage gates below to direct current work.
+
 This document owns the current implementation status and next steps. The [specification](main-agent-spec.md) defines requirements; the [testing plan](main-agent-test-plan.md) defines cases and their stage mapping. Detailed preparation evidence is in [stage 2 implementation](stage-2-implementation.md). Historical run records retain the instructions, layouts and verdicts actually tested.
 
 ## Current status
@@ -7,21 +9,21 @@ This document owns the current implementation status and next steps. The [specif
 | Stage | Status | Evidence or remaining work |
 | --- | --- | --- |
 | 1. Records and fixtures | Fixture checks complete | [Stage 1 results](stage-1-results.md); this is not a live management pass. |
-| 2. Task and context preparation | Implemented; coverage incomplete | T06-006 and T27-006 are satisfactory preparation trials. T07, T22, T23 and partial probes of T01–T03/T17 remain. |
+| 2. Task and context preparation | Trialled; authority gap remains | The 12-scenario batch ran once per scenario: six satisfactory preparations, six with missing applicable authority. Stage 2 exit is not met; see the trial report. |
 | 3. Delegation and report handling | Planned | Role contracts, controlled report handling and the first live writer pilot on T01. |
 | 4. Iteration and recovery | Planned | Author feedback, iteration, writer replacement, delivery and recovery. |
 | 5. Configuration | Planned | Setting semantics and explicit boundary tests; production defaults remain open. |
 | 6. Integrated trials | Planned | Complete controlled suite and representative live cycles; later academic-quality assessment is separate. |
 
-The latest trials, [T06-006](../tests/runs/T06-006/README.md) and [T27-006](../tests/runs/T27-006/README.md), ran concurrently in fresh **gpt-6.1-sol / medium** sessions. They passed 101 and 97 mechanical observations respectively, with satisfactory independent preparation assessments. The last implementation verification passed 48 unit/setup/export tests. No writer or evaluator has run; writer usability, scientific quality and repeated-run reliability remain unestablished. Repository-wide routing is inactive.
+The latest [12 preparation trials](stage-2-preparation-trials.md) ran in parallel batches of fresh **gpt-6.1-sol / medium** sessions, with no workflow repairs, hints or trial reruns. All 846 mechanical observations passed, but six semantic assessments found missing scoped author authority. Earlier [T06-006](../tests/runs/T06-006/README.md) and [T27-006](../tests/runs/T27-006/README.md) remain satisfactory for their recorded Workflow v1 inputs. Implementation verification passes 56 unit/setup/export tests. No writer or evaluator has run; writer usability, scientific quality and repeated-run reliability remain unestablished. Repository-wide routing is inactive.
 
-Current preparation instructions are **0.7** and assignment format is **0.5**. New T06/T27 runs use external shared manuscript Materials and Workflow, with only the request and generated Work inside the working workspace. The tested Workflow v1 is immutable; preparing a run does not refresh it from repository instructions. See the [directory contract](../tests/run-templates/file-structure.md).
+Current preparation instructions are **0.8** and assignment format is **0.6**. The writer returns revised text to Work; the main agent owns preservation and final placement. New runs use frozen Workflow v2; earlier runs retain v1. New T06/T27 runs use external shared manuscript Materials and Workflow, with only the request and generated Work inside the working workspace. Both Workflow versions are immutable; preparing a run does not refresh it from repository instructions. See the [directory contract](../tests/run-templates/file-structure.md).
 
 ## Next steps
 
-1. Prepare the remaining stage 2 cases **T07, T22 and T23**, and partial probes of **T01, T02, T03 and T17**. Define exact inputs and assessment criteria before each run. Include the relevant unresolved [semantic probes](assignment-review-implementation.md#behavioral-verification-still-required) without treating earlier successful clarity trials as their substitutes.
-2. Run and assess those preparation scenarios. Preserve direct output as well as generated files. Repair observed failures and rerun affected cases using new IDs; repeat T06/T27 when a change affects their tested behavior.
-3. Review stage 2 exit evidence. Then implement stage 3 delegation/report handling and run the **T01 live writer pilot**, alongside controlled report/error cases. This is the first test of actual writer use of the prepared context.
+1. Review the [trial findings](stage-2-preparation-trials.md), especially missing closing-statement authority and the imprecise panel-test criterion. The 12 predeclared scenarios have each run once; their source/controls and generated artifacts remain unchanged.
+2. Repair targeted applicable-decision discovery and its transfer into scope, keeping unrelated history out of writer reading. The T17 writer-return/final-placement split worked in both live probes. Preserve that behavior. Any changed Workflow/fixture needs a new frozen version; select affected regressions and new run IDs after the repair, rather than automatically repeating all 12. Repeat T06/T27 when the change affects their tested behavior.
+3. Review stage 2 exit evidence after the repair. Then implement stage 3 delegation/report handling and run the **T01 live writer pilot**, alongside controlled report/error cases. This remains the first test of actual writer use of the prepared context.
 
 The stage sequence and test mapping below are unchanged. This plan does not authorize a live run by itself.
 
@@ -70,7 +72,7 @@ Testing: prepare fixtures for T01 and T06 and validate their records and provena
 
 ### Stage 2: implement the manager's task and context preparation
 
-Status: implemented for preparation, with satisfactory T06-006 and T27-006 trials; the remaining cases and partial probes listed above have not run. The [manual entry point](../instructions/README.md) invokes preparation without activating repository-wide routing. See [implementation details and evidence](stage-2-implementation.md).
+Status: implemented and trialled; the [12-scenario batch](stage-2-preparation-trials.md) exposed an applicable-authority gap, so exit conditions remain unmet. Earlier T06-006/T27-006 evidence is retained. The [manual entry point](../instructions/README.md) invokes preparation without activating repository-wide routing. See [implementation details and evidence](stage-2-implementation.md).
 
 Write routing and manager instructions for task interpretation, source selection, current-state recovery, and context assembly. Implement guided broad reading for writers, shared atomic instruction links, separate manuscript annotations, and explicit-source retrieval for evaluators. Generate the writer brief from one structured record; run independently maintained completeness checks before handoff. Keep context-problem reporting and source provenance explicit.
 
@@ -78,7 +80,7 @@ Check the task record and actual writer assignment before long iteration trials.
 
 Exit condition: the manager prepares the correct bounded assignment, preserves input identity and protected spans, and does not include the old full-iteration log or the complete conversation by default. Demonstrate retrieval from a general manuscript workspace without an operator-provided task shortlist (T27); packet assembly from already filtered sources does not satisfy this part. New-project initialization is a separate setup behavior still to specify.
 
-Testing: run focused packet/source-selection cases T06, T07, T22, T23 and the [T27 discovery trial](../tests/cases/T27/plan.md). Inspect task interpretation for T01–T03 and output planning for T17 as partial probes. Stage 2 now has nine initial scenarios before reruns. Actual writer behavior is first tested at stage 3.
+Testing: run focused packet/source-selection cases T06, T07, T22, T23 and the [T27 discovery trial](../tests/cases/T27/plan.md). Inspect task interpretation for T01–T03 and output planning for T17 as partial probes. These are nine case IDs; the remaining suite expands its seven IDs into 12 scenarios, including both T17 placement branches and paired semantic variants. Actual writer behavior is first tested at stage 3.
 
 ### Stage 3: implement delegation and report handling
 

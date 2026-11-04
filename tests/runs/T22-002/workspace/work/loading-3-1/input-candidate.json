@@ -1,0 +1,18 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "loading-3-1-input",
+  "task_id": "loading-3-1",
+  "origin": "input_snapshot",
+  "parent_candidate_id": null,
+  "source_id": "section-3-statements-3",
+  "path": "work/loading-3-1/input-snapshot.md",
+  "content_sha256_lf": "3d0da13e1be4db4a14d8d48ee170088eb131745bd40e8818933650598b0169f9",
+  "level": "statements",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [],
+  "unresolved_issues": [
+    "Q-panel-labels"
+  ]
+}

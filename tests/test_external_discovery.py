@@ -76,5 +76,5 @@ class ExternalSetup(unittest.TestCase):
             ext.verify('T27-991',root)
             copied=ext.paths('T27-991',root)[1]/'workflow'
             copied.mkdir()
-            with self.assertRaisesRegex(ValueError,'only request.md'):
+            with self.assertRaisesRegex(ValueError,'only declared inputs'):
                 ext.verify('T27-991',root)

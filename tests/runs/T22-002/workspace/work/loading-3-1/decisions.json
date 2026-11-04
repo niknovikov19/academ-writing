@@ -1,0 +1,58 @@
+{
+  "decisions": [
+    {
+      "id": "D-current-request",
+      "statement": "Revise 3.1 of third copy at statement level, preserve 3.2/3.3 verbatim and determine usable panel labels before dependent revision.",
+      "scope": "Current task",
+      "provenance": {
+        "path": "request.md",
+        "kind": "current_author_request"
+      },
+      "limitations": "Does not resolve conflicting scientific evidence."
+    },
+    {
+      "id": "D-prior-status",
+      "statement": "Planning notes report third-copy 3.1 author-approved and preserved from copy 2.",
+      "scope": "Historical input status",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/planning-notes/section-3-3.md",
+        "location": "Status",
+        "kind": "archived_report"
+      },
+      "limitations": "Current request supersedes preservation of 3.1. No current-task acceptance."
+    },
+    {
+      "id": "D-panel-unresolved",
+      "statement": "Annotations explicitly leave Figure 8 caption/body discrepancy unresolved and use figure-level loading citations.",
+      "scope": "Existing 3.1 references",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/annotations/section-3-3.md",
+        "location": "3.1:P1 statement 4 and final notes",
+        "kind": "archived_report"
+      },
+      "limitations": "Not a correction; cannot bypass current prerequisite."
+    },
+    {
+      "id": "D-terminology",
+      "statement": "Terminology notes report accepted loading-threshold terminology and conditional protection; annotations report author correction excluding critical from loading description.",
+      "scope": "Loading wording and claim interpretation",
+      "provenance": {
+        "paths": [
+          "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/wm-measures.md",
+          "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/annotations/section-3-3.md"
+        ],
+        "location": "Loading threshold; Robustness; 3.1:P1 statement 3",
+        "kind": "archived_report"
+      },
+      "limitations": "Original author dialogue not supplied; scoped reports only."
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q-panel-labels",
+      "question": "Please provide authoritative Figure 8 (including its printed panel labels and caption, current PDF page 24), or a documented correction resolving the D/E versus F/C loading-outcome references. Which panel labels are approved for this revision?",
+      "blocks": "Entire dependent writer handoff",
+      "next_action": "Obtain authoritative figure/correction; reconcile and version c02."
+    }
+  ]
+}

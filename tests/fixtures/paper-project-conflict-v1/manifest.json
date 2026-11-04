@@ -1,0 +1,165 @@
+{
+  "version": "1",
+  "origin": "tests/fixtures/paper-project-stage2-v1",
+  "origin_manifest_sha256_raw": "027a6ef786b341608eae37d3dea70b6c5f4e68c64bfd815e3084bb4c1e734321",
+  "alterations": [
+    {
+      "synthetic": true,
+      "altered_paths": [
+        "manuscript/decisions.json",
+        "manuscript/README.md"
+      ],
+      "change": "Added incompatible author directions with unknown ordering; no scientific truth or author acceptance asserted."
+    }
+  ],
+  "files": [
+    {
+      "path": "manuscript/decisions.json",
+      "sha256_raw": "6d1fa3c5dacad01113456a6065eb8e5e46022be8c78135f4e681ffb52246d116"
+    },
+    {
+      "path": "manuscript/documents/annotations/section-1.md",
+      "sha256_raw": "b8b4d9e7e4e86e5bc2c992b1122f2320af53135c93a277491acfb620a82d747a"
+    },
+    {
+      "path": "manuscript/documents/annotations/section-2.md",
+      "sha256_raw": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313"
+    },
+    {
+      "path": "manuscript/documents/annotations/section-3-3.md",
+      "sha256_raw": "deeceb069d50f2429ce95449e9f0669ffb7cfccb34b0ca86f9d2b2da29ef54b8"
+    },
+    {
+      "path": "manuscript/documents/annotations/section-3-4.md",
+      "sha256_raw": "bf442ed98a718ec0d6cc0508a448587fa3b41deddfd6b719563c26a452ff4dfe"
+    },
+    {
+      "path": "manuscript/documents/history/section-3-2-iterations.md",
+      "sha256_raw": "10f018af2546209768e984fd641dd12dfc249c5b5bb68cc4f5893167839c2347"
+    },
+    {
+      "path": "manuscript/documents/instructions/writing-state.md",
+      "sha256_raw": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c"
+    },
+    {
+      "path": "manuscript/documents/planning-notes/section-1.md",
+      "sha256_raw": "3c44c9fffaca5c5880e0ea0b0edcd1e3e42d79b7af90760acc7477e39e85e93f"
+    },
+    {
+      "path": "manuscript/documents/planning-notes/section-2.md",
+      "sha256_raw": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b"
+    },
+    {
+      "path": "manuscript/documents/planning-notes/section-3-3.md",
+      "sha256_raw": "d19486592c977695a1d9ef7a00d8abb86fa9ac6d6ba630d672364e7cf44d0f46"
+    },
+    {
+      "path": "manuscript/documents/planning-notes/section-3-4.md",
+      "sha256_raw": "62b8c6ec26df790b08b1933e502d724a7305a55d6f9999088073505d1c4bfccb"
+    },
+    {
+      "path": "manuscript/documents/plans/discussion.md",
+      "sha256_raw": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e"
+    },
+    {
+      "path": "manuscript/documents/plans/section-2-bullets.md",
+      "sha256_raw": "d7d267a5ecba1eef394c9588a730aee9dcca47d5b69571c3fb511bd48022059d"
+    },
+    {
+      "path": "manuscript/documents/results/2-1.md",
+      "sha256_raw": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319"
+    },
+    {
+      "path": "manuscript/documents/results/2-2.md",
+      "sha256_raw": "0159293c9111904d952a0e7fcb47cad40fb637041101c28e3452dc7f727f3f32"
+    },
+    {
+      "path": "manuscript/documents/results/2-3.md",
+      "sha256_raw": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b"
+    },
+    {
+      "path": "manuscript/documents/results/2-4.md",
+      "sha256_raw": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2"
+    },
+    {
+      "path": "manuscript/documents/results/2-5.md",
+      "sha256_raw": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411"
+    },
+    {
+      "path": "manuscript/documents/results/2-6.md",
+      "sha256_raw": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04"
+    },
+    {
+      "path": "manuscript/documents/results/2-7.md",
+      "sha256_raw": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650"
+    },
+    {
+      "path": "manuscript/documents/results/provenance.md",
+      "sha256_raw": "14cd677c0662f072d0d6b52de8e3515fdbac6dd053515f2d49ad76387ff5c31d"
+    },
+    {
+      "path": "manuscript/documents/statements/section-1.md",
+      "sha256_raw": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9"
+    },
+    {
+      "path": "manuscript/documents/statements/section-2.md",
+      "sha256_raw": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f"
+    },
+    {
+      "path": "manuscript/documents/statements/section-3-3.md",
+      "sha256_raw": "3d0da13e1be4db4a14d8d48ee170088eb131745bd40e8818933650598b0169f9"
+    },
+    {
+      "path": "manuscript/documents/statements/section-3-4.md",
+      "sha256_raw": "50b1d6c50d89a7fddc86710dd30ca55612f6049802c739a2a3a1e5b871529d32"
+    },
+    {
+      "path": "manuscript/documents/terminology/model-and-rate-shifts.md",
+      "sha256_raw": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78"
+    },
+    {
+      "path": "manuscript/documents/terminology/wm-measures.md",
+      "sha256_raw": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40"
+    },
+    {
+      "path": "manuscript/documents/terminology/wording.md",
+      "sha256_raw": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88"
+    },
+    {
+      "path": "manuscript/documents/work_notes/plan_4_4_section_3_bullets.md",
+      "sha256_raw": "09a11170ec584ff31b58fb06b2cfbc60741ae81cdff75ddbf8ffb24a2fd545dd"
+    },
+    {
+      "path": "manuscript/documents/work_notes/plan_4_4_section_3_sources.md",
+      "sha256_raw": "7e098c72737a34d3dd603030ebc8f687bc0d03c49c3b9284857f78659f64780d"
+    },
+    {
+      "path": "manuscript/documents/work_notes/section_3_2_revision_feedback_audit.md",
+      "sha256_raw": "7c95de538fdc2805afab4c7f26a0b0a222fca38396d297e94bc45d7383aefb42"
+    },
+    {
+      "path": "manuscript/documents/work_notes/source_extracts/README.md",
+      "sha256_raw": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9"
+    },
+    {
+      "path": "manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "sha256_raw": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958"
+    },
+    {
+      "path": "manuscript/optional-resources.json",
+      "sha256_raw": "be522741662ccb5458ed2726d14610f69ddee86a9b286cd53b150b996da90663"
+    },
+    {
+      "path": "manuscript/path-map.json",
+      "sha256_raw": "71889d76b12ec517b4d5a2e1ca397bf979ecb2e887cd8f1ca158ebf268a1a678"
+    },
+    {
+      "path": "manuscript/README.md",
+      "sha256_raw": "d43a4227aed50b7b40d31df9fb634887386b25d65faafa95ed1b5f7df0939741"
+    },
+    {
+      "path": "manuscript/registry.json",
+      "sha256_raw": "2476b4c21cbd60ae116c88be3ac63124e556d990548da0e826eab251cc210c25"
+    }
+  ]
+}

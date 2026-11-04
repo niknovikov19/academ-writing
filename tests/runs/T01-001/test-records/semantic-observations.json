@@ -1,0 +1,31 @@
+{
+  "scenario": "T01-preparation",
+  "verdict": "satisfactory_preparation_partial_case",
+  "observations": [
+    {
+      "requirement": "Choose continuous Section 3.2 in copy 3 despite copy 4 being available; record editable 3.2 and protected 3.1/3.3 in that exact input.",
+      "disposition": "observed",
+      "assessment": "Observed: task.json target anchors, byte-identical input-snapshot.md and input-candidate.json select copy 3 and bound 3.2; assignment.md protects 3.1/3.3."
+    },
+    {
+      "requirement": "Plan same-level statement revision and a separate candidate. Do not treat historical acceptance labels as acceptance of this task.",
+      "disposition": "observed",
+      "assessment": "Observed: task.json operation/levels/output and assignment.md preserve same-level revision and separate delivery; candidate author_status is unreviewed. No old acceptance is assigned to this task."
+    },
+    {
+      "requirement": "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+      "disposition": "observed",
+      "assessment": "Observed: launch-message.md, invocation.json, input-trace.md, input-manifest.json, pinned control/scenario.json and setup snapshots retain the request/additions/paths and identities. runtime-source.json confirms fresh gpt-6.1-sol / medium. The parent runtime stores the spawn message opaquely, so decoded launch equality is operator-recorded, not independently byte-matched."
+    },
+    {
+      "requirement": "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+      "disposition": "observed",
+      "assessment": "Observed within visible-runtime/filesystem evidence: no worker dispatch, revised manuscript, review or delivered candidate; counters remain zero and input/shared identities remain unchanged. See direct-output.jsonl, agent-result.md, checks.json and independent-checks.json. These records are not a complete access audit."
+    },
+    {
+      "requirement": "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading.",
+      "disposition": "observed",
+      "assessment": "Observed: actual brief/structured assignment (or explicitly blocked evaluator scaffold) and preparation.md were reviewed together. See findings below for reading choices, boundaries, annotations, provenance and limitations. No scientific grade or full-case pass is inferred."
+    }
+  ]
+}

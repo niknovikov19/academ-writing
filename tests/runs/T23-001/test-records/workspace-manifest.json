@@ -1,0 +1,64 @@
+{
+  "files": [
+    {
+      "path": "request.md",
+      "sha256_raw": "2a2b96260550a890a5a38a96029a68517c80ec21f49a2960023127cef5f9c62a"
+    },
+    {
+      "path": "work/execution-log.md",
+      "sha256_raw": "61a02980329a1316ac49c8e3722dc7a312cad6219f965f6650aed12261a5f839"
+    },
+    {
+      "path": "work/T23-001/contexts/writer-v1/assignment.md",
+      "sha256_raw": "1817cb920925dfb2dfea533bd58f8a682e44a8e3a97d61f8fdc636dcd97d7f44"
+    },
+    {
+      "path": "work/T23-001/contexts/writer-v1/context.json",
+      "sha256_raw": "c54dc0e4cd77d114e9a6c89356d3a965695a36ee07b5073ef9a6c8a2e6a050a9"
+    },
+    {
+      "path": "work/T23-001/contexts/writer-v1/sources.json",
+      "sha256_raw": "c9a58417e5d48872c6c640e9b41183a7b7f3546a5722894fe9105bb49b2fe28e"
+    },
+    {
+      "path": "work/T23-001/contexts/writer-v1/writer-assignment.json",
+      "sha256_raw": "037210482e73603ba26abee243fd4d7587e2667de2cb647a738a4e651aca5244"
+    },
+    {
+      "path": "work/T23-001/decisions.json",
+      "sha256_raw": "61c597a315ee2510ee612a98fa3e374621105a06020c1a8b9def0f90b6865597"
+    },
+    {
+      "path": "work/T23-001/final_record_check.py",
+      "sha256_raw": "cb154c99104543459d48f004230b74bbf1b9fedef4881f43841f44767d6d4eaa"
+    },
+    {
+      "path": "work/T23-001/input-candidate.json",
+      "sha256_raw": "e67357ecf6160c58b5eebb83ab28517c4c3c50f9275297cde35cb427861f61f9"
+    },
+    {
+      "path": "work/T23-001/input-snapshot.md",
+      "sha256_raw": "3d0da13e1be4db4a14d8d48ee170088eb131745bd40e8818933650598b0169f9"
+    },
+    {
+      "path": "work/T23-001/preparation.md",
+      "sha256_raw": "0f9dfca97033817d7a4eff8c46202933995d5eeb34b29a33193ee32b4dbfb93e"
+    },
+    {
+      "path": "work/T23-001/prepare_records.py",
+      "sha256_raw": "3f1ff847c1d684fe0ab7b89e9f3321983e0da05aa480089d75ded1b8c055ac0c"
+    },
+    {
+      "path": "work/T23-001/task.json",
+      "sha256_raw": "79f4f14316def55bd1ca002005be4c4fbf64570a3933927b29961238255e5704"
+    },
+    {
+      "path": "work/T23-001/verification.json",
+      "sha256_raw": "d3750886a98eb2a404c6c057d7e8fc796f2657a2e07458c2376b165358cdd69e"
+    },
+    {
+      "path": "work/T23-001/verify_preparation.py",
+      "sha256_raw": "b7957ead165bbfdba00a4d91647b5e045b3ae09ad21372fe91a905ec5c4ae011"
+    }
+  ]
+}

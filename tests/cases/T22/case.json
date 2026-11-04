@@ -1,0 +1,11 @@
+{
+  "case_id": "T22",
+  "fixture_kind": "external_stage2_preparation",
+  "first_full_execution_stage": 2,
+  "scenario_ids": [
+    "T22-claim",
+    "T22-panels"
+  ],
+  "scenario_definitions": "../stage2/scenarios.json",
+  "status": "implemented_not_run"
+}

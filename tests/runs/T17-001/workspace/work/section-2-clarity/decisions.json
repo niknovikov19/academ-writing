@@ -1,0 +1,45 @@
+{
+  "decisions": [
+    {
+      "id": "request-scope",
+      "statement": "Revise the Section 2 continuous statements for clarity, preserving the scientific meaning and three-paragraph grouping. Remain at statement level.\n",
+      "scope": "Section 2 continuous statements, current clarity revision",
+      "provenance": {
+        "kind": "current_author_request",
+        "path": "request.md"
+      },
+      "limitations": "Does not authorize prose progression or manuscript replacement."
+    },
+    {
+      "id": "reported-section-2-corrections",
+      "statement": "The approved revision 3 basis is subject to later P1/P2/P3 author corrections; wording and internal order remain proposed. P1 uses compact attractor attribution, gain before STP and a brief fine-tuning rationale, omitting NMDA from this paragraph. P2 balances active-background separation, unstable-state proximity and bistability. P3 introduces input and measurements, treats gamma/alpha in parallel, frames theta as outside scope, and omits the separate causal-disclaimer statement while keeping observational predicates associative.",
+      "scope": "Section 2 revision",
+      "provenance": {
+        "kind": "archival_report_of_author_decisions",
+        "paths": [
+          "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/planning-notes/section-2.md",
+          "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/annotations/section-2.md"
+        ],
+        "locations": [
+          "Status and Basis",
+          "Source and scope notes"
+        ]
+      },
+      "limitations": "Original author dialogue unavailable in supplied project. These are reported scoped corrections, not newly witnessed author messages or current acceptance."
+    },
+    {
+      "id": "reported-terminology",
+      "statement": "Use the accepted terminology units for model/rate shifts, WM measures and wording; reported state/regime clarification dated 2026-10-28.",
+      "scope": "Terminology relevant to Section 2",
+      "provenance": {
+        "kind": "archival_report_of_author_decisions",
+        "paths": [
+          "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+          "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/wm-measures.md",
+          "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/wording.md"
+        ]
+      },
+      "limitations": "Accepted status is reported in the shared notes, not current-task author acceptance."
+    }
+  ]
+}

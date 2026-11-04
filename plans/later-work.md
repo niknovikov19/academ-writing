@@ -1,0 +1,13 @@
+# Follow-ups that can wait
+
+This list records follow-ups identified during the test review. The complete writer–evaluation–revision cycle belongs in the [prototype plan](minimal-prototype.md).
+
+- **Specify the test-assessment format.** Store the exact request and expected results in one test case. Require a source for every expectation: the request, applicable supplied instructions or relevant supplied dialogue. Give the assessor the same task inputs. Define how the assessor reports an unsupported expectation, missing evidence or a wrong result. Keep expected answers out of the tested agent's input.
+
+- **Clarify writer assignments.** Put the current request and editing scope first. Exclude historical process notes from recommended reading unless a specific task requires them. If such a note is necessary, label its purpose and separate it from current directions. Do not infer an editing restriction from a report that someone edited or approved text. This work is not a prerequisite for the prototype.
+
+- **Share repeated code between runs.** Identify common code in the generated preparation and verification scripts. Reuse helpers for hashes, recovery snapshots and consistent records. The main agent must retain responsibility for source selection and editing scope. This work can wait while tests remain minimal.
+
+- **Address the observed read and tool errors.** Review oversized read batches, truncated output, incompatible Python calls and mistaken brief filenames. Change the relevant instructions or utilities where the saved evidence shows a recurring problem.
+
+Useful older plans and specifications belong in `_postpone/`. They retain other design work without creating a second active task list.

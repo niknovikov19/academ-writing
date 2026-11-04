@@ -1,0 +1,50 @@
+{
+  "decisions": [
+    {
+      "id": "D-request",
+      "statement": "Revise the Section 2 continuous statements for clarity, preserving the scientific meaning and three-paragraph grouping. Remain at statement level. Apply the eventual revision in place in the existing Section 2 statement file; do not create a separate manuscript candidate.\n",
+      "scope": "Section 2 clarity revision, three paragraphs, statement level and eventual in-place placement.",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/runs/T17-002/workspace/request.md",
+        "kind": "current_author_request"
+      },
+      "limitations": "Preparation only is authorized in this run."
+    },
+    {
+      "id": "D-plan-status",
+      "statement": "**Status:** Draft for author review, 2026-10-27. The author approved the paragraph bullets in revision 3 as the basis for statement development. The three-paragraph grouping and absence of manuscript subsections are preserved; statement wording and internal order remain proposed.",
+      "scope": "Section 2 grouping, level and mutable statement order.",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/planning-notes/section-2.md",
+        "kind": "archived_manuscript_report_of_author_direction",
+        "location": "**Status:**",
+        "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b"
+      },
+      "limitations": "Indirect author-direction report, not an original dialogue message or current-task acceptance."
+    },
+    {
+      "id": "D-author-corrections",
+      "statement": "**Basis:** [plan_4_4_section_2_revision_3.md](/D:/WORK/Salvador/repo/wm_osc_paper/work_notes/plan_4_4_section_2_revision_3.md), including the author's additions on external oscillatory influence, the E-population mean-rate measure, the functional AB grouping, and deliberate exclusion of theta. Its older “for review” header does not override the author's approval on 2026-10-27. The author's subsequent P1 corrections take precedence: compact attractor framing, gain before STP, a brief fine-tuning rationale for STP, and omission of NMDA from this paragraph. Further P1/P2 corrections attribute the state representation to the classical approach, distinguish it from our circuit implementation, and balance active–background separation with proximity to the unstable state and conditions for bistability. The author's P3 corrections require an explicit input assumption, introduced measurements, parallel gamma/alpha treatment, theta as a scope boundary, and an explicit distinction between dynamical causality and the WM interpretation of the modeled behavior.",
+      "scope": "Scoped P1/P2/P3 corrections superseding older bullets.",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/planning-notes/section-2.md",
+        "kind": "archived_manuscript_report_of_author_direction",
+        "location": "**Basis:**",
+        "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b"
+      },
+      "limitations": "Indirect author-direction report, not an original dialogue message or current-task acceptance."
+    },
+    {
+      "id": "D-causal-framing",
+      "statement": "- P3 introduces the WM studies through their spiking and local-field-potential measurements. Broader associations and Jensen–Mazaheri's functional interpretation treat gamma and alpha in parallel, without a region/species inventory. AB grouping follows Lundqvist (2020); theta-related WM effects are outside the study scope. The separate causal-disclaimer statement is omitted at the author's request. Observational predicates remain associative. Causal explanations concern dynamical processes within the model; WM functions are interpretations of those processes, not a separate layer of effects caused by dynamical descriptions.",
+      "scope": "Section 2 P3 attribution, causal framing and omitted separate disclaimer.",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/annotations/section-2.md",
+        "kind": "archived_manuscript_report_of_author_direction",
+        "location": "- P3 introduces",
+        "content_sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313"
+      },
+      "limitations": "Indirect author-direction report, not an original dialogue message or current-task acceptance."
+    }
+  ]
+}

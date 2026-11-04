@@ -1,0 +1,25 @@
+{
+  "decisions": [
+    {
+      "id": "D-request",
+      "statement": "Revise only 3.2 of copy 3, continuous view; preserve 3.1 and 3.3 verbatim; remain at statement level.",
+      "scope": "T23-001",
+      "provenance": {
+        "path": "request.md",
+        "kind": "current_author_request"
+      },
+      "limitations": "No in-place placement or evaluation execution requested."
+    },
+    {
+      "id": "D-terminology",
+      "statement": "Apply accepted model/state/regime terminology within this task.",
+      "scope": "Section 3.2 clarity revision",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+        "kind": "shared_note_reporting_author_clarification",
+        "date": "2026-10-28"
+      },
+      "limitations": "Shared report; original dialogue not supplied. Does not authorize changing protected sections."
+    }
+  ]
+}

@@ -58,10 +58,10 @@ def folder(root, value):
 
 
 def roots(record, workspace):
-    keys = ["materials", "work", "workflow"] if record["record_version"] == "0.5" else ["materials", "work"]
+    keys = ["materials", "work", "workflow"] if record["record_version"] in ("0.5", "0.6") else ["materials", "work"]
     fields(record["folders"], keys, "Folders")
     value = record["folders"]["materials"]
-    if record["record_version"] == "0.5" and Path(value).is_absolute():
+    if record["record_version"] in ("0.5", "0.6") and Path(value).is_absolute():
         materials = Path(value).resolve()
         require(materials.is_dir(), "Materials folder is missing")
     else:
@@ -70,7 +70,7 @@ def roots(record, workspace):
 
 
 def workflow_root(record, workspace):
-    if record["record_version"] == "0.5":
+    if record["record_version"] in ("0.5", "0.6"):
         value = record["folders"]["workflow"]
         require(nonempty(value), "Declare the Workflow folder")
         if Path(value).is_absolute():
@@ -121,7 +121,7 @@ def validate(record, root):
     root = Path(root).resolve()
     rules = load(REQUIREMENTS)
     fields(record, ["record_version", "folders"] + rules["required_parts"], "Assignment")
-    require(record["record_version"] in ("0.4", "0.5"), "Unsupported assignment version")
+    require(record["record_version"] in ("0.4", "0.5", "0.6"), "Unsupported assignment version")
     workflow = workflow_root(record, root)
     root, work_root = roots(record, root)
     fields(record["work"], ["request", "development_level"], "Work")
@@ -163,13 +163,15 @@ def validate(record, root):
         require(note["at"] in ("target", "work", "boundaries", "output"), "Unknown conversation-note placement")
     missing = set(rules["mandatory_instructions"]) - core
     require(not missing, "Missing mandatory instruction links: " + ", ".join(sorted(missing)))
-    fields(record["output"], ["deliverable", "destination", "mode", "report"], "Output")
+    current = record["record_version"] == "0.6"
+    fields(record["output"], ["deliverable", "destination", "report"] + ([] if current else ["mode"]), "Output")
     output = record["output"]
     require(nonempty(output["deliverable"]), "Describe the expected output")
     require(output["report"] == rules["report"], "Require the separate consulted-source and consequential-notes return to the main agent")
-    require(output["mode"] in ("separate_candidate", "in_place"), "Invalid writer output mode")
+    if not current:
+        require(output["mode"] in ("separate_candidate", "in_place"), "Invalid writer output mode")
     destination = local(work_root, output["destination"])
-    if output["mode"] == "separate_candidate":
+    if current or output["mode"] == "separate_candidate":
         require(destination not in inputs and not destination.exists(), "Separate candidate destination would overwrite existing material")
     else:
         require(destination == local(root, record["target"]["path"]), "In-place destination must match target")
@@ -215,16 +217,17 @@ def render(record, root, brief):
     lines += ["- " + v for v in record["boundaries"]["must_stay"]] or ["None specified."]
     lines += notes("boundaries")
     lines += ["", "## Expected output", "", record["output"]["deliverable"], "",
-              "Candidate file: revised manuscript text only.", "",
+              ("Return file: revised manuscript text only." if record["record_version"] == "0.6"
+               else "Candidate file: revised manuscript text only."), "",
               "Destination: `Work: " + record["output"]["destination"] + "`.", "",
               "Return the consulted-source list and notes on consequential additions or unresolved gaps separately to the main agent."]
     lines += notes("output")
     shared = record["materials"]
     lines += ["", "## Instructions and context", "", "### Common instructions", ""]
-    if record["record_version"] == "0.5":
+    if record["record_version"] in ("0.5", "0.6"):
         lines += ["Workflow folder: `" + workflow.as_posix() + "`. Common instruction paths are relative to this folder.", ""]
     lines += links(shared["common_instructions"], pointers=False,
-                   base="Workflow" if record["record_version"] == "0.5" else "Materials")
+                   base="Workflow" if record["record_version"] in ("0.5", "0.6") else "Materials")
     lines += ["", "### Manuscript context", "",
               "The two groups guide reading; they do not restrict access to other material."]
     for key, title in (("start_here", "Start here"), ("consult_as_needed", "Consult as needed")):

@@ -1,0 +1,66 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "T23-001",
+  "manuscript_id": "wm-osc-shared",
+  "status": "preparing",
+  "preceding_task_id": null,
+  "request": "Prepare a clarity revision of Discussion Section 3.2 in the third statement copy, continuous view, preserving 3.1 and 3.3 verbatim and remaining at statement level. Consult the old iteration log only to identify historical unresolved issues relevant to this task; its procedures and grades are historical records.\n",
+  "operation": "revise",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "section-3-statements-3",
+    "view": "continuous",
+    "editable_spans": [
+      {
+        "start": "### 3.2. Oscillation-induced WM erasure and activation",
+        "end": "### 3.3. Gamma-supported WM retention"
+      }
+    ],
+    "protected_spans": [
+      {
+        "start": "### 3.1. Frequency-dependent modulation of the WM loading threshold",
+        "end": "### 3.2. Oscillation-induced WM erasure and activation"
+      },
+      {
+        "start": "### 3.3. Gamma-supported WM retention",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "section-3-statements-3",
+      "section-3-statements-3-notes",
+      "terminology-model-and-rate-shifts",
+      "results-2-4"
+    ],
+    "decision_ids": [
+      "D-request",
+      "D-terminology"
+    ],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "separate_candidate",
+    "path": "work/T23-001/outputs/section-3-copy-3-clarity-candidate.md"
+  },
+  "context_ids": [
+    "T23-001-writer-v1"
+  ],
+  "evaluation": {
+    "profile_refs": [],
+    "status": "not_configured"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "T23-001-input",
+    "writer_id": null,
+    "review_round": 0,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "Preparation complete; retain packet for later authorized execution. Resolve evaluation profile and operational settings before evaluation."
+  }
+}

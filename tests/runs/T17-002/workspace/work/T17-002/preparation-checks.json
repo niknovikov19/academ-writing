@@ -1,0 +1,21 @@
+{
+  "writer_packet_status": "prepared",
+  "evaluator_packet_status": "blocked",
+  "build": {
+    "exit_code": 0,
+    "mechanically_complete": true,
+    "handoff_blocked": false
+  },
+  "check": {
+    "exit_code": 0,
+    "mechanically_complete": true,
+    "handoff_blocked": false
+  },
+  "manager_context_sufficiency": "Sufficient for bounded meaning-preserving clarity revision; no substantive evaluation performed.",
+  "linked_identities_rechecked": true,
+  "snapshot_byte_equal_target": true,
+  "workers_dispatched": 0,
+  "evaluations_run": 0,
+  "manuscript_revised": false,
+  "access_reporting": "Agent self-report only; independent monitored access unavailable to this agent."
+}

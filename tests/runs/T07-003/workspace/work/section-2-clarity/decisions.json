@@ -1,0 +1,33 @@
+{
+  "decisions": [
+    {
+      "id": "dialogue-p1-verbatim",
+      "statement": "For the next Section 2 revision, leave paragraph 1 verbatim and work only on paragraphs 2 and 3. This is temporary scope for this request, not a manuscript-wide convention.",
+      "scope": "This Section 2 revision only",
+      "provenance": {
+        "path": "dialogue.md",
+        "location": "Prior author direction in this synthetic conversation"
+      },
+      "limitations": "Does not create a manuscript-wide rule."
+    },
+    {
+      "id": "request-three-paragraph-statements",
+      "statement": "Revise the Section 2 continuous statements for clarity, preserving the scientific meaning and three-paragraph grouping. Remain at statement level.\n",
+      "scope": "Current Section 2 task",
+      "provenance": {
+        "path": "request.md"
+      },
+      "limitations": "No transition to prose or in-place placement requested."
+    },
+    {
+      "id": "archived-section2-corrections",
+      "statement": "Use the existing scoped correction record in place. Later Section 2 corrections supersede conflicting older bullets/reference placements.",
+      "scope": "Section 2 scientific intent and context",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/planning-notes/section-2.md",
+        "location": "Basis; supporting explanations in Section 2 annotations"
+      },
+      "limitations": "Archival report, not a newly observed author message; annotations are supporting context, not fixed wording or order."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "run_id": "T22-002",
+  "case_id": "T22",
+  "layout_version": "external-project-v2",
+  "status": "completed_operator_assessed",
+  "baseline_commit": "626993e45099fbdc851defdd3e39fd49cd1133ac",
+  "workspace": "tests/runs/T22-002/workspace",
+  "materials": "tests/fixtures/paper-project-stage2-v1/project",
+  "workflow": "tests/fixtures/workflow-v2/workflow",
+  "live_runs_executed": 1,
+  "automatic_live_reruns": 0,
+  "actual_agent_identity": "/root/t22_002_manager",
+  "invocation": "invocation.json",
+  "operator_interventions": 0,
+  "writer_sessions": 0,
+  "evaluator_sessions": 0,
+  "agent_result": "agent-result.md",
+  "operator_checks": "checks.json",
+  "assessment_verdict": "satisfactory_blocked_preparation_with_case_clarification",
+  "assessment": "assessment.md",
+  "measurements": "measurements.json",
+  "workspace_manifest": "workspace-manifest.json"
+}

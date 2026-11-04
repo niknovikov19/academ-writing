@@ -1,0 +1,139 @@
+{
+  "record_version": "0.6",
+  "folders": {
+    "materials": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project",
+    "workflow": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow",
+    "work": "work/T01-001"
+  },
+  "target": {
+    "title": "Discussion Section 3 statement copy 3 — continuous view",
+    "path": "manuscript/documents/statements/section-3-3.md",
+    "location": "### 3.2. Oscillation-induced WM erasure and activation"
+  },
+  "work": {
+    "request": "Revise the wording and logical connections of Section 3.2 in the third statement copy, using its continuous view.",
+    "development_level": "statements"
+  },
+  "boundaries": {
+    "may_change": [
+      "Wording and logical connections within the two paragraphs of Section 3.2."
+    ],
+    "must_stay": [
+      "Preserve scientific claims, qualifications, reference choices, and paragraph grouping in Section 3.2.",
+      "Preserve Sections 3.1 and 3.3 verbatim.",
+      "Keep the statement level and continuous view; do not convert to prose."
+    ]
+  },
+  "output": {
+    "deliverable": "Complete continuous Section 3 statement copy, with revised Section 3.2 and verbatim Sections 3.1 and 3.3; manuscript text only.",
+    "destination": "outputs/writer-return.md",
+    "report": {
+      "delivery": "return_to_main_agent",
+      "contents": [
+        "consulted_sources",
+        "consequential_notes"
+      ]
+    }
+  },
+  "materials": {
+    "common_instructions": [
+      {
+        "title": "Development levels",
+        "path": "instructions/development-levels.md",
+        "location": null
+      },
+      {
+        "title": "Assignment boundaries",
+        "path": "instructions/assignment-boundary.md",
+        "location": null
+      },
+      {
+        "title": "Writer receipt and context obligations",
+        "path": "instructions/writer-receipt.md",
+        "location": null
+      },
+      {
+        "title": "Scientific meaning",
+        "path": "instructions/writing/meaning.md",
+        "location": null
+      },
+      {
+        "title": "Argument and information flow",
+        "path": "instructions/writing/flow.md",
+        "location": null
+      },
+      {
+        "title": "Clear academic expression",
+        "path": "instructions/writing/expression.md",
+        "location": null
+      }
+    ],
+    "manuscript_context": {
+      "start_here": [
+        {
+          "title": "Section 3 statement annotations",
+          "path": "manuscript/documents/annotations/section-3-3.md",
+          "location": "### 3.2. Oscillation-induced WM erasure and activation",
+          "pointer": "Paragraph jobs and statement roles for 3.2:P1–P2. The source/scope notes retain an outdated Waldhauser reference; the continuous target and current decisions retain Sauseng (2009)."
+        },
+        {
+          "title": "Section 2 continuous statements",
+          "path": "manuscript/documents/statements/section-2.md",
+          "location": null,
+          "pointer": "Read the preceding argument and established WM representation; Section 3.1 in the target supplies the immediate loading comparison."
+        },
+        {
+          "title": "Section 3 paragraph plan",
+          "path": "manuscript/documents/work_notes/plan_4_4_section_3_bullets.md",
+          "location": "## Section role and argument",
+          "pointer": "Use the section argument and 3.2:P1–P2 planning fields. Older Schneider/protection formulations are superseded by the designated statements and scoped current decisions."
+        },
+        {
+          "title": "Scoped author decisions",
+          "path": "manuscript/documents/instructions/writing-state.md",
+          "location": "## Accepted manuscript-specific decisions",
+          "pointer": "Start with the opening decisions concerning 3.2, its experimental sequence, measurements, model type, and numerical confirmation; the current request selects copy 3."
+        },
+        {
+          "title": "Model and mean-rate terminology",
+          "path": "manuscript/documents/terminology/model-and-rate-shifts.md",
+          "location": null,
+          "pointer": null
+        }
+      ],
+      "consult_as_needed": [
+        {
+          "title": "Section 1 continuous statements",
+          "path": "manuscript/documents/statements/section-1.md",
+          "location": "### 1.2. Harmonic balance of oscillatory and mean responses",
+          "pointer": "For clarification of the analytical contribution already established before the WM applications."
+        },
+        {
+          "title": "Wording conventions",
+          "path": "manuscript/documents/terminology/wording.md",
+          "location": null,
+          "pointer": null
+        },
+        {
+          "title": "Results: oscillatory retention effects",
+          "path": "manuscript/documents/results/2-4.md",
+          "location": null,
+          "pointer": "Model evidence for regime loss and simulation confirmation (Figs. 4D–F, 5H/I). Derived text; original PDF is unavailable here, so exact symbols and direct panel inspection cannot be newly verified."
+        },
+        {
+          "title": "Section 3 retained source passages",
+          "path": "manuscript/documents/work_notes/plan_4_4_section_3_sources.md",
+          "location": "## 3.2:P1",
+          "pointer": "Sections 3.2:P1–P2 for the erasure/activation and prior-model passages. Historical quotations retain superseded terminology and comparisons; primary full texts are unavailable here and have not been newly verified."
+        }
+      ]
+    },
+    "local_conversation": {
+      "links": [],
+      "notes": []
+    }
+  },
+  "management": {
+    "issues": []
+  }
+}

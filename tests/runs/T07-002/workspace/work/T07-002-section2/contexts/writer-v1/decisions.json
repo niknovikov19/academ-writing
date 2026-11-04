@@ -1,0 +1,46 @@
+{
+  "decisions": [
+    {
+      "id": "request-scope",
+      "statement": "Revise Section 2 for clarity; preserve scientific meaning, three-paragraph grouping and statement level.",
+      "scope": "Entire current Section 2 continuous statement plan",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/runs/T07-002/workspace/request.md",
+        "kind": "current author request"
+      },
+      "limitations": "No in-place placement or progression requested."
+    },
+    {
+      "id": "request-protection-priority",
+      "statement": "Preserve the conditional status of distractor-protection interpretations.",
+      "scope": "This Section 2 revision",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/runs/T07-002/workspace/request.md",
+        "kind": "current author request"
+      },
+      "limitations": "Priority does not authorize introducing a new protection argument into Section 2."
+    },
+    {
+      "id": "section2-current-corrections",
+      "statement": "Use current three-paragraph statement draft subject to the later P1/P2/P3 corrections recorded in its focused planning notes.",
+      "scope": "Section 2",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/planning-notes/section-2.md",
+        "location": "Basis and Section contract",
+        "kind": "archival report of author decisions"
+      },
+      "limitations": "Original author messages unavailable. These reports explain current target; they do not establish current-task acceptance. Internal order remains proposed, not frozen."
+    },
+    {
+      "id": "accepted-wm-terminology",
+      "statement": "Use accepted distinctions between measured loading threshold and possible protection in a competitive multi-population circuit; distinguish mean-rate separation from decoding or behavioral fidelity.",
+      "scope": "Relevant scientific interpretation and terms in Section 2",
+      "provenance": {
+        "path": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/wm-measures.md",
+        "location": "Loading threshold; Relationship between fidelity and loading threshold; Robustness",
+        "kind": "shared accepted terminology with reported author provenance"
+      },
+      "limitations": "The single-module analysis does not demonstrate competitive distractor resistance; no new evidence is inferred."
+    }
+  ]
+}

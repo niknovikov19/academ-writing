@@ -1,0 +1,19 @@
+{
+  "record_version": "0.6",
+  "record_type": "preparation_packet_status",
+  "folders": {
+    "materials": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project",
+    "workflow": "D:/WORK/Salvador/repo/writing/tests/fixtures/workflow-v2/workflow",
+    "work": "work/T02-001"
+  },
+  "packet": "evaluator",
+  "status": "blocked",
+  "context_ref": "work/T02-001/contexts/eval-context-001/context.json",
+  "candidate_id": "input-001",
+  "profile_ref": null,
+  "assignment_ref": null,
+  "dependencies": [
+    "No applicable evaluator profile or complete evaluator role contract is supplied. Wording/logic criteria, dependencies and scoring cannot be invented from historical grades or writer instructions."
+  ],
+  "next_action": "Supply applicable profile and full evaluator contract, resolve evidence dependencies, then assemble executable evaluator packet. No dispatch in this stage."
+}

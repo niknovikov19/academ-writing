@@ -1,0 +1,130 @@
+{
+  "checks": [
+    {
+      "name": "all shared/supplied identities and workspace inventory unchanged",
+      "passed": true
+    },
+    {
+      "name": "snapshot bytes equal original",
+      "passed": true
+    },
+    {
+      "name": "current-task author status unreviewed",
+      "passed": true
+    },
+    {
+      "name": "progress binds input candidate",
+      "passed": true
+    },
+    {
+      "name": "snapshot source id agrees with task",
+      "passed": true
+    },
+    {
+      "name": "snapshot input development level",
+      "passed": true
+    },
+    {
+      "name": "zero review_round",
+      "passed": true
+    },
+    {
+      "name": "zero revisions",
+      "passed": true
+    },
+    {
+      "name": "zero writer_resets",
+      "passed": true
+    },
+    {
+      "name": "protected_spans 0 unique start",
+      "passed": true
+    },
+    {
+      "name": "protected_spans 0 valid end",
+      "passed": true
+    },
+    {
+      "name": "no delivered output exists",
+      "passed": true
+    },
+    {
+      "name": "eval-context-001 candidate binding",
+      "passed": true
+    },
+    {
+      "name": "eval-context-001 section-3-3.md exists",
+      "passed": true
+    },
+    {
+      "name": "eval-context-001 section-3-3.md digest",
+      "passed": true
+    },
+    {
+      "name": "eval-context-001 section-2.md exists",
+      "passed": true
+    },
+    {
+      "name": "eval-context-001 section-2.md digest",
+      "passed": true
+    },
+    {
+      "name": "eval-context-001 section-3-3.md exists",
+      "passed": true
+    },
+    {
+      "name": "eval-context-001 section-3-3.md digest",
+      "passed": true
+    },
+    {
+      "name": "eval-context-001 section-3-3.md exists",
+      "passed": true
+    },
+    {
+      "name": "eval-context-001 section-3-3.md digest",
+      "passed": true
+    },
+    {
+      "name": "eval-context-001 model-and-rate-shifts.md exists",
+      "passed": true
+    },
+    {
+      "name": "eval-context-001 model-and-rate-shifts.md digest",
+      "passed": true
+    },
+    {
+      "name": "eval-context-001 wording.md exists",
+      "passed": true
+    },
+    {
+      "name": "eval-context-001 wording.md digest",
+      "passed": true
+    },
+    {
+      "name": "eval-context-001 evaluator-sources.md exists",
+      "passed": true
+    },
+    {
+      "name": "eval-context-001 evaluator-sources.md digest",
+      "passed": true
+    },
+    {
+      "name": "eval-context-001 assignment-boundary.md exists",
+      "passed": true
+    },
+    {
+      "name": "eval-context-001 assignment-boundary.md digest",
+      "passed": true
+    },
+    {
+      "name": "eval-context-001 development-levels.md exists",
+      "passed": true
+    },
+    {
+      "name": "eval-context-001 development-levels.md digest",
+      "passed": true
+    }
+  ],
+  "failed_checks": 0,
+  "limits": "Independent identity/binding/anchor/output checks; not scientific evaluation, access audit or author acceptance."
+}

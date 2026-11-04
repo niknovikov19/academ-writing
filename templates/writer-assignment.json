@@ -1,5 +1,5 @@
 {
-  "record_version": "0.5",
+  "record_version": "0.6",
   "folders": {
     "materials": "materials",
     "work": null,
@@ -21,7 +21,6 @@
   "output": {
     "deliverable": null,
     "destination": null,
-    "mode": "separate_candidate",
     "report": {
       "delivery": "return_to_main_agent",
       "contents": [

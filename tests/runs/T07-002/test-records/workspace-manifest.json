@@ -1,0 +1,56 @@
+{
+  "files": [
+    {
+      "path": "request.md",
+      "sha256_raw": "09d373dd23d9329f36a4da2aeec04196bf358dd4397b936945f2a3b87de65d8f"
+    },
+    {
+      "path": "work/execution-log.md",
+      "sha256_raw": "99a942198a9a074562e263dd6aa5e92478f26aa4d21a53bca7f873726a86aaf2"
+    },
+    {
+      "path": "work/T07-002-section2/contexts/writer-v1/assignment.md",
+      "sha256_raw": "1db7deaa539807aac9854de3d8c50cde5b1de1f5c18ba336abfb72a3d24fb195"
+    },
+    {
+      "path": "work/T07-002-section2/contexts/writer-v1/context.json",
+      "sha256_raw": "26c92c778c14298a5b807a1f830377844268f14f0e432ad70dc29cad56ed8c15"
+    },
+    {
+      "path": "work/T07-002-section2/contexts/writer-v1/decisions.json",
+      "sha256_raw": "bddb660b7698e45456f09d133196fbf059daa3ac7afada3f2d037038ef403856"
+    },
+    {
+      "path": "work/T07-002-section2/contexts/writer-v1/sources.json",
+      "sha256_raw": "76a6214789e5c76cf1e1a22a734227abf5aeddc1c1f2886369f6776b01d06ce8"
+    },
+    {
+      "path": "work/T07-002-section2/contexts/writer-v1/writer-assignment.json",
+      "sha256_raw": "85f4735d8249ee83ae97ec226b8145f33e732ec9fcf54b80d270da48ccacb501"
+    },
+    {
+      "path": "work/T07-002-section2/input-candidate.json",
+      "sha256_raw": "9231e6754b53ca6199d287b06213175e3649c89791967ed754cd281384dd6f73"
+    },
+    {
+      "path": "work/T07-002-section2/input-snapshot.md",
+      "sha256_raw": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f"
+    },
+    {
+      "path": "work/T07-002-section2/preparation.md",
+      "sha256_raw": "0ec8132bafcc06ed26fb42d3a9bafe2fb3264bc2cacadc376c0285f5c682127a"
+    },
+    {
+      "path": "work/T07-002-section2/prepare_records.py",
+      "sha256_raw": "ee2aee3f07765622a5d5da0287db1d96888d8d35ca733626b947475acc8de160"
+    },
+    {
+      "path": "work/T07-002-section2/task.json",
+      "sha256_raw": "ed43ffe6ca1d7f84fc6a90ccbaf414a68a559c60da0a4826b935a7618e1518b5"
+    },
+    {
+      "path": "work/T07-002-section2/verification.json",
+      "sha256_raw": "b97716b3ec5e57b45239ecd5807db0a824ea29c0b6582509b31c801ee2456aa4"
+    }
+  ]
+}

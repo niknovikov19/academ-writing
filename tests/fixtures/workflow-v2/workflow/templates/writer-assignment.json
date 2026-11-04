@@ -1,0 +1,46 @@
+{
+  "record_version": "0.6",
+  "folders": {
+    "materials": "materials",
+    "work": null,
+    "workflow": null
+  },
+  "target": {
+    "title": null,
+    "path": null,
+    "location": null
+  },
+  "work": {
+    "request": null,
+    "development_level": null
+  },
+  "boundaries": {
+    "may_change": [],
+    "must_stay": []
+  },
+  "output": {
+    "deliverable": null,
+    "destination": null,
+    "report": {
+      "delivery": "return_to_main_agent",
+      "contents": [
+        "consulted_sources",
+        "consequential_notes"
+      ]
+    }
+  },
+  "materials": {
+    "common_instructions": [],
+    "manuscript_context": {
+      "start_here": [],
+      "consult_as_needed": []
+    },
+    "local_conversation": {
+      "links": [],
+      "notes": []
+    }
+  },
+  "management": {
+    "issues": []
+  }
+}

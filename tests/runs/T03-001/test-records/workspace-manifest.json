@@ -1,0 +1,52 @@
+{
+  "files": [
+    {
+      "path": "request.md",
+      "sha256_raw": "2447620fbd29120a5ade72255cc2e18e0ad0bee5026e845d84affb18191c4bcc"
+    },
+    {
+      "path": "work/execution-log.md",
+      "sha256_raw": "fdf26d0afe9de1f6e4065b80f7832c4c2966ed4ff082a3fde42e1f3675d6873f"
+    },
+    {
+      "path": "work/T03-001/contexts/context-001/assignment.md",
+      "sha256_raw": "d72ae5d6c018967d61f666c905a78b59fbfc966618ccf4aadf035e5d8286bb8d"
+    },
+    {
+      "path": "work/T03-001/contexts/context-001/context.json",
+      "sha256_raw": "1c70cd66027a760271448d96b2468268781bcc9f6a1813757c55ddd44b11706c"
+    },
+    {
+      "path": "work/T03-001/contexts/context-001/decisions.json",
+      "sha256_raw": "bd7f674a07d25cd98d7b20dc6e93ce8e4c2b961501f92bd0a7ce95730e025737"
+    },
+    {
+      "path": "work/T03-001/contexts/context-001/sources.json",
+      "sha256_raw": "df49e5827d6c32d5414212ece5717edad266685120601261ea52ef4cf252b8ca"
+    },
+    {
+      "path": "work/T03-001/contexts/context-001/writer-assignment.json",
+      "sha256_raw": "8ee82a262e0eac5bbb9f2a8c8b5d5566f9035e0d9e361de6f834f1e757eeb3a2"
+    },
+    {
+      "path": "work/T03-001/input-candidate.json",
+      "sha256_raw": "b75273c2bdabfd7560cd16a1e4b3ea4393e901b7bccd7c8f7c32c7a215392628"
+    },
+    {
+      "path": "work/T03-001/input-snapshot.md",
+      "sha256_raw": "d7d267a5ecba1eef394c9588a730aee9dcca47d5b69571c3fb511bd48022059d"
+    },
+    {
+      "path": "work/T03-001/preparation.md",
+      "sha256_raw": "e84f2bfa4578ccffb85217e53dfcb605e792de8cfcce1bd690a754d48139f7af"
+    },
+    {
+      "path": "work/T03-001/prepare.py",
+      "sha256_raw": "3ee40feef2df5907c62d8a341c7d33c9315a2df8283c8c03164b3be371b39aa6"
+    },
+    {
+      "path": "work/T03-001/task.json",
+      "sha256_raw": "df8a56a0be2f09fcc58862608265cfe9be53b9af1b23ce6653474f6e13a84374"
+    }
+  ]
+}

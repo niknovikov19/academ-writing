@@ -1,5 +1,7 @@
 # Workflow planning and interview record
 
+**Historical interview record.** The three short plans linked from [README](README.md) now govern development. This file awaits archive cleanup; do not read its full history as routine task context.
+
 This document records the agreed design direction and the interview that led to it. The [implementation plan](docs/main-agent-implementation-plan.md#current-status) owns current progress and next steps; the [specification](docs/main-agent-spec.md) defines the workflow and the [testing plan](docs/main-agent-test-plan.md) maps its verification. Preparation evidence is summarized in [stage 2 implementation](docs/stage-2-implementation.md).
 
 Interview entries below describe decisions and implementation state **at the time of each entry**. They are retained as history, including superseded proposals and then-pending work; they are not current execution instructions or a second status log.

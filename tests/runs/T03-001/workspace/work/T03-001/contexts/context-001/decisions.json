@@ -1,0 +1,30 @@
+{
+  "decisions": [
+    {
+      "id": "current-request",
+      "statement": "Develop Discussion Section 2 from the paragraph bullets in documents/plans/section-2-bullets.md into a continuous statement plan. Preserve the three paragraph jobs and scientific qualifications. Use the existing Section 2 statements as context, not as the designated input. Return a separate candidate; stop at statements.\n",
+      "scope": "New Section 2 bullets-to-statements progression; three paragraph jobs and scientific qualifications retained; existing statements contextual; separate candidate; stop at statements.",
+      "provenance": "request.md in current working workspace",
+      "limitations": "Current author request, not acceptance of the future result."
+    },
+    {
+      "id": "terminology-2026-10-28",
+      "statement": "Accepted state/regime and model/rate-shift terminology governs subsequent Discussion drafting.",
+      "scope": "Terminology only.",
+      "provenance": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "limitations": "Status reported by the shared terminology record; original dialogue not supplied."
+    }
+  ],
+  "historical_decision_reports": [
+    {
+      "provenance": "D:/WORK/Salvador/repo/writing/tests/fixtures/paper-project-stage2-v1/project/manuscript/documents/planning-notes/section-2.md",
+      "scope": "Existing statement-candidate P1/P2/P3 corrections",
+      "disposition": "Context only where compatible. Current explicit bullets input and qualification-preservation request governs this new progression; do not silently substitute existing statements or their omission choices.",
+      "examples": [
+        "NMDA omitted and a fine-tuning rationale added in existing statements; designated bullets include NMDA and exclude a P1 fine-tuning narrative.",
+        "Existing annotations report omission of a standalone causal disclaimer; designated bullets explicitly retain causal framing and limits."
+      ],
+      "limitations": "Archived report of author corrections, not original current-task dialogue."
+    }
+  ]
+}

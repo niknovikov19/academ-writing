@@ -1,8 +1,12 @@
 # Main-agent testing plan
 
+**Superseded test-development plan.** Use the three short plans linked from [README](../README.md). Retain this document for the planned archive; do not treat its full test matrix as the current execution plan.
+
 This document defines test methods, cases, stage mapping and evidence requirements. The [implementation plan](main-agent-implementation-plan.md#current-status) owns current progress and next steps; [stage 2 implementation](stage-2-implementation.md) summarizes preparation evidence. T06-006 and T27-006 provide satisfactory preparation observations, but stage 2 coverage is incomplete and no writer/evaluator has run.
 
 Use the [testing guide](../tests/README.md) for current commands and the [directory contract](../tests/run-templates/file-structure.md) for shared external Materials/Workflow and local generated Work. Earlier runs retain their tested layouts and versions.
+
+The [12-scenario stage 2 suite](../tests/cases/stage2/plan.md) has run once per scenario; see the [assessed results](stage-2-preparation-trials.md). Six preparations need applicable-authority repair, so stage 2 exit remains unmet. Later full-case mappings below are unchanged.
 
 ## 1. What the tests must establish
 

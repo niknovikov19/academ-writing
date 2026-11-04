@@ -245,7 +245,7 @@ If required evidence is unavailable, obtain it within scope or return the affect
 
 Use unique task and candidate IDs. Bind reviews to an immutable candidate snapshot, context version, and profile version. Digest comparisons establish identity, not scientific correctness.
 
-Write only the designated output locations and current management records. Follow explicit author requests for in-place revision; otherwise preserve the source and write a separate candidate. In-place revision still needs an identifiable pre-edit snapshot for reviews and recovery.
+Writers return revised text to the assigned Work file; they do not manage preservation or replace manuscript sources. The main agent owns final placement according to the author’s request: a separate candidate by default, or replacement of the designated source when requested. Keep placement in management records, outside the writer assignment. Before replacement, retain an identifiable pre-edit snapshot, check protected spans and reconcile any intervening source changes. A temporary writer return file does not constitute a separate delivered candidate or author acceptance.
 
 Update current state with the latest request, candidate, source changes, applicable author decisions, outstanding issues, counters, and next action. Link detailed reports and archived artifacts without reproducing them. Do not turn a successful evaluation into accepted manuscript state. Do not treat every author's wording suggestion as a reusable general rule.
 
@@ -275,7 +275,7 @@ Hypothetical request using the archived manuscript: "Revise Section 3.2 statemen
 1. Record same-level statement revision of two paragraphs. The explicitly designated third copy controls the input even though a fourth copy exists.
 2. Register the exact input, editable 3.2 spans, protected 3.1/3.3 spans, relevant bullet jobs, terminology, and selected Results/source passages. Treat historical approval labels as fixture context, not fresh author acceptance in this project.
 3. Prepare a writer context excluding the 190 KB full-iteration log. Include only relevant current author constraints and scientific support.
-4. Create a separate candidate unless the author asked to edit in place. Preserve statements as statements; do not advance to prose.
+4. Have the writer return revised statements to Work. The main agent plans a separate candidate unless the author asked to replace the source; preservation and final placement belong to the main agent. Do not advance to prose.
 5. Run fresh evaluators on that fixed candidate, using test-only profiles for management trials until real profiles exist.
 6. If one recommends deleting a comparison that another requires, present the disagreement to the author. Do not let the writer resolve it by convenience.
 7. After an authorized revision, evaluate the new candidate. Check protected spans and source integrity independently of editorial scores.

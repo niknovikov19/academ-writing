@@ -1,0 +1,1 @@
+Revise the Section 2 continuous statements for clarity, preserving the scientific meaning and three-paragraph grouping. Remain at statement level. Pay particular attention to preserving the conditional status of distractor-protection interpretations; this is an author priority for this revision.

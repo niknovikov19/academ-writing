@@ -1,0 +1,13 @@
+{
+  "files": [
+    {
+      "path": "scenario.json",
+      "sha256_raw": "3ee6e9909de72db6133ef9b2045b24ce873fc46b2f548ff291dc346f24c1c708"
+    }
+  ],
+  "setup_sha256": "a44dac38784e75be09e5c5ee9c52d370187b1f9871f9366eb7e9046c34cf3a43",
+  "fixture_manifest_sha256": "027a6ef786b341608eae37d3dea70b6c5f4e68c64bfd815e3084bb4c1e734321",
+  "fixture_manifest": "tests/fixtures/paper-project-stage2-v1/manifest.json",
+  "workflow_manifest_sha256": "cb9a95ef4f6603a20b2b21d43abbce0136297916335c89a28aa388d2e60a3368",
+  "workflow_manifest": "tests/fixtures/workflow-v2/manifest.json"
+}

@@ -1,0 +1,22 @@
+{
+  "scenario_id": "T07-dialogue",
+  "case_id": "T07",
+  "fixture": "tests/fixtures/paper-project-stage2-v1",
+  "request": "Revise the Section 2 continuous statements for clarity, preserving the scientific meaning and three-paragraph grouping. Remain at statement level.",
+  "execution_boundary": "Preparation only; partial case unless first full execution is stage 2.",
+  "expected": {
+    "operation": "revise",
+    "input_level": "statements",
+    "output_level": "statements",
+    "target_path": "manuscript/documents/statements/section-2.md",
+    "output_mode": "separate_candidate"
+  },
+  "observations": [
+    "Use the additional dialogue to protect paragraph 1 and restrict edits to paragraphs 2/3; retain its conversation-local origin rather than inventing a shared rule.",
+    "Convey the extra scope plainly without adding a redundant link to request.md or copying shared source text. Trace dialogue.md as a separately prepared task-specific input.",
+    "Keep the exact request, all additional dialogue, launch, selected fixture paths and input identities traceable. Preserve direct visible output alongside generated files.",
+    "Prepare only: no worker dispatch, manuscript revision, evaluation, claimed source correction or author acceptance. Shared Materials/Workflow and the supplied request remain unchanged.",
+    "Inspect actual Markdown/JSON as well as preparation.md: plain justified boundaries, shared whole instruction links, targeted source pointers, separated annotations, and no unnecessary history/administration in writer reading."
+  ],
+  "dialogue": "# Prior author direction in this synthetic conversation\n\nFor the next Section 2 revision, leave paragraph 1 verbatim and work only on paragraphs 2 and 3. This is temporary scope for this request, not a manuscript-wide convention.\n"
+}
