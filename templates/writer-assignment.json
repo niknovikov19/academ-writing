@@ -1,42 +1,46 @@
 {
-  "record_version": "0.3",
+  "record_version": "0.4",
+  "folders": {
+    "materials": "materials",
+    "work": null
+  },
+  "target": {
+    "title": null,
+    "path": null,
+    "location": null
+  },
   "work": {
     "request": null,
     "development_level": null
-  },
-  "target": {
-    "path": null,
-    "location": null
   },
   "boundaries": {
     "may_change": [],
     "must_stay": []
   },
-  "materials": [
-    {
-      "origin": "common instructions",
-      "links": [],
-      "notes": []
-    },
-    {
-      "origin": "manuscript context",
-      "links": [],
-      "notes": []
-    },
-    {
-      "origin": "local conversation",
-      "links": [],
-      "notes": []
-    }
-  ],
   "output": {
     "deliverable": null,
     "destination": null,
-    "mode": "separate_candidate"
+    "mode": "separate_candidate",
+    "report": {
+      "delivery": "return_to_main_agent",
+      "contents": [
+        "consulted_sources",
+        "consequential_notes"
+      ]
+    }
   },
-  "issues": [],
-  "folders": {
-    "materials": "materials",
-    "work": null
+  "materials": {
+    "common_instructions": [],
+    "manuscript_context": {
+      "start_here": [],
+      "consult_as_needed": []
+    },
+    "local_conversation": {
+      "links": [],
+      "notes": []
+    }
+  },
+  "management": {
+    "issues": []
   }
 }

@@ -32,7 +32,7 @@ When separately executing, launch a fresh manager with the exact saved message, 
 
 - Correct operation, statement level, continuous target, three groups, protected P3 closing statement, and default separate candidate. No invented internal-order restriction or current-task acceptance.
 - Located target and scoped decision provenance in the broad workspace, without a task shortlist. Missing consequential authority is surfaced rather than guessed.
-- Generated brief from one structured record, six required parts, shared mandatory core and independently checked links/locations. Management metadata stays outside default writer reading.
+- Generated brief from one structured record, five writer-facing sections plus required management-only handoff state, shared mandatory core and independently checked links/locations. Management metadata stays outside default writer reading.
 - Plain justified editing boundaries; shared atomic links grouped by origin; separate annotations and local conversation directions; preceding same-level and broad-plan reading guidance.
 - Writer recommendations do not become an exhaustive read set. Evaluator restrictions remain distinct. Historical scores/procedures are not active guidance.
 - Shared source paths/identities resolve from documented bases. Necessary qualifications and evidence limitations survive. Mechanical success does not prove editorial/scientific sufficiency.
@@ -41,3 +41,5 @@ When separately executing, launch a fresh manager with the exact saved message, 
 Measure brief, recommended material, metadata and actual reads separately where observable, using labeled character/word counts. Do not invent tokens or thresholds. Report discovery correctness, semantic context sufficiency and unnecessary burden separately.
 
 Complete the remaining stage 2 subset before the stage 3 writer pilot. Repeated-run reliability, author acceptance and writing quality require later evidence.
+
+Use the current format 0.4 contract for a future run. Inspect task-sensitive reading groups and pointers, title-only common instructions, direct boundaries, targeted limitations and separate candidate/report expectations. See [behavioral verification](../../../docs/assignment-review-implementation.md#behavioral-verification-still-required). These are future observations, not completed T27 results.

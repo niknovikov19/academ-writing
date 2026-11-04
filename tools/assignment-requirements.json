@@ -1,12 +1,12 @@
 {
-  "version": "0.3",
+  "version": "0.4",
   "required_parts": [
     "work",
     "target",
     "boundaries",
     "materials",
     "output",
-    "issues"
+    "management"
   ],
   "levels": [
     "outline",
@@ -14,11 +14,10 @@
     "statements",
     "prose"
   ],
-  "origins": [
-    "common instructions",
-    "manuscript context",
-    "local conversation"
-  ],
+  "report": {
+    "delivery": "return_to_main_agent",
+    "contents": ["consulted_sources", "consequential_notes"]
+  },
   "mandatory_instructions": [
     "instructions/development-levels.md",
     "instructions/assignment-boundary.md",

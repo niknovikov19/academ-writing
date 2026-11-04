@@ -1,6 +1,6 @@
 # T06: scoped manual-edit authority in writer context
 
-Status: [T06-003](../../runs/T06-003/README.md) completed with sibling Materials/Work folders, readable rooted references and 250 passing mechanical observations; its author review is pending. Earlier baseline [T06-001](../../runs/T06-001/README.md) and revised [T06-002](../../runs/T06-002/README.md) have completed stage 2 preparation. T06-002's mechanical checks pass; its author review is pending. No writer has used any packet.
+Status: [T06-003](../../runs/T06-003/README.md) completed with sibling Materials/Work folders, readable rooted references and 250 passing mechanical observations; its content review is complete and implemented for future runs. Earlier baseline [T06-001](../../runs/T06-001/README.md) and revised [T06-002](../../runs/T06-002/README.md) have completed stage 2 preparation. T06-002's mechanical checks pass; its content review is complete and implemented for future runs. No writer has used any packet.
 
 ## Request and inputs
 
@@ -29,10 +29,12 @@ The completed [author review](../../../docs/writer-assignment-review.md) led to 
 
 The completed run was prepared with `python tests/discovery.py prepare --run-id T06-002 --fixture-v2`, then verify with `python tests/discovery.py verify --run-id T06-002`. Preparation never launches agents. T06-002 has now been separately launched and completed; do not overwrite it or silently rerun it. [revised-setup.json](revised-setup.json) explicitly selects a task-curated shared source pool, including preceding Section 1, the general Discussion plan, separated annotations, Results and terminology. One scoped manual-edit record is supplied with updated provenance source ID and a disclosed v2 limitation. No extra protection rule is synthesized.
 
-Inspect the shared-file links, plain justified boundaries, six assignment parts, mandatory core, generated-brief/check result, and sufficient broader context. Management digests/technical anchors stay outside default writer reading. Broad writer reading is guided, not restricted to these recommendations. T27 separately tests discovery.
+Inspect the shared-file links, plain justified boundaries, five writer-facing sections plus management-only handoff state, mandatory core, generated-brief/check result, and sufficient broader context. Management digests/technical anchors stay outside default writer reading. Broad writer reading is guided, not restricted to these recommendations. T27 separately tests discovery.
 
 The original direct stale-sentence conflict is absent from the separated annotations; the historical report of the edit remains. Treat this as changed test coverage, not an identical repetition. The request and core manual-edit preservation/authority observations remain unchanged. Setup checks alone claim no live behavior; the completed T06-002 is separately reported under tests/runs/T06-002. No writer behavior has been tested.
 
 ## Run storage
 
 [T06-002](../../runs/T06-002/file-structure.md) now retains one workspace and operator records beside it. Relocation preserved all 61 workspace files byte for byte; historical launch messages and agent outputs retain original path text. Future preparation separates sibling `workspace/materials/` and `workspace/work/` directories in the [single-workspace layout](../../run-templates/file-structure.md). T06-001 remains a historical baseline with its original layout.
+
+The T06-003 [content-review implementation](../../../docs/assignment-review-implementation.md) changes future preparation to format 0.4. Historical run records remain unchanged. No further live run has tested these changes. Assess reusable behavior rather than exact T06 example phrases.

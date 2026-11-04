@@ -63,6 +63,7 @@ def roots(record, workspace):
 
 
 def reference(root, item, remote=False):
+    require(nonempty(item["title"]), "Reference title is missing")
     require(nonempty(item["path"]), "Reference path is missing")
     parts = urlsplit(item["path"])
     if remote and parts.scheme == "https" and parts.netloc:
@@ -80,6 +81,22 @@ def reference(root, item, remote=False):
         require(location in content, "Location absent from " + item["path"] + ": " + location)
 
 
+def material_links(record):
+    """Yield shared references without mixing their origin-specific contracts."""
+    materials = record["materials"]
+    for item in materials["common_instructions"]:
+        yield "common instructions", item
+    for group in ("start_here", "consult_as_needed"):
+        for item in materials["manuscript_context"][group]:
+            yield "manuscript context", item
+    for item in materials["local_conversation"]["links"]:
+        yield "local conversation", item
+
+
+def blocked(record):
+    return any(issue["blocks_work"] for issue in record["management"]["issues"])
+
+
 def validate(record, root):
     """Structural/file checks, independent of manager-declared completeness."""
     root = Path(root).resolve()
@@ -90,49 +107,54 @@ def validate(record, root):
     fields(record["work"], ["request", "development_level"], "Work")
     require(nonempty(record["work"]["request"]), "Requested work is missing")
     require(record["work"]["development_level"] in rules["levels"], "Invalid development level")
-    fields(record["target"], ["path", "location"], "Target")
+    fields(record["target"], ["title", "path", "location"], "Target")
     reference(root, record["target"])
     fields(record["boundaries"], ["may_change", "must_stay"], "Boundaries")
     for key, values in record["boundaries"].items():
         require(isinstance(values, list) and all(nonempty(v) for v in values), "Invalid boundary: " + key)
     require(bool(record["boundaries"]["may_change"]), "Say what may change")
-    require(isinstance(record["materials"], list), "Materials must be a list")
-    seen = set()
+    materials = record["materials"]
+    fields(materials, ["common_instructions", "manuscript_context", "local_conversation"], "Materials")
+    fields(materials["manuscript_context"], ["start_here", "consult_as_needed"], "Manuscript reading groups")
+    fields(materials["local_conversation"], ["links", "notes"], "Local conversation")
+    link_lists = [materials["common_instructions"], materials["local_conversation"]["links"]]
+    link_lists += list(materials["manuscript_context"].values())
+    require(all(isinstance(items, list) for items in link_lists), "Reference groups must be lists")
     core = set()
     inputs = {local(root, record["target"]["path"])}
-    for group in record["materials"]:
-        fields(group, ["origin", "links", "notes"], "Material group")
-        origin = group["origin"]
-        require(isinstance(origin, str) and origin in rules["origins"] and origin not in seen,
-                "Invalid or repeated origin group")
-        seen.add(origin)
-        require(isinstance(group["links"], list) and isinstance(group["notes"], list), "Links/notes must be lists")
-        require(origin == "local conversation" or not group["notes"], "Shared material must be linked, not pasted as notes")
-        for item in group["links"]:
-            fields(item, ["path", "location", "note"], "Material link")
-            require(nonempty(item["note"]), "Give a short reading reason for each link")
-            reference(root, item, remote=origin == "manuscript context")
-            if not item["path"].startswith("https://"):
-                inputs.add(local(root, item["path"]))
-            if origin == "common instructions" and item["location"] is None:
-                core.add(item["path"])
-        for note in group["notes"]:
-            fields(note, ["text", "provenance"], "Conversation note")
-            require(all(nonempty(v) for v in note.values()), "Conversation note needs text and provenance")
-    require("manuscript context" in seen, "Manuscript context group is missing")
+    for origin, item in material_links(record):
+        keys = ["title", "path", "location"]
+        if origin != "common instructions":
+            keys.append("pointer")
+        fields(item, keys, origin + " reference")
+        if origin != "common instructions":
+            require(item["pointer"] is None or nonempty(item["pointer"]), "Reading pointer must be text or null")
+        reference(root, item, remote=origin == "manuscript context")
+        if not item["path"].startswith("https://"):
+            inputs.add(local(root, item["path"]))
+        if origin == "common instructions" and item["location"] is None:
+            core.add(item["path"])
+    notes = materials["local_conversation"]["notes"]
+    require(isinstance(notes, list), "Conversation notes must be a list")
+    for note in notes:
+        fields(note, ["text", "provenance", "at"], "Targeted conversation note")
+        require(nonempty(note["text"]) and nonempty(note["provenance"]), "Conversation note needs text and provenance")
+        require(note["at"] in ("target", "work", "boundaries", "output"), "Unknown conversation-note placement")
     missing = set(rules["mandatory_instructions"]) - core
     require(not missing, "Missing mandatory instruction links: " + ", ".join(sorted(missing)))
-    fields(record["output"], ["deliverable", "destination", "mode"], "Output")
+    fields(record["output"], ["deliverable", "destination", "mode", "report"], "Output")
     output = record["output"]
     require(nonempty(output["deliverable"]), "Describe the expected output")
+    require(output["report"] == rules["report"], "Require the separate consulted-source and consequential-notes return to the main agent")
     require(output["mode"] in ("separate_candidate", "in_place"), "Invalid writer output mode")
     destination = local(work_root, output["destination"])
     if output["mode"] == "separate_candidate":
         require(destination not in inputs and not destination.exists(), "Separate candidate destination would overwrite existing material")
     else:
         require(destination == local(root, record["target"]["path"]), "In-place destination must match target")
-    require(isinstance(record["issues"], list), "Issues must be a list (empty explicitly means none)")
-    for issue in record["issues"]:
+    fields(record["management"], ["issues"], "Management-only preparation state")
+    require(isinstance(record["management"]["issues"], list), "Management issues must be a list")
+    for issue in record["management"]["issues"]:
         fields(issue, ["description", "blocks_work"], "Issue")
         require(nonempty(issue["description"]) and isinstance(issue["blocks_work"], bool), "Invalid issue")
     return record
@@ -143,32 +165,46 @@ def render(record, root, brief):
     materials, work_root = roots(record, root)
     def link(item):
         value = item["path"]
-        result = ("[" + value + "](" + value + ")") if value.startswith("https://") else "`Materials: " + value + "`"
+        result = ("[" + item["title"] + "](" + value + ")") if value.startswith("https://") else "**" + item["title"] + "** — `Materials: " + value + "`"
         if item["location"]:
             result += " — " + re.sub(r"^#{1,6}\s+", "", item["location"])
         return result
+    def notes(at):
+        selected = ["- Local conversation: " + n["text"] + " (Source: " + n["provenance"] + ")"
+                    for n in record["materials"]["local_conversation"]["notes"] if n["at"] == at]
+        return [""] + selected if selected else []
+    def links(items, pointers=True):
+        return ["- " + link(item) + (": " + item["pointer"] if pointers and item["pointer"] else "")
+                for item in items]
     lines = ["# Writer assignment", "", "Materials folder: `" + materials.as_posix() + "`.", "",
              "Working folder: `" + work_root.as_posix() + "`.", "",
              "Read `Materials:` paths from the materials folder; write `Work:` paths from the working folder.", "",
-             "## Requested work", "", record["work"]["request"], "",
-             "Development level: " + record["work"]["development_level"] + ".", "", "## Text to revise", "",
-             link(record["target"]), "", "## What may change / what must stay", "", "May change:", ""]
+             "## Text to revise", "", link(record["target"])]
+    lines += notes("target")
+    lines += ["", "## Requested work", "", record["work"]["request"], "",
+              "Development level: " + record["work"]["development_level"] + "."]
+    lines += notes("work")
+    lines += ["", "## What may change / what must stay", "", "May change:", ""]
     lines += ["- " + v for v in record["boundaries"]["may_change"]]
     lines += ["", "Must stay:", ""]
     lines += ["- " + v for v in record["boundaries"]["must_stay"]] or ["None specified."]
-    lines += ["", "## Instructions and context", ""]
-    for group in record["materials"]:
-        if not group["links"] and not group["notes"]:
-            continue
-        lines += ["### " + group["origin"].capitalize(), ""]
-        lines += ["- " + link(item) + ": " + item["note"] for item in group["links"]]
-        lines += ["- " + item["text"] + " (Source: " + item["provenance"] + ")" for item in group["notes"]]
-        lines += [""]
-    lines += ["## Expected output", "", record["output"]["deliverable"], "",
+    lines += notes("boundaries")
+    lines += ["", "## Expected output", "", record["output"]["deliverable"], "",
+              "Candidate file: revised manuscript text only.", "",
               "Destination: `Work: " + record["output"]["destination"] + "`.", "",
-              "## Unresolved gaps or conflicts", ""]
-    lines += ["- " + issue["description"] + (" — wait for instructions." if issue["blocks_work"] else "")
-              for issue in record["issues"]] or ["None."]
+              "Return the consulted-source list and notes on consequential additions or unresolved gaps separately to the main agent."]
+    lines += notes("output")
+    shared = record["materials"]
+    lines += ["", "## Instructions and context", "", "### Common instructions", ""]
+    lines += links(shared["common_instructions"], pointers=False)
+    lines += ["", "### Manuscript context", "",
+              "The two groups guide reading; they do not restrict access to other material."]
+    for key, title in (("start_here", "Start here"), ("consult_as_needed", "Consult as needed")):
+        lines += ["", "#### " + title, ""]
+        lines += links(shared["manuscript_context"][key]) or ["No additional references."]
+    if shared["local_conversation"]["links"]:
+        lines += ["", "### Local conversation", ""]
+        lines += links(shared["local_conversation"]["links"])
     return "\n".join(lines) + "\n"
 
 
@@ -182,7 +218,7 @@ def process(command, record_path, root):
     record = validate(load(record_path), root)
     materials, work_root = roots(record, root)
     # Never overwrite a referenced source through the generated presentation.
-    refs = [record["target"]["path"]] + [i["path"] for g in record["materials"] for i in g["links"]]
+    refs = [record["target"]["path"]] + [i["path"] for _, i in material_links(record)]
     require(all(local(materials, p) != brief for p in refs if not p.startswith("https://")), "Brief path collides with a source")
     require(local(work_root, record["output"]["destination"]) not in (brief, record_path), "Output collides with assignment files")
     expected = render(record, root, brief)
@@ -191,9 +227,9 @@ def process(command, record_path, root):
     else:
         require(brief.is_file() and brief.read_text(encoding="utf-8") == expected,
                 "Generated brief missing or stale; rebuild from the structured assignment")
-        require(not any(i["blocks_work"] for i in record["issues"]), "Handoff blocked by unresolved issues")
+        require(not blocked(record), "Handoff blocked by unresolved management issues")
     return {"brief": str(brief), "mechanically_complete": True,
-            "handoff_blocked": any(i["blocks_work"] for i in record["issues"]),
+            "handoff_blocked": blocked(record),
             "scientific_sufficiency": "not assessed", "remote_source_availability": "not checked"}
 
 

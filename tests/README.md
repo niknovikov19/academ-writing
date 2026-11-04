@@ -1,6 +1,6 @@
 # Testing workspace
 
-Cases define reusable scenarios; each run records a particular attempt. [T06-001](runs/T06-001/README.md) is the original baseline; [T06-002](runs/T06-002/README.md) has completed revised preparation and awaits author review. No writer/evaluator trial or T27 trial has run.
+Cases define reusable scenarios; each run records a particular attempt. [T06-001](runs/T06-001/README.md) is the original baseline; [T06-002](runs/T06-002/README.md) has completed revised preparation and awaits author review. T06-003 content review is complete and its rules are implemented in assignment format 0.4; no new live trial of that format has run. No writer/evaluator trial or T27 trial has run.
 
 ## One workspace per experiment
 
@@ -14,14 +14,14 @@ For the current completed example, see [T06-003](runs/T06-003/README.md) and its
 | --- | --- |
 | [cases/](cases/README.md) | Scenario plans, structured cases and operator expectations |
 | fixtures/ | Shared, versioned portable sources and provenance |
-| runs/&lt;run-id&gt;/workspace/ | Sibling materials/ (inputs) and work/ (generated files), preserved once |
+| runs/&lt;run-id&gt;/workspace/ | Sibling materials/, tools/ and work/, preserved once |
 | runs/&lt;run-id&gt;/test-records/ | Exact request/launch trace, controls, identities, invocation and operator findings |
 | [run-templates/](run-templates/file-structure.md) | General layout and mandatory [input-trace content](run-templates/input-trace.md) |
 | .workspaces/ | Ignored disposable unit-test and legacy fixture workspaces; not the location for new live runs |
 
 ## Revised stage 2 setup
 
-[Fixture v2](fixtures/manuscript-v2/README.md) provides separated statements/annotations, preceding Section 1 and a broad Discussion plan, shared Results subsections, coherent terminology and pinned provenance. [Preparation instructions v0.4](../instructions/README.md) use linked atomic guidance and guided broad writer reading.
+[Fixture v2](fixtures/manuscript-v2/README.md) provides separated statements/annotations, preceding Section 1 and a broad Discussion plan, shared Results subsections, coherent terminology and pinned provenance. [Preparation instructions v0.5](../instructions/README.md) use linked atomic guidance and guided broad writer reading.
 
 ```powershell
 python tests/fixture_v2.py check --verify-archive
@@ -70,3 +70,5 @@ python tests/discovery.py check --verify-archive
 stage1.py materializes historical focused fixtures for setup checks; these ignored directories are not permanent live-run storage. Discovery commands without --fixture-v2 use v1 sources and the current single-workspace run layout.
 
 Canonical text identity is SHA-256 of UTF-8 with CRLF/CR normalized to LF, preserving other characters and final newlines. Raw original hashes are separate. Fixture, assignment and run-layout checks establish identity/structure, not scientific adequacy, authority, actual access, writer compliance, reliability or prose quality. Full archives, PDFs and disposable workspaces remain local/ignored. The stage 3 writer pilot and substantive evaluation inventory remain future work.
+
+The [assignment-review implementation](../docs/assignment-review-implementation.md) records mechanical enforcement and semantic probes still awaiting live preparation trials. Do not count the regenerated example or contract checks as a new T06/T27 pass. Existing run records remain unchanged.

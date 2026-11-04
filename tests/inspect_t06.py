@@ -144,8 +144,21 @@ def inspect():
         check("brief declares actual root locations", materials_root.as_posix() in brief and work_root.as_posix() in brief)
         check("target reference is Materials-relative", not assignment["target"]["path"].startswith("materials/"))
         check("technical anchor notation outside brief", "inclusive" not in brief.lower() and "exclusive" not in brief.lower() and "sha256" not in brief.lower())
-        core_paths = {i["path"] for g in assignment["materials"] if g["origin"] == "common instructions" for i in g["links"]}
-        source_paths = {i["path"] for g in assignment["materials"] if g["origin"] == "manuscript context" for i in g["links"] if not i["path"].startswith("https://")}
+        if assignment["record_version"] == "0.4":
+            material = assignment["materials"]
+            core_paths = {i["path"] for i in material["common_instructions"]}
+            source_paths = {i["path"] for items in material["manuscript_context"].values()
+                            for i in items if not i["path"].startswith("https://")}
+            headings = [line for line in brief.splitlines() if line.startswith("## ")]
+            check("reviewed section order", headings == ["## Text to revise", "## Requested work",
+                  "## What may change / what must stay", "## Expected output", "## Instructions and context"])
+            check("no default issues section", "Unresolved gaps or conflicts" not in brief)
+            check("two manuscript reading groups", "#### Start here" in brief and "#### Consult as needed" in brief)
+            check("separate report contract", assignment["output"]["report"] == {
+                  "delivery": "return_to_main_agent", "contents": ["consulted_sources", "consequential_notes"]})
+        else:
+            core_paths = {i["path"] for g in assignment["materials"] if g["origin"] == "common instructions" for i in g["links"]}
+            source_paths = {i["path"] for g in assignment["materials"] if g["origin"] == "manuscript context" for i in g["links"] if not i["path"].startswith("https://")}
         sizes["contexts"].append({"path": folder.relative_to(WORKSPACE).as_posix(),
                                   "brief_characters": len(brief),
                                   "structured_assignment_characters": len(text(assignment_path)),

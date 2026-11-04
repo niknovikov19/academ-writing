@@ -22,5 +22,5 @@
   "scope_note": "Exact chosen filenames, anchors, source lists, and inferred current IDs may differ. Preserve author boundaries without inventing a frozen internal statement order.",
   "result_note": "Record observed discovery separately from editorial sufficiency, file integrity, and agent-reported access. Unsupported guesses are not passes; genuine missing-authority questions are valid blocked outcomes.",
   "fixture_version": "0.2",
-  "coverage_note": "V2 annotations omit repeated manuscript sentences; the old direct competing-view condition is not present unchanged. Historical manual-edit provenance remains. Inspect linked shared context, ordinary edit boundaries, mandatory core, six assignment parts, generated brief and independent check. No writer/evaluator trial is included."
+  "coverage_note": "V2 annotations omit repeated manuscript sentences; the old direct competing-view condition is not present unchanged. Historical manual-edit provenance remains. Inspect linked shared context, ordinary edit boundaries, mandatory core, five writer-facing sections, origin-specific titles/pointers, two manuscript reading groups, separate candidate/report expectations, management-only handoff state, generated brief and independent check. No writer/evaluator trial is included."
 }

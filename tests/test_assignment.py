@@ -21,15 +21,20 @@ class AssignmentChecks(unittest.TestCase):
         self.root = Path(temporary.name)
         shutil.copytree(ROOT / "instructions", self.root / "instructions")
         (self.root / "text.md").write_text("# Section 2\n\nTarget text.\n", encoding="utf-8")
-        self.record = {"record_version": "0.3", "folders": {"materials": ".", "work": "task"}, "work": {"request": "Clarify Section 2.", "development_level": "statements"},
-                       "target": {"path": "text.md", "location": "# Section 2"},
+        self.record = {"record_version": "0.4", "folders": {"materials": ".", "work": "task"}, "work": {"request": "Clarify Section 2.", "development_level": "statements"},
+                       "target": {"title": "Section 2 statements", "path": "text.md", "location": "# Section 2"},
                        "boundaries": {"may_change": ["Wording in Section 2."], "must_stay": ["Scientific content."]},
-                       "materials": [{"origin": "common instructions", "links": [
-                           {"path": p, "location": None, "note": "Read the shared instruction."}
-                           for p in assignment.load(assignment.REQUIREMENTS)["mandatory_instructions"]], "notes": []},
-                           {"origin": "manuscript context", "links": [], "notes": []}],
-                       "output": {"deliverable": "Revised statements and consulted sources.", "destination": "candidate.md", "mode": "separate_candidate"},
-                       "issues": []}
+                       "materials": {
+                           "common_instructions": [
+                               {"title": "Shared instruction " + str(i), "path": p, "location": None}
+                               for i, p in enumerate(assignment.load(assignment.REQUIREMENTS)["mandatory_instructions"])],
+                           "manuscript_context": {"start_here": [
+                               {"title": "Section 2 context", "path": "text.md", "location": "# Section 2", "pointer": "Opening passage."}],
+                               "consult_as_needed": []},
+                           "local_conversation": {"links": [], "notes": []}},
+                       "output": {"deliverable": "Revised Section 2 statements.", "destination": "candidate.md", "mode": "separate_candidate",
+                                  "report": copy.deepcopy(assignment.load(assignment.REQUIREMENTS)["report"])},
+                       "management": {"issues": []}}
         self.path = self.root / "task/context/writer-assignment.json"
         self.path.parent.mkdir(parents=True)
 
@@ -47,19 +52,24 @@ class AssignmentChecks(unittest.TestCase):
         self.assertNotIn("../", value)
         self.assertIn("Materials folder:", value)
         self.assertIn("Working folder:", value)
-        self.assertIn("## Unresolved gaps or conflicts\n\nNone.", value)
+        self.assertNotIn("Unresolved gaps or conflicts", value)
+        self.assertNotIn("management", value)
         self.assertNotIn("record_version", value)
-        self.assertEqual(sum(line.startswith("## ") for line in value.splitlines()), 6)
+        self.assertEqual([line for line in value.splitlines() if line.startswith("## ")], [
+            "## Text to revise", "## Requested work", "## What may change / what must stay",
+            "## Expected output", "## Instructions and context"])
+        self.assertIn("#### Start here", value)
+        self.assertIn("#### Consult as needed", value)
 
     def test_every_required_part_is_independent_of_assignment(self):
-        for part in ("work", "target", "boundaries", "materials", "output", "issues"):
+        for part in ("work", "target", "boundaries", "materials", "output", "management"):
             broken = copy.deepcopy(self.record)
             del broken[part]
             with self.subTest(part=part), self.assertRaises(assignment.AssignmentError):
                 assignment.validate(broken, self.root)
 
     def test_missing_core_cannot_be_self_approved(self):
-        self.record["materials"][0]["links"].pop()
+        self.record["materials"]["common_instructions"].pop()
         with self.assertRaisesRegex(assignment.AssignmentError, "mandatory instruction"):
             assignment.validate(self.record, self.root)
 
@@ -84,9 +94,12 @@ class AssignmentChecks(unittest.TestCase):
             assignment.process("check", self.path, self.root)
 
     def test_blocked_draft_renders_but_cannot_pass_handoff(self):
-        self.record["issues"] = [{"description": "Unresolved scientific conflict.", "blocks_work": True}]
+        self.record["management"]["issues"] = [{"description": "Unresolved scientific conflict.", "blocks_work": True}]
         self.save()
         self.assertTrue(assignment.process("build", self.path, self.root)["handoff_blocked"])
+        value = self.path.with_name("assignment.md").read_text(encoding="utf-8")
+        self.assertNotIn("Unresolved scientific conflict", value)
+        self.assertNotIn("Unresolved gaps or conflicts", value)
         with self.assertRaisesRegex(assignment.AssignmentError, "Handoff blocked"):
             assignment.process("check", self.path, self.root)
 
@@ -103,13 +116,21 @@ class AssignmentChecks(unittest.TestCase):
             assignment.process("build", self.path, self.root)
 
     def test_origin_groups_keep_local_notes_separate(self):
-        note = {"text": "Preserve my chosen wording.", "provenance": "Current author request."}
-        self.record["materials"][1]["notes"] = [note]
-        with self.assertRaisesRegex(assignment.AssignmentError, "linked, not pasted"):
+        note = {"text": "Use the author's preferred spelling.", "provenance": "Current author dialogue.", "at": "work"}
+        self.record["materials"]["manuscript_context"]["notes"] = [note]
+        with self.assertRaisesRegex(assignment.AssignmentError, "Manuscript reading groups requires exactly"):
             assignment.validate(self.record, self.root)
-        self.record["materials"][1]["notes"] = []
-        self.record["materials"].append({"origin": "local conversation", "links": [], "notes": [note]})
-        assignment.validate(self.record, self.root)
+        del self.record["materials"]["manuscript_context"]["notes"]
+        self.record["materials"]["local_conversation"]["notes"] = [note]
+        self.save()
+        assignment.process("build", self.path, self.root)
+        value = self.path.with_name("assignment.md").read_text(encoding="utf-8")
+        self.assertLess(value.index(note["text"]), value.index("## What may change"))
+        self.assertGreater(value.index(note["text"]), value.index("## Requested work"))
+        self.assertIn(note["provenance"], value)
+        note["at"] = "unknown"
+        with self.assertRaisesRegex(assignment.AssignmentError, "placement"):
+            assignment.validate(self.record, self.root)
 
     def test_malformed_shapes_and_duplicate_json_keys_rejected(self):
         for value in (None, [], {"work": "done"}):
@@ -138,6 +159,72 @@ class AssignmentChecks(unittest.TestCase):
             self.record["folders"]["materials"] = bad
             with self.subTest(folder=bad), self.assertRaises(assignment.AssignmentError):
                 assignment.validate(self.record, self.root)
+
+    def test_common_links_cannot_carry_descriptions(self):
+        for field in ("note", "pointer", "description"):
+            broken = copy.deepcopy(self.record)
+            broken["materials"]["common_instructions"][0][field] = "Main-agent summary."
+            with self.subTest(field=field), self.assertRaisesRegex(assignment.AssignmentError, "requires exactly"):
+                assignment.validate(broken, self.root)
+        self.record["materials"]["common_instructions"][0]["title"] = ""
+        with self.assertRaisesRegex(assignment.AssignmentError, "title"):
+            assignment.validate(self.record, self.root)
+
+    def test_manuscript_groups_and_short_pointers_remain_distinct(self):
+        reference = {"title": "Supporting result", "path": "text.md", "location": None,
+                     "pointer": "Check the stated comparison."}
+        self.record["materials"]["manuscript_context"]["consult_as_needed"] = [reference]
+        self.save()
+        assignment.process("build", self.path, self.root)
+        value = self.path.with_name("assignment.md").read_text(encoding="utf-8")
+        self.assertLess(value.index("Opening passage."), value.index("#### Consult as needed"))
+        self.assertGreater(value.index(reference["pointer"]), value.index("#### Consult as needed"))
+        self.assertIn("do not restrict access", value)
+        del self.record["materials"]["manuscript_context"]["start_here"]
+        with self.assertRaisesRegex(assignment.AssignmentError, "reading groups"):
+            assignment.validate(self.record, self.root)
+
+    def test_manuscript_limitation_stays_beside_its_source(self):
+        item = self.record["materials"]["manuscript_context"]["start_here"][0]
+        item["pointer"] = "Derived extract; original figure is unavailable."
+        self.record["management"]["issues"] = [{"description": "Internal extraction readiness record.", "blocks_work": False}]
+        self.save()
+        assignment.process("build", self.path, self.root)
+        assignment.process("check", self.path, self.root)
+        value = self.path.with_name("assignment.md").read_text(encoding="utf-8")
+        reference_line = next(line for line in value.splitlines() if item["pointer"] in line)
+        self.assertIn(item["title"], reference_line)
+        self.assertNotIn("Internal extraction readiness record", value)
+
+    def test_report_separation_is_required(self):
+        for report in (None, {"delivery": "inside_candidate", "contents": ["consulted_sources", "consequential_notes"]},
+                       {"delivery": "return_to_main_agent", "contents": []}):
+            self.record["output"]["report"] = report
+            with self.subTest(report=report), self.assertRaisesRegex(assignment.AssignmentError, "separate"):
+                assignment.validate(self.record, self.root)
+        self.record["output"]["report"] = copy.deepcopy(assignment.load(assignment.REQUIREMENTS)["report"])
+        self.save()
+        assignment.process("build", self.path, self.root)
+        value = self.path.with_name("assignment.md").read_text(encoding="utf-8")
+        self.assertIn("Candidate file: revised manuscript text only.", value)
+        self.assertIn("separately to the main agent", value)
+
+    def test_management_gate_cannot_be_omitted_or_replaced_by_writer_note(self):
+        self.record["materials"]["local_conversation"]["notes"] = [
+            {"text": "Work can proceed.", "provenance": "Current author dialogue.", "at": "work"}]
+        del self.record["management"]
+        with self.assertRaisesRegex(assignment.AssignmentError, "requires exactly"):
+            assignment.validate(self.record, self.root)
+        self.record["management"] = {"issues": [{"description": "Unresolved authority.", "blocks_work": True}]}
+        self.save()
+        assignment.process("build", self.path, self.root)
+        with self.assertRaisesRegex(assignment.AssignmentError, "Handoff blocked"):
+            assignment.process("check", self.path, self.root)
+
+    def test_old_assignment_contract_is_not_silently_reinterpreted(self):
+        self.record["record_version"] = "0.3"
+        with self.assertRaisesRegex(assignment.AssignmentError, "Unsupported assignment version"):
+            assignment.validate(self.record, self.root)
 
 
 

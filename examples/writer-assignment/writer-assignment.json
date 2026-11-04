@@ -1,124 +1,146 @@
 {
-  "record_version": "0.3",
+  "record_version": "0.4",
+  "folders": {
+    "materials": ".",
+    "work": "examples/writer-assignment"
+  },
+  "target": {
+    "title": "Section 2 continuous statements",
+    "path": "tests/fixtures/manuscript-v2/manuscript/documents/statements/section-2.md",
+    "location": "### 2. State-dependent mean-rate shifts in a working-memory model"
+  },
   "work": {
     "request": "Revise Section 2 for clarity while preserving its scientific content.",
     "development_level": "statements"
   },
-  "target": {
-    "path": "tests/fixtures/manuscript-v2/manuscript/documents/statements/section-2.md",
-    "location": "### 2. State-dependent mean-rate shifts in a working-memory model"
-  },
   "boundaries": {
     "may_change": [
-      "Revise the Section 2 statements for clarity, except the finalized closing statement."
+      "Revise statements in paragraphs 1 and 2 and statements 1-6 of paragraph 3 for clarity.",
+      "You may reorder statements within each paragraph to improve flow."
     ],
     "must_stay": [
       "Keep the three-paragraph grouping and statement-level form.",
-      "Preserve paragraph 3, statement 7 exactly as it appears in the continuous text."
+      "Preserve the scientific content.",
+      "Keep the final statement of paragraph 3 unchanged and in its closing position."
     ]
   },
-  "materials": [
-    {
-      "origin": "common instructions",
-      "links": [
+  "output": {
+    "deliverable": "Revised continuous Section 2 statements in three paragraphs.",
+    "destination": "candidate.md",
+    "mode": "separate_candidate",
+    "report": {
+      "delivery": "return_to_main_agent",
+      "contents": [
+        "consulted_sources",
+        "consequential_notes"
+      ]
+    }
+  },
+  "materials": {
+    "common_instructions": [
+      {
+        "title": "Development levels",
+        "path": "instructions/development-levels.md",
+        "location": null
+      },
+      {
+        "title": "Assignment boundaries",
+        "path": "instructions/assignment-boundary.md",
+        "location": null
+      },
+      {
+        "title": "Writer receipt and source report",
+        "path": "instructions/writer-receipt.md",
+        "location": null
+      },
+      {
+        "title": "Scientific meaning",
+        "path": "instructions/writing/meaning.md",
+        "location": null
+      },
+      {
+        "title": "Argument flow",
+        "path": "instructions/writing/flow.md",
+        "location": null
+      },
+      {
+        "title": "Academic expression",
+        "path": "instructions/writing/expression.md",
+        "location": null
+      }
+    ],
+    "manuscript_context": {
+      "start_here": [
         {
-          "path": "instructions/development-levels.md",
-          "location": null,
-          "note": "Apply the requested working level."
-        },
-        {
-          "path": "instructions/assignment-boundary.md",
-          "location": null,
-          "note": "Follow the scope and authority rules."
-        },
-        {
-          "path": "instructions/writer-receipt.md",
-          "location": null,
-          "note": "Check usability; report problems and consulted sources as described."
-        },
-        {
-          "path": "instructions/writing/meaning.md",
-          "location": null,
-          "note": "Preserve scientific meaning."
-        },
-        {
-          "path": "instructions/writing/flow.md",
-          "location": null,
-          "note": "Maintain the argument and information flow."
-        },
-        {
-          "path": "instructions/writing/expression.md",
-          "location": null,
-          "note": "Use clear academic expression."
-        }
-      ],
-      "notes": []
-    },
-    {
-      "origin": "manuscript context",
-      "links": [
-        {
+          "title": "Preceding Section 1 statements",
           "path": "tests/fixtures/manuscript-v2/manuscript/documents/statements/section-1.md",
           "location": null,
-          "note": "Read the preceding section for established concepts and continuity."
+          "pointer": "Especially the end of Section 1.2."
         },
         {
+          "title": "Discussion plan",
           "path": "tests/fixtures/manuscript-v2/manuscript/documents/plans/discussion.md",
           "location": "## Governing paper-level logic",
-          "note": "Use the broader argument and Section 2 plan for orientation."
+          "pointer": "Governing logic and neighboring sections; the older Section 2 subdivision is superseded."
         },
         {
+          "title": "Section 2 annotations",
           "path": "tests/fixtures/manuscript-v2/manuscript/documents/annotations/section-2.md",
           "location": null,
-          "note": "Consult paragraph purposes and statement roles; these are supporting notes, separate from the text to revise."
+          "pointer": "Paragraph purposes and statement roles."
         },
         {
+          "title": "Section 2 planning notes",
           "path": "tests/fixtures/manuscript-v2/manuscript/documents/planning-notes/section-2.md",
           "location": "Section contract",
-          "note": "Check the intended section function and existing manuscript decisions."
+          "pointer": "Section contract and basis for the replacement."
         },
         {
+          "title": "Scoped manuscript decisions",
           "path": "tests/fixtures/manuscript-v2/manuscript/documents/instructions/writing-state.md",
           "location": "## Current status",
-          "note": "Under Accepted development state, read the scoped manual-edit report; historical workflow directions are not active instructions."
-        },
-        {
-          "path": "tests/fixtures/manuscript-v2/manuscript/documents/terminology/model-and-rate-shifts.md",
-          "location": null,
-          "note": "Use the manuscript's model and rate-shift definitions."
-        },
-        {
-          "path": "tests/fixtures/manuscript-v2/manuscript/documents/terminology/wm-measures.md",
-          "location": null,
-          "note": "Available for the relationships among WM measures and their interpretations."
-        },
-        {
-          "path": "tests/fixtures/manuscript-v2/manuscript/documents/results/2-3.md",
-          "location": null,
-          "note": "Consult the shared WM-model Results for circuit and parameter context."
-        },
-        {
-          "path": "tests/fixtures/manuscript-v2/manuscript/documents/results/provenance.md",
-          "location": null,
-          "note": "Check the Results extraction's source and coverage."
-        },
-        {
-          "path": "tests/fixtures/manuscript-v2/manuscript/documents/work_notes/source_extracts/README.md",
-          "location": null,
-          "note": "Refer to extraction limits when using the evidence."
+          "pointer": "Accepted development state: the paragraph 3 manual-edit report."
         }
       ],
+      "consult_as_needed": [
+        {
+          "title": "Model and mean-rate terminology",
+          "path": "tests/fixtures/manuscript-v2/manuscript/documents/terminology/model-and-rate-shifts.md",
+          "location": null,
+          "pointer": "Model, states and mean-rate shifts."
+        },
+        {
+          "title": "Working-memory measures",
+          "path": "tests/fixtures/manuscript-v2/manuscript/documents/terminology/wm-measures.md",
+          "location": null,
+          "pointer": "Relationships among measures and interpretation."
+        },
+        {
+          "title": "Results: working-memory circuit",
+          "path": "tests/fixtures/manuscript-v2/manuscript/documents/results/2-3.md",
+          "location": null,
+          "pointer": "Circuit implementation and state-dependent responses."
+        },
+        {
+          "title": "Results source and coverage",
+          "path": "tests/fixtures/manuscript-v2/manuscript/documents/results/provenance.md",
+          "location": null,
+          "pointer": "Derived Results extraction; original PDF is not included."
+        },
+        {
+          "title": "Extraction limits",
+          "path": "tests/fixtures/manuscript-v2/manuscript/documents/work_notes/source_extracts/README.md",
+          "location": null,
+          "pointer": "Extraction and panel-label limits."
+        }
+      ]
+    },
+    "local_conversation": {
+      "links": [],
       "notes": []
     }
-  ],
-  "output": {
-    "deliverable": "Revised statements in a separate candidate, with a list of consulted files and papers and brief notes on consequential additional sources or unresolved gaps.",
-    "destination": "candidate.md",
-    "mode": "separate_candidate"
   },
-  "issues": [],
-  "folders": {
-    "materials": ".",
-    "work": "examples/writer-assignment"
+  "management": {
+    "issues": []
   }
 }

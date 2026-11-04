@@ -7,8 +7,10 @@ python tools/assignment.py build work/<task>/contexts/<context>/writer-assignmen
 python tools/assignment.py check work/<task>/contexts/<context>/writer-assignment.json --workspace .
 ```
 
-The tool generates assignment.md beside the record. It renders six parts: work/level, target, plain editing boundaries, links grouped by origin, expected output/destination, and issues (explicitly "None" when empty). Declare the Materials and Work folders in the record. Target/instruction/source paths are relative to Materials; the output destination is relative to Work. The brief prints those two folder locations once and labels each path `Materials:` or `Work:`. Use these file references instead of Markdown links containing parent-directory navigation.
+The tool generates assignment.md beside the record using format 0.4. Its fixed order is: text to revise, requested work, editing boundaries, expected output, then instructions/context. Common instructions have clear titles and shared references without descriptions. Manuscript context has short pointers in Start here and Consult as needed. Genuine conversation notes are labeled and placed beside the affected section. There is no default issues section.
 
-Keep hashes, technical anchors, internal IDs, test status, and management reasoning in the task/context/preparation records. Local conversation notes are separate from shared instructions and manuscript context. Link shared instructions and annotations; do not paste their content here.
+Declare Materials and Work in the record. Input references are relative to Materials; the candidate destination is relative to Work. The brief prints these absolute folders once and labels references from those roots. Do not generate parent-directory navigation. The candidate file is manuscript text only; the consulted-source list and consequential notes return separately to the main agent.
+
+Management issues remain required in the JSON's management-only state and block check/handoff when necessary. Removing the visible issues heading does not remove that gate. Keep technical anchors, digests, internal IDs, source-selection reasoning and test status outside default writer reading. Link shared instructions and annotations without copying or recomposing their text.
 
 This generator is for writer assignments. Evaluator briefs still require a fixed candidate, an applicable profile, and an explicit allowed-source set; they do not use the writer's broader reading policy.

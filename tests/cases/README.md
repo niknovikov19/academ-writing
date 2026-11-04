@@ -5,7 +5,7 @@ Each implemented case directory has a readable `plan.md` plus `case.json` for st
 | Case | Fixture kind | Implementation and execution status |
 | --- | --- | --- |
 | [T01](T01/plan.md) | `focused_excerpt` | Fixture implemented; stage 2 partial probe/stage 3 full writer case not yet run |
-| [T06](T06/plan.md) | `focused_excerpt` | T06-001 baseline/review complete; T06-002 preparation complete; T06-003 fresh rerun complete with sibling Materials/Work; 250 mechanical observations pass, author review pending |
+| [T06](T06/plan.md) | `focused_excerpt` | T06-001 baseline/review complete; T06-002 preparation complete; T06-003 fresh rerun complete with sibling Materials/Work; 250 mechanical observations pass; content review complete and implemented for future runs |
 | [T27](T27/plan.md) | `manuscript_discovery` | V2 broad shared fixture and traced run preparation implemented; no live manager run |
 
 T02–T05 and T07–T26 remain case designs in the [master matrix](../../docs/main-agent-test-plan.md#5-management-case-matrix); individual fixtures are not yet implemented. Do not infer implementation or a passing result from a test ID alone.
