@@ -2,3 +2,5 @@
 /_legacy/** -text -whitespace
 /_postpone/** -text -whitespace
 /materials/** -text -whitespace
+/tests/runs/** -text -whitespace
+/tests/cases/** -text -whitespace

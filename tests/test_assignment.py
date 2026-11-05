@@ -1,5 +1,6 @@
 """Mechanical assignment checks; no live writing or scientific evaluation."""
 import copy
+import hashlib
 import json
 from pathlib import Path
 import shutil
@@ -309,6 +310,67 @@ class AssignmentChecks(unittest.TestCase):
         with self.assertRaisesRegex(assignment.AssignmentError, 'overwrite'):
             assignment.validate(self.record, self.root)
 
+
+    def prepare_return_assignment(self):
+        self.record['record_version'] = '0.6'
+        self.record['folders'] = {'materials': '.', 'workflow': '.', 'work': 'task'}
+        del self.record['output']['mode']
+        self.save()
+        assignment.process('build', self.path, self.root)
+        return self.root / 'task' / self.record['output']['destination']
+
+    def test_return_check_binds_text_without_changing_preflight_or_files(self):
+        destination = self.prepare_return_assignment()
+        preflight = assignment.process('check', self.path, self.root)
+        original = (self.root / 'text.md').read_bytes()
+        record_before = self.path.read_bytes()
+        brief_before = self.path.with_name('assignment.md').read_bytes()
+        destination.write_bytes(b'Revised statement.\r\nSecond statement.\r')
+        result = assignment.process('check-return', self.path, self.root)
+        expected = hashlib.sha256(b'Revised statement.\nSecond statement.\n').hexdigest()
+        self.assertEqual(result['assignment_sha256_lf'], preflight['assignment_sha256_lf'])
+        self.assertEqual(result['brief_sha256_lf'], preflight['brief_sha256_lf'])
+        self.assertEqual(result['content_sha256_lf'], expected)
+        self.assertEqual(result['return_file'], 'task/candidate.md')
+        self.assertEqual(result['scientific_sufficiency'], 'not assessed')
+        self.assertIn('not source identity, scope or writing quality', result['return_checks'])
+        self.assertEqual((self.root / 'text.md').read_bytes(), original)
+        self.assertEqual(self.path.read_bytes(), record_before)
+        self.assertEqual(self.path.with_name('assignment.md').read_bytes(), brief_before)
+        self.assertEqual(destination.read_bytes(), b'Revised statement.\r\nSecond statement.\r')
+        with self.assertRaisesRegex(assignment.AssignmentError, 'overwrite'):
+            assignment.process('check', self.path, self.root)
+
+    def test_return_check_rejects_missing_empty_nontext_and_directory(self):
+        destination = self.prepare_return_assignment()
+        with self.assertRaisesRegex(assignment.AssignmentError, 'missing'):
+            assignment.process('check-return', self.path, self.root)
+        for data, message in [(b' \r\n', 'empty'), (b'\xff\xfe', 'UTF-8')]:
+            destination.write_bytes(data)
+            with self.subTest(data=data), self.assertRaisesRegex(assignment.AssignmentError, message):
+                assignment.process('check-return', self.path, self.root)
+        destination.unlink()
+        destination.mkdir()
+        with self.assertRaisesRegex(assignment.AssignmentError, 'not a file'):
+            assignment.process('check-return', self.path, self.root)
+
+    def test_return_check_rejects_stale_brief_and_declared_blocker(self):
+        destination = self.prepare_return_assignment()
+        self.record['management']['issues'] = [{'description': 'Scientific conflict.', 'blocks_work': True}]
+        self.save()
+        assignment.process('build', self.path, self.root)
+        destination.write_bytes(b'Revised statement.\n')
+        with self.assertRaisesRegex(assignment.AssignmentError, 'Handoff blocked'):
+            assignment.process('check-return', self.path, self.root)
+        self.path.with_name('assignment.md').write_bytes(b'An altered brief.\n')
+        with self.assertRaisesRegex(assignment.AssignmentError, 'stale'):
+            assignment.process('check-return', self.path, self.root)
+
+    def test_return_check_does_not_reinterpret_historical_formats(self):
+        self.save()
+        assignment.process('build', self.path, self.root)
+        with self.assertRaisesRegex(assignment.AssignmentError, 'format 0.6'):
+            assignment.process('check-return', self.path, self.root)
 
 
 if __name__ == "__main__":

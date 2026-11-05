@@ -1,0 +1,21 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "section-2-writer-001",
+  "task_id": "section-2-revision",
+  "origin": "writer_output",
+  "parent_candidate_id": "section-2-input",
+  "source_id": "section-2-statements",
+  "path": "work/section-2-revision/outputs/section-2-writer-return.md",
+  "content_sha256_lf": "9e66e2c5cc32ace8e2c4d5f990feff4f59ee6c673df739d02da7bf53dd609096",
+  "level": "statements",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [
+    "Within P2, the harmonic-balance representation statement precedes the state-position and coexistence consequences.",
+    "Wording revised across the three existing paragraph groups."
+  ],
+  "unresolved_issues": [
+    "Unevaluated; scientific fidelity and writing quality have not been assessed."
+  ]
+}

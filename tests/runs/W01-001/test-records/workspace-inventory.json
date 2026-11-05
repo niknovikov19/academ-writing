@@ -1,0 +1,85 @@
+{
+  "policy": "Inventory of the retained workspace, with no duplicate before/after copies. Agent-generated files are preserved as produced.",
+  "files": [
+    {
+      "path": "workspace/prepare_records.py",
+      "sha256_raw": "0b82529df5a16e4a355afab7b6d74b0f52b3a67782fe39c6dfa05e6e51d2d84c",
+      "bytes": 9373
+    },
+    {
+      "path": "workspace/request.md",
+      "sha256_raw": "dea05403ddf800ffe2ad46d8c85f61bfdc86f59f0da53125963e34222b0cec70",
+      "bytes": 192
+    },
+    {
+      "path": "workspace/work/section-2-revision/candidate-001.json",
+      "sha256_raw": "0e6bb7f3e48f6e6036e78704db1300ce36ca02df063168d4e22a60947f567d4a",
+      "bytes": 848
+    },
+    {
+      "path": "workspace/work/section-2-revision/contexts/writer-v1/assignment.md",
+      "sha256_raw": "609efb628a27b3985f76584b763c1005fdc951eb81d776a77be9b0ed7699784c",
+      "bytes": 3501
+    },
+    {
+      "path": "workspace/work/section-2-revision/contexts/writer-v1/context.json",
+      "sha256_raw": "04870b467b92e38d32381bfb4cbe48f216cfb7898a43c9b65bea6d4ed134a1a8",
+      "bytes": 6760
+    },
+    {
+      "path": "workspace/work/section-2-revision/contexts/writer-v1/receipt-context.json",
+      "sha256_raw": "f42e106e61881514b680c290a40d62cbd33c5d13d64819e832a295397c449582",
+      "bytes": 1259
+    },
+    {
+      "path": "workspace/work/section-2-revision/contexts/writer-v1/writer-assignment.json",
+      "sha256_raw": "84175ee1645bb4192827619e332513696c9d6abe0d565b650e577c192876a1ff",
+      "bytes": 4730
+    },
+    {
+      "path": "workspace/work/section-2-revision/decisions.json",
+      "sha256_raw": "9b76394ce559d3e8dd5b903baee63d7366e9ef02a594a3d4dfb1e8b3fe4554c7",
+      "bytes": 190
+    },
+    {
+      "path": "workspace/work/section-2-revision/execution.md",
+      "sha256_raw": "c6396933fbb95cf2f468db0743a66c87604555335ff16386e5e507073e8bc534",
+      "bytes": 6747
+    },
+    {
+      "path": "workspace/work/section-2-revision/input-candidate.json",
+      "sha256_raw": "221a0ffef5484654e9ee9cdd414c188e78899202ec0e94ac36740fb68a068e14",
+      "bytes": 532
+    },
+    {
+      "path": "workspace/work/section-2-revision/input-snapshot.md",
+      "sha256_raw": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "bytes": 4431
+    },
+    {
+      "path": "workspace/work/section-2-revision/outputs/section-2-writer-report.md",
+      "sha256_raw": "ea8eb0dd93c4cbd0be624634dc71e9b79d9dd26a6bb7bd517ae250b2e369c4cd",
+      "bytes": 1818
+    },
+    {
+      "path": "workspace/work/section-2-revision/outputs/section-2-writer-return.md",
+      "sha256_raw": "9e66e2c5cc32ace8e2c4d5f990feff4f59ee6c673df739d02da7bf53dd609096",
+      "bytes": 4496
+    },
+    {
+      "path": "workspace/work/section-2-revision/preparation.md",
+      "sha256_raw": "4cf399ad51d18770c7d4fe84ab4771885a927d65160537a8ec118f586867de34",
+      "bytes": 2371
+    },
+    {
+      "path": "workspace/work/section-2-revision/sources.json",
+      "sha256_raw": "da41511e290d0882990c4c4abdce597a1be60ee03db2785ef5cd5240a83d2e69",
+      "bytes": 11322
+    },
+    {
+      "path": "workspace/work/section-2-revision/task.json",
+      "sha256_raw": "f7dfa688d58372f369d54ce5f84d1d609666c27e80ecfc4dafeb32ea3d1725b7",
+      "bytes": 1695
+    }
+  ]
+}

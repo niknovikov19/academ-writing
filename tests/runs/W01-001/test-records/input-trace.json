@@ -1,0 +1,35 @@
+{
+  "run_id": "W01-001",
+  "case_path": "D:/WORK/Salvador/repo/writing/tests/cases/writer-handoff/case.json",
+  "author_request_path": "D:/WORK/Salvador/repo/writing/tests/runs/W01-001/workspace/request.md",
+  "main_launch_path": "D:/WORK/Salvador/repo/writing/tests/runs/W01-001/test-records/main-launch.md",
+  "supplied_roots": {
+    "materials": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project",
+    "workflow": "D:/WORK/Salvador/repo/writing",
+    "working_workspace": "D:/WORK/Salvador/repo/writing/tests/runs/W01-001/workspace"
+  },
+  "requested_runtime": {
+    "main": {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "medium",
+      "fork_turns": "none"
+    },
+    "writer": {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "medium",
+      "fork_turns": "none"
+    }
+  },
+  "task_specific_preparation": [
+    "Agreed author request file; no prepared task, assignment, candidate or selected-source shortlist.",
+    "Working directory and shared root paths.",
+    "Requested runtime settings for both agents."
+  ],
+  "shared_inputs": "Existing curated manuscript fixture and active instructions/templates/tools, read in place.",
+  "workflow_identity": "Input manifest plus Git base and workflow-changes.patch preserve the uncommitted active workflow used for this trial.",
+  "runtime_inputs": "Agents also receive the platform instructions and available tool/skill catalog. These are not case-specific author directions. Any consulted additional skill/source will be reported as observed.",
+  "operator_only": [
+    "This input trace, input manifest, main-launch preservation copy, workflow patch, case expectations and later runtime/assessment records."
+  ],
+  "observed_additional_inputs": "additional-runtime-inputs.json records the external personal writing skill and modules consulted by the writer."
+}

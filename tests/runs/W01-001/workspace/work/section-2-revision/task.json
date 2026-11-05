@@ -1,0 +1,56 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "section-2-revision",
+  "manuscript_id": "wm-osc-shared",
+  "status": "awaiting evaluation",
+  "preceding_task_id": null,
+  "request": "Revise the Section 2 statements for clarity and logical flow. Preserve scientific claims, qualifications and paragraph grouping. Keep the text at statement level. Return a separate candidate.\n",
+  "operation": "revise",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "section-2-statements",
+    "view": "continuous",
+    "editable_spans": [
+      {
+        "start": "# Discussion Section 2 statement plan РІР‚вЂќ continuous view",
+        "end": null
+      }
+    ],
+    "protected_spans": []
+  },
+  "authority": {
+    "source_ids": [
+      "author-request",
+      "section-2-statements",
+      "section-2-statements-notes",
+      "terminology-model-and-rate-shifts",
+      "terminology-wm-measures",
+      "terminology-wording"
+    ],
+    "decision_ids": [],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "separate_candidate",
+    "path": "work/section-2-revision/outputs/section-2-candidate.md"
+  },
+  "context_ids": [
+    "writer-v1"
+  ],
+  "evaluation": {
+    "profile_refs": [],
+    "status": "not_configured"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "section-2-writer-001",
+    "writer_id": "/root/w01_001_main/writer",
+    "review_round": 0,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "Await separately authorized evaluation with an applicable profile. No final placement."
+  }
+}

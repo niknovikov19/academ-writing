@@ -1,0 +1,95 @@
+{
+  "checks": {
+    "shared_inputs_unchanged": {
+      "pass": true,
+      "files_checked": 58,
+      "changed": []
+    },
+    "exact_request": {
+      "pass": true
+    },
+    "runtime_settings": {
+      "pass": true,
+      "main_spawns": [
+        {
+          "source_line": 108,
+          "task_name": "writer",
+          "model": "gpt-6.1-sol",
+          "reasoning_effort": "medium",
+          "fork_turns": "none"
+        }
+      ]
+    },
+    "candidate_binding": {
+      "pass": true
+    },
+    "input_binding": {
+      "pass": true
+    },
+    "stopped_before_evaluation": {
+      "pass": true
+    },
+    "paragraph_labels": {
+      "pass": true,
+      "labels": [
+        "### 2:P1",
+        "### 2:P2",
+        "### 2:P3"
+      ]
+    },
+    "citation_destinations": {
+      "pass": true
+    },
+    "task_editable_anchor": {
+      "pass": false,
+      "saved_start": "# Discussion Section 2 statement plan \u0420\u0406\u0420\u201a\u0432\u0402\u045c continuous view",
+      "actual_start": "# Discussion Section 2 statement plan \u2014 continuous view",
+      "basis": "Supplied instructions/main-agent.md section 2: identify unique exact anchors in the designated source snapshot.",
+      "predeclared": false,
+      "note": "Supplemental finding during inspection; not an imported sentence-protection expectation.",
+      "suspected_cause": "Main used Path.read_text() without an encoding during JSON read-modify-write.",
+      "runtime_call_source_lines": [
+        114,
+        200
+      ],
+      "default_text_encoding": "cp1251",
+      "roundtrip_comparison": [
+        {
+          "roundtrips": 1,
+          "matches_saved_anchor": false
+        },
+        {
+          "roundtrips": 2,
+          "matches_saved_anchor": true
+        },
+        {
+          "roundtrips": 3,
+          "matches_saved_anchor": false
+        }
+      ]
+    },
+    "return_check": {
+      "pass": true,
+      "result": {
+        "brief": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\W01-001\\workspace\\work\\section-2-revision\\contexts\\writer-v1\\assignment.md",
+        "mechanically_complete": true,
+        "assignment_sha256_lf": "2866d2653c1075dc6a739c6b627e6419c50176643b11ed5edab070a853b8d360",
+        "brief_sha256_lf": "609efb628a27b3985f76584b763c1005fdc951eb81d776a77be9b0ed7699784c",
+        "handoff_blocked": false,
+        "scientific_sufficiency": "not assessed",
+        "remote_source_availability": "not checked",
+        "return_file": "work/section-2-revision/outputs/section-2-writer-return.md",
+        "content_sha256_lf": "9e66e2c5cc32ace8e2c4d5f990feff4f59ee6c673df739d02da7bf53dd609096",
+        "return_checks": "file and assignment structure only; not source identity, scope or writing quality"
+      }
+    }
+  },
+  "observations": {
+    "statement_counts": {
+      "source": 17,
+      "return": 17,
+      "note": "Observed preservation; fixed count is not an author requirement."
+    },
+    "closing_sentence": "Reworded; deliberately selected parameters qualification retained. The request does not freeze its wording."
+  }
+}

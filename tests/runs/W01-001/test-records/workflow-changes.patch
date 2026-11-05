@@ -1,0 +1,292 @@
+--- a/instructions/main-agent.md
++++ b/instructions/main-agent.md
+@@ -1,8 +1,8 @@
+-# Main agent: preparation, version 0.8
++# Main agent: preparation and writer execution, version 0.9
+ 
+-Use this procedure when explicitly invoked to prepare an academic-writing task. Read [development-levels](development-levels.md) and [context-and-sources](context-and-sources.md). Use the [record contracts](../templates/README.md) for field meanings; do not load design documents, interview history, or archived procedures as routine task context.
++Use this procedure when explicitly invoked to prepare or execute an academic-writing task. Repository development does not itself invoke manuscript work. Read [development-levels](development-levels.md) and [context-and-sources](context-and-sources.md). Use the [record contracts](../templates/README.md) for field meanings; do not load design documents, interview history, or archived procedures as routine task context.
+ 
+-You manage the request. Writers and evaluators perform manuscript writing and substantive evaluation. During this implementation stage, stop after preparation: do not dispatch workers, rewrite text, run evaluations, or claim the author request has been completed.
++You manage the request. Writers and evaluators perform manuscript writing and substantive evaluation. Preparation-only requests stop after section 4. For an authorized writing request, continue through sections 5-7 to dispatch one writer and receive its result. Substantive evaluation, automatic revision/reset loops and final manuscript placement remain outside this implementation step. Do not rewrite the manuscript yourself or present an unevaluated candidate as a completed workflow.
+ 
+ ## 1. Establish the bounded request
+ 
+@@ -28,11 +28,11 @@
+ 
+ Assemble only the packets needed by the requested operation using the selection procedure in [context-and-sources](context-and-sources.md). Read [assignment-boundary](assignment-boundary.md) when assembling them. Populate the task/context records and authoritative [writer assignment](../templates/writer-assignment.json); keep readiness, dependencies, source choices, and questions in [preparation.md](../templates/preparation.md).
+ 
+-For a writing request, prepare a writer packet against the input. Record proposed evaluation dependencies separately. For evaluation-only, prepare evaluator packets only for available applicable profiles. Without a profile, record the gap; do not invent criteria or substitute old rubrics. A missing profile does not prevent independent writer-context preparation, but prevents claiming evaluation readiness or full workflow completion. Link the mandatory writing core and applicable additions. A missing mandatory instruction blocks writer handoff; do not declare coverage from a self-chosen list.
++For a writing request, prepare a writer packet against the input. Record proposed evaluation dependencies separately. For evaluation-only, prepare evaluator packets only for available applicable profiles. Without a profile, record the gap; do not invent criteria or substitute old rubrics. A missing profile does not prevent independent writer-context preparation or authorized writer execution, but prevents claiming evaluation readiness or full workflow completion. Link the mandatory writing core and applicable additions. A missing mandatory instruction blocks writer handoff; do not declare coverage from a self-chosen list.
+ 
+ Record preparation issues in the assignment's management-only state and retain the substantive problem, dependencies and authority in task/preparation records. Any unresolved consequential scope or scientific conflict blocks handoff. Do not relabel it nonblocking to pass the checker. Give the writer a concrete limitation beside the affected source or instruction only when it affects the work; do not send a general availability/readiness inventory or a default issues section.
+ 
+-Use `preparing`, `waiting for context`, or `waiting for author` as appropriate for task status. Record configuration gaps without selecting defaults. For a new task, leave worker IDs null; on resumption, preserve recorded identities without assuming those workers are still available. Leave execution counters unchanged. Context preparation itself does not require iteration budgets; later execution must resolve the settings it needs.
++Use `preparing`, `waiting for context`, or `waiting for author` as appropriate for task status. Record configuration gaps without selecting defaults. For a new task, leave worker IDs null; on resumption, preserve recorded identities without assuming those workers are still available. Leave execution counters unchanged. Context preparation itself does not require iteration budgets. One writer dispatch and its necessary clarifications do not start an automatic revision loop. Record actual runtime settings; do not infer unlimited retries from missing configuration.
+ 
+ ## 4. Hand off preparation
+ 
+@@ -40,10 +40,49 @@
+ 
+ For each source pointer, identify the present task need it serves. Apply the same necessity review to optional references: potential usefulness alone does not earn a recommendation. Source administration stays with management; use brief targeted limitations rather than recommending extraction/provenance inventories. Do not add warnings about other figures, sections or hypothetical future work merely because the source mentions them. Prefer focused current planning/decision/terminology units when they contain the needed information; a large historical working-state file is not a default writer reference. Record any genuine reason for recommending it in preparation.md. Review this content before accepting mechanical success; the checker cannot perform these judgments. After building, inspect the actual references in the generated Markdown and structured assignment, not just the intended source list in preparation.md. Remove references whose purpose is source extraction, provenance, availability administration or historical process. A known limitation justifies a concise notice beside the affected scientific source, not an additional extraction-manual link. Ensure preparation.md describes the actual final selection.
+ 
+-Use assignment format 0.6 and its generated order: target, requested work, editing boundaries, expected output, then instructions/context. Fill the origin-specific reference fields; common instructions have titles and references only, manuscript context has short pointers in "Start here" or "Consult as needed," and genuine local notes retain provenance and appear beside the affected instruction. The writer return file is manuscript text only; the consulted-source list and consequential notes are a separate return to the main agent. The writer output record has no placement mode. Receiving/checking returned text and applying the authorized replacement remain later-stage work; preparation only records that plan. Final placement must preserve input identity and protected text, reconcile any intervening source changes, and retain a recoverable pre-edit snapshot.
++Use assignment format 0.6 and its generated order: target, requested work, editing boundaries, expected output, then instructions/context. Fill the origin-specific reference fields; common instructions have titles and references only, manuscript context has short pointers in "Start here" or "Consult as needed," and genuine local notes retain provenance and appear beside the affected instruction. The writer return file is manuscript text only; the consulted-source list and consequential notes are a separate return to the main agent. The writer output record has no placement mode. Receive and check returned text under section 7. Preparation only records the final-placement plan; applying that replacement remains later work. Final placement must preserve input identity and protected text, reconcile any intervening source changes, and retain a recoverable pre-edit snapshot.
+ 
+ The run supplies the actual Materials and Workflow roots. Both may be outside the working workspace; reference their existing files in place. Declare their absolute paths as `folders.materials` and `folders.workflow`, and `folders.work: work/<task-id>`. Create task contexts/ and planned outputs/ under that Work folder. Common instruction references use Workflow; manuscript references use Materials; output paths use Work. Management bindings may use absolute paths for external manuscript sources and shared workflow instructions. Main-agent utilities live under the declared Workflow's tools/; invoke them by their actual path. Do not copy shared instructions, templates, tools or manuscript context into the working workspace. Retain the single management-only revision-target recovery snapshot required above. Avoid parent-directory navigation. Historical formats 0.4/0.5 retain their recorded writer-output semantics and layouts; do not migrate old records implicitly.
+ 
+ Record each packet as `prepared` or `blocked`, with exact dependencies and the next action. A prepared writer assignment has resolved scope/authority, source bindings, applicable decisions, broad context reading guidance, and a generated brief. From the working workspace run `python <Workflow>/tools/assignment.py build <record> --workspace .` and the corresponding `check` before handoff, substituting the actual declared Workflow path; required failures block it. Independently judge context sufficiency. Keep management metadata out of default writer reading. Evaluators retain explicit readable-source boundaries. An evaluator packet also needs a fixed candidate and applicable profile. Do not mark a packet prepared while a consequential scope or evidence conflict affects it.
+ 
+-Return links to the task record, preparation note, and assembled packets, with unresolved questions or dependencies. Distinguish mechanical checks from actual manager/writer trials; report only what was observed. Stop here; preserve the distinction between a prepared assignment, executed work, completed review, and author acceptance.
++For a preparation-only request, return links to the task record, preparation note and assembled packets, with unresolved questions or dependencies, and stop. For an authorized writing request, continue below only if the writer packet is prepared. Distinguish a prepared assignment, executed work, completed review and author acceptance.
++
++
++## 5. Dispatch the writer
++
++Recheck the assignment with `python <Workflow>/tools/assignment.py check <record> --workspace <working-workspace>`. Recheck the linked source/instruction identities against the prepared context records and the input snapshot against its candidate binding. A changed source requires reconciliation and an updated context before dispatch. Do not weaken these checks because a file exists or an earlier preparation passed.
++
++Start a fresh writer for a new bounded task, without inheriting the main agent's conversation. Use the prepared Markdown assignment and its linked shared instructions; the existing writer-facing modules govern behavior. Supply the working workspace and absolute assignment path. The launch message can be this short:
++
++> Act as the writer for the assignment at <absolute assignment.md path>. Your working workspace is <absolute workspace path>. Read the assignment and follow its linked common instructions. Return the manuscript and separate report as assigned. Address questions or blocking problems to the main agent.
++
++Substitute actual paths. Keep management records, tests, expected answers, unrelated dialogue and historical logs out of the launch. The writer reads shared materials in place. Do not copy them into its workspace. A runtime that cannot isolate the writer from the main conversation does not meet this dispatch requirement; report that limitation rather than claiming an isolated run.
++
++Record the exact launch message, assignment/context/input-candidate references, the `assignment_sha256_lf` and `brief_sha256_lf` values from the pre-launch check, actual worker identifier and available runtime settings in management-only [execution.md](../templates/execution.md). Unknown runtime settings remain unknown. Save `progress.writer_id`, set task status to `writing`, and set the next action to await this writer. Keep the current input-candidate binding until a complete return passes receipt. Dispatch records do not themselves increment revisions, reviews or writer resets.
++
++Use the same live writer for necessary clarifications within this task. Do not silently start a duplicate or replay the task because a session is slow, paused or unavailable. If execution is interrupted, preserve the worker identity and observed status, and record the recovery needed. Do not treat a partial output file as a completed return.
++
++## 6. Handle writer questions and interruptions
++
++The writer reports receipt problems only; a routine acknowledgment is unnecessary. For a missing source or unclear reference, provide the needed link or corrected assignment within author scope. The writer may also retrieve additional context under its existing reading policy. Do not require permission for each read or send the whole management history in response.
++
++An unresolved consequential scientific conflict pauses the entire writer assignment. Record both positions, sources and the affected work. Present scientific disagreements or necessary author choices to the author and wait; do not choose an interpretation or ask the writer to continue other passages. Use `waiting for author` or `waiting for context` as appropriate. Resolve routine file/path problems yourself.
++
++If new information changes the assignment materially, retain the previous context and create a new context version. Send the same writer the revised assignment or focused clarification, and record the exact follow-up and its basis in execution.md. Existing output files are not overwritten: use a new return destination if one has already been written. Do not count clarification alone as a manuscript revision. Resume only after the blocking dependency is resolved.
++
++If the writer fails or returns an unusable deliverable, retain its response and any partial file, leave the current candidate unchanged, and record the problem and next action. Do not invent a successful candidate, silently repair manuscript text yourself, or launch an unbounded retry/reset loop.
++
++## 7. Receive and record the writer result
++
++Wait for an actual writer completion response. Preserve that response, including its separate consulted-source list and consequential notes, in execution.md. A completion message without the assigned manuscript file, or a file accompanied by a blocking scientific conflict, is not a successful return. Missing reports are receipt problems; ask the same writer for missing information without inventing it.
++
++Run `python <Workflow>/tools/assignment.py check-return <record> --workspace <working-workspace>`. This read-only command checks that the generated brief matches the structured assignment, validates assignment structure and absence of declared blockers, and checks the assigned nonempty UTF-8 return file. It reports the canonical assignment, brief and manuscript digests. Compare the assignment and brief digests with the dispatch record; a mismatch requires reconciliation and prevents accepting the result as a return against the original assignment. The ordinary `check` remains a pre-writing check and must still reject an already occupied output destination. Do not delete the result or rebuild the assignment to force that check to pass.
++
++The return command does not establish source identity, editing-scope compliance, absence of process notes or scientific/writing quality. Separately recheck the prepared source identities, the input recovery snapshot and the writer's reported problems. Inspect that the returned file contains the assigned manuscript deliverable, with the source report and process notes kept separate. Compare protected text with the input snapshot where verbatim preservation applies. Apply these comparisons to the assigned return unit; do not demand copies of surrounding material that the writer was not asked to return. Leave claims about scientific fidelity and writing quality for evaluation. Any unresolved receipt problem prevents promoting the result to the current candidate.
++
++Preserve consulted-source references and consequential additions/gaps in the management context records, without copying source content or inventing verification. If a changed premise or source affects the task, create a new context version and identify the affected assumptions before continuing. Unavailable evidence remains unavailable.
++
++After receipt passes, populate the existing [candidate template](../templates/candidate.json) as a new, immutable record: a new candidate ID, this task ID, `origin: writer_output`, the prior input/current candidate as `parent_candidate_id`, the target source ID, the workspace-relative returned-file path, its canonical digest, and the assigned output level and view. Set `author_status: unreviewed`. Record factual substantive changes and unresolved limitations without turning them into a quality verdict. Preserve the input candidate and earlier records. Do not alter the returned file after binding its digest.
++
++Set `progress.candidate_id` to the new binding, retain the writer identifier, and use task status `awaiting evaluation`. Record the receipt commands/results, remaining gaps and next action. Initial drafting does not increment `revisions`; no evaluation has occurred, so leave review counters and evaluation status unchanged. Return links to the candidate and the management execution record, explaining that the text is unevaluated. Stop before evaluator dispatch, automatic revision or final placement. Keep the source manuscript and its recovery snapshot intact.
+--- a/instructions/README.md
++++ b/instructions/README.md
+@@ -1,6 +1,6 @@
+-# Preparation instructions, version 0.8
++# Main-agent instructions, version 0.9
+ 
+-Invoke explicitly for manuscript preparation. Developing this repository does not invoke manuscript work. No automatic repository-wide routing is active.
++Invoke explicitly for manuscript preparation or authorized writer execution. Developing this repository does not invoke manuscript work. No automatic repository-wide routing is active.
+ 
+ Start with [main-agent.md](main-agent.md), the author's request, relevant dialogue/current task state, and the manuscript workspace location. The main agent reads [development-levels](development-levels.md) and [context-and-sources](context-and-sources.md). Do not load design/interview history as routine manuscript context.
+ 
+@@ -13,4 +13,4 @@
+ 
+ The three writing units adapt the reusable substance of `_postpone/writing-guides/instructions/writing-rules.md`; archived workflow commands and manuscript-specific corrections are not imported. This initial core is reviewable through upcoming trials, not an approved evaluation inventory. Link applicable additions separately. Shared instructions remain at their shared paths: do not extract, paraphrase, or copy them into task-local guidance.
+ 
+-Use [record contracts](../templates/README.md). The writer receives the generated brief and shared references; context/source/decision records remain management-only. Format 0.6 declares Materials (existing manuscript project, possibly external), Workflow (reusable instructions/templates/tools, possibly external) and Work (generated task folder). References are relative to their named root; common instructions use Workflow and manuscript files use Materials. Tools stay outside writer reading. Keep generated records and writer return files inside the working workspace and reference external sources in place. Writer assignments contain no final-placement mode: the main agent preserves the original and handles final placement according to the request. Stage 2 plans that action without performing it. Management bindings may use absolute paths for external sources. Format 0.4 remains supported for earlier evidence.
++Use [record contracts](../templates/README.md). The writer receives the generated brief and shared references; context/source/decision records remain management-only. Format 0.6 declares Materials (existing manuscript project, possibly external), Workflow (reusable instructions/templates/tools, possibly external) and Work (generated task folder). References are relative to their named root; common instructions use Workflow and manuscript files use Materials. Tools stay outside writer reading. Keep generated records and writer return files inside the working workspace and reference external sources in place. Writer assignments contain no final-placement mode: the main agent preserves the original and handles final placement according to the request. The main-agent procedure now supports dispatch and receipt of a writer result; evaluation and final placement remain later work. Management bindings may use absolute paths for external sources. Format 0.4 remains supported for earlier evidence.
+--- /dev/null
++++ b/templates/execution.md
+@@ -0,0 +1,19 @@
++# Writer execution record (management only)
++
++Use one compact record for the actual dispatch, consequential exchanges and return. Do not supply it as default writer reading or turn it into a reading diary.
++
++## Dispatch
++
++Record the task, context, input-candidate and prepared assignment references; working workspace; pre-launch identity and assignment checks, including the assignment and brief digests reported by the checker; exact launch message; observed writer identifier; available model/reasoning settings (or unknown); task status and next action.
++
++## Questions or interruptions
++
++If any arise, record the writer's consequential messages, the affected work, resolution or pending author question, and exact follow-ups. Identify new context versions and return destinations. Record an unavailable/interrupted session accurately; do not fabricate continuity or a successful return.
++
++## Return and receipt
++
++Preserve the actual completion response, including the separate consulted-source list and consequential notes. Record the assigned return path, check-return command/result and comparison with the dispatched assignment/brief digests, source-identity and protected-text checks, manuscript/report separation check, and any unresolved receipt issue. If receipt fails, keep the previous current candidate and identify the next action.
++
++## Candidate and next action
++
++After receipt passes, link the new immutable writer-output candidate and its parent. Record the unchanged source/input snapshot, task status `awaiting evaluation`, and the next action. Mechanical receipt is not a quality assessment or author acceptance.
+--- a/templates/preparation.md
++++ b/templates/preparation.md
+@@ -6,4 +6,4 @@
+ 
+ Record the assignment build/check commands and results, semantic context review, readiness (prepared or blocked), later-stage dependencies, and next action. A successful mechanical check does not establish scientific sufficiency. Give size observations by category with method/unavailable measurements.
+ 
+-Keep this record outside default worker reading. Stage 2 stops after preparation, with no dispatched writer/evaluator or claimed writing success.
++Keep this record outside default worker reading. A preparation-only request stops here. For authorized writer execution, keep dispatch, consequential exchanges and receipt in [execution.md](execution.md). Preparation readiness does not establish writing success or evaluation readiness.
+--- a/templates/README.md
++++ b/templates/README.md
+@@ -2,7 +2,7 @@
+ 
+ These JSON skeletons define the initial task, context, candidate, and review records. They are data contracts, not executable orchestration. The record version is independent of later operational-configuration versions.
+ 
+-All keys shown are part of the contract. `null` means not yet set or unavailable; it never means approved, passed, or unlimited. Empty review arrays are not a completed evaluation. Templates are intentionally incomplete and must not be used as live completed records. Stage 1 exercises task and input-candidate records. Stage 2 supplies revised preparation instructions and a structured writer assignment with generated brief; mechanical and live evidence are tracked separately. Populated review records remain later-stage work.
++All keys shown are part of the contract. `null` means not yet set or unavailable; it never means approved, passed, or unlimited. Empty review arrays are not a completed evaluation. Templates are intentionally incomplete and must not be used as live completed records. Preparation supplies task/input-candidate records and a structured writer assignment with a generated brief. Main-agent instructions also cover writer dispatch and receipt; mechanical checks and live evidence remain distinct. Populated review records remain later work.
+ 
+ ## Task
+ 
+@@ -14,7 +14,7 @@
+ 
+ Stage 2 records the verbatim author request in `request` and the concise operational interpretation in [preparation.md](preparation.md). `authority.source_ids` identifies material actually governing the task, not every available source. Register availability separately. Unresolved conflicts identify affected scope, conflicting sources/decisions, and the decision needed. IDs are stable within the supplied manuscript workspace.
+ 
+-Use `output.mode: separate_candidate` for the default writing output, `in_place` when explicitly requested, and `assessment` for evaluation-only output. An assessment path must not overwrite manuscript input. The main agent owns preservation and final placement. A writer always returns revised text to a separate unused file under Work; that return file is an intermediate result even when the author requested an in-place update. In-place execution requires a preserved pre-edit snapshot, unchanged source identity or reconciliation, and protected-text checks. Preparation records the plan without editing the input. Receiving/verifying the writer result and performing final placement remain later-stage execution work. A task awaiting a necessary answer uses `waiting for author` or `waiting for context`; otherwise context assembly uses `preparing`. A prepared packet does not move the task into execution or `ready for review`.
++Use `output.mode: separate_candidate` for the default writing output, `in_place` when explicitly requested, and `assessment` for evaluation-only output. An assessment path must not overwrite manuscript input. The main agent owns preservation and final placement. A writer always returns revised text to a separate unused file under Work; that return file is an intermediate result even when the author requested an in-place update. In-place execution requires a preserved pre-edit snapshot, unchanged source identity or reconciliation, and protected-text checks. Preparation records the plan without editing the input. Writer dispatch and receipt follow [main-agent.md](../instructions/main-agent.md), sections 5-7. Final placement remains later work. A task awaiting a necessary answer uses `waiting for author` or `waiting for context`; otherwise context assembly uses `preparing`. Actual dispatch changes status to `writing`; a completed return that passes receipt changes it to `awaiting evaluation`. Preparation alone does not establish either execution or readiness for author review.
+ 
+ ## Context, version 0.2
+ 
+@@ -38,7 +38,7 @@
+ - `target`: `title`, Materials-relative `path`, and `location` (a literal heading/passage label or null for the whole file). Identify the designated text/view clearly. The renderer displays the title, file and location on separate labeled lines rather than joining them into one reference.
+ - `work`: one concise `request` and `development_level` (the output level for progression).
+ - `boundaries`: `may_change` and `must_stay` lists of plain task-specific instructions. Preserve author authority; do not add restrictions. Do not repeat shared rules without a task-specific reason. Include history only when needed to identify the controlling text. An empty must_stay list adds no task-specific preservation rule; shared instructions still apply.
+-- `output`: manuscript-text-only `deliverable`, unused Work-relative return-file `destination`, and `report`. There is no placement `mode` in writer format 0.6. Both author placement choices use this same writer-return contract; final placement remains in task.output and is performed by the main agent. The required `report` is `{"delivery":"return_to_main_agent","contents":["consulted_sources","consequential_notes"]}`. The generator explicitly separates manuscript-only candidate content from this return. Actual writer-return handling and output verification remain stage 3; final placement/recovery execution remains stage 4.
++- `output`: manuscript-text-only `deliverable`, unused Work-relative return-file `destination`, and `report`. There is no placement `mode` in writer format 0.6. Both author placement choices use this same writer-return contract; final placement remains in task.output and is performed by the main agent. The required `report` is `{"delivery":"return_to_main_agent","contents":["consulted_sources","consequential_notes"]}`. The generator explicitly separates manuscript-only candidate content from this return. Main-agent execution handles writer returns; final placement/recovery execution remains later work.
+ - `materials.common_instructions`: references with exactly `title`, `path`, `location`. Descriptions, notes, and pointers are not allowed here. Link all six mandatory instruction units whole, with null locations; applicable additions remain shared links.
+ - `materials.manuscript_context`: both `start_here` and `consult_as_needed` lists. Each reference has `title`, `path`, `location`, and `pointer` (short text, or null when the title/location is enough). Use pointers to locate relevant passages or state a concrete source limitation, not to summarize the source. Both lists guide reading rather than restrict access. Empty lists are permitted; mechanical completeness does not establish context sufficiency.
+ - `materials.local_conversation`: `links` and `notes`. A genuinely needed dialogue-file reference has `title`, `path`, `location`, and `pointer`. Omit a redundant request.md link when its relevant content is already conveyed. Each inline note has `text`, `provenance`, and `at`: `target`, `work`, `boundaries`, or `output`. The generator labels its local origin and places it beside that section. Do not relabel shared guidance or source metadata as conversation-local.
+@@ -59,6 +59,20 @@
+ 
+ The writer reports usability problems only on receipt. [context-request.md](context-request.md) describes escalation; [preparation.md](preparation.md) is for management. Evaluator assignments still require a fixed candidate, real profile and explicit allowed-source set; the writer generator does not apply to them.
+ 
++## Writer dispatch and receipt
++
++Use [execution.md](execution.md) as the compact management-only dispatch/return record. The main agent supplies a fresh writer with the assignment path and working workspace, without the main conversation, and records the actual worker ID. Existing writer instructions and return requirements apply. Runtime dispatch uses the available agent interface; these templates do not implement a programmatic orchestrator.
++
++After actual completion, run the read-only return check:
++
++```powershell
++python <Workflow>/tools/assignment.py check-return <record> --workspace <working-workspace>
++```
++
++This command supports format 0.6 only. It requires the assigned nonempty UTF-8 file, a generated brief matching the structured assignment and no declared management blocker, then returns the workspace-relative file path and canonical assignment, brief and manuscript digests. The main agent compares the assignment/brief digests with those recorded at dispatch; checking against the current assignment alone does not prove that the dispatched assignment is unchanged. It does not change task/candidate records or establish source identity, scope compliance, manuscript/report separation or writing quality. The main agent performs the separate receipt checks in its procedure and records their results. Missing source reports, partial work or a reported blocking scientific conflict are not successful returns even when a file exists.
++
++Keep the existing `check` for pre-dispatch readiness: it still requires an unused output destination. Do not rebuild an executed assignment or remove the return file to make it pass. Preserve failed returns. The main agent records a new unreviewed writer-output candidate only after receipt passes, then stops pending evaluation. No review or acceptance is implied.
++
+ ## Candidate
+ 
+ `origin` is `input_snapshot` or `writer_output`. An input snapshot binds a task to existing text without claiming a new candidate was written. `author_status` describes the current task, independently of historical source labels: `unreviewed`, `accepted`, `rejected`, or `superseded`. Only an author decision can establish acceptance.
+--- a/tools/assignment.py
++++ b/tools/assignment.py
+@@ -1,5 +1,6 @@
+-"""Render/check writer assignments. Standard library only; never dispatch agents."""
++"""Render/check assignments and returned files; never dispatch agents or grade text."""
+ import argparse
++import hashlib
+ import json
+ import re
+ from pathlib import Path
+@@ -25,6 +26,11 @@
+             result[key] = value
+         return result
+     return json.loads(Path(path).read_text(encoding="utf-8"), object_pairs_hook=unique)
++
++
++def text_digest(text):
++    canonical = text.replace("\r\n", "\n").replace("\r", "\n")
++    return hashlib.sha256(canonical.encode("utf-8")).hexdigest()
+ 
+ 
+ def nonempty(value):
+@@ -116,7 +122,7 @@
+     return any(issue["blocks_work"] for issue in record["management"]["issues"])
+ 
+ 
+-def validate(record, root):
++def validate(record, root, returned=False):
+     """Structural/file checks, independent of manager-declared completeness."""
+     root = Path(root).resolve()
+     rules = load(REQUIREMENTS)
+@@ -164,6 +170,7 @@
+     missing = set(rules["mandatory_instructions"]) - core
+     require(not missing, "Missing mandatory instruction links: " + ", ".join(sorted(missing)))
+     current = record["record_version"] == "0.6"
++    require(not returned or current, "Return checking requires assignment format 0.6")
+     fields(record["output"], ["deliverable", "destination", "report"] + ([] if current else ["mode"]), "Output")
+     output = record["output"]
+     require(nonempty(output["deliverable"]), "Describe the expected output")
+@@ -172,7 +179,13 @@
+         require(output["mode"] in ("separate_candidate", "in_place"), "Invalid writer output mode")
+     destination = local(work_root, output["destination"])
+     if current or output["mode"] == "separate_candidate":
+-        require(destination not in inputs and not destination.exists(), "Separate candidate destination would overwrite existing material")
++        require(destination not in inputs, "Separate candidate destination would overwrite existing material")
++        if returned:
++            require(destination.is_file(), "Assigned return file is missing or is not a file")
++            require(not any(destination.samefile(path) for path in inputs),
++                    "Returned file collides with source material")
++        else:
++            require(not destination.exists(), "Separate candidate destination would overwrite existing material")
+     else:
+         require(destination == local(root, record["target"]["path"]), "In-place destination must match target")
+     fields(record["management"], ["issues"], "Management-only preparation state")
+@@ -240,13 +253,14 @@
+ 
+ 
+ def process(command, record_path, root):
++    require(command in ("build", "check", "check-return"), "Unknown assignment command")
+     root = Path(root).resolve()
+     record_path = Path(record_path).resolve()
+     require(root in record_path.parents, "Assignment record must be in workspace")
+     brief = record_path.with_name("assignment.md")
+     require(record_path != brief, "Input record cannot be assignment.md")
+     require(not brief.is_symlink(), "Generated brief cannot be a symbolic link")
+-    record = validate(load(record_path), root)
++    record = validate(load(record_path), root, returned=command == "check-return")
+     materials, work_root = roots(record, root)
+     # Never overwrite a referenced source through the generated presentation.
+     refs = [(materials, record["target"]["path"])] + [
+@@ -261,14 +275,27 @@
+         require(brief.is_file() and brief.read_text(encoding="utf-8") == expected,
+                 "Generated brief missing or stale; rebuild from the structured assignment")
+         require(not blocked(record), "Handoff blocked by unresolved management issues")
+-    return {"brief": str(brief), "mechanically_complete": True,
+-            "handoff_blocked": blocked(record),
+-            "scientific_sufficiency": "not assessed", "remote_source_availability": "not checked"}
++    result = {"brief": str(brief), "mechanically_complete": True,
++              "assignment_sha256_lf": text_digest(record_path.read_text(encoding="utf-8")),
++              "brief_sha256_lf": text_digest(expected),
++              "handoff_blocked": blocked(record),
++              "scientific_sufficiency": "not assessed", "remote_source_availability": "not checked"}
++    if command == "check-return":
++        destination = local(work_root, record["output"]["destination"])
++        try:
++            text = destination.read_bytes().decode("utf-8")
++        except UnicodeError as error:
++            raise AssignmentError("Returned manuscript must be UTF-8 text") from error
++        require(nonempty(text), "Returned manuscript is empty")
++        result.update({"return_file": destination.relative_to(root).as_posix(),
++                       "content_sha256_lf": text_digest(text),
++                       "return_checks": "file and assignment structure only; not source identity, scope or writing quality"})
++    return result
+ 
+ 
+ def main():
+     parser = argparse.ArgumentParser(description=__doc__)
+-    parser.add_argument("command", choices=("build", "check"))
++    parser.add_argument("command", choices=("build", "check", "check-return"))
+     parser.add_argument("record", type=Path)
+     parser.add_argument("--workspace", type=Path, required=True)
+     args = parser.parse_args()
+--- /dev/null
++++ b/AGENTS.md
+@@ -0,0 +1,10 @@
++# Repository development
++
++- Inspect the active implementation before describing missing work or proposing new files. Plans may overstate what remains unimplemented.
++- Reusable writer-facing rules already exist in `instructions/`: writing, development levels, boundaries, context use and output delivery. Build on them.
++- Distinguish shared instructions, delegated execution, and the setup of a particular test. A test-specific editing choice is not a writer-design decision.
++- Current work is writer execution: main-agent dispatch and receipt of the result. Evaluator design and scoring come afterward.
++- Ask the author only about consequential unresolved design choices. Do not reopen settled policies or invent interview questions to fill a plan.
++- Follow the short plans linked from `README.md`. Do not routinely read `_legacy/` or update `_postpone/`.
++
++These notes guide repository development; they are not manuscript-writing instructions.

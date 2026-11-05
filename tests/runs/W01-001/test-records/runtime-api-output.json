@@ -1,0 +1,21 @@
+{
+  "export_note": "Initial read requested 100000 chars per item; API maximum is 20000. Retried at the supported limit. No agents were restarted or steered.",
+  "main": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"schemaVersion\":1,\"thread\":{\"id\":\"01a1a929-2612-7fc1-97bc-7fb01cb60785\",\"status\":{\"type\":\"idle\"}},\"page\":{\"order\":\"newest_first\",\"limit\":1,\"hasMore\":false,\"nextCursor\":null},\"turns\":[{\"id\":\"01a1a929-28f8-7232-bafc-b4f6cfe6a5ba\",\"status\":\"completed\",\"error\":null,\"items\":[{\"type\":\"agentMessage\",\"id\":\"msg_0ea8b3ce0fae1a75016aebd34bb74087d29eb338fb16f2bfbf\",\"text\":\"Executed one isolated writer using `gpt-6.1-sol`, medium reasoning, `fork_turns: none`. Receipt checks passed; source manuscript and recovery snapshot remain unchanged.\\n\\n- [Assignment](D:/WORK/Salvador/repo/writing/tests/runs/W01-001/workspace/work/section-2-revision/contexts/writer-v1/assignment.md)\\n- [Writer return](D:/WORK/Salvador/repo/writing/tests/runs/W01-001/workspace/work/section-2-revision/outputs/section-2-writer-return.md)\\n- [Source report](D:/WORK/Salvador/repo/writing/tests/runs/W01-001/workspace/work/section-2-revision/outputs/section-2-writer-report.md)\\n- [Candidate binding](D:/WORK/Salvador/repo/writing/tests/runs/W01-001/workspace/work/section-2-revision/candidate-001.json)\\n- [Execution record](D:/WORK/Salvador/repo/writing/tests/runs/W01-001/workspace/work/section-2-revision/execution.md)\\n- [Task record](D:/WORK/Salvador/repo/writing/tests/runs/W01-001/workspace/work/section-2-revision/task.json)\\n\\nCandidate is unevaluated and unreviewed. No evaluation, revision loop or final placement occurred.\",\"phase\":\"final_answer\"}],\"truncated\":true}],\"truncated\":true}"
+      }
+    ],
+    "isError": false
+  },
+  "writer": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"schemaVersion\":1,\"thread\":{\"id\":\"01a1a92c-e3dd-7cb0-928a-cbf2661fa776\",\"status\":{\"type\":\"idle\"}},\"page\":{\"order\":\"newest_first\",\"limit\":1,\"hasMore\":false,\"nextCursor\":null},\"turns\":[{\"id\":\"01a1a92c-e81b-7d40-af0e-76c6951265bd\",\"status\":\"completed\",\"error\":null,\"items\":[{\"type\":\"agentMessage\",\"id\":\"msg_0331c89e900ee31d016aebd2dfdc3c87d28600acfb6044ae05\",\"text\":\"Completed both files:\\n\\n- Manuscript: `work/section-2-revision/outputs/section-2-writer-return.md`\\n- Separate source report: `work/section-2-revision/outputs/section-2-writer-report.md`\\n\\nPreserved all three paragraph groups, 17 numbered statements, and citations. No scientific additions or unresolved conflicts.\",\"phase\":\"final_answer\"}],\"truncated\":true}],\"truncated\":true}"
+      }
+    ],
+    "isError": false
+  }
+}

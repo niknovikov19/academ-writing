@@ -2,7 +2,19 @@
 
 These JSON skeletons define the initial task, context, candidate, and review records. They are data contracts, not executable orchestration. The record version is independent of later operational-configuration versions.
 
-All keys shown are part of the contract. `null` means not yet set or unavailable; it never means approved, passed, or unlimited. Empty review arrays are not a completed evaluation. Templates are intentionally incomplete and must not be used as live completed records. Stage 1 exercises task and input-candidate records. Stage 2 supplies revised preparation instructions and a structured writer assignment with generated brief; mechanical and live evidence are tracked separately. Populated review records remain later-stage work.
+All keys shown are part of the contract. `null` means not yet set or unavailable; it never means approved, passed, or unlimited. Empty review arrays are not a completed evaluation. Templates are intentionally incomplete and must not be used as live completed records. Preparation supplies task/input-candidate records and a structured writer assignment with a generated brief. Main-agent instructions also cover writer dispatch and receipt; mechanical checks and live evidence remain distinct. Populated review records remain later work.
+
+## Record encoding and task validation
+
+Management JSON is UTF-8. Use `read_json` and `write_json` from [records.py](../tools/records.py), including in generated preparation/update scripts. Do not rely on the host's default text encoding.
+
+After saving a task update, and before dispatch or accepting a return, run from the working workspace:
+
+```powershell
+python <Workflow>/tools/records.py check-task <task.json> --input-candidate <input-candidate.json> --workspace .
+```
+
+The check is read-only. It verifies the input snapshot digest and target binding, then resolves unique, ordered editing/protection markers and rejects overlapping editable/protected spans. It leaves a failed record untouched. It complements the assignment/return-file checks; no scientific or writing-quality judgment is implied.
 
 ## Task
 
@@ -14,7 +26,7 @@ Source IDs resolve through the manuscript registry. Decision IDs resolve through
 
 Stage 2 records the verbatim author request in `request` and the concise operational interpretation in [preparation.md](preparation.md). `authority.source_ids` identifies material actually governing the task, not every available source. Register availability separately. Unresolved conflicts identify affected scope, conflicting sources/decisions, and the decision needed. IDs are stable within the supplied manuscript workspace.
 
-Use `output.mode: separate_candidate` for the default writing output, `in_place` when explicitly requested, and `assessment` for evaluation-only output. An assessment path must not overwrite manuscript input. The main agent owns preservation and final placement. A writer always returns revised text to a separate unused file under Work; that return file is an intermediate result even when the author requested an in-place update. In-place execution requires a preserved pre-edit snapshot, unchanged source identity or reconciliation, and protected-text checks. Preparation records the plan without editing the input. Receiving/verifying the writer result and performing final placement remain later-stage execution work. A task awaiting a necessary answer uses `waiting for author` or `waiting for context`; otherwise context assembly uses `preparing`. A prepared packet does not move the task into execution or `ready for review`.
+Use `output.mode: separate_candidate` for the default writing output, `in_place` when explicitly requested, and `assessment` for evaluation-only output. An assessment path must not overwrite manuscript input. The main agent owns preservation and final placement. A writer always returns revised text to a separate unused file under Work; that return file is an intermediate result even when the author requested an in-place update. In-place execution requires a preserved pre-edit snapshot, unchanged source identity or reconciliation, and protected-text checks. Preparation records the plan without editing the input. Writer dispatch and receipt follow [main-agent.md](../instructions/main-agent.md), sections 5-7. Final placement remains later work. A task awaiting a necessary answer uses `waiting for author` or `waiting for context`; otherwise context assembly uses `preparing`. Actual dispatch changes status to `writing`; a completed return that passes receipt changes it to `awaiting evaluation`. Preparation alone does not establish either execution or readiness for author review.
 
 ## Context, version 0.2
 
@@ -38,7 +50,7 @@ The generator fixes the five writer-facing sections: text to revise, requested w
 - `target`: `title`, Materials-relative `path`, and `location` (a literal heading/passage label or null for the whole file). Identify the designated text/view clearly. The renderer displays the title, file and location on separate labeled lines rather than joining them into one reference.
 - `work`: one concise `request` and `development_level` (the output level for progression).
 - `boundaries`: `may_change` and `must_stay` lists of plain task-specific instructions. Preserve author authority; do not add restrictions. Do not repeat shared rules without a task-specific reason. Include history only when needed to identify the controlling text. An empty must_stay list adds no task-specific preservation rule; shared instructions still apply.
-- `output`: manuscript-text-only `deliverable`, unused Work-relative return-file `destination`, and `report`. There is no placement `mode` in writer format 0.6. Both author placement choices use this same writer-return contract; final placement remains in task.output and is performed by the main agent. The required `report` is `{"delivery":"return_to_main_agent","contents":["consulted_sources","consequential_notes"]}`. The generator explicitly separates manuscript-only candidate content from this return. Actual writer-return handling and output verification remain stage 3; final placement/recovery execution remains stage 4.
+- `output`: manuscript-text-only `deliverable`, unused Work-relative return-file `destination`, and `report`. There is no placement `mode` in writer format 0.6. Both author placement choices use this same writer-return contract; final placement remains in task.output and is performed by the main agent. The required `report` is `{"delivery":"return_to_main_agent","contents":["consulted_sources","consequential_notes"]}`. The generator explicitly separates manuscript-only candidate content from this return. Main-agent execution handles writer returns; final placement/recovery execution remains later work.
 - `materials.common_instructions`: references with exactly `title`, `path`, `location`. Descriptions, notes, and pointers are not allowed here. Link all six mandatory instruction units whole, with null locations; applicable additions remain shared links.
 - `materials.manuscript_context`: both `start_here` and `consult_as_needed` lists. Each reference has `title`, `path`, `location`, and `pointer` (short text, or null when the title/location is enough). Use pointers to locate relevant passages or state a concrete source limitation, not to summarize the source. Both lists guide reading rather than restrict access. Empty lists are permitted; mechanical completeness does not establish context sufficiency.
 - `materials.local_conversation`: `links` and `notes`. A genuinely needed dialogue-file reference has `title`, `path`, `location`, and `pointer`. Omit a redundant request.md link when its relevant content is already conveyed. Each inline note has `text`, `provenance`, and `at`: `target`, `work`, `boundaries`, or `output`. The generator labels its local origin and places it beside that section. Do not relabel shared guidance or source metadata as conversation-local.
@@ -58,6 +70,20 @@ python <Workflow>/tools/assignment.py check work/<task>/contexts/<context>/write
 The checker establishes structure and identity, not authority, clear titles, pointer brevity/usefulness, whether an explanation is necessary, source sufficiency, or scientific correctness. Main-agent instructions govern those judgments and future behavioral cases must assess them. Keep IDs, digests, technical anchors, source-selection reasoning and readiness outside default writer reading. Do not mark an issue nonblocking just to pass.
 
 The writer reports usability problems only on receipt. [context-request.md](context-request.md) describes escalation; [preparation.md](preparation.md) is for management. Evaluator assignments still require a fixed candidate, real profile and explicit allowed-source set; the writer generator does not apply to them.
+
+## Writer dispatch and receipt
+
+Use [execution.md](execution.md) as the compact management-only dispatch/return record. The main agent supplies a fresh writer with the assignment path and working workspace, without the main conversation, and records the actual worker ID. Existing writer instructions and return requirements apply. Runtime dispatch uses the available agent interface; these templates do not implement a programmatic orchestrator.
+
+After actual completion, run the read-only return check:
+
+```powershell
+python <Workflow>/tools/assignment.py check-return <record> --workspace <working-workspace>
+```
+
+This command supports format 0.6 only. It requires the assigned nonempty UTF-8 file, a generated brief matching the structured assignment and no declared management blocker, then returns the workspace-relative file path and canonical assignment, brief and manuscript digests. The main agent compares the assignment/brief digests with those recorded at dispatch; checking against the current assignment alone does not prove that the dispatched assignment is unchanged. It does not change task/candidate records or establish source identity, scope compliance, manuscript/report separation or writing quality. The main agent performs the separate receipt checks in its procedure and records their results. Missing source reports, partial work or a reported blocking scientific conflict are not successful returns even when a file exists.
+
+Keep the existing `check` for pre-dispatch readiness: it still requires an unused output destination. Do not rebuild an executed assignment or remove the return file to make it pass. Preserve failed returns. The main agent records a new unreviewed writer-output candidate only after receipt passes, then stops pending evaluation. No review or acceptance is implied.
 
 ## Candidate
 

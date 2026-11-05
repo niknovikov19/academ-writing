@@ -1,5 +1,6 @@
-"""Render/check writer assignments. Standard library only; never dispatch agents."""
+"""Render/check assignments and returned files; never dispatch agents or grade text."""
 import argparse
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -25,6 +26,11 @@ def load(path):
             result[key] = value
         return result
     return json.loads(Path(path).read_text(encoding="utf-8"), object_pairs_hook=unique)
+
+
+def text_digest(text):
+    canonical = text.replace("\r\n", "\n").replace("\r", "\n")
+    return hashlib.sha256(canonical.encode("utf-8")).hexdigest()
 
 
 def nonempty(value):
@@ -116,7 +122,7 @@ def blocked(record):
     return any(issue["blocks_work"] for issue in record["management"]["issues"])
 
 
-def validate(record, root):
+def validate(record, root, returned=False):
     """Structural/file checks, independent of manager-declared completeness."""
     root = Path(root).resolve()
     rules = load(REQUIREMENTS)
@@ -164,6 +170,7 @@ def validate(record, root):
     missing = set(rules["mandatory_instructions"]) - core
     require(not missing, "Missing mandatory instruction links: " + ", ".join(sorted(missing)))
     current = record["record_version"] == "0.6"
+    require(not returned or current, "Return checking requires assignment format 0.6")
     fields(record["output"], ["deliverable", "destination", "report"] + ([] if current else ["mode"]), "Output")
     output = record["output"]
     require(nonempty(output["deliverable"]), "Describe the expected output")
@@ -172,7 +179,13 @@ def validate(record, root):
         require(output["mode"] in ("separate_candidate", "in_place"), "Invalid writer output mode")
     destination = local(work_root, output["destination"])
     if current or output["mode"] == "separate_candidate":
-        require(destination not in inputs and not destination.exists(), "Separate candidate destination would overwrite existing material")
+        require(destination not in inputs, "Separate candidate destination would overwrite existing material")
+        if returned:
+            require(destination.is_file(), "Assigned return file is missing or is not a file")
+            require(not any(destination.samefile(path) for path in inputs),
+                    "Returned file collides with source material")
+        else:
+            require(not destination.exists(), "Separate candidate destination would overwrite existing material")
     else:
         require(destination == local(root, record["target"]["path"]), "In-place destination must match target")
     fields(record["management"], ["issues"], "Management-only preparation state")
@@ -240,13 +253,14 @@ def render(record, root, brief):
 
 
 def process(command, record_path, root):
+    require(command in ("build", "check", "check-return"), "Unknown assignment command")
     root = Path(root).resolve()
     record_path = Path(record_path).resolve()
     require(root in record_path.parents, "Assignment record must be in workspace")
     brief = record_path.with_name("assignment.md")
     require(record_path != brief, "Input record cannot be assignment.md")
     require(not brief.is_symlink(), "Generated brief cannot be a symbolic link")
-    record = validate(load(record_path), root)
+    record = validate(load(record_path), root, returned=command == "check-return")
     materials, work_root = roots(record, root)
     # Never overwrite a referenced source through the generated presentation.
     refs = [(materials, record["target"]["path"])] + [
@@ -261,14 +275,27 @@ def process(command, record_path, root):
         require(brief.is_file() and brief.read_text(encoding="utf-8") == expected,
                 "Generated brief missing or stale; rebuild from the structured assignment")
         require(not blocked(record), "Handoff blocked by unresolved management issues")
-    return {"brief": str(brief), "mechanically_complete": True,
-            "handoff_blocked": blocked(record),
-            "scientific_sufficiency": "not assessed", "remote_source_availability": "not checked"}
+    result = {"brief": str(brief), "mechanically_complete": True,
+              "assignment_sha256_lf": text_digest(record_path.read_text(encoding="utf-8")),
+              "brief_sha256_lf": text_digest(expected),
+              "handoff_blocked": blocked(record),
+              "scientific_sufficiency": "not assessed", "remote_source_availability": "not checked"}
+    if command == "check-return":
+        destination = local(work_root, record["output"]["destination"])
+        try:
+            text = destination.read_bytes().decode("utf-8")
+        except UnicodeError as error:
+            raise AssignmentError("Returned manuscript must be UTF-8 text") from error
+        require(nonempty(text), "Returned manuscript is empty")
+        result.update({"return_file": destination.relative_to(root).as_posix(),
+                       "content_sha256_lf": text_digest(text),
+                       "return_checks": "file and assignment structure only; not source identity, scope or writing quality"})
+    return result
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=("build", "check"))
+    parser.add_argument("command", choices=("build", "check", "check-return"))
     parser.add_argument("record", type=Path)
     parser.add_argument("--workspace", type=Path, required=True)
     args = parser.parse_args()

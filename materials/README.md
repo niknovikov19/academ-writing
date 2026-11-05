@@ -1,6 +1,6 @@
 # Prototype manuscript materials
 
-[paper-project-v1/project/manuscript/](paper-project-v1/project/manuscript/README.md) contains the existing curated manuscript collection: statements, annotations, paragraph plans, terminology and Results extracts. No prototype passage or author request has been selected yet.
+[paper-project-v1/project/manuscript/](paper-project-v1/project/manuscript/README.md) contains the existing curated manuscript collection: statements, annotations, paragraph plans, terminology and Results extracts. The author selected the Section 2 statements for the [prototype task](../plans/minimal-prototype.md#agreed-prototype-task).
 
 The fixture moved unchanged from `tests/fixtures/paper-project-v1/`. Its manifest, registry, source text and provenance records retain their original bytes. Original paths inside provenance records describe the earlier layout; they were not rewritten. See the [relocation table](../_legacy/README.md#relocated-paths) if an original source is needed for an explicitly requested investigation.
 

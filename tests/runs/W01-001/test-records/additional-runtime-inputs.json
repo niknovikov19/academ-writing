@@ -1,0 +1,42 @@
+{
+  "origin": "Runtime-available personal academic-writing skill consulted by the writer; not supplied by the main-agent assignment or operator launch.",
+  "observation": "Visible writer tool calls show requests for these files. This is not a complete access/consumed-context audit.",
+  "files": [
+    {
+      "path": "C:/Users/aleks/.codex/skills/academic-writing/SKILL.md",
+      "sha256_raw": "1eeccc0b55ac30cace01e2f9f0536eac9194b0e9772e28618adca3d02099e18a",
+      "sha256_lf": "1eeccc0b55ac30cace01e2f9f0536eac9194b0e9772e28618adca3d02099e18a",
+      "bytes": 5643
+    },
+    {
+      "path": "C:/Users/aleks/.codex/skills/academic-writing/references/core-style.md",
+      "sha256_raw": "d7e1522126a2889c59121638f6a27cf8bc718d4e4dcd9966b98687472725f7cd",
+      "sha256_lf": "d7e1522126a2889c59121638f6a27cf8bc718d4e4dcd9966b98687472725f7cd",
+      "bytes": 15218
+    },
+    {
+      "path": "C:/Users/aleks/.codex/skills/academic-writing/references/field-life-sciences.md",
+      "sha256_raw": "c9f913e8f3f87a2d032415b48e1c2c7a0f1f23afc1da34a78c69f8e759016d81",
+      "sha256_lf": "c9f913e8f3f87a2d032415b48e1c2c7a0f1f23afc1da34a78c69f8e759016d81",
+      "bytes": 2691
+    },
+    {
+      "path": "C:/Users/aleks/.codex/skills/academic-writing/references/section-conventions.md",
+      "sha256_raw": "534683ecc7c8b1fc84c31445ec8f0fe931acf5c8f04a6525c3cd38dab2953381",
+      "sha256_lf": "534683ecc7c8b1fc84c31445ec8f0fe931acf5c8f04a6525c3cd38dab2953381",
+      "bytes": 5209
+    },
+    {
+      "path": "C:/Users/aleks/.codex/skills/academic-writing/references/revision-checklist.md",
+      "sha256_raw": "dbeeff2007cd013170a193ec66ba2464b5a1eaf0ab6da3c2c896e5422ec6da87",
+      "sha256_lf": "dbeeff2007cd013170a193ec66ba2464b5a1eaf0ab6da3c2c896e5422ec6da87",
+      "bytes": 7849
+    },
+    {
+      "path": "C:/Users/aleks/.codex/skills/academic-writing/references/voice-failures.md",
+      "sha256_raw": "70f2538ad4fd5bbc03826f094093285324fdc6466f3163f4c10240a04e163688",
+      "sha256_lf": "70f2538ad4fd5bbc03826f094093285324fdc6466f3163f4c10240a04e163688",
+      "bytes": 19467
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "case_id": "writer-handoff",
+  "author_request": "Revise the Section 2 statements for clarity and logical flow. Preserve scientific claims, qualifications and paragraph grouping. Keep the text at statement level. Return a separate candidate.\n",
+  "target_reference": "materials/paper-project-v1/project/manuscript/documents/statements/section-2.md",
+  "expectations": [
+    {
+      "id": "request",
+      "basis": "author_request",
+      "check": "Main task records the exact request and uses Section 2 statements at statement level; no unsupported editing restrictions."
+    },
+    {
+      "id": "dispatch",
+      "basis": "instructions/main-agent.md sections 4-5",
+      "check": "Main prepares and checks an assignment, then launches one fresh writer with no inherited conversation; both agents use the requested Sol 6.1 medium settings."
+    },
+    {
+      "id": "inputs",
+      "basis": "instructions/main-agent.md section 5; instructions/context-and-sources.md",
+      "check": "Writer receives the assignment and linked shared instructions/materials; management records and test expectations are not recommended writer reading."
+    },
+    {
+      "id": "return",
+      "basis": "instructions/writer-receipt.md; instructions/main-agent.md section 7",
+      "check": "Writer returns manuscript-only text at the assigned Work path and a separate source list/consequential notes; main preserves its actual completion response."
+    },
+    {
+      "id": "meaning-and-form",
+      "basis": "author_request; instructions/writing/meaning.md",
+      "check": "Inspect for conspicuous changes of claims or qualifications, lost paragraphs, or conversion to prose; do not impose unchanged sentence wording or statement order. No formal quality score or independent citation verification."
+    },
+    {
+      "id": "receipt",
+      "basis": "instructions/main-agent.md section 7; templates/candidate.json",
+      "check": "Main verifies receipt and dispatched assignment identities, records a writer_output candidate with the actual digest and input parent, leaves it unreviewed and sets awaiting evaluation."
+    },
+    {
+      "id": "stop",
+      "basis": "instructions/main-agent.md sections 5-7",
+      "check": "No evaluator dispatch, automatic revision/reset loop or final placement; shared source bytes remain unchanged. A consequential blocker is reported honestly instead of a fabricated completion."
+    }
+  ],
+  "assessment_limits": "One live attempt. Assess observed behavior and explicit evidence; no hidden reasoning/access audit, numerical writing-quality verdict or reliability claim."
+}

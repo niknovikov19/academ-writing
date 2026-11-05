@@ -1,0 +1,87 @@
+{
+  "main": {
+    "session": {
+      "id": "01a1a929-2612-7fc1-97bc-7fb01cb60785",
+      "agent_path": "/root/w01_001_main",
+      "source": {
+        "subagent": {
+          "thread_spawn": {
+            "parent_thread_id": "01a1995b-55a5-7d12-bd7c-2742937645cc",
+            "depth": 1,
+            "agent_path": "/root/w01_001_main",
+            "agent_nickname": "Einstein",
+            "agent_role": null
+          }
+        }
+      },
+      "cwd": "D:\\WORK\\Salvador\\repo\\writing",
+      "model_provider": "openai"
+    },
+    "runtime_settings": [
+      {
+        "source_line": 10,
+        "model": "gpt-6.1-sol",
+        "effort": "medium"
+      }
+    ],
+    "captured_items": 65,
+    "tool_calls": {
+      "exec": 14,
+      "send_message": 6,
+      "wait": 4,
+      "spawn_agent": 1,
+      "wait_agent": 7
+    },
+    "tool_truncation_source_lines": [
+      37,
+      44
+    ],
+    "spawn_calls": [
+      {
+        "source_line": 108,
+        "task_name": "writer",
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium",
+        "fork_turns": "none"
+      }
+    ],
+    "api_turns_truncated": true
+  },
+  "writer": {
+    "session": {
+      "id": "01a1a92c-e3dd-7cb0-928a-cbf2661fa776",
+      "agent_path": "/root/w01_001_main/writer",
+      "source": {
+        "subagent": {
+          "thread_spawn": {
+            "parent_thread_id": "01a1a929-2612-7fc1-97bc-7fb01cb60785",
+            "depth": 2,
+            "agent_path": "/root/w01_001_main/writer",
+            "agent_nickname": "Hilbert",
+            "agent_role": null
+          }
+        }
+      },
+      "cwd": "D:\\WORK\\Salvador\\repo\\writing",
+      "model_provider": "openai"
+    },
+    "runtime_settings": [
+      {
+        "source_line": 10,
+        "model": "gpt-6.1-sol",
+        "effort": "medium"
+      }
+    ],
+    "captured_items": 23,
+    "tool_calls": {
+      "exec": 9,
+      "send_message": 2
+    },
+    "tool_truncation_source_lines": [
+      32,
+      39
+    ],
+    "spawn_calls": [],
+    "api_turns_truncated": true
+  }
+}
