@@ -1,0 +1,216 @@
+{
+  "general-writing": {
+    "assignment": "work/E02-002/contexts/general-writing/assignment.md",
+    "assignment_sha256_lf": "28b6e7b63aec5c807d715297e6b7e083a6fd81d2a14e9fc6a47709c3f1b32271",
+    "context": "work/E02-002/contexts/general-writing/context.json",
+    "context_sha256_lf": "c8cff17ec529832de3ee198de313030b3f32cc0c621bfff3faf20a46893567c1",
+    "profile_sha256_lf": "ca5df1e305d1f8e24a95b5cd61cb78ba33ac7bbb62175e4ff1cabf88da7cdf4e",
+    "candidate_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+    "original_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+    "allowed_sources": [
+      {
+        "source_id": "evaluator",
+        "span": "whole file"
+      },
+      {
+        "source_id": "development-levels",
+        "span": "whole file"
+      },
+      {
+        "source_id": "assignment-boundary",
+        "span": "whole file"
+      },
+      {
+        "source_id": "evaluator-sources",
+        "span": "whole file"
+      },
+      {
+        "source_id": "review-skeleton",
+        "span": "whole file"
+      },
+      {
+        "source_id": "review-contract",
+        "span": "Review section, from \"## Review\" through end of file"
+      },
+      {
+        "source_id": "evaluation-profiles",
+        "span": "whole file"
+      },
+      {
+        "source_id": "prototype-scoring",
+        "span": "whole file"
+      },
+      {
+        "source_id": "general-writing",
+        "span": "whole file"
+      },
+      {
+        "source_id": "writing-rules",
+        "span": "whole file"
+      },
+      {
+        "source_id": "E02-002-fixed-section-2-statements-v02",
+        "span": "whole file"
+      },
+      {
+        "source_id": "comparison-original",
+        "span": "whole file"
+      },
+      {
+        "source_id": "section-1",
+        "span": "whole file"
+      },
+      {
+        "source_id": "section-2-annotations",
+        "span": "whole file"
+      },
+      {
+        "source_id": "terminology-model",
+        "span": "whole file"
+      },
+      {
+        "source_id": "terminology-wm",
+        "span": "whole file"
+      },
+      {
+        "source_id": "results-2-3",
+        "span": "whole file"
+      },
+      {
+        "source_id": "results-2-4",
+        "span": "whole file"
+      },
+      {
+        "source_id": "discussion-logic",
+        "span": "Section \"## Governing paper-level logic\" through immediately before \"## 1. Frequency-dependent mean-rate shifts\""
+      }
+    ],
+    "review_path": "work/E02-002/outputs/evaluators/general-writing/section-2-statements-v02-review.json",
+    "source_identities_valid": true,
+    "review_destination_unused": true,
+    "content_review": "Assessment-only opening; exact quoted writing request; no later directions needed; permitted dependencies and explicit narrow boundaries; no writer rationale/old verdicts/management narrative",
+    "worker_id": "/root/e02_002_main/general_evaluator",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "medium",
+    "fork_turns": "none",
+    "other_runtime_settings": "unavailable",
+    "exact_launch": "Act as the evaluator. Read the Markdown assignment at D:/WORK/Salvador/repo/writing/tests/runs/E02-002/workspace/work/E02-002/contexts/general-writing/assignment.md. Use D:/WORK/Salvador/repo/writing/tests/runs/E02-002/workspace as the working directory for your file tools. The assignment identifies the fixed target, comparison source, permitted manuscript context, shared evaluation profile and evaluator instructions. Read those files within the listed reading boundaries. Write the JSON review to the destination in the assignment's Return section, using its linked review skeleton and Review field contract. Request missing material through the main agent. Do not edit manuscript files or workflow records.",
+    "exact_followups": [
+      "For the review's evaluator_id, use the actual worker identifier /root/e02_002_main/general_evaluator."
+    ],
+    "task_sha256_lf_before_launch": "a5dee7df46957f91f47f35f4d8b6001e0697ea6e428309f892436f30a43b6b97",
+    "candidate_binding_sha256_lf": "15c87de3a2c93974d11b0165b0e8720eecec7ba0ca60da701fd2a8ad5abdf3c2",
+    "input_binding_sha256_lf": "3e1494061b7097ff83dfbf98901887da0de34124f98077b6260ff0723fb1981c",
+    "source_manifest_sha256_lf": "25f23a4e3ae1af81dfae3ca8273c286b8119854b9792cb4fdbedb2469b381ebe",
+    "identity_recheck_valid": true
+  },
+  "discussion-structure": {
+    "assignment": "work/E02-002/contexts/discussion-structure/assignment.md",
+    "assignment_sha256_lf": "ee51e773fa4f7a3c62441fc1e754a13c82bb53522d53b53e218e2a1668ab920b",
+    "context": "work/E02-002/contexts/discussion-structure/context.json",
+    "context_sha256_lf": "87a99928d4d956b5f1c517b77bca77e0342899a33d260da898b219e1707bdc61",
+    "profile_sha256_lf": "e003d4ef245b506ba1f0e84f41c7bee24b6cd000de58492178684c73457e688e",
+    "candidate_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+    "original_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+    "allowed_sources": [
+      {
+        "source_id": "evaluator",
+        "span": "whole file"
+      },
+      {
+        "source_id": "development-levels",
+        "span": "whole file"
+      },
+      {
+        "source_id": "assignment-boundary",
+        "span": "whole file"
+      },
+      {
+        "source_id": "evaluator-sources",
+        "span": "whole file"
+      },
+      {
+        "source_id": "review-skeleton",
+        "span": "whole file"
+      },
+      {
+        "source_id": "review-contract",
+        "span": "Review section, from \"## Review\" through end of file"
+      },
+      {
+        "source_id": "evaluation-profiles",
+        "span": "whole file"
+      },
+      {
+        "source_id": "prototype-scoring",
+        "span": "whole file"
+      },
+      {
+        "source_id": "discussion-structure",
+        "span": "whole file"
+      },
+      {
+        "source_id": "paper-architecture",
+        "span": "whole file"
+      },
+      {
+        "source_id": "paper-architecture-discussion",
+        "span": "whole file"
+      },
+      {
+        "source_id": "E02-002-fixed-section-2-statements-v02",
+        "span": "whole file"
+      },
+      {
+        "source_id": "comparison-original",
+        "span": "whole file"
+      },
+      {
+        "source_id": "section-1",
+        "span": "whole file"
+      },
+      {
+        "source_id": "section-2-annotations",
+        "span": "whole file"
+      },
+      {
+        "source_id": "terminology-model",
+        "span": "whole file"
+      },
+      {
+        "source_id": "terminology-wm",
+        "span": "whole file"
+      },
+      {
+        "source_id": "results-2-3",
+        "span": "whole file"
+      },
+      {
+        "source_id": "results-2-4",
+        "span": "whole file"
+      },
+      {
+        "source_id": "discussion-logic",
+        "span": "Section \"## Governing paper-level logic\" through immediately before \"## 1. Frequency-dependent mean-rate shifts\""
+      }
+    ],
+    "review_path": "work/E02-002/outputs/evaluators/discussion-structure/section-2-statements-v02-review.json",
+    "source_identities_valid": true,
+    "review_destination_unused": true,
+    "content_review": "Assessment-only opening; exact quoted writing request; no later directions needed; permitted dependencies and explicit narrow boundaries; no writer rationale/old verdicts/management narrative",
+    "worker_id": "/root/e02_002_main/discussion_evaluator",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "medium",
+    "fork_turns": "none",
+    "other_runtime_settings": "unavailable",
+    "exact_launch": "Act as the evaluator. Read the Markdown assignment at D:/WORK/Salvador/repo/writing/tests/runs/E02-002/workspace/work/E02-002/contexts/discussion-structure/assignment.md. Use D:/WORK/Salvador/repo/writing/tests/runs/E02-002/workspace as the working directory for your file tools. The assignment identifies the fixed target, comparison source, permitted manuscript context, shared evaluation profile and evaluator instructions. Read those files within the listed reading boundaries. Write the JSON review to the destination in the assignment's Return section, using its linked review skeleton and Review field contract. Request missing material through the main agent. Do not edit manuscript files or workflow records.",
+    "exact_followups": [
+      "For the review's evaluator_id, use the actual worker identifier /root/e02_002_main/discussion_evaluator."
+    ],
+    "task_sha256_lf_before_launch": "a5dee7df46957f91f47f35f4d8b6001e0697ea6e428309f892436f30a43b6b97",
+    "candidate_binding_sha256_lf": "15c87de3a2c93974d11b0165b0e8720eecec7ba0ca60da701fd2a8ad5abdf3c2",
+    "input_binding_sha256_lf": "3e1494061b7097ff83dfbf98901887da0de34124f98077b6260ff0723fb1981c",
+    "source_manifest_sha256_lf": "25f23a4e3ae1af81dfae3ca8273c286b8119854b9792cb4fdbedb2469b381ebe",
+    "identity_recheck_valid": true
+  }
+}

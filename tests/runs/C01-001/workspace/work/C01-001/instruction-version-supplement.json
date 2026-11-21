@@ -1,0 +1,41 @@
+{
+  "writer_guidance_versions": [
+    {
+      "module_id": "development-levels",
+      "version": "0.1",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014"
+    },
+    {
+      "module_id": "assignment-boundary",
+      "version": "0.2",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217"
+    },
+    {
+      "module_id": "writer-receipt",
+      "version": "0.4",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\writer-receipt.md",
+      "content_sha256_lf": "60555dc9f45ea1485e98b85c1211a93badd67fb53332e00f9930aa5caa3a2303"
+    },
+    {
+      "module_id": "writing/meaning",
+      "version": "0.2",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\writing\\meaning.md",
+      "content_sha256_lf": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5"
+    },
+    {
+      "module_id": "writing/flow",
+      "version": "0.2",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\writing\\flow.md",
+      "content_sha256_lf": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082"
+    },
+    {
+      "module_id": "writing/expression",
+      "version": "0.2",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\writing\\expression.md",
+      "content_sha256_lf": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc"
+    }
+  ],
+  "note": "Explicit versions supplement immutable contexts whose version label is current; digests provide exact identity."
+}

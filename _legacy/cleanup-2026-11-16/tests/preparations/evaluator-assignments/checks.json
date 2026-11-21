@@ -1,0 +1,28 @@
+{
+  "kind": "assignment preparation checks, not an evaluation",
+  "profiles": [
+    {
+      "profile": "general-writing",
+      "assignment_sha256_lf": "b71572bfe8c6a9b25c075d919c49c9e5cb606eaee7207b091da32fee69fcbd87",
+      "context_sha256_lf": "c6dffc946f77d3570a4e332bd3172296ab04a86d71eb65eb31a84f6726b927c4",
+      "checks": "assessment-only opening; exact quoted requests; no trial-management text; paths; source digests; allowed-source agreement; profile dependencies; skeleton and field contract; unused review path",
+      "result": "passed"
+    },
+    {
+      "profile": "discussion-structure",
+      "assignment_sha256_lf": "a8d1cef14ddcde44cf0e2e83ef585b3df6186df1b67594f85d8111dc94bb92c3",
+      "context_sha256_lf": "6a75484f3e30d2a02014ff9e9d5efbdc41dbf5efe9dbc6debe1f7665d7392dea",
+      "checks": "assessment-only opening; exact quoted requests; no trial-management text; paths; source digests; allowed-source agreement; profile dependencies; skeleton and field contract; unused review path",
+      "result": "passed"
+    }
+  ],
+  "P01_workspace_files_unchanged": 43,
+  "evaluators_launched": 0,
+  "reviews_created": 0,
+  "manual_assessment": {
+    "role_separation": "Current instructions request assessment; the writing imperative appears only in a labeled quotation.",
+    "relevance": "Approval history, runtime settings, orchestration and observation directions excluded; citation clarification retained.",
+    "scope": "Same profiles, manuscript source selection and scientific scope as P01; only the Review section of the field contract is assigned.",
+    "limitations": "Examples prepared directly by repository agent; no evidence yet that a fresh main agent consistently produces this format."
+  }
+}

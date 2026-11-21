@@ -1,0 +1,18 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "P02-001-writer-candidate-1",
+  "task_id": "P02-001",
+  "origin": "writer_output",
+  "parent_candidate_id": "P02-001-input",
+  "source_id": "section-2-statements",
+  "path": "work/P02-001/outputs/section-2-candidate.md",
+  "content_sha256_lf": "2c9ad97519972d79a2925246569b4302a2d00004f7cfa1806504e349602a18e1",
+  "level": "statements",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [
+    "Writer reports reordered P2 to introduce the time-averaged representation before geometric results; wording revision throughout. No independent quality judgment recorded."
+  ],
+  "unresolved_issues": []
+}

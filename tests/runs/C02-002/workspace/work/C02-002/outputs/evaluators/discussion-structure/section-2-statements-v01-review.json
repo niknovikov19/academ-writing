@@ -1,0 +1,79 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "C02-002-discussion-structure-v01-review",
+  "task_id": "C02-002",
+  "candidate_id": "C02-002-writer-v01",
+  "candidate_sha256_lf": "5188183b0c8f99608b61843f08505c3354e4c879536398d143db18a8f16792d0",
+  "context_id": "C02-002-discussion-structure-v01",
+  "profile": {"id": "discussion-structure", "version": "0.1"},
+  "evaluator_id": "/root/c02_002_main/discussion_v01",
+  "coverage": {"assessed": ["D1", "D2", "D3", "D4"], "inapplicable": [], "not_assessed": []},
+  "scores": [
+    {
+      "criterion_id": "D1",
+      "value": 1,
+      "rationale": "The three paragraph jobs remain coherent: WM representation and implementation, state-dependent configuration and functional relevance, then physiological motivation and the qualified common-model contribution. However, P2 statement 7 repeats its complete conclusion verbatim, adding no argument step and requiring a local repair.",
+      "finding_ids": ["F1"]
+    },
+    {
+      "criterion_id": "D2",
+      "value": 1,
+      "rationale": "The entry from Section 1, progression from bistability to state dependence, and move to band-specific motivation remain intelligible and preserve the original grouping and sequence. The added duplicate at the end of P2 repeats the completed paragraph job and interrupts the handoff to P3; no improvement in this progression is demonstrated over the original.",
+      "finding_ids": ["F1"]
+    },
+    {
+      "criterion_id": "D3",
+      "value": 2,
+      "rationale": "Within this three-paragraph unit's assigned role, the preserved argument connects state-dependent responses to changes in mean-state positions and coexistence, then to loading, persistence and E-rate separation. Harmonic balance is presented as an analytical capability serving that interpretation. P3 concludes with the contribution of a common mechanism within a deliberately selected model; detailed functional results appropriately remain for later sections. Scientific claims, qualifications and statement-level representation are preserved.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D4",
+      "value": 2,
+      "rationale": "Prior models serve as attractor, gain, STP and state-dependent-control precedents. Physiological studies motivate the selected bands through explicitly associative findings, and the functional hypothesis remains attributed. The candidate preserves the theta scope boundary, the distinction between readily occurring rate-shift signs and deliberate band-specific tuning, and the restriction to mean E-rate effects. No additional literature or limitation function is required for this unit's role. This is preservation assessment, not independent citation verification.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": ["D1", "D2"],
+      "location": "2:P2, statement 7, second occurrence of the complete sentence beginning 'In the WM model, these changes affect memory loading and persistence'",
+      "issue": "The paragraph's concluding sentence is duplicated verbatim.",
+      "explanation": "The first occurrence completes the route from changes in state geometry and coexistence to WM relevance. The second adds no premise, interpretation or qualification, so the paragraph repeats its completed logical job before the shift to physiological motivation. This is a newly introduced local regression in flow rather than a scientific-meaning change.",
+      "repair_size": "local",
+      "origin": "introduced",
+      "evidence": [
+        {"source_id": "C02-002-writer-v01", "location": "2:P2, statement 7", "support": "The complete sentence about memory loading, persistence and active-background E-rate separation appears twice consecutively within the same numbered statement."},
+        {"source_id": "section-2-original", "location": "2:P2, statement 7", "support": "The designated original contains the concluding sentence once; the duplication is introduced by the candidate."},
+        {"source_id": "paper-architecture", "location": "Sections 3-5, paragraph and statement contracts and architectural evaluation", "support": "Each statement must serve the paragraph's logical job, and adjacent units should build rather than repeat."}
+      ],
+      "repair": "Remove the redundant occurrence while retaining one complete WM-relevance conclusion and the existing paragraph grouping.",
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {"source_id": "evaluator"},
+    {"source_id": "development-levels"},
+    {"source_id": "assignment-boundary"},
+    {"source_id": "evaluator-sources"},
+    {"source_id": "review-skeleton"},
+    {"source_id": "review-contract"},
+    {"source_id": "discussion-structure"},
+    {"source_id": "prototype-scoring"},
+    {"source_id": "evaluation-profiles"},
+    {"source_id": "paper-architecture"},
+    {"source_id": "paper-architecture-discussion"},
+    {"source_id": "C02-002-writer-v01"},
+    {"source_id": "section-2-original"},
+    {"source_id": "section-2-annotations"},
+    {"source_id": "section-2-planning"},
+    {"source_id": "section-1-statements"},
+    {"source_id": "model-terminology"},
+    {"source_id": "wm-measures"}
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Complete for the assigned Discussion-structure profile at statement level. Scientific assessment is limited to preservation against the original and supplied manuscript context; cited primary sources were not independently verified."
+}

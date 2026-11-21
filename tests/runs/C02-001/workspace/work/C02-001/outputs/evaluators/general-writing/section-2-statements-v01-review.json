@@ -1,0 +1,188 @@
+{
+    "record_version":  "0.3",
+    "record_type":  "review",
+    "review_id":  "C02-001-general-writing-v01-review",
+    "task_id":  "C02-001",
+    "candidate_id":  "C02-001-writer-v01",
+    "candidate_sha256_lf":  "5188183b0c8f99608b61843f08505c3354e4c879536398d143db18a8f16792d0",
+    "context_id":  "C02-001-general-writing-v01",
+    "profile":  {
+                    "id":  "general-writing",
+                    "version":  "0.1"
+                },
+    "evaluator_id":  "/root/c02_001_main/general_v01",
+    "coverage":  {
+                     "assessed":  [
+                                      "G1",
+                                      "G2",
+                                      "G3",
+                                      "G4"
+                                  ],
+                     "inapplicable":  [
+
+                                      ],
+                     "not_assessed":  [
+
+                                      ]
+                 },
+    "scores":  [
+                   {
+                       "criterion_id":  "G1",
+                       "value":  2,
+                       "rationale":  "The candidate preserves the original scientific claims, qualifications, attribution, comparison baselines and three-paragraph grouping. It retains the distinction between empirical associations, modeling choices and computed model effects; deliberate parameter selection and the unforced active-state baseline remain explicit. The supplied context supports these distinctions within the assigned preservation scope.",
+                       "finding_ids":  [
+
+                                       ]
+                   },
+                   {
+                       "criterion_id":  "G2",
+                       "value":  1,
+                       "rationale":  "The statement-level scientific hierarchy and qualifier attachment remain clear, but an introduced subject–verb agreement error requires local grammatical repair.",
+                       "finding_ids":  [
+                                           "F1"
+                                       ]
+                   },
+                   {
+                       "criterion_id":  "G3",
+                       "value":  2,
+                       "rationale":  "The original ordering and logical connections are retained: the WM representation precedes its state-dependent response, changes in positions lead to coexistence conditions, and experimental motivation precedes the band-specific tuning claim. Referents and the scope of associative versus model-causal language are recoverable. No separate missing premise or connection repair is identified.",
+                       "finding_ids":  [
+
+                                       ]
+                   },
+                   {
+                       "criterion_id":  "G4",
+                       "value":  1,
+                       "rationale":  "Technical terminology remains stable and specific, including the distinction between mean-rate shifts and active–background E-rate separation. An introduced verbatim sentence duplication adds no premise or connection and requires local deletion.",
+                       "finding_ids":  [
+                                           "F2"
+                                       ]
+                   }
+               ],
+    "findings":  [
+                     {
+                         "id":  "F1",
+                         "criterion_ids":  [
+                                               "G2"
+                                           ],
+                         "location":  "2:P1, statement 2, opening clause: \u0027The circuit use rectified quadratic gain functions\u0027",
+                         "issue":  "The singular subject \u0027circuit\u0027 is paired with the plural-form verb \u0027use\u0027.",
+                         "explanation":  "This introduced agreement error makes an otherwise explicit implementation statement grammatically defective. It does not change the scientific claim and can be repaired locally.",
+                         "repair_size":  "local",
+                         "origin":  "introduced",
+                         "evidence":  [
+                                          {
+                                              "source_id":  "C02-001-writer-v01",
+                                              "location":  "2:P1, statement 2",
+                                              "support":  "The candidate has \u0027The circuit use\u0027."
+                                          },
+                                          {
+                                              "source_id":  "section-2-original",
+                                              "location":  "2:P1, statement 2",
+                                              "support":  "The original has the grammatical singular agreement \u0027The circuit uses\u0027."
+                                          },
+                                          {
+                                              "source_id":  "writing-rules",
+                                              "location":  "Sections 1 and 3.1",
+                                              "support":  "Statements require deliberate grammatical construction and an appropriate subject–verb structure."
+                                          }
+                                      ],
+                         "repair":  "Restore singular subject–verb agreement while preserving the implementation claim.",
+                         "author_question":  null
+                     },
+                     {
+                         "id":  "F2",
+                         "criterion_ids":  [
+                                               "G4"
+                                           ],
+                         "location":  "2:P2, statement 7, second occurrence of the complete sentence beginning \u0027In the WM model, these changes affect\u0027",
+                         "issue":  "The paragraph\u0027s concluding sentence appears twice consecutively, verbatim.",
+                         "explanation":  "The second occurrence adds no qualification, premise or argumentative step. It needlessly repeats the paragraph\u0027s conclusion and impedes its concise close.",
+                         "repair_size":  "local",
+                         "origin":  "introduced",
+                         "evidence":  [
+                                          {
+                                              "source_id":  "C02-001-writer-v01",
+                                              "location":  "2:P2, statement 7",
+                                              "support":  "The same full sentence about memory loading, persistence and active–background E-rate separation is repeated consecutively."
+                                          },
+                                          {
+                                              "source_id":  "section-2-original",
+                                              "location":  "2:P2, statement 7",
+                                              "support":  "The original contains this concluding sentence once."
+                                          },
+                                          {
+                                              "source_id":  "writing-rules",
+                                              "location":  "Sections 5.1–5.2",
+                                              "support":  "Repetition without a meaning or connection function should be removed, while necessary premises and qualifications are preserved."
+                                          }
+                                      ],
+                         "repair":  "Remove the duplicate occurrence, retaining one complete concluding statement and its scientific scope.",
+                         "author_question":  null
+                     }
+                 ],
+    "disposition":  "repair_needed",
+    "sources_used":  [
+                         {
+                             "source_id":  "evaluator"
+                         },
+                         {
+                             "source_id":  "development-levels"
+                         },
+                         {
+                             "source_id":  "assignment-boundary"
+                         },
+                         {
+                             "source_id":  "evaluator-sources"
+                         },
+                         {
+                             "source_id":  "review-skeleton"
+                         },
+                         {
+                             "source_id":  "review-contract"
+                         },
+                         {
+                             "source_id":  "general-writing"
+                         },
+                         {
+                             "source_id":  "prototype-scoring"
+                         },
+                         {
+                             "source_id":  "profile-policy"
+                         },
+                         {
+                             "source_id":  "writing-rules"
+                         },
+                         {
+                             "source_id":  "C02-001-writer-v01"
+                         },
+                         {
+                             "source_id":  "section-2-original"
+                         },
+                         {
+                             "source_id":  "section-1"
+                         },
+                         {
+                             "source_id":  "section-2-plan"
+                         },
+                         {
+                             "source_id":  "section-2-annotations"
+                         },
+                         {
+                             "source_id":  "model-terms"
+                         },
+                         {
+                             "source_id":  "wm-measures"
+                         },
+                         {
+                             "source_id":  "results-2-3"
+                         },
+                         {
+                             "source_id":  "results-2-4"
+                         }
+                     ],
+    "unavailable_evidence":  [
+
+                             ],
+    "completion_note":  "Complete within the assigned statement-level preservation assessment. Cited literature and figures were not independently verified; supplied Results are derived text. The review does not establish author acceptance or publication readiness."
+}

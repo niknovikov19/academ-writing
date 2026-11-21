@@ -1,0 +1,61 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "C01-001-review-1-general-writing",
+  "task_id": "C01-001",
+  "candidate_id": "C01-001-candidate-01",
+  "candidate_sha256_lf": "888382accb4602a4684e600eb53037e342774f4fda67da3d4c02a93e0d3de0b1",
+  "context_id": "C01-001-eval-1-general-writing",
+  "profile": {"id": "general-writing", "version": "0.1"},
+  "evaluator_id": "/root/c01_001_main/eval_1_general",
+  "coverage": {"assessed": ["G1", "G2", "G3", "G4"], "inapplicable": [], "not_assessed": []},
+  "scores": [
+    {
+      "criterion_id": "G1",
+      "value": 2,
+      "rationale": "The revision preserves the original claims, qualifications, citations and three-paragraph grouping. P1 retains the attributed attractor representation, shared gain form and STP rationale without implying identical implementations. P2 retains conditional state dependence, the selected-circuit comparison, state separation and existence, and harmonic balance's capability; explicitly locating the geometry in the time-averaged representation improves its scientific scope. P3 retains associative empirical predicates, the attributed functional hypothesis, AB convention, theta boundary, parameter-choice breadth and deliberate band-specific tuning. The unforced active-state baseline and computational scope of the final contribution remain explicit. Assessment establishes preservation against the supplied original and manuscript context, not independent correctness of citations.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2",
+      "value": 2,
+      "rationale": "Subjects and verbs identify the classical representation, present implementation, prior models, observed associations and modeling choices distinctly. Splitting P1.3 separates the STP rationale from the selected geometric illustration without losing their relationship. P2.2 supplies the comparison baseline directly, and qualifiers attach clearly. Multi-sentence numbered steps remain suitable at statement level; they do not require final-prose sentence boundaries.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3",
+      "value": 2,
+      "rationale": "The sequence remains recoverable from the preceding section's forced-solution framework: P1 supplies WM interpretation and implementation before P2 develops operating-point dependence, geometric consequences and analytical capability. Local connections distinguish the prior-model precedent from the present circuit. P2.7's state-configuration reference summarizes the preceding position and coexistence changes. P3 introduces sinusoidal input and the motivating measurements before band grouping and tuning; 'In these experiments' clarifies the association's referent. Generic sign changes precede the specifically selected AB/gamma pattern, preserving the necessary premise and qualification.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G4",
+      "value": 2,
+      "rationale": "Terminology remains stable and compatible with the supplied definitions: rectified quadratic and power-law gains, STP, operating points, mean-rate shifts, AB and active-background E-rate separation. The time-averaged framing supports the use of 'states' for the geometric account rather than confusing their mean positions with full oscillatory regimes. Repetition of state names and measured quantities serves identity and connection. The revision removes some indirect framing while retaining all premises and qualifications; no wording requires repair at statement level.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [],
+  "disposition": "satisfactory",
+  "sources_used": [
+    {"source_id": "evaluator"},
+    {"source_id": "development-levels"},
+    {"source_id": "assignment-boundary"},
+    {"source_id": "evaluator-sources"},
+    {"source_id": "review-skeleton"},
+    {"source_id": "review-contract"},
+    {"source_id": "evaluation-profiles"},
+    {"source_id": "general-writing"},
+    {"source_id": "prototype-scoring"},
+    {"source_id": "writing-rules"},
+    {"source_id": "C01-001-candidate-01"},
+    {"source_id": "section-2-original"},
+    {"source_id": "section-1"},
+    {"source_id": "section-2-planning"},
+    {"source_id": "section-2-annotations"},
+    {"source_id": "model-terminology"},
+    {"source_id": "wm-measures"}
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "All four selected criteria assessed at statement level. Scientific assessment is limited to preservation against the original and supplied manuscript context; cited primary sources were not independently verified. This review does not establish author acceptance or publication readiness."
+}

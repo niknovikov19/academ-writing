@@ -1,0 +1,78 @@
+[
+  {
+    "agent_path": "/root/c02_002_writer",
+    "thread_id": "01a1e809-5db0-70d2-a2bb-1f0b462b6f7f",
+    "settings": [
+      {
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium"
+      },
+      {
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium"
+      }
+    ],
+    "event_count": 19,
+    "completion_count": 2
+  },
+  {
+    "agent_path": "/root/c02_002_main",
+    "thread_id": "01a1e80a-573a-7f10-ae73-8fffca820c84",
+    "settings": [
+      {
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium"
+      }
+    ],
+    "event_count": 124,
+    "completion_count": 1
+  },
+  {
+    "agent_path": "/root/c02_002_main/general_v01",
+    "thread_id": "01a1e80b-f5c1-7422-9689-ac28665b35e5",
+    "settings": [
+      {
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium"
+      }
+    ],
+    "event_count": 19,
+    "completion_count": 1
+  },
+  {
+    "agent_path": "/root/c02_002_main/discussion_v01",
+    "thread_id": "01a1e80c-0ca7-7012-9dca-b7c080b6d1c7",
+    "settings": [
+      {
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium"
+      }
+    ],
+    "event_count": 13,
+    "completion_count": 1
+  },
+  {
+    "agent_path": "/root/c02_002_main/general_v02",
+    "thread_id": "01a1e811-06ff-74e2-ab58-9160946d3307",
+    "settings": [
+      {
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium"
+      }
+    ],
+    "event_count": 21,
+    "completion_count": 1
+  },
+  {
+    "agent_path": "/root/c02_002_main/discussion_v02",
+    "thread_id": "01a1e811-1f94-7fd2-bb71-cf6fd60fcb7f",
+    "settings": [
+      {
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium"
+      }
+    ],
+    "event_count": 20,
+    "completion_count": 1
+  }
+]

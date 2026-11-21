@@ -7,5 +7,6 @@
 - Ask the author only about consequential unresolved design choices. Do not reopen settled policies or invent interview questions to fill a plan.
 - Read/write management records as explicit UTF-8; use the shared JSON helpers and check saved task markers after updates.
 - Follow the short plans linked from `README.md`. Do not routinely read `_legacy/` or update `_postpone/`.
+- Keep the current test and its setup/results in `tests/runs/` while author review is pending. Move runs to `_legacy/` after review is finished and they are no longer needed for current work. Superseded documents and unused examples also belong in `_legacy/`. Active documentation describes current behavior and remaining work, not a running history.
 
 These notes guide repository development; they are not manuscript-writing instructions.

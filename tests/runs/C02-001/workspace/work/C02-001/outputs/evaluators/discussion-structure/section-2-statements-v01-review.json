@@ -1,0 +1,81 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "C02-001-discussion-structure-v01-review",
+  "task_id": "C02-001",
+  "candidate_id": "C02-001-writer-v01",
+  "candidate_sha256_lf": "5188183b0c8f99608b61843f08505c3354e4c879536398d143db18a8f16792d0",
+  "context_id": "C02-001-discussion-structure-v01",
+  "profile": {"id": "discussion-structure", "version": "0.1"},
+  "evaluator_id": "/root/c02_001_main/discussion_v01",
+  "coverage": {"assessed": ["D1", "D2", "D3", "D4"], "inapplicable": [], "not_assessed": []},
+  "scores": [
+    {
+      "criterion_id": "D1",
+      "value": 1,
+      "rationale": "Each paragraph retains a coherent job: establish the WM representation and implementation, interpret state-dependent geometry, and motivate the selected bands and common-model contribution. P2 reaches a supported functional conclusion, but repeats that conclusion verbatim within its final statement. Removing the duplicate is a local repair; the paragraph argument does not require rebuilding.",
+      "finding_ids": ["DS-01"]
+    },
+    {
+      "criterion_id": "D2",
+      "value": 2,
+      "rationale": "The three-paragraph sequence preserves the original grouping and progression. Section 1's forced-state geometry leads into the WM correspondence, then state-dependent positions and coexistence, then the physiological motivation and qualified contribution of the selected response pattern. The sequence provides the stated bridge toward later loading/persistence and E-rate-separation discussion without requiring those later sections' detailed results here.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D3",
+      "value": 2,
+      "rationale": "The passage explains why the implementation matters for bistability, connects state-dependent responses to changes in state separation and existence, and states the WM relevance of that geometry. Harmonic balance is presented as enabling this interpretation rather than as a detached method description. P3 concludes with the bounded contribution of accounting for several WM effects through a common mean-rate-shift mechanism. These scientific claims and qualifications are preserved against the original at statement level.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D4",
+      "value": 2,
+      "rationale": "Literature serves identifiable roles: attractor and implementation precedents in P1, prior computational control in P2, and experimental motivation plus an attributed functional hypothesis in P3. Observational power-rate associations remain distinct from imposed input effects. Deliberately selected parameters, AB grouping, and exclusion of theta retain their qualifications. No claim of independent citation verification is made; attribution and preservation are satisfactory within the assigned comparison scope.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "DS-01",
+      "criterion_ids": ["D1"],
+      "location": "C02-001-writer-v01, 2:P2 statement 7, line 19",
+      "issue": "The paragraph's closing interpretive statement is duplicated verbatim.",
+      "explanation": "The second occurrence of 'In the WM model, these changes affect memory loading and persistence as well as the active–background E-rate separation' performs exactly the same conclusion job as the first. It adds no premise, qualification or implication and needlessly repeats the paragraph's final logical step. The original contains one occurrence, so the redundancy is introduced by this candidate.",
+      "repair_size": "local",
+      "origin": "introduced",
+      "evidence": [
+        {"source_id": "C02-001-writer-v01", "location": "2:P2 statement 7, line 19", "support": "The complete closing sentence occurs twice consecutively within one numbered statement."},
+        {"source_id": "section-2-original", "location": "2:P2 statement 7, line 19", "support": "The comparison original gives this functional conclusion once."},
+        {"source_id": "paper-architecture", "location": "Sections 3–4, Paragraph/Statement contracts and Multiscale C-C-C", "support": "Statements must serve the paragraph job; a conclusion should not repeat a conclusion already unmistakable."}
+      ],
+      "repair": "Remove the redundant occurrence so that P2 ends with one functional conclusion while preserving its scientific content and paragraph grouping.",
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {"source_id": "evaluator"},
+    {"source_id": "development-levels"},
+    {"source_id": "assignment-boundary"},
+    {"source_id": "evaluator-sources"},
+    {"source_id": "review-skeleton"},
+    {"source_id": "review-contract"},
+    {"source_id": "discussion-structure"},
+    {"source_id": "prototype-scoring"},
+    {"source_id": "profile-policy"},
+    {"source_id": "paper-architecture"},
+    {"source_id": "paper-architecture-discussion"},
+    {"source_id": "C02-001-writer-v01"},
+    {"source_id": "section-2-original"},
+    {"source_id": "section-1"},
+    {"source_id": "section-2-plan"},
+    {"source_id": "section-2-annotations"},
+    {"source_id": "model-terms"},
+    {"source_id": "wm-measures"},
+    {"source_id": "results-2-3"},
+    {"source_id": "results-2-4"}
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Assessment is limited to Section 2 at statement level and preservation against the original and supplied manuscript context. Derived Results and annotations were consulted as supplied context; cited primary papers and figures were not independently verified."
+}

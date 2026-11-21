@@ -1,0 +1,126 @@
+{
+  "record_version": "0.7",
+  "folders": {
+    "materials": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project",
+    "workflow": "D:/WORK/Salvador/repo/writing",
+    "work": "work/C02-001"
+  },
+  "target": {
+    "folder": "Work",
+    "title": "Section 2 statements, current candidate v01",
+    "path": "outputs/writer/section-2-statements-v01.md",
+    "location": null
+  },
+  "work": {
+    "request": "Revise Section 2 for clarity and logical flow. Repair subject–verb agreement at 2:P1 statement 2 (general-writing review C02-001-general-writing-v01-review, F1). Remove the duplicated concluding sentence at 2:P2 statement 7, retaining one complete conclusion (same review F2; discussion-structure review C02-001-discussion-structure-v01-review, DS-01).",
+    "development_level": "statements"
+  },
+  "boundaries": {
+    "may_change": [
+      "Revise wording and internal statement order within the three Section 2 paragraphs."
+    ],
+    "must_stay": [
+      "Preserve scientific claims, qualifications and paragraph grouping. Keep the continuous statement-level representation."
+    ]
+  },
+  "output": {
+    "deliverable": "Revised Section 2 statements only",
+    "destination": "outputs/writer/section-2-statements-v02.md",
+    "report": {
+      "delivery": "return_to_main_agent",
+      "contents": [
+        "consulted_sources",
+        "consequential_notes"
+      ]
+    }
+  },
+  "materials": {
+    "common_instructions": [
+      {
+        "title": "Development Levels",
+        "path": "instructions/development-levels.md",
+        "location": null
+      },
+      {
+        "title": "Assignment Boundary",
+        "path": "instructions/assignment-boundary.md",
+        "location": null
+      },
+      {
+        "title": "Writer Receipt",
+        "path": "instructions/writer-receipt.md",
+        "location": null
+      },
+      {
+        "title": "Meaning",
+        "path": "instructions/writing/meaning.md",
+        "location": null
+      },
+      {
+        "title": "Flow",
+        "path": "instructions/writing/flow.md",
+        "location": null
+      },
+      {
+        "title": "Expression",
+        "path": "instructions/writing/expression.md",
+        "location": null
+      }
+    ],
+    "manuscript_context": {
+      "start_here": [
+        {
+          "title": "Original Section 2",
+          "path": "manuscript/documents/statements/section-2.md",
+          "location": null,
+          "pointer": null
+        },
+        {
+          "title": "Preceding Section 1",
+          "path": "manuscript/documents/statements/section-1.md",
+          "location": null,
+          "pointer": null
+        },
+        {
+          "title": "Section 2 paragraph purposes",
+          "path": "manuscript/documents/annotations/section-2.md",
+          "location": null,
+          "pointer": null
+        },
+        {
+          "title": "Section 2 development and scope",
+          "path": "manuscript/documents/planning-notes/section-2.md",
+          "location": null,
+          "pointer": null
+        },
+        {
+          "title": "Model and rate shifts",
+          "path": "manuscript/documents/terminology/model-and-rate-shifts.md",
+          "location": null,
+          "pointer": null
+        }
+      ],
+      "consult_as_needed": [
+        {
+          "title": "Results 2.3",
+          "path": "manuscript/documents/results/2-3.md",
+          "location": null,
+          "pointer": "Derived text for circuit implementation; no new source verification."
+        },
+        {
+          "title": "Results 2.4",
+          "path": "manuscript/documents/results/2-4.md",
+          "location": null,
+          "pointer": "Derived text for time-averaged geometry."
+        }
+      ]
+    },
+    "local_conversation": {
+      "links": [],
+      "notes": []
+    }
+  },
+  "management": {
+    "issues": []
+  }
+}

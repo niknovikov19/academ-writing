@@ -1,0 +1,30 @@
+{
+  "operator_request": "fix 1 and 2, add 3 and 4 to _postpone docs. test run",
+  "main_launch": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E02-002\\test-records\\main-launch.md",
+  "current_request": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E02-002\\workspace\\request.md",
+  "configuration": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E02-002\\workspace\\configuration.json",
+  "writing_request_reference": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E02-002\\workspace\\writing-request.md",
+  "target_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-002\\workspace\\work\\C02-002\\outputs\\writer\\section-2-statements-v02.md",
+  "comparison_path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\statements\\section-2.md",
+  "workflow_root": "D:\\WORK\\Salvador\\repo\\writing",
+  "materials_root": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project",
+  "task_specific_preparation": [
+    "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E02-002\\test-records\\setup.py",
+    "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E02-002\\workspace\\request.md",
+    "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E02-002\\workspace\\writing-request.md",
+    "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E02-002\\workspace\\configuration.json"
+  ],
+  "observer_only": [
+    "case.json",
+    "input-manifest.json",
+    "input-trace.json"
+  ],
+  "boundary": "Main receives the request, configuration and exact input references; no prepared assignments, selected context list, prior verdicts or expected scores. Only the explicitly named prior writer file is supplied from another run.",
+  "main_dispatch": {
+    "prompt": "Perform the requested live evaluation-only test E02-002 in D:/WORK/Salvador/repo/writing. Read and execute the full launch instructions at D:/WORK/Salvador/repo/writing/tests/runs/E02-002/test-records/main-launch.md; that file is explicitly supplied as your launch prompt (the other test-records files are observer only). The user authorized this one run with a main agent and two parallel evaluator subagents, Sol 6.1 medium. Follow the active main-agent instructions and carry the task through evaluator receipts and final response. Preserve both actual evaluator completions. Report any blockers or substantive questions promptly. Keep work inside the specified test workspace and leave sessions for observer cleanup.",
+    "agent_id": "/root/e02_002_main",
+    "fork_turns": "none",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "medium"
+  }
+}

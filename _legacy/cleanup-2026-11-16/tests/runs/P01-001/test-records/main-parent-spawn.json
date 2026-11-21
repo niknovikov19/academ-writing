@@ -1,0 +1,14 @@
+{
+  "source_path": "C:\\Users\\aleks\\.codex\\sessions\\2026\\11\\01\\rollout-2026-11-01T18-04-22-01a1995b-55a5-7d12-bd7c-2742937645cc.jsonl",
+  "source_line": 11140,
+  "timestamp": "2026-11-05T06:26:34.955Z",
+  "arguments": {
+    "task_name": "p01_001_main",
+    "fork_turns": "none",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "medium",
+    "message": "[encrypted content excluded]"
+  },
+  "matches_retained_launch": null,
+  "launch_comparison_limit": "Incoming message is encrypted in the local parent record; no byte comparison is possible."
+}

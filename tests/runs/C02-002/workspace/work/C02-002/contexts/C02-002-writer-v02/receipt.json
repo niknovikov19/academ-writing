@@ -1,0 +1,17 @@
+{
+  "brief": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-002\\workspace\\work\\C02-002\\contexts\\C02-002-writer-v02\\assignment.md",
+  "mechanically_complete": true,
+  "assignment_sha256_lf": "4dfee9eadd1680515bf7c2a1e633bdca21599bf150b9eb546411e0e010dbf4af",
+  "brief_sha256_lf": "f607ea31eeb2dbf5be990a258132c36f09b2fefd6f575e1e808bcf2e809d75c2",
+  "handoff_blocked": false,
+  "scientific_sufficiency": "not assessed",
+  "remote_source_availability": "not checked",
+  "return_file": "work/C02-002/outputs/writer/section-2-statements-v02.md",
+  "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+  "return_checks": "file and assignment structure only; not source identity, scope or writing quality",
+  "source_identity_checks": true,
+  "input_snapshot_identity": true,
+  "manuscript_only_inspected": true,
+  "protected_text_check": "Compared scope to original snapshot: entire assigned file editable; no protected spans or outside text in return unit.",
+  "actual_completion_received": true
+}

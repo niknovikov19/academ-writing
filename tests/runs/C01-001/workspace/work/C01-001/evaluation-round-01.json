@@ -1,0 +1,29 @@
+{
+  "task_id": "C01-001",
+  "candidate_id": "C01-001-candidate-01",
+  "review_round": 1,
+  "status": "satisfactory",
+  "reviews": [
+    {
+      "profile_id": "general-writing",
+      "path": "work/C01-001/outputs/review-1-general-writing.json",
+      "content_sha256_lf": "8e0962fd0910f98bbb9f4db91cb5a087fcb22c7c3925ff499ad682e175aed004",
+      "disposition": "satisfactory",
+      "receipt_ref": "work/C01-001/contexts/eval-1-general-writing/receipt.json",
+      "unresolved_issues": []
+    },
+    {
+      "profile_id": "discussion-structure",
+      "path": "work/C01-001/outputs/review-1-discussion-structure.json",
+      "content_sha256_lf": "4c3364fb155bb2dcb9e3076a9edfd30efa606ad3bcf457ac2f87b31bbb64a880",
+      "disposition": "satisfactory",
+      "receipt_ref": "work/C01-001/contexts/eval-1-discussion-structure/receipt.json",
+      "unresolved_issues": []
+    }
+  ],
+  "duplicate_findings": [],
+  "remaining_findings": [],
+  "unassessed_criteria": [],
+  "relevance_and_authority_check": "Both reports address their configured criteria and requested passage at statement level. Reasons cite original/context preservation and appropriate passage roles; neither proposes new author requirements or contains an author question, scientific disagreement, or evidence gap. No repairs to reconcile. This management check does not replace evaluator scientific judgment.",
+  "limits": "Preservation against supplied original and context only; no independent citation or figure verification. Prototype profiles are not a complete publication evaluation. Author status unreviewed."
+}

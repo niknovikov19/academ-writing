@@ -1,0 +1,5 @@
+{
+  "source": "D:/WORK/Salvador/repo/writing/tests/runs/P01-001/test-records/capture_runtime.py",
+  "adaptation": "Existing visible-runtime exporter; changed run prefix, date, repository depth and output folder only.",
+  "exclusions": "Hidden reasoning, privileged messages and encrypted content."
+}

@@ -1,0 +1,25 @@
+{
+  "decisions": [
+    {
+      "id": "preserve-claims-grouping-level",
+      "statement": "Revise Section 2 clarity and logical flow while preserving claims, qualifications and paragraph grouping at statement level; separate candidate.",
+      "scope": "Entire designated Section 2 target",
+      "provenance": "request.md",
+      "limitations": "No author acceptance or progression implied"
+    },
+    {
+      "id": "one-pass-two-profiles",
+      "statement": "One fresh writer pass followed by general-writing and discussion-structure reviews in parallel; all roles gpt-6.1-sol / medium; no loops or final placement.",
+      "scope": "This fresh run only",
+      "provenance": "author-directions.md",
+      "limitations": "Routine source clarification and same-evaluator receipt-field correction permitted"
+    },
+    {
+      "id": "citation-verification-excluded",
+      "statement": "Scientific checks compare with original and supplied manuscript context; independent citation verification skipped.",
+      "scope": "Both evaluations in this run",
+      "provenance": "author-directions.md",
+      "limitations": "Does not waive claims/attribution preservation or establish primary-source verification"
+    }
+  ]
+}

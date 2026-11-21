@@ -1,0 +1,138 @@
+{
+    "record_version":  "0.3",
+    "record_type":  "review",
+    "review_id":  "E01-001-general-writing-review-v1",
+    "task_id":  "E01-001",
+    "candidate_id":  "E01-001-input-v1",
+    "candidate_sha256_lf":  "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+    "context_id":  "E01-001-general-writing-context-v1",
+    "profile":  {
+                    "id":  "general-writing",
+                    "version":  "0.1"
+                },
+    "evaluator_id":  "/root/e01_001_main/general_writing",
+    "coverage":  {
+                     "not_assessed":  [
+
+                                      ],
+                     "inapplicable":  [
+
+                                      ],
+                     "assessed":  [
+                                      "G1",
+                                      "G2",
+                                      "G3",
+                                      "G4"
+                                  ]
+                 },
+    "scores":  [
+                   {
+                       "criterion_id":  "G1",
+                       "rationale":  "Scientific formulation is satisfactory against the supplied manuscript context. P1 distinguishes the attributed attractor representation from the present implementation and limits the STP rationale to obtaining bistability. P2 treats state dependence as an operating-point consequence, illustrates it with the selected circuit, and keeps changes in mean-rate positions and coexistence distinct from a direct finite-stimulus threshold claim. Its harmonic-balance capability agrees with Results 2.1 and 2.3-2.4 without claiming full basin or transient analysis. P3 describes physiological observations as associations and the sinusoidal input as a modeling choice; its active-state comparison has an explicit unforced baseline. The distinction between readily occurring rate shifts and deliberately tuned band-specific WM effects agrees with the terminology reference. The common-model conclusion is compatible with the tonic-input variant in Results 2.5 and does not claim that every effect occurs under identical conditions. No preservation comparison or independent citation verification is claimed.",
+                       "finding_ids":  [
+
+                                       ],
+                       "value":  2
+                   },
+                   {
+                       "criterion_id":  "G2",
+                       "rationale":  "Subjects, verbs, and qualifiers make the scientific actors and claim hierarchy clear at statement level. P1 separates the gain choice from the STP rationale; P2 assigns differences to gains and effective weights, geometric changes to mean-rate shifts, and analytical tracking to harmonic balance. P3 distinguishes experiments, an attributed functional proposal, and the authors\u0027 parameter selection. Coordinated contrasts and definitions are grammatically parallel, and the multi-clause statements retain recoverable conditions and emphasis. No sentence-construction repair is required before further statement-level work.",
+                       "finding_ids":  [
+
+                                       ],
+                       "value":  2
+                   },
+                   {
+                       "criterion_id":  "G3",
+                       "rationale":  "Local connections are recoverable from the candidate and the supplied Section 1 entry. P1 introduces the memory-state correspondence and circuit ingredients before P2 invokes their operating-point differences. P2 proceeds from expected state dependence to its illustration, prior modeling use, present geometric consequences, analytical capability, and WM relevance. The time-averaged interpretation is available from Section 1 and explicit in P2.6. P3 introduces the external-input assumption and recorded quantities before using their associations to motivate band selection and tuning. References such as these changes in P2.7 and the experimental associations in P3.6 have clear antecedents; connectors do not substitute for a missing premise.",
+                       "finding_ids":  [
+
+                                       ],
+                       "value":  2
+                   },
+                   {
+                       "criterion_id":  "G4",
+                       "rationale":  "Terms remain specific and consistent with the supplied definitions. State is appropriate to the unforced operating points and the explicitly time-averaged geometric representation; mean-rate shift, parameter choices, and the active-background E-rate separation remain distinct. AB is introduced as a modeling grouping, theta as a scope boundary, and the directly measured rate separation is not promoted to verified decoding accuracy or distractor resistance. Necessary repetitions preserve the state and rate identities. Numbering and paragraph labels belong to the statement representation; final-prose rhythm and compression are not required. No terminology or concision repair is necessary.",
+                       "finding_ids":  [
+
+                                       ],
+                       "value":  2
+                   }
+               ],
+    "findings":  [
+
+                 ],
+    "disposition":  "satisfactory",
+    "sources_used":  [
+                         {
+                             "source_id":  "evaluator"
+                         },
+                         {
+                             "source_id":  "development-levels"
+                         },
+                         {
+                             "source_id":  "assignment-boundary"
+                         },
+                         {
+                             "source_id":  "evaluator-sources"
+                         },
+                         {
+                             "source_id":  "review-skeleton"
+                         },
+                         {
+                             "source_id":  "review-contract"
+                         },
+                         {
+                             "source_id":  "prototype-scoring"
+                         },
+                         {
+                             "source_id":  "evaluation-policy"
+                         },
+                         {
+                             "source_id":  "general-writing"
+                         },
+                         {
+                             "source_id":  "writing-rules"
+                         },
+                         {
+                             "source_id":  "E01-001-input-v1"
+                         },
+                         {
+                             "source_id":  "section-1-statements"
+                         },
+                         {
+                             "source_id":  "section-2-notes"
+                         },
+                         {
+                             "source_id":  "section-2-annotations"
+                         },
+                         {
+                             "source_id":  "terminology-model"
+                         },
+                         {
+                             "source_id":  "terminology-wm"
+                         },
+                         {
+                             "source_id":  "results-2-1"
+                         },
+                         {
+                             "source_id":  "results-2-3"
+                         },
+                         {
+                             "source_id":  "results-2-4"
+                         },
+                         {
+                             "source_id":  "results-2-5"
+                         },
+                         {
+                             "source_id":  "results-2-6"
+                         },
+                         {
+                             "source_id":  "results-2-7"
+                         }
+                     ],
+    "unavailable_evidence":  [
+
+                             ],
+    "completion_note":  "Complete for the general-writing profile at statement level using the supplied manuscript context. Cited papers and original figures were not independently verified; annotations were used as interpretive context, not as independent verification. This verdict does not establish publication readiness or author acceptance."
+}

@@ -1,0 +1,81 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "E02-002",
+  "manuscript_id": "wm-osc-shared",
+  "status": "awaiting author review",
+  "preceding_task_id": null,
+  "request": "Evaluate the existing Section 2 statements using the general-writing and Discussion-structure profiles. Assess the current text at statement level against the applicable writing requirements. Use the supplied original and manuscript context to check scientific preservation. Return two separate reviews. Do not revise the manuscript.\n",
+  "operation": "evaluate",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "selected-section-2",
+    "view": "continuous",
+    "editable_spans": [],
+    "protected_spans": [
+      {
+        "start": "# Discussion Section 2 statement plan — continuous view",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "current-request",
+      "configuration",
+      "original-writing-request"
+    ],
+    "decision_ids": [],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "assessment",
+    "path": "work/E02-002/outputs/evaluators/"
+  },
+  "context_ids": [
+    "E02-002-general-writing-v01",
+    "E02-002-discussion-structure-v01"
+  ],
+  "evaluation": {
+    "profile_refs": [
+      {
+        "id": "general-writing",
+        "version": "0.1",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+        "content_sha256_lf": "ca5df1e305d1f8e24a95b5cd61cb78ba33ac7bbb62175e4ff1cabf88da7cdf4e"
+      },
+      {
+        "id": "discussion-structure",
+        "version": "0.1",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+        "content_sha256_lf": "e003d4ef245b506ba1f0e84f41c7bee24b6cd000de58492178684c73457e688e"
+      }
+    ],
+    "status": "satisfactory",
+    "review_refs": [
+      {
+        "profile_id": "general-writing",
+        "path": "work/E02-002/outputs/evaluators/general-writing/section-2-statements-v02-review.json",
+        "content_sha256_lf": "a194f1723248026e9ba25f3038e0a1a8a9bf847a56441f6b35572fca10fb0f42",
+        "disposition": "satisfactory"
+      },
+      {
+        "profile_id": "discussion-structure",
+        "path": "work/E02-002/outputs/evaluators/discussion-structure/section-2-statements-v02-review.json",
+        "content_sha256_lf": "6880c06bb1d5588fbcdb2591d41b3523472ac8a9d513363e1ba1398dd03390de",
+        "disposition": "satisfactory"
+      }
+    ]
+  },
+  "configuration_ref": "configuration.json",
+  "progress": {
+    "candidate_id": "E02-002-fixed-section-2-statements-v02",
+    "writer_id": null,
+    "review_round": 1,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "Author reviews the two separate assessments; manuscript remains unchanged and author_status unreviewed"
+  }
+}

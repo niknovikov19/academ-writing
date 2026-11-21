@@ -1,0 +1,62 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "C02-002-discussion-structure-v02-review",
+  "task_id": "C02-002",
+  "candidate_id": "C02-002-writer-v02",
+  "candidate_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+  "context_id": "C02-002-discussion-structure-v02",
+  "profile": {"id": "discussion-structure", "version": "0.1"},
+  "evaluator_id": "/root/c02_002_main/discussion_v02",
+  "coverage": {"assessed": ["D1", "D2", "D3", "D4"], "inapplicable": [], "not_assessed": []},
+  "scores": [
+    {
+      "criterion_id": "D1",
+      "value": 2,
+      "rationale": "Each preserved paragraph performs one coherent statement-level job: P1 establishes the attractor-state representation and the circuit choices that obtain bistability; P2 connects state-dependent responses to changes in time-averaged configuration and their WM relevance; P3 explains the physiological motivation and qualified common-model contribution. Implementation detail in P1 supplies the operating-point premise needed by P2 rather than forming an unrelated methods inventory. P2 and P3 reach explicit functional or contribution conclusions; P1's bistability geometry prepares P2 without requiring a ceremonial concluding sentence.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D2",
+      "value": 2,
+      "rationale": "The sequence follows the assigned section contract: instantiate Section 1's background/unstable/active representation as WM, explain the state-dependent geometry, then motivate the selected physiological frequency pattern. P2.6 briefly recalls harmonic balance to specify what can be analyzed in the WM circuit; its connection to the preceding position/coexistence statements and following WM relevance prevents it from becoming a detached repetition of Section 1. The specific loading/retention and separation consequences remain prepared for later development. The candidate preserves paragraph grouping and statement order. Its line content is identical to the comparison original, so this assessment establishes satisfactory progression and preservation, not a demonstrated improvement over that original.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D3",
+      "value": 2,
+      "rationale": "P2 makes the route from differing operating-point gains and effective weights to differential response, shifted state configuration, and WM loading/persistence relevance explicit. P3 connects empirical rate associations to a modeling choice and concludes with mechanistic unification under deliberately selected parameters. These are interpretive functions appropriate to this introductory three-paragraph unit; detailed functional evidence belongs to subsequent sections under the supplied contract. The candidate does not equate mean-state geometry with a complete basin boundary or finite-stimulus threshold, and it names active-background E-rate separation without expanding it into unestablished behavioral fidelity.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D4",
+      "value": 2,
+      "rationale": "Literature has specific argumentative roles: attractor and implementation precedents in P1, precedent for state-dependent oscillatory WM control in P2, and empirical motivation plus an explicitly attributed functional proposal in P3. Associative experimental predicates remain distinct from imposed-input model effects. AB grouping, excluded theta-related WM effects, the unforced active-state comparison, and deliberate parameter selection preserve the original qualifications and bound the contribution. The paragraph does not attribute the present detailed mean-rate mechanism to all preceding WM models or claim physiological validation. These judgments compare preservation and supplied context; they do not independently verify the cited papers.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [],
+  "disposition": "satisfactory",
+  "sources_used": [
+    {"source_id": "evaluator"},
+    {"source_id": "development-levels"},
+    {"source_id": "assignment-boundary"},
+    {"source_id": "evaluator-sources"},
+    {"source_id": "review-skeleton"},
+    {"source_id": "review-contract"},
+    {"source_id": "discussion-structure"},
+    {"source_id": "prototype-scoring"},
+    {"source_id": "evaluation-profiles"},
+    {"source_id": "paper-architecture"},
+    {"source_id": "paper-architecture-discussion"},
+    {"source_id": "C02-002-writer-v02"},
+    {"source_id": "section-2-original"},
+    {"source_id": "section-2-annotations"},
+    {"source_id": "section-2-planning"},
+    {"source_id": "section-1-statements"},
+    {"source_id": "model-terminology"},
+    {"source_id": "wm-measures"}
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "All four criteria are satisfactory within this passage's assigned structural role and preservation scope. Candidate line content is unchanged from the designated original, so no substantive clarity or logical-flow improvement is demonstrated. No independent citation verification was authorized or performed; the verdict does not establish author acceptance."
+}

@@ -1,0 +1,107 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "C02-002-general-writing-v02-review",
+  "task_id": "C02-002",
+  "candidate_id": "C02-002-writer-v02",
+  "candidate_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+  "context_id": "C02-002-general-writing-v02",
+  "profile": {
+    "id": "general-writing",
+    "version": "0.1"
+  },
+  "evaluator_id": "/root/c02_002_main/general_v02",
+  "coverage": {
+    "assessed": [
+      "G1",
+      "G2",
+      "G3",
+      "G4"
+    ],
+    "inapplicable": [],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "G1",
+      "value": 2,
+      "rationale": "The candidate is identical to the comparison original after LF normalization, preserving every scientific claim, qualification, attribution, comparison and paragraph grouping. The supplied context supports its distinction between empirical associations and tuned model effects: P3.2–3 retain associative and attributed interpretive predicates, P3.6 names the E-population and unforced active-state baseline, and P3.7 retains deliberate parameter selection. P2.4–6 concern time-averaged state positions and coexistence without claiming full basin geometry or periodic-orbit stability. This is preservation assessment, not independent verification of cited studies.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2",
+      "value": 2,
+      "rationale": "Subjects, verbs and qualifications make the actors and claims recoverable at statement level. P1 distinguishes the classical representation from the implemented circuit; P2 separates state-dependent responses, geometric consequences and analytical capability; P3 distinguishes the modeling action, measured associations, functional interpretation and tuning. Multi-sentence numbered statements preserve clear conceptual hierarchy and do not require final-prose sentence boundaries. No required construction repair was identified.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3",
+      "value": 2,
+      "rationale": "Within each preserved paragraph, premises precede their uses. P1 establishes the circuit and STP before P2 explains state dependence. P2 proceeds from differing operating points and an illustration to control precedents, changes in state configuration, harmonic-balance capability and WM relevance. P3 introduces sinusoidal input and physiological measurements before band grouping and deliberate parameter selection. The comparison implicit in stronger active-state entrainment is recoverable from P2.1's paired operating points; P2.7's backward reference covers the preceding configuration changes. No missing premise or misleading local connector requires repair. Because the candidate repeats the original exactly, this establishes satisfactory existing flow rather than improvement over it.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G4",
+      "value": 2,
+      "rationale": "Technical language remains stable and appropriately specific: P2 treats states in the time-averaged firing-rate representation established in Section 1 and made explicit in P2.6; P3 introduces AB and uses mean E-population firing rate with an explicit baseline; active–background E-rate separation is retained without importing broader fidelity or robustness claims. Repetition of state and mean-rate terms supports scientific identity and connection. No empty framing or compression that removes a necessary premise warrants repair at the requested statement level.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [],
+  "disposition": "satisfactory",
+  "sources_used": [
+    {
+      "source_id": "evaluator"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "general-writing"
+    },
+    {
+      "source_id": "prototype-scoring"
+    },
+    {
+      "source_id": "evaluation-profiles"
+    },
+    {
+      "source_id": "writing-rules"
+    },
+    {
+      "source_id": "C02-002-writer-v02"
+    },
+    {
+      "source_id": "section-2-original"
+    },
+    {
+      "source_id": "section-2-annotations"
+    },
+    {
+      "source_id": "section-2-planning"
+    },
+    {
+      "source_id": "section-1-statements"
+    },
+    {
+      "source_id": "model-terminology"
+    },
+    {
+      "source_id": "wm-measures"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "The candidate and designated original are identical after LF normalization; no clarity or logical-flow improvement over that original can therefore be demonstrated. The satisfactory disposition concerns the four profile criteria at statement level, not evidence of a substantive revision or author acceptance. Scientific checks were limited to preservation against the original and supplied manuscript context; primary citations were not independently verified."
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "timestamp": "2026-11-16T23:06:37.382Z",
+    "arguments": {
+      "target": "/root/c02_001_main",
+      "message": "[encrypted payload omitted]"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T23:07:05.666Z",
+    "arguments": {
+      "target": "/root/c02_001_main",
+      "message": "[encrypted payload omitted]"
+    }
+  },
+  {
+    "timestamp": "2026-11-16T23:08:45.669Z",
+    "arguments": {
+      "target": "/root/c02_001_main",
+      "message": "[encrypted payload omitted]"
+    }
+  }
+]

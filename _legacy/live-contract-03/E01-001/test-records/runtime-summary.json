@@ -1,0 +1,80 @@
+{
+  "main": {
+    "session_id": "01a1e614-3770-7741-81ce-d7b8bc4b8053",
+    "agent_path": "/root/e01_001_main",
+    "runtime_settings": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": "medium"
+      }
+    ],
+    "spawn_calls": [
+      {
+        "timestamp": "2026-11-16T20:41:33.950Z",
+        "arguments": {
+          "task_name": "general_writing",
+          "fork_turns": "none",
+          "model": "gpt-6.1-sol",
+          "reasoning_effort": "medium",
+          "message": "[encrypted content excluded]"
+        }
+      },
+      {
+        "timestamp": "2026-11-16T20:41:40.531Z",
+        "arguments": {
+          "task_name": "discussion_structure",
+          "fork_turns": "none",
+          "model": "gpt-6.1-sol",
+          "reasoning_effort": "medium",
+          "message": "[encrypted content excluded]"
+        }
+      }
+    ],
+    "completion_timestamps": [
+      "2026-11-16T20:44:37.833Z"
+    ],
+    "truncated_output_source_lines": [
+      17,
+      27,
+      47,
+      54
+    ],
+    "captured_items": 71
+  },
+  "general_writing": {
+    "session_id": "01a1e617-fc1f-7f22-a661-9d1ab0864633",
+    "agent_path": "/root/e01_001_main/general_writing",
+    "runtime_settings": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": "medium"
+      }
+    ],
+    "spawn_calls": [],
+    "completion_timestamps": [
+      "2026-11-16T20:43:26.382Z"
+    ],
+    "truncated_output_source_lines": [
+      54
+    ],
+    "captured_items": 17
+  },
+  "discussion_structure": {
+    "session_id": "01a1e618-15bb-7d52-a8d0-d9e56cc70fdf",
+    "agent_path": "/root/e01_001_main/discussion_structure",
+    "runtime_settings": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": "medium"
+      }
+    ],
+    "spawn_calls": [],
+    "completion_timestamps": [
+      "2026-11-16T20:43:43.762Z"
+    ],
+    "truncated_output_source_lines": [
+      54
+    ],
+    "captured_items": 17
+  }
+}

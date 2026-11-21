@@ -1,0 +1,125 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "C01-001-writer-01",
+  "task_id": "C01-001",
+  "role": "writer",
+  "candidate_id": "C01-001-input",
+  "operation": "revise",
+  "output_level": "statements",
+  "scope_ref": "work/C01-001/task.json",
+  "assignment_ref": "work/C01-001/contexts/writer-01/writer-assignment.json",
+  "guidance_refs": [
+    {
+      "module_id": "development-levels",
+      "version": "current",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "reason": "Mandatory writing core"
+    },
+    {
+      "module_id": "assignment-boundary",
+      "version": "current",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "reason": "Mandatory writing core"
+    },
+    {
+      "module_id": "writer-receipt",
+      "version": "current",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\writer-receipt.md",
+      "content_sha256_lf": "60555dc9f45ea1485e98b85c1211a93badd67fb53332e00f9930aa5caa3a2303",
+      "reason": "Mandatory writing core"
+    },
+    {
+      "module_id": "writing/meaning",
+      "version": "current",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\writing\\meaning.md",
+      "content_sha256_lf": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5",
+      "reason": "Mandatory writing core"
+    },
+    {
+      "module_id": "writing/flow",
+      "version": "current",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\writing\\flow.md",
+      "content_sha256_lf": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082",
+      "reason": "Mandatory writing core"
+    },
+    {
+      "module_id": "writing/expression",
+      "version": "current",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\writing\\expression.md",
+      "content_sha256_lf": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc",
+      "reason": "Mandatory writing core"
+    }
+  ],
+  "entries": [
+    {
+      "source_id": "section-2-original",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\statements\\section-2.md",
+      "location": null,
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "reason": "Target"
+    },
+    {
+      "source_id": "writer-context-1",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\statements\\section-1.md",
+      "location": null,
+      "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "reason": "Preceding Section 1 statements"
+    },
+    {
+      "source_id": "writer-context-2",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\planning-notes\\section-2.md",
+      "location": null,
+      "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+      "reason": "Section 2 planning notes"
+    },
+    {
+      "source_id": "writer-context-3",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\annotations\\section-2.md",
+      "location": null,
+      "content_sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "reason": "Section 2 paragraph and statement annotations"
+    },
+    {
+      "source_id": "writer-context-4",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\plans\\discussion.md",
+      "location": null,
+      "content_sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "reason": "Discussion paragraph plan"
+    },
+    {
+      "source_id": "writer-context-5",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\terminology\\model-and-rate-shifts.md",
+      "location": null,
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "reason": "Model and mean-rate terminology"
+    },
+    {
+      "source_id": "writer-context-6",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\terminology\\wm-measures.md",
+      "location": null,
+      "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "reason": "WM measures"
+    },
+    {
+      "source_id": "writer-context-7",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\terminology\\wording.md",
+      "location": null,
+      "content_sha256_lf": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+      "reason": "Wording conventions"
+    }
+  ],
+  "decision_ids": [],
+  "reading": {
+    "mode": "guided",
+    "allowed_sources": null
+  },
+  "exclusions": [],
+  "size": {
+    "method": "not_measured",
+    "value": null,
+    "policy": "undecided"
+  }
+}

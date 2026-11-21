@@ -1,0 +1,125 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "C02-001-writer-v02",
+  "task_id": "C02-001",
+  "role": "writer",
+  "candidate_id": "C02-001-writer-v01",
+  "operation": "revise",
+  "output_level": "statements",
+  "scope_ref": "work/C02-001/task.json",
+  "assignment_ref": "work/C02-001/contexts/writer-v02/writer-assignment.json",
+  "guidance_refs": [
+    {
+      "module_id": "instructions/development-levels.md",
+      "version": "linked current version",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "reason": "Mandatory writer instruction"
+    },
+    {
+      "module_id": "instructions/assignment-boundary.md",
+      "version": "linked current version",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "reason": "Mandatory writer instruction"
+    },
+    {
+      "module_id": "instructions/writer-receipt.md",
+      "version": "linked current version",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writer-receipt.md",
+      "content_sha256_lf": "60555dc9f45ea1485e98b85c1211a93badd67fb53332e00f9930aa5caa3a2303",
+      "reason": "Mandatory writer instruction"
+    },
+    {
+      "module_id": "instructions/writing/meaning.md",
+      "version": "linked current version",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/meaning.md",
+      "content_sha256_lf": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5",
+      "reason": "Mandatory writer instruction"
+    },
+    {
+      "module_id": "instructions/writing/flow.md",
+      "version": "linked current version",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow.md",
+      "content_sha256_lf": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082",
+      "reason": "Mandatory writer instruction"
+    },
+    {
+      "module_id": "instructions/writing/expression.md",
+      "version": "linked current version",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/expression.md",
+      "content_sha256_lf": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc",
+      "reason": "Mandatory writer instruction"
+    }
+  ],
+  "entries": [
+    {
+      "source_id": "manuscript/documents/statements/section-2.md",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/statements/section-2.md",
+      "location": null,
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "reason": "Original Section 2"
+    },
+    {
+      "source_id": "manuscript/documents/statements/section-1.md",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/statements/section-1.md",
+      "location": null,
+      "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "reason": "Preceding Section 1"
+    },
+    {
+      "source_id": "manuscript/documents/annotations/section-2.md",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/annotations/section-2.md",
+      "location": null,
+      "content_sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "reason": "Section 2 paragraph purposes"
+    },
+    {
+      "source_id": "manuscript/documents/planning-notes/section-2.md",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/planning-notes/section-2.md",
+      "location": null,
+      "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+      "reason": "Section 2 development and scope"
+    },
+    {
+      "source_id": "manuscript/documents/terminology/model-and-rate-shifts.md",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "location": null,
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "reason": "Model and rate shifts"
+    },
+    {
+      "source_id": "manuscript/documents/results/2-3.md",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-3.md",
+      "location": null,
+      "content_sha256_lf": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "reason": "Results 2.3"
+    },
+    {
+      "source_id": "manuscript/documents/results/2-4.md",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-4.md",
+      "location": null,
+      "content_sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "reason": "Results 2.4"
+    },
+    {
+      "source_id": "C02-001-writer-v01",
+      "path": "work/C02-001/outputs/writer/section-2-statements-v01.md",
+      "location": null,
+      "content_sha256_lf": "5188183b0c8f99608b61843f08505c3354e4c879536398d143db18a8f16792d0",
+      "reason": "Reviewed parent candidate"
+    }
+  ],
+  "decision_ids": [],
+  "reading": {
+    "mode": "guided",
+    "allowed_sources": null
+  },
+  "exclusions": [],
+  "size": {
+    "method": "not_measured",
+    "value": null,
+    "policy": "undecided"
+  }
+}

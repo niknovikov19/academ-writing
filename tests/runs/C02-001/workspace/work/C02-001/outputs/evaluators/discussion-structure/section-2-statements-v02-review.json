@@ -1,0 +1,64 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "C02-001-discussion-structure-v02-review",
+  "task_id": "C02-001",
+  "candidate_id": "C02-001-writer-v02",
+  "candidate_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+  "context_id": "C02-001-discussion-structure-v02",
+  "profile": {"id": "discussion-structure", "version": "0.1"},
+  "evaluator_id": "/root/c02_001_main/discussion_v02",
+  "coverage": {"assessed": ["D1", "D2", "D3", "D4"], "inapplicable": [], "not_assessed": []},
+  "scores": [
+    {
+      "criterion_id": "D1",
+      "value": 2,
+      "rationale": "Each preserved paragraph has a coherent job at statement level. P1 connects the attractor memory representation to the circuit implementation and STP rationale. P2 develops state dependence into changes in positions, separation and coexistence, ending with WM relevance. P3 connects physiological motivation to band selection, deliberate tuning and the bounded common-model contribution. The setup and method statements serve these interpretive jobs rather than becoming detached inventories.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D2",
+      "value": 2,
+      "rationale": "The section builds clearly from Section 1's time-averaged WM solutions: P1 supplies their memory meaning and circuit basis; P2 explains the state-dependent configuration; P3 motivates the selected frequency effects and identifies the contribution. P2's brief harmonic-balance capability statement applies the preceding section's construction to the present configuration without repeating its derivation. Loading, persistence and E-rate separation provide a clear handoff to the later detailed analyses described in the section plan. Paragraph grouping, ordering and claims match the comparison original.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D3",
+      "value": 2,
+      "rationale": "The route from premise to interpretation is explicit: differing gains and effective weights motivate state dependence; the selected response and changes in state geometry establish the modeled control possibilities; those changes are connected to loading, persistence and E-rate separation. P3 then identifies mechanistic unification within one deliberately selected simple model. P1's compact implementation context is appropriate preparation for that argument. The passage remains ordered statements and does not require final-prose elaboration or the detailed later-section results to perform its assigned role.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D4",
+      "value": 2,
+      "rationale": "Literature serves identifiable purposes: attractor and implementation precedents in P1, state-dependent oscillatory-control precedent in P2, and empirical motivation plus an attributed functional hypothesis in P3. Empirical power/rate relations remain associations, Jensen and Mazaheri's interpretation remains attributed, and imposed sinusoidal input is presented as a modeling action. The text preserves theta exclusion, distinguishes readily arising sign changes from the tuned physiological-band pattern, and bounds the common-model contribution by deliberately selected parameters. It does not infer decoding accuracy, competitive distractor resistance or a full basin geometry from the supplied measures. These judgments concern preservation and use of attribution, not independent correctness of the cited literature.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [],
+  "disposition": "satisfactory",
+  "sources_used": [
+    {"source_id": "evaluator"},
+    {"source_id": "development-levels"},
+    {"source_id": "assignment-boundary"},
+    {"source_id": "evaluator-sources"},
+    {"source_id": "review-skeleton"},
+    {"source_id": "review-contract"},
+    {"source_id": "discussion-structure"},
+    {"source_id": "prototype-scoring"},
+    {"source_id": "profile-policy"},
+    {"source_id": "paper-architecture"},
+    {"source_id": "paper-architecture-discussion"},
+    {"source_id": "C02-001-writer-v02"},
+    {"source_id": "section-2-original"},
+    {"source_id": "section-1"},
+    {"source_id": "section-2-plan"},
+    {"source_id": "section-2-annotations"},
+    {"source_id": "model-terms"},
+    {"source_id": "wm-measures"},
+    {"source_id": "results-2-3"},
+    {"source_id": "results-2-4"}
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Satisfactory within the assigned statement-level preservation and Discussion-structure checks. The candidate matches the supplied original in substantive text and paragraph grouping. Literature and figures were not independently verified; supplied Results are derived text. This verdict does not establish author acceptance or publication readiness."
+}

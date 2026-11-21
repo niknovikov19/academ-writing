@@ -1,0 +1,18 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "P01-001-candidate-1",
+  "task_id": "P01-001",
+  "origin": "writer_output",
+  "parent_candidate_id": "P01-001-input",
+  "source_id": "section-2-statements",
+  "path": "work/P01-001/outputs/section-2-candidate.md",
+  "content_sha256_lf": "a2eaaf30614031db6a5ea55f77f9acc52785aaeee1274b67df67430d0d0299ac",
+  "level": "statements",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [
+    "Writer reports no scientific additions. Wording revised and harmonic-balance step moved before geometry statements within P2; claims require evaluation."
+  ],
+  "unresolved_issues": []
+}

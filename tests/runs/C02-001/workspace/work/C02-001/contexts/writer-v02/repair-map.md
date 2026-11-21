@@ -1,0 +1,1 @@
+Required repair 1: general-writing F1, P1 statement 2, agreement. Required repair 2: general-writing F2 and discussion-structure DS-01, P2 statement 7, duplicated conclusion. The second pair refers to the same passage and repair; both independent reports remain immutable. No scientific disagreement or missing evidence was reported.

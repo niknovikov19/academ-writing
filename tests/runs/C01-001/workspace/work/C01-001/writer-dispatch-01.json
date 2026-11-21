@@ -1,0 +1,77 @@
+{
+  "worker_id": "/root/c01_001_main/writer",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "medium",
+  "fork_turns": "none",
+  "launch": "Act as the writer for the assignment at D:/WORK/Salvador/repo/writing/tests/runs/C01-001/workspace/work/C01-001/contexts/writer-01/assignment.md. Your working workspace is D:/WORK/Salvador/repo/writing/tests/runs/C01-001/workspace. Read the assignment and follow its linked common instructions. Return the manuscript and separate report as assigned. Address questions or blocking problems to the main agent.",
+  "assignment_sha256_lf": "584e7f3a91aa82ff9a327ac0a8864feb16f0ef4fb8d190f0e609efc34ceab4c4",
+  "brief_sha256_lf": "f62f43ee636b3c2208b05671323e4a6e9fb151f54f3c0880c4837ba9ec1d1c8b",
+  "context_sha256_lf": "a2d794e9e44a5d2d1e7f77603afdd199c09cdc01094b4536ca09c23f9a73030e",
+  "input_candidate_sha256_lf": "bf9c63e94dc109c535333b7d5b29de5b84219e5f2720d9ad3b39715843168d65",
+  "configuration_sha256_lf": "6319850156fa493bf65416511e3750e38eb2bce944e0fcdec44bd063f972e0f7",
+  "source_identities": [
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014"
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217"
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\writer-receipt.md",
+      "content_sha256_lf": "60555dc9f45ea1485e98b85c1211a93badd67fb53332e00f9930aa5caa3a2303"
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\writing\\meaning.md",
+      "content_sha256_lf": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5"
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\writing\\flow.md",
+      "content_sha256_lf": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082"
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\writing\\expression.md",
+      "content_sha256_lf": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc"
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\statements\\section-2.md",
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f"
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\statements\\section-1.md",
+      "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9"
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\planning-notes\\section-2.md",
+      "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b"
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\annotations\\section-2.md",
+      "content_sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313"
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\plans\\discussion.md",
+      "content_sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e"
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\terminology\\model-and-rate-shifts.md",
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78"
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\terminology\\wm-measures.md",
+      "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40"
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\terminology\\wording.md",
+      "content_sha256_lf": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88"
+    }
+  ],
+  "saved_task_check": {
+    "task_id": "C01-001",
+    "task_markers_valid": true,
+    "spans_checked": 1,
+    "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+  },
+  "preparation_correction": "Initial preparation script failed before writing records due to importing nonexistent build/check names; removed unused imports and reran successfully."
+}

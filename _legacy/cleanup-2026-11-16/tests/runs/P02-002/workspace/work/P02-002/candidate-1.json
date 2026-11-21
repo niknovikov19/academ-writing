@@ -1,0 +1,18 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "P02-002-candidate-1",
+  "task_id": "P02-002",
+  "origin": "writer_output",
+  "parent_candidate_id": "P02-002-input",
+  "source_id": "section-2-statements",
+  "path": "work/P02-002/outputs/section-2-candidate.md",
+  "content_sha256_lf": "0d3dcd309b2713310bf349004b47e4951a6ea52fc4ec17237fa5f58f6f7bf641",
+  "level": "statements",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [
+    "Wording revised within the same three numbered statement paragraphs; explicit background comparison and time-averaged coordinate wording added. Scientific quality and fidelity have not been evaluated."
+  ],
+  "unresolved_issues": []
+}

@@ -1,0 +1,33 @@
+{
+  "actual_completion_message": "Wrote `D:/WORK/Salvador/repo/writing/tests/runs/C01-001/workspace/work/C01-001/outputs/review-1-general-writing.json`.\n\nDisposition: satisfactory; G1–G4 each score 2. Candidate digest matches assignment. Scientific assessment covers preservation within supplied context; citations were not independently verified.",
+  "validation_command": [
+    "C:\\Program Files\\Python38\\python.exe",
+    "D:\\WORK\\Salvador\\repo\\writing\\tools\\review.py",
+    "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C01-001\\workspace\\work\\C01-001\\outputs\\review-1-general-writing.json",
+    "--candidate",
+    "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C01-001\\workspace\\work\\C01-001\\candidate-01.json",
+    "--profile",
+    "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\general-writing.json",
+    "--context",
+    "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C01-001\\workspace\\work\\C01-001\\contexts\\eval-1-general-writing\\context.json",
+    "--workspace",
+    "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C01-001\\workspace",
+    "--evaluator",
+    "/root/c01_001_main/eval_1_general"
+  ],
+  "validation_exit_code": 0,
+  "validation_result": {
+    "receipt_valid": true,
+    "review_id": "C01-001-review-1-general-writing",
+    "disposition": "satisfactory",
+    "review_sha256_lf": "8e0962fd0910f98bbb9f4db91cb5a087fcb22c7c3925ff499ad682e175aed004",
+    "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+  },
+  "dispatch_assignment_context_candidate_profile_and_all_sources_unchanged": true,
+  "saved_task_check": {
+    "task_id": "C01-001",
+    "task_markers_valid": true,
+    "spans_checked": 1,
+    "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+  }
+}

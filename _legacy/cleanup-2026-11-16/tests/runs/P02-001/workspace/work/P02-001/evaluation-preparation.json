@@ -1,0 +1,48 @@
+{
+  "candidate_id": "P02-001-writer-candidate-1",
+  "candidate_sha256_lf": "2c9ad97519972d79a2925246569b4302a2d00004f7cfa1806504e349602a18e1",
+  "packets": [
+    {
+      "profile_id": "general-writing",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+      "content_sha256_lf": "ca5df1e305d1f8e24a95b5cd61cb78ba33ac7bbb62175e4ff1cabf88da7cdf4e",
+      "context_id": "P02-001-eval-general-writing-v1",
+      "context_path": "work/P02-001/contexts/eval-general-writing-v1/context.json",
+      "context_sha256_lf": "3e0745cb2b829d210368ffb807a9d48549f32ec089d33ed8a2cffedf18e0021d",
+      "assignment_path": "work/P02-001/contexts/eval-general-writing-v1/assignment.md",
+      "assignment_sha256_lf": "9c8d5ceb8d2aecc80a56f86e02288003580f4ee93cfa13a0ddc1ef52d1734c7c",
+      "status": "prepared",
+      "worker_id": null,
+      "review_path": "work/P02-001/outputs/review-general-writing.json"
+    },
+    {
+      "profile_id": "discussion-structure",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+      "content_sha256_lf": "e003d4ef245b506ba1f0e84f41c7bee24b6cd000de58492178684c73457e688e",
+      "context_id": "P02-001-eval-discussion-structure-v1",
+      "context_path": "work/P02-001/contexts/eval-discussion-structure-v1/context.json",
+      "context_sha256_lf": "619bebc70b43ac5de323ec36728ea7a1f8f7a1c6f5d1d0ea9c54e4d96768a977",
+      "assignment_path": "work/P02-001/contexts/eval-discussion-structure-v1/assignment.md",
+      "assignment_sha256_lf": "adf0ca9ae1227c73c182a4d2456dc985dd6ad2d8737b172b92e08735f5889552",
+      "status": "prepared",
+      "worker_id": null,
+      "review_path": "work/P02-001/outputs/review-discussion-structure.json"
+    }
+  ],
+  "checks": {
+    "fixed_candidate_identity": true,
+    "all_permitted_sources_identity_checked": true,
+    "complete_profile_dependencies": true,
+    "allowed_set_matches_listed_context": true,
+    "review_destinations_unused": true,
+    "evaluators_launched": false,
+    "reviews_created": false
+  },
+  "limitations": [
+    "Preparation is not an evaluation. Evaluator identity is intentionally null until an authorized launch supplies an actual worker.",
+    "No independent citation verification or scientific correctness certification.",
+    "No evaluator pre-dispatch execution checks are claimed; workers were not launched."
+  ]
+}

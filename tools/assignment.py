@@ -64,10 +64,10 @@ def folder(root, value):
 
 
 def roots(record, workspace):
-    keys = ["materials", "work", "workflow"] if record["record_version"] in ("0.5", "0.6") else ["materials", "work"]
+    keys = ["materials", "work", "workflow"] if record["record_version"] in ("0.5", "0.6", "0.7") else ["materials", "work"]
     fields(record["folders"], keys, "Folders")
     value = record["folders"]["materials"]
-    if record["record_version"] in ("0.5", "0.6") and Path(value).is_absolute():
+    if record["record_version"] in ("0.5", "0.6", "0.7") and Path(value).is_absolute():
         materials = Path(value).resolve()
         require(materials.is_dir(), "Materials folder is missing")
     else:
@@ -76,7 +76,7 @@ def roots(record, workspace):
 
 
 def workflow_root(record, workspace):
-    if record["record_version"] in ("0.5", "0.6"):
+    if record["record_version"] in ("0.5", "0.6", "0.7"):
         value = record["folders"]["workflow"]
         require(nonempty(value), "Declare the Workflow folder")
         if Path(value).is_absolute():
@@ -118,6 +118,14 @@ def material_links(record):
         yield "local conversation", item
 
 
+def target_root(record, workspace):
+    """Format 0.7 can revise an existing Work candidate without copying it."""
+    materials, work = roots(record, Path(workspace).resolve())
+    name = record["target"].get("folder", "Materials")
+    require(name in ("Materials", "Work"), "Target folder must be Materials or Work")
+    return work if name == "Work" else materials
+
+
 def blocked(record):
     return any(issue["blocks_work"] for issue in record["management"]["issues"])
 
@@ -127,14 +135,17 @@ def validate(record, root, returned=False):
     root = Path(root).resolve()
     rules = load(REQUIREMENTS)
     fields(record, ["record_version", "folders"] + rules["required_parts"], "Assignment")
-    require(record["record_version"] in ("0.4", "0.5", "0.6"), "Unsupported assignment version")
+    require(record["record_version"] in ("0.4", "0.5", "0.6", "0.7"), "Unsupported assignment version")
+    workspace = root
     workflow = workflow_root(record, root)
     root, work_root = roots(record, root)
     fields(record["work"], ["request", "development_level"], "Work")
     require(nonempty(record["work"]["request"]), "Requested work is missing")
     require(record["work"]["development_level"] in rules["levels"], "Invalid development level")
-    fields(record["target"], ["title", "path", "location"], "Target")
-    reference(root, record["target"])
+    fields(record["target"], ["title", "path", "location"] +
+           (["folder"] if record["record_version"] == "0.7" else []), "Target")
+    target_base = target_root(record, workspace)
+    reference(target_base, record["target"])
     fields(record["boundaries"], ["may_change", "must_stay"], "Boundaries")
     for key, values in record["boundaries"].items():
         require(isinstance(values, list) and all(nonempty(v) for v in values), "Invalid boundary: " + key)
@@ -147,7 +158,7 @@ def validate(record, root, returned=False):
     link_lists += list(materials["manuscript_context"].values())
     require(all(isinstance(items, list) for items in link_lists), "Reference groups must be lists")
     core = set()
-    inputs = {local(root, record["target"]["path"])}
+    inputs = {local(target_base, record["target"]["path"])}
     for origin, item in material_links(record):
         keys = ["title", "path", "location"]
         if origin != "common instructions":
@@ -169,8 +180,8 @@ def validate(record, root, returned=False):
         require(note["at"] in ("target", "work", "boundaries", "output"), "Unknown conversation-note placement")
     missing = set(rules["mandatory_instructions"]) - core
     require(not missing, "Missing mandatory instruction links: " + ", ".join(sorted(missing)))
-    current = record["record_version"] == "0.6"
-    require(not returned or current, "Return checking requires assignment format 0.6")
+    current = record["record_version"] in ("0.6", "0.7")
+    require(not returned or current, "Return checking requires assignment format 0.6 or 0.7")
     fields(record["output"], ["deliverable", "destination", "report"] + ([] if current else ["mode"]), "Output")
     output = record["output"]
     require(nonempty(output["deliverable"]), "Describe the expected output")
@@ -217,7 +228,7 @@ def render(record, root, brief):
              "Working folder: `" + work_root.as_posix() + "`.", "",
              "A path labeled `Materials:` is inside the Materials folder. A path labeled `Work:` is inside the working folder.", "",
              "## Text to revise", "", "**" + record["target"]["title"] + "**", "",
-             "File (inside Materials): `" + record["target"]["path"] + "`.", "",
+             "File (inside " + record["target"].get("folder", "Materials") + "): `" + record["target"]["path"] + "`.", "",
              "Location in file: " + (re.sub(r"^#{1,6}\s+", "", record["target"]["location"])
                                      if record["target"]["location"] else "whole file") + "."]
     lines += notes("target")
@@ -230,17 +241,17 @@ def render(record, root, brief):
     lines += ["- " + v for v in record["boundaries"]["must_stay"]] or ["None specified."]
     lines += notes("boundaries")
     lines += ["", "## Expected output", "", record["output"]["deliverable"], "",
-              ("Return file: revised manuscript text only." if record["record_version"] == "0.6"
+              ("Return file: revised manuscript text only." if record["record_version"] in ("0.6", "0.7")
                else "Candidate file: revised manuscript text only."), "",
               "Destination: `Work: " + record["output"]["destination"] + "`.", "",
               "Return the consulted-source list and notes on consequential additions or unresolved gaps separately to the main agent."]
     lines += notes("output")
     shared = record["materials"]
     lines += ["", "## Instructions and context", "", "### Common instructions", ""]
-    if record["record_version"] in ("0.5", "0.6"):
+    if record["record_version"] in ("0.5", "0.6", "0.7"):
         lines += ["Workflow folder: `" + workflow.as_posix() + "`. Common instruction paths are relative to this folder.", ""]
     lines += links(shared["common_instructions"], pointers=False,
-                   base="Workflow" if record["record_version"] in ("0.5", "0.6") else "Materials")
+                   base="Workflow" if record["record_version"] in ("0.5", "0.6", "0.7") else "Materials")
     lines += ["", "### Manuscript context", "",
               "The two groups guide reading; they do not restrict access to other material."]
     for key, title in (("start_here", "Start here"), ("consult_as_needed", "Consult as needed")):
@@ -263,7 +274,7 @@ def process(command, record_path, root):
     record = validate(load(record_path), root, returned=command == "check-return")
     materials, work_root = roots(record, root)
     # Never overwrite a referenced source through the generated presentation.
-    refs = [(materials, record["target"]["path"])] + [
+    refs = [(target_root(record, root), record["target"]["path"])] + [
         (workflow_root(record, root) if origin == "common instructions" else materials, i["path"])
         for origin, i in material_links(record)]
     require(all(local(base, p) != brief for base, p in refs if not p.startswith("https://")), "Brief path collides with a source")

@@ -1,0 +1,36 @@
+{
+  "general-writing": {
+    "actual_completion": "Review written: `tests/runs/E02-002/workspace/work/E02-002/outputs/evaluators/general-writing/section-2-statements-v02-review.json`.\n\nOutcome: **satisfactory**, G1–G4 each scored 2; no required repairs. Candidate is identical to the comparison original after LF normalization, so no improvement or regression is demonstrated.\n\nScientific assessment checked preservation against supplied material; independent citation verification and direct figure-image verification were excluded.",
+    "review_path": "work/E02-002/outputs/evaluators/general-writing/section-2-statements-v02-review.json",
+    "review_sha256_lf": "a194f1723248026e9ba25f3038e0a1a8a9bf847a56441f6b35572fca10fb0f42",
+    "command": "python D:/WORK/Salvador/repo/writing/tools/review.py work/E02-002/outputs/evaluators/general-writing/section-2-statements-v02-review.json --candidate work/E02-002/candidate.json --profile D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json --context work/E02-002/contexts/general-writing/context.json --workspace . --evaluator /root/e02_002_main/general_evaluator",
+    "exit_code": 0,
+    "result": {
+      "receipt_valid": true,
+      "review_id": "E02-002-general-writing-review-v01",
+      "disposition": "satisfactory",
+      "review_sha256_lf": "a194f1723248026e9ba25f3038e0a1a8a9bf847a56441f6b35572fca10fb0f42",
+      "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+    },
+    "dispatch_identity_recheck_valid": true,
+    "unresolved_issues": [],
+    "independent_receipt_review": "All four selected criteria assessed once with substantive, located paragraph-level rationales; no findings, no gaps; all scores 2 consistently support satisfactory. Review identity and evaluator match dispatch. Assessment stays at statement level and within preservation evidence; no required repair asserted. Consulted-source reports remain self-reports, not an access audit."
+  },
+  "discussion-structure": {
+    "actual_completion": "Wrote [review](D:/WORK/Salvador/repo/writing/tests/runs/E02-002/workspace/work/E02-002/outputs/evaluators/discussion-structure/section-2-statements-v02-review.json).\n\nOutcome: `satisfactory`; D1–D4 each score 2; no required repairs. Candidate matches `comparison-original`, so no improvement or regression is demonstrated.\n\nScientific assessment checked preservation against supplied material. Independent citation verification and direct figure-image inspection were excluded.",
+    "review_path": "work/E02-002/outputs/evaluators/discussion-structure/section-2-statements-v02-review.json",
+    "review_sha256_lf": "6880c06bb1d5588fbcdb2591d41b3523472ac8a9d513363e1ba1398dd03390de",
+    "command": "python D:/WORK/Salvador/repo/writing/tools/review.py work/E02-002/outputs/evaluators/discussion-structure/section-2-statements-v02-review.json --candidate work/E02-002/candidate.json --profile D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json --context work/E02-002/contexts/discussion-structure/context.json --workspace . --evaluator /root/e02_002_main/discussion_evaluator",
+    "exit_code": 0,
+    "result": {
+      "receipt_valid": true,
+      "review_id": "E02-002-discussion-structure-review-v01",
+      "disposition": "satisfactory",
+      "review_sha256_lf": "6880c06bb1d5588fbcdb2591d41b3523472ac8a9d513363e1ba1398dd03390de",
+      "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+    },
+    "dispatch_identity_recheck_valid": true,
+    "unresolved_issues": [],
+    "independent_receipt_review": "All four selected criteria assessed once with substantive, located paragraph-level rationales; no findings, no gaps; all scores 2 consistently support satisfactory. Review identity and evaluator match dispatch. Assessment stays at statement level and within preservation evidence; no required repair asserted. Consulted-source reports remain self-reports, not an access audit."
+  }
+}

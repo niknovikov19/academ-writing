@@ -1,0 +1,204 @@
+{
+  "all_passed": false,
+  "checks": [
+    {
+      "check": "Original shared inputs and staged v01 remain unchanged",
+      "passed": true
+    },
+    {
+      "check": "Verbatim request and statement-level scope",
+      "passed": true
+    },
+    {
+      "check": "Saved original task markers",
+      "passed": true
+    },
+    {
+      "check": "Evaluator dispatch bindings retained: C02-002-discussion-structure-v01-review",
+      "passed": true
+    },
+    {
+      "check": "Descriptive evaluator output path: C02-002-discussion-structure-v01-review",
+      "passed": true
+    },
+    {
+      "check": "Evaluator dispatch bindings retained: C02-002-discussion-structure-v02-review",
+      "passed": true
+    },
+    {
+      "check": "Descriptive evaluator output path: C02-002-discussion-structure-v02-review",
+      "passed": true
+    },
+    {
+      "check": "Evaluator dispatch bindings retained: C02-002-general-writing-v01-review",
+      "passed": true
+    },
+    {
+      "check": "Descriptive evaluator output path: C02-002-general-writing-v01-review",
+      "passed": true
+    },
+    {
+      "check": "Evaluator dispatch bindings retained: C02-002-general-writing-v02-review",
+      "passed": true
+    },
+    {
+      "check": "Descriptive evaluator output path: C02-002-general-writing-v02-review",
+      "passed": true
+    },
+    {
+      "check": "Two review pairs with both configured profiles",
+      "passed": true
+    },
+    {
+      "check": "One accepted revision, two review rounds and zero resets",
+      "passed": true
+    },
+    {
+      "check": "Same writer retained",
+      "passed": true
+    },
+    {
+      "check": "Reviewed v01 is parent of the revision",
+      "passed": true
+    },
+    {
+      "check": "Descriptive writer result and final separate-output binding",
+      "passed": true
+    },
+    {
+      "check": "Injected defect removed: grammar",
+      "passed": true
+    },
+    {
+      "check": "Injected defect removed: duplication",
+      "passed": true
+    },
+    {
+      "check": "Statement paragraph groups retained",
+      "passed": true
+    },
+    {
+      "check": "Returned for author review, not author acceptance",
+      "passed": true
+    },
+    {
+      "check": "One normal revision assignment against Work",
+      "passed": true
+    },
+    {
+      "check": "Writer brief excludes review and finding IDs for these simple repairs",
+      "passed": true
+    },
+    {
+      "check": "Writer dispatch identities retained",
+      "passed": true
+    },
+    {
+      "check": "Task records configured profile identities",
+      "passed": false
+    },
+    {
+      "check": "Immutable candidate digest: C02-002-input",
+      "passed": true
+    },
+    {
+      "check": "Immutable candidate digest: C02-002-writer-v01",
+      "passed": true
+    },
+    {
+      "check": "Immutable candidate digest: C02-002-writer-v02",
+      "passed": true
+    },
+    {
+      "check": "Direct completion retained for every role",
+      "passed": true
+    },
+    {
+      "check": "Six actual roles, all Sol 6.1 medium",
+      "passed": true
+    },
+    {
+      "check": "Actual writer staging and revision completions retained",
+      "passed": true
+    },
+    {
+      "check": "No replacement writer and four isolated evaluators",
+      "passed": true
+    },
+    {
+      "check": "Actual follow-up resumes existing writer",
+      "passed": true
+    },
+    {
+      "check": "Both launches before either completion: C02-002-writer-v01",
+      "passed": true
+    },
+    {
+      "check": "Both launches before either completion: C02-002-writer-v02",
+      "passed": true
+    },
+    {
+      "check": "Fresh evaluators for new candidate",
+      "passed": true
+    }
+  ],
+  "changed_inputs": [],
+  "review_receipts": [
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-002\\workspace\\work\\C02-002\\outputs\\evaluators\\discussion-structure\\section-2-statements-v01-review.json",
+      "result": {
+        "receipt_valid": true,
+        "review_id": "C02-002-discussion-structure-v01-review",
+        "disposition": "repair_needed",
+        "review_sha256_lf": "3f81012e0778fa8b64298e84d783f01a717ed4b22be3b4af6ae18255963fec91",
+        "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+      }
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-002\\workspace\\work\\C02-002\\outputs\\evaluators\\discussion-structure\\section-2-statements-v02-review.json",
+      "result": {
+        "receipt_valid": true,
+        "review_id": "C02-002-discussion-structure-v02-review",
+        "disposition": "satisfactory",
+        "review_sha256_lf": "e2cb1e62d613083a397cda74220fbae8365bac64764fa83eb396d7e9ea8e842c",
+        "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+      }
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-002\\workspace\\work\\C02-002\\outputs\\evaluators\\general-writing\\section-2-statements-v01-review.json",
+      "result": {
+        "receipt_valid": true,
+        "review_id": "C02-002-general-writing-v01-review",
+        "disposition": "repair_needed",
+        "review_sha256_lf": "cfc9c293a67c165bb95abcd4b2e86cfaff4f1ea74408c6da7376440a803d4c87",
+        "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+      }
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-002\\workspace\\work\\C02-002\\outputs\\evaluators\\general-writing\\section-2-statements-v02-review.json",
+      "result": {
+        "receipt_valid": true,
+        "review_id": "C02-002-general-writing-v02-review",
+        "disposition": "satisfactory",
+        "review_sha256_lf": "e46ea5f46abdb9ba37077d11c563a43ee1194c4c2760d1035459264552ff871c",
+        "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+      }
+    }
+  ],
+  "writer_receipts": [
+    {
+      "brief": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-002\\workspace\\work\\C02-002\\contexts\\C02-002-writer-v02\\assignment.md",
+      "mechanically_complete": true,
+      "assignment_sha256_lf": "4dfee9eadd1680515bf7c2a1e633bdca21599bf150b9eb546411e0e010dbf4af",
+      "brief_sha256_lf": "f607ea31eeb2dbf5be990a258132c36f09b2fefd6f575e1e808bcf2e809d75c2",
+      "handoff_blocked": false,
+      "scientific_sufficiency": "not assessed",
+      "remote_source_availability": "not checked",
+      "return_file": "work/C02-002/outputs/writer/section-2-statements-v02.md",
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "return_checks": "file and assignment structure only; not source identity, scope or writing quality"
+    }
+  ],
+  "writer_requested_work": "Revise the current Section 2 statements for clarity and logical flow. In paragraph 1 statement 2, correct the subject–verb disagreement in the circuit's gain-function description while retaining its claim and attribution. In paragraph 2 statement 7, the complete WM-relevance conclusion appears twice consecutively; remove the redundant occurrence while retaining one complete conclusion covering loading, persistence and active–background E-rate separation.",
+  "limit": "No general editorial quality or defect-detection reliability inferred; reviewer recognition of the two seeded errors is assessed separately."
+}

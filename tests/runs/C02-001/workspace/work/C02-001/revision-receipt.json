@@ -1,0 +1,17 @@
+{
+  "brief": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-001\\workspace\\work\\C02-001\\contexts\\writer-v02\\assignment.md",
+  "mechanically_complete": true,
+  "assignment_sha256_lf": "94abe62e983c7c50a102bd8bf20af5dc656ab35943438c8b8856899061baff96",
+  "brief_sha256_lf": "37a62d75b3aec7d413c87e30946d98d5a91a0941effc46a215e5715f5823f8af",
+  "handoff_blocked": false,
+  "scientific_sufficiency": "not assessed",
+  "remote_source_availability": "not checked",
+  "return_file": "work/C02-001/outputs/writer/section-2-statements-v02.md",
+  "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+  "return_checks": "file and assignment structure only; not source identity, scope or writing quality",
+  "source_identities_unchanged": true,
+  "protected_text_check": "Original saved scope covers entire input; no protected content outside editable span.",
+  "manuscript_report_separation": "Inspected Section 2 statement manuscript; source report and notes retained separately.",
+  "parent_candidate_id": "C02-001-writer-v01",
+  "changed_return": true
+}

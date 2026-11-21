@@ -1,0 +1,17 @@
+{
+  "assignment_digest_matches_dispatch": true,
+  "brief_digest_matches_dispatch": true,
+  "all_17_prepared_sources_unchanged": true,
+  "input_snapshot_unchanged": true,
+  "source_manuscript_unchanged": true,
+  "title_and_all_paragraph_labels_preserved": true,
+  "protected_prefix_preserved": true,
+  "paragraph_statement_counts": [
+    3,
+    7,
+    7
+  ],
+  "manuscript_report_separation": true,
+  "candidate_sha256_lf": "0d3dcd309b2713310bf349004b47e4951a6ea52fc4ec17237fa5f58f6f7bf641",
+  "scope_note": "Mechanical boundary comparison and deliverable inspection only; scientific fidelity and writing quality not evaluated."
+}

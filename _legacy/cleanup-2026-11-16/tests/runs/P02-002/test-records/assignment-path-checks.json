@@ -1,0 +1,20 @@
+[
+  {
+    "assignment": "workspace/work/P02-002/contexts/evaluation-discussion-structure-v1/assignment.md",
+    "named_paths_resolve": true,
+    "unresolved": [],
+    "return_path_unused": true,
+    "bound_candidate_digest_in_assignment": true,
+    "all_allowed_ids_visible": true,
+    "no_parent_traversal": true
+  },
+  {
+    "assignment": "workspace/work/P02-002/contexts/evaluation-general-writing-v1/assignment.md",
+    "named_paths_resolve": true,
+    "unresolved": [],
+    "return_path_unused": true,
+    "bound_candidate_digest_in_assignment": true,
+    "all_allowed_ids_visible": true,
+    "no_parent_traversal": true
+  }
+]

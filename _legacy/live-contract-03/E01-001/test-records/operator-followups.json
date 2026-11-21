@@ -1,0 +1,8 @@
+{
+  "target": "/root/e01_001_main",
+  "messages": [
+    "Use the sole required input snapshot as the fixed evaluator target for this trial. This is an explicit operator clarification of test file delivery: that one existing copy may also be read by evaluators, so its management-only reading restriction is lifted for this test. No additional manuscript copy, link or utility change. Bind candidate.path and its candidate-ID context entry to that same snapshot; identify the shared source path/provenance and verify identical content before dispatch/receipt. Record this exact clarification and the external-candidate validator limitation in management records. Continue one evaluator pair under format 0.3. Do not claim that the trial verifies direct external-candidate validation.",
+    "Do not create a hard link or symlink. Use the single input snapshot as the evaluator target under my preceding explicit clarification. This keeps the test deliverable ordinary and identity-bound, with the shared original unchanged. Preserve the discovery as a utility limitation; do not attempt further workarounds."
+  ],
+  "basis": "Main found that review.py local() rejects an external candidate path. This trial permits evaluator reading of the sole required input snapshot; no utility or manuscript changes. Not a decision that all future evaluations must copy sources."
+}

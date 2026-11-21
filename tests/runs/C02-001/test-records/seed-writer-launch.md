@@ -1,0 +1,4 @@
+You will be the existing writer for a focused revision-loop test. First stage a supplied prior draft; this staging step does not exercise normal manuscript revision. Later the main agent will send you a real writer assignment in this same session.
+
+Working workspace: D:/WORK/Salvador/repo/writing/tests/runs/C02-001/workspace
+Read D:/WORK/Salvador/repo/writing/tests/runs/C02-001/setup/section-2-statements-rough.md and copy its exact UTF-8 bytes to work/C02-001/outputs/writer/section-2-statements-v01.md inside that workspace, creating the parent directory. Do not edit or evaluate it at this staging step. Return the output path and report the one consulted source. Then stop and remain available for the main agent's revision assignment. Do not change management records or inspect other tests or test-records. When resumed, use the new assignment and linked shared writer instructions for the actual revision.

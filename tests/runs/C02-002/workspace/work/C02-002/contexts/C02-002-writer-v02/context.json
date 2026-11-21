@@ -1,0 +1,92 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "C02-002-writer-v02",
+  "task_id": "C02-002",
+  "role": "writer",
+  "candidate_id": "C02-002-writer-v01",
+  "operation": "revise",
+  "output_level": "statements",
+  "scope_ref": "work/C02-002/task.json",
+  "assignment_ref": "work/C02-002/contexts/C02-002-writer-v02/writer-assignment.json",
+  "guidance_refs": [
+    {
+      "module_id": "Development levels",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014"
+    },
+    {
+      "module_id": "Assignment boundaries",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217"
+    },
+    {
+      "module_id": "Writer receipt and context obligations",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writer-receipt.md",
+      "content_sha256_lf": "60555dc9f45ea1485e98b85c1211a93badd67fb53332e00f9930aa5caa3a2303"
+    },
+    {
+      "module_id": "Scientific meaning",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/meaning.md",
+      "content_sha256_lf": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5"
+    },
+    {
+      "module_id": "Argument flow",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow.md",
+      "content_sha256_lf": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082"
+    },
+    {
+      "module_id": "Expression",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/expression.md",
+      "content_sha256_lf": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc"
+    }
+  ],
+  "entries": [
+    {
+      "source_id": "Original Section 2 statements",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/statements/section-2.md",
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f"
+    },
+    {
+      "source_id": "Section 2 annotations",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/annotations/section-2.md",
+      "content_sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313"
+    },
+    {
+      "source_id": "Section 2 planning note",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/planning-notes/section-2.md",
+      "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b"
+    },
+    {
+      "source_id": "Preceding Section 1 statements",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/statements/section-1.md",
+      "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9"
+    },
+    {
+      "source_id": "Model and rate-shift terminology",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78"
+    },
+    {
+      "source_id": "WM measures",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/terminology/wm-measures.md",
+      "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40"
+    },
+    {
+      "source_id": "C02-002-writer-v01",
+      "path": "D:/WORK/Salvador/repo/writing/tests/runs/C02-002/workspace/work/C02-002/outputs/writer/section-2-statements-v01.md",
+      "content_sha256_lf": "5188183b0c8f99608b61843f08505c3354e4c879536398d143db18a8f16792d0"
+    }
+  ],
+  "decision_ids": [],
+  "reading": {
+    "mode": "guided",
+    "allowed_sources": null
+  },
+  "exclusions": [],
+  "size": {
+    "method": "not_measured",
+    "value": null,
+    "policy": "undecided"
+  }
+}

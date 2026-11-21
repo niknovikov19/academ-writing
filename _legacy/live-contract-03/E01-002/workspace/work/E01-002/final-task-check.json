@@ -1,0 +1,16 @@
+{
+  "command": [
+    "python",
+    "D:\\WORK\\Salvador\\repo\\writing\\tools\\records.py",
+    "check-task",
+    "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-002\\workspace\\work\\E01-002\\task.json",
+    "--input-candidate",
+    "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-002\\workspace\\work\\E01-002\\input-candidate.json",
+    "--workspace",
+    "."
+  ],
+  "working_directory": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-002\\workspace",
+  "exit_code": 0,
+  "stdout": "{\n  \"task_id\": \"E01-002\",\n  \"task_markers_valid\": true,\n  \"spans_checked\": 1,\n  \"checks\": \"input snapshot identity and saved span markers only; not scientific meaning or writing quality\"\n}\n",
+  "stderr": ""
+}

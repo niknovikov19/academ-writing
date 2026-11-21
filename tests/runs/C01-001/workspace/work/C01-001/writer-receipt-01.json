@@ -1,0 +1,26 @@
+{
+  "completion_message": "Saved revised manuscript only to `work/C01-001/outputs/candidate-01.md`. Preserved all claims, citations, qualifications, three-paragraph grouping, and statement level.\n\nConsulted Materials files:\n\n- `manuscript/documents/statements/section-2.md`\n- `manuscript/documents/statements/section-1.md`\n- `manuscript/documents/planning-notes/section-2.md`\n- `manuscript/documents/annotations/section-2.md`\n- `manuscript/documents/plans/discussion.md`\n- `manuscript/documents/terminology/model-and-rate-shifts.md`\n- `manuscript/documents/terminology/wm-measures.md`\n- `manuscript/documents/terminology/wording.md`\n\nConsulted workflow instructions: development levels, assignment boundaries, writer receipt, scientific meaning, argument flow, expression. Also consulted the academic-writing skill and its core style, life-sciences profile, section conventions, revision checklist, and voice-failures references.\n\nNo papers independently consulted or verified. No consequential additions or unresolved gaps.",
+  "check_return": {
+    "brief": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C01-001\\workspace\\work\\C01-001\\contexts\\writer-01\\assignment.md",
+    "mechanically_complete": true,
+    "assignment_sha256_lf": "584e7f3a91aa82ff9a327ac0a8864feb16f0ef4fb8d190f0e609efc34ceab4c4",
+    "brief_sha256_lf": "f62f43ee636b3c2208b05671323e4a6e9fb151f54f3c0880c4837ba9ec1d1c8b",
+    "handoff_blocked": false,
+    "scientific_sufficiency": "not assessed",
+    "remote_source_availability": "not checked",
+    "return_file": "work/C01-001/outputs/candidate-01.md",
+    "content_sha256_lf": "888382accb4602a4684e600eb53037e342774f4fda67da3d4c02a93e0d3de0b1",
+    "return_checks": "file and assignment structure only; not source identity, scope or writing quality"
+  },
+  "assignment_and_brief_match_dispatch": true,
+  "source_identities_match_dispatch": true,
+  "input_binding_unchanged": true,
+  "scope_receipt": "Returned complete Section 2 only with the three labeled numbered paragraph groups; no out-of-unit edits delivered. No verbatim protected spans within the assigned unit. Scientific preservation deferred to evaluators.",
+  "manuscript_report_separation": "Inspected returned file: manuscript headings and statements only; source report is completion message.",
+  "saved_task_before_acceptance": {
+    "task_id": "C01-001",
+    "task_markers_valid": true,
+    "spans_checked": 1,
+    "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+  }
+}

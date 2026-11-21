@@ -1,0 +1,8 @@
+{
+  "source": "Original operator-authored launch-file text recovered from its visible apply_patch call; these same prompts were supplied in the operator spawn calls.",
+  "native_trace_limit": "Runtime delegation-message bodies are opaque and omitted. Runtime verifies call times, worker IDs, model/effort and same-writer followup target, not independent plaintext equality of the prompt body. Main records its evaluator/writer dispatch text separately.",
+  "files": [
+    "seed-writer-launch.md",
+    "main-launch.md"
+  ]
+}

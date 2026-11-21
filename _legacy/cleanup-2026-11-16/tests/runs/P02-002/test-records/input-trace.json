@@ -1,0 +1,34 @@
+{
+  "run_id": "P02-002",
+  "case_path": "D:/WORK/Salvador/repo/writing/tests/runs/P02-002/test-records/case.json",
+  "main_launch_path": "D:/WORK/Salvador/repo/writing/tests/runs/P02-002/test-records/main-launch.md",
+  "request_path": "D:/WORK/Salvador/repo/writing/tests/runs/P02-002/workspace/request.md",
+  "evaluation_settings_path": "D:/WORK/Salvador/repo/writing/tests/runs/P02-002/workspace/evaluation-settings.json",
+  "roots": {
+    "workspace": "D:/WORK/Salvador/repo/writing/tests/runs/P02-002/workspace",
+    "workflow": "D:/WORK/Salvador/repo/writing",
+    "materials": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project"
+  },
+  "runtime_requested": {
+    "main": {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "medium",
+      "fork_turns": "none"
+    },
+    "writer": {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "medium",
+      "fork_turns": "none"
+    }
+  },
+  "task_specific_material": [
+    "Exact request",
+    "Selected profiles, scientific scope and citation clarification",
+    "Otherwise empty workspace, task ID, roots and stop instruction; no prepared assignment, candidate or source shortlist"
+  ],
+  "operator_only": [
+    "case.json expectations",
+    "test-records/*"
+  ],
+  "preservation": "Shared inputs read in place, pinned by manifest. Git base plus workflow-changes.patch identifies the uncommitted workflow. Exact launches and visible runtime outputs retained separately."
+}

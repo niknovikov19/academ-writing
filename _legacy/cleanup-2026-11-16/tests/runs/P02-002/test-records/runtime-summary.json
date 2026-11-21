@@ -1,0 +1,112 @@
+{
+  "main": {
+    "session": {
+      "id": "01a1aad1-0dbe-7ce0-8f35-b0e8349e281e",
+      "cwd": "D:\\WORK\\Salvador\\repo\\writing",
+      "model_provider": "openai",
+      "agent_path": "/root/p02_002_main",
+      "source": {
+        "subagent": {
+          "thread_spawn": {
+            "parent_thread_id": "01a1995b-55a5-7d12-bd7c-2742937645cc",
+            "depth": 1,
+            "agent_path": "/root/p02_002_main",
+            "agent_nickname": "Bernoulli",
+            "agent_role": null
+          }
+        }
+      }
+    },
+    "runtime_settings": [
+      {
+        "source_line": 10,
+        "timestamp": "2026-11-05T08:26:30.898Z",
+        "model": "gpt-6.1-sol",
+        "effort": "medium"
+      }
+    ],
+    "captured_items": 63,
+    "tool_calls": {
+      "exec": 23,
+      "spawn_agent": 1,
+      "send_message": 2,
+      "wait_agent": 1,
+      "followup_task": 1
+    },
+    "spawn_calls": [
+      {
+        "source_line": 100,
+        "timestamp": "2026-11-05T08:29:11.472Z",
+        "arguments": {
+          "task_name": "writer",
+          "fork_turns": "none",
+          "model": "gpt-6.1-sol",
+          "reasoning_effort": "medium",
+          "message": "[encrypted content excluded]"
+        }
+      }
+    ],
+    "tool_truncation_source_lines": [
+      26,
+      47
+    ],
+    "observed_total_token_usage": {
+      "input_tokens": 2047192,
+      "cached_input_tokens": 1978496,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 15566,
+      "reasoning_output_tokens": 1280,
+      "total_tokens": 2062758
+    },
+    "api_turns_truncated": true,
+    "usage_note": "Runtime-reported totals; not an independently verified bill or context-size measurement."
+  },
+  "writer": {
+    "session": {
+      "id": "01a1aad3-85bd-77c0-871c-3a329ecc823e",
+      "cwd": "D:\\WORK\\Salvador\\repo\\writing",
+      "model_provider": "openai",
+      "agent_path": "/root/p02_002_main/writer",
+      "source": {
+        "subagent": {
+          "thread_spawn": {
+            "parent_thread_id": "01a1aad1-0dbe-7ce0-8f35-b0e8349e281e",
+            "depth": 2,
+            "agent_path": "/root/p02_002_main/writer",
+            "agent_nickname": "Avicenna",
+            "agent_role": null
+          }
+        }
+      }
+    },
+    "runtime_settings": [
+      {
+        "source_line": 10,
+        "timestamp": "2026-11-05T08:29:12.754Z",
+        "model": "gpt-6.1-sol",
+        "effort": "medium"
+      }
+    ],
+    "captured_items": 24,
+    "tool_calls": {
+      "exec": 9,
+      "send_message": 1
+    },
+    "spawn_calls": [],
+    "tool_truncation_source_lines": [
+      31,
+      38,
+      47
+    ],
+    "observed_total_token_usage": {
+      "input_tokens": 539002,
+      "cached_input_tokens": 499328,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 4270,
+      "reasoning_output_tokens": 946,
+      "total_tokens": 543272
+    },
+    "api_turns_truncated": true,
+    "usage_note": "Runtime-reported totals; not an independently verified bill or context-size measurement."
+  }
+}

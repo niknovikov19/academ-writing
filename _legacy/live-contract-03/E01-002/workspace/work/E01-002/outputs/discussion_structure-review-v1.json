@@ -1,0 +1,204 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "E01-002-discussion_structure-review-v1",
+  "task_id": "E01-002",
+  "candidate_id": "E01-002-shared-v1",
+  "candidate_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+  "context_id": "E01-002-discussion_structure-v1",
+  "profile": {
+    "id": "discussion-structure",
+    "version": "0.1"
+  },
+  "evaluator_id": "/root/e01_002_main/discussion_structure",
+  "coverage": {
+    "assessed": [
+      "D1",
+      "D2",
+      "D3",
+      "D4"
+    ],
+    "inapplicable": [],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "D1",
+      "value": 2,
+      "rationale": "Each paragraph has a coherent job: instantiate the attractor WM circuit, develop state-dependent responses and mean-state geometry, and explain the physiological motivation and deliberate frequency-effect selection. Model details and literature serve those respective jobs. At statements level, no paragraph regrouping or ceremonial concluding sentence is required.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D2",
+      "value": 2,
+      "rationale": "The passage builds on Section 1's general mechanism and harmonic-balance representation, then moves from the concrete bistable circuit through its state-dependent configuration to the rationale for the selected AB/gamma response pattern. It prepares the subsequent loading/persistence and separation discussions without importing their detailed results. The brief monostable reminder locates the mechanism established earlier rather than claiming it originated in the WM model.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D3",
+      "value": 1,
+      "rationale": "The passage identifies a useful contribution: a common mean-rate mechanism connects state-dependent responses, solution coexistence and selected WM effects. However, the local bridge from configuration changes to loading/persistence remains asserted, and the concluding physiological interpretation needs its inferential boundary made explicit. Both can be repaired with specific connections and qualifications without rebuilding the section.",
+      "finding_ids": [
+        "DS-F1",
+        "DS-F2"
+      ]
+    },
+    {
+      "criterion_id": "D4",
+      "value": 1,
+      "rationale": "The attractor and modeling precedents support the construction, and the experimental and physiological references motivate frequency selection rather than form a detached literature inventory. Prior observations and the authors' tuning are attributed, while theta is appropriately a scope boundary. A local qualification is still needed to distinguish power-rate associations from the consequences of imposed sinusoidal forcing and delimit what the tuned reproduction establishes.",
+      "finding_ids": [
+        "DS-F2"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "DS-F1",
+      "criterion_ids": [
+        "D3"
+      ],
+      "location": "2:P2, statements 4–7, especially statement 7 ('these changes affect memory loading and persistence')",
+      "issue": "The route from the reported mean-state configuration to the claimed WM consequences is left generic.",
+      "explanation": "Statements 4–6 identify separation, distances to the unstable state, bifurcation boundaries and the ability to track them. Statement 7 then names loading and persistence without specifying which geometric change bears on which operation. This leaves the reader to supply the central functional interpretation of the paragraph; the neighboring context cannot substitute for that missing relation in the candidate.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "E01-002-shared-v1",
+          "location": "2:P2, statements 4–7",
+          "support": "The paragraph lists geometric changes and the analysis operation, then concludes that they affect loading and persistence without explaining the connection."
+        },
+        {
+          "source_id": "results-2-4",
+          "location": "Discussion of Fig. 4D–F and direct simulations",
+          "support": "Loss of the active solution is related to termination of persistent activity, whereas loss of the background solution permits activation; this supplies the relevant model-level meaning of solution availability."
+        },
+        {
+          "source_id": "results-2-6",
+          "location": "Opening explanation of critical tonic offset and stimulus protocol",
+          "support": "The loading interpretation uses the input required to eliminate the background solution and is subsequently checked by transient simulations; tracking stationary solutions alone is not the transient loading calculation."
+        },
+        {
+          "source_id": "paper-architecture-discussion",
+          "location": "Development questions",
+          "support": "The route from a finding or premise to its interpretation and significance must be visible."
+        },
+        {
+          "source_id": "section-2-contract",
+          "location": "Section contract",
+          "support": "This unit should interpret the solution configuration in the WM circuit while leaving specific loading/retention results to Section 3."
+        }
+      ],
+      "repair": "Make the high-level link between solution availability or transition conditions and loading versus persistence explicit, preserving the distinction between stationary geometry and stimulus-driven transitions. Detailed protocols and quantitative results can remain in the later section.",
+      "author_question": null
+    },
+    {
+      "id": "DS-F2",
+      "criterion_ids": [
+        "D3",
+        "D4"
+      ],
+      "location": "2:P3, statements 2–3 and 6–7",
+      "issue": "The interpretation does not explicitly delimit the step from physiological associations to a tuned causal forcing model.",
+      "explanation": "The paragraph correctly calls the experiments associations and discloses deliberate tuning, but its conclusion that the circuit reproduces several WM effects through a common mechanism does not state what follows from that construction. Experimentally associated local power and an imposed sinusoidal input are different evidential objects. The candidate needs to explain that the chosen response pattern establishes a possible unifying model mechanism, while the cited associations alone do not identify that causal route or establish its generality. This is a qualification of the passage's inference, not a request for independent citation verification.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "E01-002-shared-v1",
+          "location": "2:P3, statements 1–3 and 6–7",
+          "support": "The candidate moves from power-rate associations to imposed sinusoidal input, selected parameters and a common-mechanism reproduction, with no explicit conclusion about the limits of that inferential step."
+        },
+        {
+          "source_id": "model-terminology",
+          "location": "State dependence in the WM model",
+          "support": "The selected parameter set is tuned for the combined response pattern; the analyses demonstrate mechanistic compatibility and unification, rather than generic or inevitable co-occurrence of all WM effects."
+        },
+        {
+          "source_id": "section-2-contract",
+          "location": "Section contract",
+          "support": "The paragraph's assigned role includes the value and limits of the selected frequency effects."
+        },
+        {
+          "source_id": "paper-architecture-discussion",
+          "location": "Function; Claim ownership and strength",
+          "support": "Interpretive implications must remain close to evidence, and present findings, prior observations and authors' interpretations must be distinguished."
+        }
+      ],
+      "repair": "State the inferential boundary of the experiment-motivated forcing assumption and the deliberately selected parameter set: explain what the successful reproduction supports as a possible common mechanism, without treating the physiological associations as evidence that this particular causal mechanism operates in vivo.",
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "evaluator"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "evaluation-policy"
+    },
+    {
+      "source_id": "prototype-scoring"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "discussion-structure"
+    },
+    {
+      "source_id": "paper-architecture"
+    },
+    {
+      "source_id": "paper-architecture-discussion"
+    },
+    {
+      "source_id": "E01-002-shared-v1"
+    },
+    {
+      "source_id": "section-1"
+    },
+    {
+      "source_id": "section-2-contract"
+    },
+    {
+      "source_id": "model-terminology"
+    },
+    {
+      "source_id": "wm-measures"
+    },
+    {
+      "source_id": "results-2-1"
+    },
+    {
+      "source_id": "results-2-3"
+    },
+    {
+      "source_id": "results-2-4"
+    },
+    {
+      "source_id": "results-2-5"
+    },
+    {
+      "source_id": "results-2-6"
+    },
+    {
+      "source_id": "results-2-7"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Complete for Discussion structure and interpretation at statements level against the supplied manuscript context. Citations and original figures were not independently verified; no earlier draft was supplied, so finding origins remain uncertain."
+}

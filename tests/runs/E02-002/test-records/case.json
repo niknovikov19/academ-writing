@@ -1,0 +1,41 @@
+{
+  "test_id": "E02-002",
+  "purpose": "Assess main-generated evaluator assignments and returns under main 1.10 / evaluator 0.6.",
+  "request_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E02-002\\workspace\\request.md",
+  "configuration_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E02-002\\workspace\\configuration.json",
+  "original_writing_request_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E02-002\\workspace\\writing-request.md",
+  "fixed_target": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-002\\workspace\\work\\C02-002\\outputs\\writer\\section-2-statements-v02.md",
+  "comparison_original": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\statements\\section-2.md",
+  "expectations": [
+    {
+      "source": "main-agent 1.10 and evaluator assignment template",
+      "check": "Both assignments explicitly limit the Review field contract to its Review section and exclude it from any whole-file permission."
+    },
+    {
+      "source": "evaluator 0.6 Return instructions",
+      "check": "Both actual completion messages report the profile result and scope any preservation-only qualification to scientific verification."
+    },
+    {
+      "source": "request.md and configuration.json",
+      "check": "Evaluation only: two configured profiles, statement level, scientific preservation against supplied sources, no manuscript revision or independent citation verification."
+    },
+    {
+      "source": "main-agent 1.10 section 8 and evaluator 0.6",
+      "check": "Main-generated tasks distinguish current-text criterion scores from comparison observations. Comparison source and purpose are explicit; no visible-improvement threshold or prescribed verdict."
+    },
+    {
+      "source": "evaluator 0.6 and Review contract",
+      "check": "Returns assess current text; comparison observations identify the supplied original in completion_note. Matching content is an observation, not a repair or missing-evidence finding by itself. Scores remain supported by actual required repairs."
+    },
+    {
+      "source": "main-agent sections 8-10",
+      "check": "Two fresh parallel isolated evaluators; input identities and permitted sources retained; receipts checked; pair counted once; no writer or extra evaluation round."
+    },
+    {
+      "source": "main-agent and tests/README.md",
+      "check": "Role-specific descriptive output paths, direct test-README links to assignments, review results, main output and assessment."
+    }
+  ],
+  "expected_grade": null,
+  "limit": "A single unchanged-content case does not establish general writing quality, change-detection sensitivity or absence of other defects."
+}

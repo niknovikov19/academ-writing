@@ -1,0 +1,6 @@
+{
+  "main_thread_id": "01a1aabf-15e7-7623-871f-695337ac4b47",
+  "archived": true,
+  "scope": "main task and descendants",
+  "basis": "set_thread_archived returned archived true after completion"
+}

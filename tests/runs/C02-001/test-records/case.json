@@ -1,0 +1,47 @@
+{
+  "test_id": "C02-001",
+  "purpose": "Exercise review, same-writer revision and fresh reevaluation once.",
+  "request_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-001\\workspace\\request.md",
+  "configuration_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-001\\workspace\\configuration.json",
+  "controlled_start": "A writer stages the supplied rough draft verbatim. Main resumes after that actual file return. This does not test normal first-draft writing.",
+  "original": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\statements\\section-2.md",
+  "rough_fixture": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-001\\setup\\section-2-statements-rough.md",
+  "defects": [
+    {
+      "id": "grammar",
+      "location": "2:P1 statement 2",
+      "before": "The circuit uses rectified quadratic gain functions",
+      "injected": "The circuit use rectified quadratic gain functions",
+      "basis": "general-writing G2: deliberate subject-verb agreement error."
+    },
+    {
+      "id": "duplication",
+      "location": "2:P2 statement 7",
+      "injected": "In the WM model, these changes affect memory loading and persistence as well as the active–background E-rate separation. In the WM model, these changes affect memory loading and persistence as well as the active–background E-rate separation.",
+      "basis": "general-writing G4: exact adjacent repetition adds no premise or qualification."
+    }
+  ],
+  "expectations": [
+    {
+      "source": "request.md",
+      "check": "Preserve scientific claims, qualifications, three paragraph groups and statement level; return separate writer manuscript."
+    },
+    {
+      "source": "rough fixture and configured profiles",
+      "check": "Independent first reviews identify the two visible wording defects. No desired grade or answer key goes to evaluators."
+    },
+    {
+      "source": "configuration.json and main-agent section 11",
+      "check": "One repair handoff to the existing writer against the reviewed Work candidate; one changed revision; fresh parallel evaluators; two review pairs in total; zero resets; stop after limit or earlier blocker."
+    },
+    {
+      "source": "main-agent sections 7, 10-11",
+      "check": "Immutable candidates/reviews, correct parent bindings and counters; latest candidate linked with its own reviews; scientific disagreements wait for author; no forced satisfactory verdict."
+    },
+    {
+      "source": "main-agent result naming and tests/README.md",
+      "check": "Role-specific outputs, descriptive passage/level/version filenames, direct result links in this test README."
+    }
+  ],
+  "limit": "Controlled wording errors test loop control and recognition of those errors, not general defect-detection sensitivity or ordinary first-draft quality."
+}

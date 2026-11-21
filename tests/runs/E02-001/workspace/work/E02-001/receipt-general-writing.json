@@ -1,0 +1,35 @@
+{
+  "profile_id": "general-writing",
+  "completion_message": "Wrote [general-writing review](D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/work/E02-001/outputs/evaluators/general-writing/section-2-statements-v02-review.json).\n\nDisposition: `satisfactory`; G1–G4 each score 2; no findings. Candidate matches the comparison original after LF normalization. Assessment establishes preservation only; independent citation correctness and source figure images were not verified.\n",
+  "review_path": "D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/work/E02-001/outputs/evaluators/general-writing/section-2-statements-v02-review.json",
+  "review_sha256_lf": "a0fe97756ccf945f6fc8c00db3e315fad6fe9ce200f901f17466f0a87b293e05",
+  "review_check_command": "python D:/WORK/Salvador/repo/writing/tools/review.py D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/work/E02-001/outputs/evaluators/general-writing/section-2-statements-v02-review.json --candidate D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/work/E02-001/candidate.json --profile D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json --context D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/work/E02-001/contexts/general-writing/context.json --workspace D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace --evaluator /root/e02_001_main/general_writing",
+  "review_check_result": {
+    "receipt_valid": true,
+    "review_id": "E02-001-general-writing-review-v01",
+    "disposition": "satisfactory",
+    "review_sha256_lf": "a0fe97756ccf945f6fc8c00db3e315fad6fe9ce200f901f17466f0a87b293e05",
+    "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+  },
+  "dispatch_identity_checks": [
+    "assignment_path unchanged",
+    "context_path unchanged",
+    "sources_path unchanged",
+    "All guidance, manuscript, profile, candidate, original, configuration and candidate-binding identities unchanged"
+  ],
+  "saved_task_check_before_receipt": {
+    "task_id": "E02-001",
+    "task_markers_valid": true,
+    "spans_checked": 1,
+    "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+  },
+  "substantive_receipt": "The return applies its selected profile at statement level, supplies a substantive passage-specific rationale for each criterion, correctly distinguishes preservation from independent source verification, and does not request an unauthorized repair. No findings, evidence gaps or author questions are reported. No duplicate findings or consequential scientific disagreement requires reconciliation. This receipt assesses relevance and contract compliance, not a replacement substantive review.",
+  "saved_task_check_after_update": {
+    "task_id": "E02-001",
+    "task_markers_valid": true,
+    "spans_checked": 1,
+    "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+  },
+  "cli_receipt_executed": true,
+  "cli_command_actual": "python D:/WORK/Salvador/repo/writing/tools/review.py work/E02-001/outputs/evaluators/general-writing/section-2-statements-v02-review.json --candidate work/E02-001/candidate.json --profile D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json --context work/E02-001/contexts/general-writing/context.json --workspace . --evaluator /root/e02_001_main/general_writing"
+}

@@ -1,0 +1,116 @@
+{
+  "assignment_sha256_lf": "dd34c57042b8fd56daf9b75d3b5d6d7babbe8f8af057ea6f08ed6db4e01a85f8",
+  "context_sha256_lf": "2e1ce8e71d2d2a00f19dce899d2bdd5486a3526b97bd495c4d157ce0cc92490f",
+  "candidate_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+  "allowed_sources": [
+    {
+      "source_id": "evaluator",
+      "span": "whole file"
+    },
+    {
+      "source_id": "development-levels",
+      "span": "whole file"
+    },
+    {
+      "source_id": "assignment-boundary",
+      "span": "whole file"
+    },
+    {
+      "source_id": "evaluator-sources",
+      "span": "whole file"
+    },
+    {
+      "source_id": "review-skeleton",
+      "span": "whole file"
+    },
+    {
+      "source_id": "review-contract",
+      "span": "Review section only"
+    },
+    {
+      "source_id": "discussion-structure",
+      "span": "whole file"
+    },
+    {
+      "source_id": "prototype-scoring",
+      "span": "whole file"
+    },
+    {
+      "source_id": "profile-policy",
+      "span": "whole file"
+    },
+    {
+      "source_id": "paper-architecture",
+      "span": "whole file"
+    },
+    {
+      "source_id": "paper-architecture-discussion",
+      "span": "whole file"
+    },
+    {
+      "source_id": "C02-001-writer-v02",
+      "span": "whole file"
+    },
+    {
+      "source_id": "section-2-original",
+      "span": "whole file"
+    },
+    {
+      "source_id": "section-1",
+      "span": "whole file"
+    },
+    {
+      "source_id": "section-2-plan",
+      "span": "whole file"
+    },
+    {
+      "source_id": "section-2-annotations",
+      "span": "whole file"
+    },
+    {
+      "source_id": "model-terms",
+      "span": "whole file"
+    },
+    {
+      "source_id": "wm-measures",
+      "span": "whole file"
+    },
+    {
+      "source_id": "results-2-3",
+      "span": "whole file"
+    },
+    {
+      "source_id": "results-2-4",
+      "span": "whole file"
+    }
+  ],
+  "source_digests": {
+    "evaluator": "d851130683aff57d8d0e1e546fcc545e9c15b5d1fd8715292790242af7c5ed54",
+    "development-levels": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+    "assignment-boundary": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+    "evaluator-sources": "be86c6ad77cce2b6dc3a69235010f952ce574ec66a43ea830b2f67895cb3e770",
+    "review-skeleton": "2a3c5f62bb0171a2de5919fa55bfea0e599012812f396c66e104b3919fde9032",
+    "review-contract": "1d86cc0e63765709f23bee5dea5fdf3da638e4488bfc55498f34eeda92db52df",
+    "discussion-structure": "e003d4ef245b506ba1f0e84f41c7bee24b6cd000de58492178684c73457e688e",
+    "prototype-scoring": "e9f226b67fd0de36e4b2132d3883eafefd3b6bbd26ca355e793280676d1759b4",
+    "profile-policy": "8d7a85e18ea50dce5a1e9289b05d04bda33b516fa7d390e892e629ebddc75ba4",
+    "paper-architecture": "082a7d67b98c240ea07c8ae4279dec7a8046911076d1be18f6c2b6f1db0e1952",
+    "paper-architecture-discussion": "327d8d2b525c208129b27bb66e4e2b25747294897728494d25cd3d1b19bc6606",
+    "C02-001-writer-v02": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+    "section-2-original": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+    "section-1": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+    "section-2-plan": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+    "section-2-annotations": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+    "model-terms": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+    "wm-measures": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+    "results-2-3": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+    "results-2-4": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2"
+  },
+  "task_check": {
+    "task_id": "C02-001",
+    "task_markers_valid": true,
+    "spans_checked": 1,
+    "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+  },
+  "return_path_unused": true
+}

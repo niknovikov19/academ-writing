@@ -10,4 +10,6 @@ This list records follow-ups identified during the test review. The complete wri
 
 - **Address the observed read and tool errors.** Review oversized read batches, truncated output, incompatible Python calls and mistaken brief filenames. Change the relevant instructions or utilities where the saved evidence shows a recurring problem.
 
+- **Guard the observed record omissions.** Check that task records contain evaluation-profile IDs, versions, paths and hashes. Save the exact sent launch text instead of regenerating it for the log. The existing task-marker check does not enforce either requirement.
+
 Useful older plans and specifications belong in `_postpone/`. They retain other design work without creating a second active task list.

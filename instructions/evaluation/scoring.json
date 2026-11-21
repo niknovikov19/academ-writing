@@ -1,0 +1,11 @@
+{
+  "id": "prototype-scoring",
+  "version": "0.1",
+  "scores": {
+    "0": "Substantial repair needed: the problem requires rebuilding the affected argument or materially correcting scientific meaning, rather than a local wording or connection repair.",
+    "1": "Local repair needed: a specific wording, qualification or connection can be repaired without rebuilding the affected argument.",
+    "2": "Satisfactory within the assigned scope: no required repair identified."
+  },
+  "satisfactory_score": 2,
+  "aggregation": "all_applicable_criteria_must_be_satisfactory"
+}

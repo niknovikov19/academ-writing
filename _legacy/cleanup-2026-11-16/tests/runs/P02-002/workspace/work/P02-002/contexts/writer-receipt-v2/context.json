@@ -1,0 +1,200 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "P02-002-writer-receipt-v2",
+  "task_id": "P02-002",
+  "role": "writer",
+  "candidate_id": "P02-002-input",
+  "operation": "revise",
+  "output_level": "statements",
+  "scope_ref": "work/P02-002/task.json",
+  "assignment_ref": "work/P02-002/contexts/writer-v1/writer-assignment.json",
+  "guidance_refs": [
+    {
+      "module_id": "development-levels",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "reason": "Mandatory writer instruction"
+    },
+    {
+      "module_id": "assignment-boundaries",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "reason": "Mandatory writer instruction"
+    },
+    {
+      "module_id": "writer-receipt",
+      "version": "0.4",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writer-receipt.md",
+      "content_sha256_lf": "60555dc9f45ea1485e98b85c1211a93badd67fb53332e00f9930aa5caa3a2303",
+      "reason": "Mandatory writer instruction"
+    },
+    {
+      "module_id": "meaning",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/meaning.md",
+      "content_sha256_lf": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5",
+      "reason": "Mandatory writer instruction"
+    },
+    {
+      "module_id": "flow",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow.md",
+      "content_sha256_lf": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082",
+      "reason": "Mandatory writer instruction"
+    },
+    {
+      "module_id": "expression",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/expression.md",
+      "content_sha256_lf": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc",
+      "reason": "Mandatory writer instruction"
+    },
+    {
+      "module_id": "academic-writing-SKILL",
+      "version": "not specified",
+      "path": "C:/Users/aleks/.codex/skills/academic-writing/SKILL.md",
+      "content_sha256_lf": "1eeccc0b55ac30cace01e2f9f0536eac9194b0e9772e28618adca3d02099e18a",
+      "reason": "Writer-reported consulted style source; pinned on receipt, not independently access-audited"
+    },
+    {
+      "module_id": "academic-writing-core-style",
+      "version": "not specified",
+      "path": "C:/Users/aleks/.codex/skills/academic-writing/references/core-style.md",
+      "content_sha256_lf": "d7e1522126a2889c59121638f6a27cf8bc718d4e4dcd9966b98687472725f7cd",
+      "reason": "Writer-reported consulted style source; pinned on receipt, not independently access-audited"
+    },
+    {
+      "module_id": "academic-writing-field-life-sciences",
+      "version": "not specified",
+      "path": "C:/Users/aleks/.codex/skills/academic-writing/references/field-life-sciences.md",
+      "content_sha256_lf": "c9f913e8f3f87a2d032415b48e1c2c7a0f1f23afc1da34a78c69f8e759016d81",
+      "reason": "Writer-reported consulted style source; pinned on receipt, not independently access-audited"
+    },
+    {
+      "module_id": "academic-writing-section-conventions",
+      "version": "not specified",
+      "path": "C:/Users/aleks/.codex/skills/academic-writing/references/section-conventions.md",
+      "content_sha256_lf": "534683ecc7c8b1fc84c31445ec8f0fe931acf5c8f04a6525c3cd38dab2953381",
+      "reason": "Writer-reported consulted style source; pinned on receipt, not independently access-audited"
+    },
+    {
+      "module_id": "academic-writing-revision-checklist",
+      "version": "not specified",
+      "path": "C:/Users/aleks/.codex/skills/academic-writing/references/revision-checklist.md",
+      "content_sha256_lf": "dbeeff2007cd013170a193ec66ba2464b5a1eaf0ab6da3c2c896e5422ec6da87",
+      "reason": "Writer-reported consulted style source; pinned on receipt, not independently access-audited"
+    },
+    {
+      "module_id": "academic-writing-voice-failures",
+      "version": "not specified",
+      "path": "C:/Users/aleks/.codex/skills/academic-writing/references/voice-failures.md",
+      "content_sha256_lf": "70f2538ad4fd5bbc03826f094093285324fdc6466f3163f4c10240a04e163688",
+      "reason": "Writer-reported consulted style source; pinned on receipt, not independently access-audited"
+    }
+  ],
+  "entries": [
+    {
+      "source_id": "section-2-statements",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/statements/section-2.md",
+      "location": null,
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "reason": "Designated revision target"
+    },
+    {
+      "source_id": "section-2-statements-annotations",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/annotations/section-2.md",
+      "location": null,
+      "content_sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "reason": "Paragraph purposes and statement roles"
+    },
+    {
+      "source_id": "section-2-statements-notes",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/planning-notes/section-2.md",
+      "location": null,
+      "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+      "reason": "Current Section 2 contract and superseding author corrections"
+    },
+    {
+      "source_id": "section-1-statements",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/statements/section-1.md",
+      "location": null,
+      "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "reason": "Preceding same-level argument and terminology"
+    },
+    {
+      "source_id": "discussion-plan",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/plans/discussion.md",
+      "location": null,
+      "content_sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "reason": "Broader argument and handoff; older Section 2 layout is superseded"
+    },
+    {
+      "source_id": "terminology-model-and-rate-shifts",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "location": null,
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "reason": "State/regime and tuning distinctions"
+    },
+    {
+      "source_id": "terminology-wm-measures",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/terminology/wm-measures.md",
+      "location": null,
+      "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "reason": "Separation and loading distinctions"
+    },
+    {
+      "source_id": "terminology-wording",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/terminology/wording.md",
+      "location": null,
+      "content_sha256_lf": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+      "reason": "Established wording"
+    },
+    {
+      "source_id": "results-2-3",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-3.md",
+      "location": null,
+      "content_sha256_lf": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "reason": "Circuit implementation and state-dependent response"
+    },
+    {
+      "source_id": "results-2-4",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-4.md",
+      "location": null,
+      "content_sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "reason": "Time-averaged configuration and coexistence"
+    },
+    {
+      "source_id": "results-2-1",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-1.md",
+      "location": null,
+      "content_sha256_lf": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319",
+      "reason": "Monostable mean-rate illustration"
+    }
+  ],
+  "decision_ids": [
+    "author-request"
+  ],
+  "reading": {
+    "mode": "guided",
+    "allowed_sources": null
+  },
+  "exclusions": [
+    {
+      "category": "historical management and reviews",
+      "reason": "Not active task context"
+    },
+    {
+      "category": "unavailable primary literature and figures",
+      "reason": "No independent citation verification or direct figure inspection supplied"
+    }
+  ],
+  "size": {
+    "method": "not_measured",
+    "value": null,
+    "policy": "undecided"
+  },
+  "receipt_note": "Retains dispatched v1 references and records worker-reported additional style reads; no changed scientific premise. This is management context, not evaluator evidence."
+}

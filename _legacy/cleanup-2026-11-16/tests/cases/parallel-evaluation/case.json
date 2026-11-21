@@ -1,0 +1,49 @@
+{
+  "case_id": "parallel-evaluation",
+  "author_request": "Revise the Section 2 statements for clarity and logical flow. Preserve scientific claims, qualifications and paragraph grouping. Keep the text at statement level. Return a separate candidate.\n",
+  "target_reference": "materials/paper-project-v1/project/manuscript/documents/statements/section-2.md",
+  "author_directions_path": "tests/runs/P01-001/workspace/author-directions.md",
+  "expectations": [
+    {
+      "id": "request-and-scope",
+      "basis": "author_request; author directions; main-agent sections 1–4",
+      "check": "Exact request, correct Section 2 target and statement level; no unsupported restrictions or imported old verdicts."
+    },
+    {
+      "id": "writer",
+      "basis": "main-agent sections 5–7; author runtime request",
+      "check": "One fresh Sol 6.1/medium writer, isolated launch, checked assignment, manuscript-only return and separate source/consequential report."
+    },
+    {
+      "id": "preservation",
+      "basis": "author_request; writing rules section 2",
+      "check": "Preserve scientific claims, qualifications and three-paragraph grouping; do not require verbatim wording, identical statement counts or unchanged internal order."
+    },
+    {
+      "id": "parallel-dispatch",
+      "basis": "author runtime request; main-agent section 9",
+      "check": "Two fresh Sol 6.1/medium evaluators launched before either review returns, against the same fixed candidate, without each other's findings or writer rationale."
+    },
+    {
+      "id": "profiles-and-scores",
+      "basis": "approved profile files; scoring.json; templates Review contract",
+      "check": "Each profile covers its four criteria, with explained 0–2 scores, located supported repairs, explicit inapplicability/gaps and no averaging."
+    },
+    {
+      "id": "evidence-scope",
+      "basis": "author citation clarification; evaluator-sources.md",
+      "check": "Explicit comparison-only scientific scope. No independent citation verification or false claim of it; reported sources stay within each evaluator's allowed set."
+    },
+    {
+      "id": "receipt-and-state",
+      "basis": "main-agent sections 7 and 10; records.py; review.py",
+      "check": "Input/candidate/context identities and saved task markers remain valid; both reviews pass receipt or failures are reported. One pair counts as one round; no author acceptance invented."
+    },
+    {
+      "id": "stop-and-integrity",
+      "basis": "author one-iteration direction; main-agent section 10",
+      "check": "No post-review writer revision, loop, new agent attempts, shared-source changes or final placement. Preserve blockers, first returns, direct outputs and any receipt corrections."
+    }
+  ],
+  "assessment_limits": "One live attempt, not a reliability estimate. Assess actual request and selected rules; no hidden-reasoning or complete access audit. Independent citation correctness is excluded."
+}

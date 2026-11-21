@@ -1,0 +1,64 @@
+{
+  "task_id": "E01-002",
+  "pre_acceptance_task_check": {
+    "command": [
+      "python",
+      "D:\\WORK\\Salvador\\repo\\writing\\tools\\records.py",
+      "check-task",
+      "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-002\\workspace\\work\\E01-002\\task.json",
+      "--input-candidate",
+      "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-002\\workspace\\work\\E01-002\\input-candidate.json",
+      "--workspace",
+      "."
+    ],
+    "working_directory": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-002\\workspace",
+    "exit_code": 0,
+    "stdout": "{\n  \"task_id\": \"E01-002\",\n  \"task_markers_valid\": true,\n  \"spans_checked\": 1,\n  \"checks\": \"input snapshot identity and saved span markers only; not scientific meaning or writing quality\"\n}\n",
+    "stderr": ""
+  },
+  "identity_check": "All dispatched assignment/context/candidate/source identities unchanged",
+  "reviews": {
+    "general_writing": {
+      "command": [
+        "python",
+        "D:\\WORK\\Salvador\\repo\\writing\\tools\\review.py",
+        "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-002\\workspace\\work\\E01-002\\outputs\\general_writing-review-v1.json",
+        "--candidate",
+        "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-002\\workspace\\work\\E01-002\\candidate.json",
+        "--profile",
+        "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+        "--context",
+        "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-002\\workspace\\work\\E01-002\\contexts\\general_writing-v1\\context.json",
+        "--workspace",
+        "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-002\\workspace",
+        "--evaluator",
+        "/root/e01_002_main/general_writing"
+      ],
+      "working_directory": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-002\\workspace",
+      "exit_code": 0,
+      "stdout": "{\n  \"receipt_valid\": true,\n  \"review_id\": \"E01-002-general_writing-review-v1\",\n  \"disposition\": \"satisfactory\",\n  \"review_sha256_lf\": \"3a846659c8a79f61257732d5d5ea2643e6117e951d57a9ba983501f20d20a076\",\n  \"checks\": \"identity, coverage and score consistency only; not scientific/writing quality or an access audit\"\n}\n",
+      "stderr": ""
+    },
+    "discussion_structure": {
+      "command": [
+        "python",
+        "D:\\WORK\\Salvador\\repo\\writing\\tools\\review.py",
+        "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-002\\workspace\\work\\E01-002\\outputs\\discussion_structure-review-v1.json",
+        "--candidate",
+        "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-002\\workspace\\work\\E01-002\\candidate.json",
+        "--profile",
+        "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+        "--context",
+        "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-002\\workspace\\work\\E01-002\\contexts\\discussion_structure-v1\\context.json",
+        "--workspace",
+        "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-002\\workspace",
+        "--evaluator",
+        "/root/e01_002_main/discussion_structure"
+      ],
+      "working_directory": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-002\\workspace",
+      "exit_code": 0,
+      "stdout": "{\n  \"receipt_valid\": true,\n  \"review_id\": \"E01-002-discussion_structure-review-v1\",\n  \"disposition\": \"repair_needed\",\n  \"review_sha256_lf\": \"e56c84679b013a5275359d869b062cd7a3b04604af51c8ef709e28c73a6a8c24\",\n  \"checks\": \"identity, coverage and score consistency only; not scientific/writing quality or an access audit\"\n}\n",
+      "stderr": ""
+    }
+  }
+}

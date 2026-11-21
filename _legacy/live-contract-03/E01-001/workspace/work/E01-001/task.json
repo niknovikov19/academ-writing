@@ -1,0 +1,66 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "E01-001",
+  "manuscript_id": "wm-osc-shared",
+  "status": "review received",
+  "preceding_task_id": null,
+  "request": "Evaluate the existing Section 2 statements for general writing and Discussion structure at statement level. Assess scientific formulation and coherence against the supplied manuscript context, without independent citation verification. Return two separate reviews. Do not revise the manuscript.\n",
+  "operation": "evaluate",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "section-2-statements",
+    "view": "continuous",
+    "editable_spans": [],
+    "protected_spans": [
+      {
+        "start": "# Discussion Section 2 statement plan — continuous view",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "current-evaluation-request",
+      "evaluation-settings"
+    ],
+    "decision_ids": [],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "assessment",
+    "path": "work/E01-001/outputs"
+  },
+  "context_ids": [
+    "E01-001-general-writing-context-v1",
+    "E01-001-discussion-structure-context-v1"
+  ],
+  "evaluation": {
+    "profile_refs": [
+      {
+        "id": "general-writing",
+        "version": "0.1",
+        "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\general-writing.json",
+        "content_sha256_lf": "ca5df1e305d1f8e24a95b5cd61cb78ba33ac7bbb62175e4ff1cabf88da7cdf4e"
+      },
+      {
+        "id": "discussion-structure",
+        "version": "0.1",
+        "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\discussion-structure.json",
+        "content_sha256_lf": "e003d4ef245b506ba1f0e84f41c7bee24b6cd000de58492178684c73457e688e"
+      }
+    ],
+    "status": "satisfactory"
+  },
+  "configuration_ref": "evaluation-settings.json",
+  "progress": {
+    "candidate_id": "E01-001-input-v1",
+    "writer_id": null,
+    "review_round": 1,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "Author considers the recorded reviews; stop before any revision or placement."
+  }
+}

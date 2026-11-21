@@ -1,0 +1,11 @@
+{
+  "profiles": [
+    "instructions/evaluation/general-writing.json",
+    "instructions/evaluation/discussion-structure.json"
+  ],
+  "scientific_evidence_scope": "Preservation against the designated original and supplied manuscript context; no independent verification of cited papers.",
+  "author_clarification": {
+    "text": "citations should be a separate evaluation, usually low-priority. skip for now",
+    "origin": "Author message in the current dialogue; still applies to this prototype task."
+  }
+}

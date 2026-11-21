@@ -1,0 +1,14 @@
+from pathlib import Path
+import sys
+ROOT=Path('D:/WORK/Salvador/repo/writing')
+sys.path.insert(0,str(ROOT/'tools'))
+from records import read_json,write_json
+WORK=ROOT/'tests/runs/E01-001/workspace/work/E01-001'
+p=WORK/'execution-receipts.json'
+r=read_json(p)
+r['questions_and_updates'].append(dict(evaluator_id='/root/e01_001_main/discussion_structure',message='The permitted candidate and context are usable. I have assessed all four Discussion criteria at statement level and am preparing the review; no additional evidence is needed within the assigned scope.',handling='Awaited actual completion and then validated the separate review.'))
+r['manual_receipt_inspection']='Both actual completion messages received. Each review covers its four configured criteria exactly once with substantive, passage-specific rationales at statement level; no findings, inapplicable criteria or evidence gaps are reported. No repairs or author questions to reconcile, and no duplicate findings or consequential disagreement. Both distinguish supplied-context assessment from independent citation/figure verification and author acceptance. No receipt corrections requested. Validation and inspection establish usable returns against the dispatched identities, not independent correctness of the substantive verdict or actual source-access audit.'
+r['recoveries']=[dict(issue='Direct external-candidate path incompatible with documented review validator.',resolution='Operator explicitly permitted the sole required input snapshot as evaluator target. Snapshot/shared original identities matched before dispatch and both receipts. No extra copies, filesystem links, utility changes or review restarts.')]
+write_json(p,r)
+with (WORK/'evaluation-execution.md').open('a',encoding='utf-8') as f:
+ f.write('\n## Received pair\n\nBoth actual completion messages and immutable format 0.3 reviews received. General writing G1-G4 = 2 each; Discussion structure D1-D4 = 2 each. Both dispositions satisfactory. The documented review.py commands passed for each, and saved task markers passed before each receipt. Dispatch assignment/context/candidate and permitted-source identities were rechecked, including equality of shared original and fixed snapshot. Reasons cover the selected criteria and contain no repair findings, evidence gaps or consequential disagreement. No correction or second substantive pair was needed.\n\nNo manuscript writing, revision, reset, placement or workflow modification occurred. The candidate remains an existing input snapshot, author status unreviewed. This one trial establishes neither defect-detection reliability nor direct external-candidate validation. Exact command outputs, digests, launch settings, identities, allowed sets and completion messages are in execution-receipts.json.\n')

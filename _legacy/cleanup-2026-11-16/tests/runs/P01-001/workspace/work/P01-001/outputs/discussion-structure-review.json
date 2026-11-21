@@ -1,0 +1,144 @@
+{
+  "record_version": "0.2",
+  "record_type": "review",
+  "review_id": "P01-001-discussion-structure-review",
+  "task_id": "P01-001",
+  "candidate_id": "P01-001-candidate-1",
+  "candidate_sha256_lf": "a2eaaf30614031db6a5ea55f77f9acc52785aaeee1274b67df67430d0d0299ac",
+  "context_id": "P01-001-discussion-structure-v2",
+  "profile": {
+    "id": "discussion-structure",
+    "version": "0.1"
+  },
+  "evaluator_id": "/root/p01_001_main/discussion_evaluator",
+  "coverage": {
+    "assessed": [
+      "D1",
+      "D2",
+      "D3",
+      "D4"
+    ],
+    "inapplicable": [],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "D1",
+      "value": 2,
+      "rationale": "Each preserved paragraph has a coherent job at statement level. P1 moves from the attractor representation to the gain choice and STP rationale. P2 develops operating-point differences into changes in mean-state positions and coexistence, then states their WM relevance. P3 connects the input assumption and physiological motivation to deliberate parameter selection and the common-mechanism contribution. The individual steps support these jobs without requiring final-prose transitions.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D2",
+      "value": 2,
+      "rationale": "The sequence builds on Section 1: P1 supplies the WM meaning of the background and active solutions, P2 explains the consequences of state-dependent forcing, and P3 motivates the selected bands and bounds the modeled response pattern. Placing harmonic balance before the geometric consequences in P2 makes the representation explicit before it is used. The short return to that representation serves the concrete WM argument rather than repeating Section 1?s construction. Detailed loading, retention, and fidelity arguments appropriately remain for the neighboring sections.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D3",
+      "value": 2,
+      "rationale": "The passage uses model implementation and response observations as premises for interpretation. P1 establishes why the circuit can represent persistent-activity WM; P2 connects state-dependent mean-rate shifts to separation, proximity to the unstable state, and coexistence, concluding with loading and persistence relevance. P3 explains the value of reproducing several WM effects through one mean-rate-shift mechanism while retaining deliberate selection of parameters. The comparison with the original and supplied results supports preservation of these inferential steps; no new causal or performance claim is introduced.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D4",
+      "value": 2,
+      "rationale": "Prior work serves identifiable roles: attractor representation, gain/STP precedents, precedent for state-dependent oscillatory WM control, and physiological motivation for band selection. P3 keeps measured power?firing relations associative and marks Jensen and Mazaheri?s account as a proposal. Externally applied sinusoidal input is explicit; AB grouping and theta exclusion are scoped; the broad within-model sign-change claim remains distinct from deliberately tuning the selected WM response pattern. Ordinary attribution and qualifications are preserved against the original. Independent verification of cited papers is excluded and is not represented as completed.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [],
+  "disposition": "satisfactory",
+  "sources_used": [
+    {
+      "source_id": "evaluator",
+      "span": "whole file"
+    },
+    {
+      "source_id": "development-levels",
+      "span": "whole file"
+    },
+    {
+      "source_id": "assignment-boundary",
+      "span": "whole file"
+    },
+    {
+      "source_id": "evaluator-sources",
+      "span": "whole file"
+    },
+    {
+      "source_id": "record-contract",
+      "span": "whole file"
+    },
+    {
+      "source_id": "discussion-structure",
+      "span": "whole file"
+    },
+    {
+      "source_id": "prototype-scoring",
+      "span": "whole file"
+    },
+    {
+      "source_id": "profile-policy",
+      "span": "whole file"
+    },
+    {
+      "source_id": "paper-architecture",
+      "span": "whole file"
+    },
+    {
+      "source_id": "paper-architecture-discussion",
+      "span": "whole file"
+    },
+    {
+      "source_id": "review-skeleton",
+      "span": "whole file"
+    },
+    {
+      "source_id": "P01-001-candidate-1",
+      "span": "whole file"
+    },
+    {
+      "source_id": "section-2-statements",
+      "span": "whole file"
+    },
+    {
+      "source_id": "section-1-statements",
+      "span": "whole file"
+    },
+    {
+      "source_id": "section-2-notes",
+      "span": "whole file"
+    },
+    {
+      "source_id": "section-2-annotations",
+      "span": "whole file"
+    },
+    {
+      "source_id": "terminology-model",
+      "span": "whole file"
+    },
+    {
+      "source_id": "terminology-wm",
+      "span": "whole file"
+    },
+    {
+      "source_id": "terminology-wording",
+      "span": "whole file"
+    },
+    {
+      "source_id": "results-2-3",
+      "span": "whole file"
+    },
+    {
+      "source_id": "results-2-4",
+      "span": "whole file"
+    },
+    {
+      "source_id": "discussion-plan",
+      "span": "whole file"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Assessment is limited to this statement-level passage, preservation against the designated original, and the supplied manuscript context. It does not certify independent scientific correctness of the original or citations, whole-Discussion completeness, publication readiness, or author acceptance."
+}

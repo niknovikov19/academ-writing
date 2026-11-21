@@ -1,0 +1,268 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "E01-002-general_writing-v1",
+  "task_id": "E01-002",
+  "role": "evaluator",
+  "candidate_id": "E01-002-shared-v1",
+  "operation": "evaluate",
+  "output_level": "statements",
+  "scope_ref": "work/E01-002/task.json",
+  "assignment_ref": "work/E01-002/contexts/general_writing-v1/assignment.md",
+  "guidance_refs": [
+    {
+      "module_id": "evaluator",
+      "version": "0.4",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluator.md",
+      "content_sha256_lf": "d851130683aff57d8d0e1e546fcc545e9c15b5d1fd8715292790242af7c5ed54",
+      "reason": "Required selected-profile guidance or return contract"
+    },
+    {
+      "module_id": "development-levels",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "reason": "Required selected-profile guidance or return contract"
+    },
+    {
+      "module_id": "assignment-boundary",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "reason": "Required selected-profile guidance or return contract"
+    },
+    {
+      "module_id": "evaluator-sources",
+      "version": "0.3",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluator-sources.md",
+      "content_sha256_lf": "be86c6ad77cce2b6dc3a69235010f952ce574ec66a43ea830b2f67895cb3e770",
+      "reason": "Required selected-profile guidance or return contract"
+    },
+    {
+      "module_id": "evaluation-policy",
+      "version": null,
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/README.md",
+      "content_sha256_lf": "b340b74fb455a2477d0a08bd9ce2228fe8e73bba6e11482993928c494ca61d36",
+      "reason": "Required selected-profile guidance or return contract"
+    },
+    {
+      "module_id": "prototype-scoring",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/scoring.json",
+      "content_sha256_lf": "e9f226b67fd0de36e4b2132d3883eafefd3b6bbd26ca355e793280676d1759b4",
+      "reason": "Required selected-profile guidance or return contract"
+    },
+    {
+      "module_id": "review-skeleton",
+      "version": "0.3",
+      "path": "D:/WORK/Salvador/repo/writing/templates/review.json",
+      "content_sha256_lf": "2a3c5f62bb0171a2de5919fa55bfea0e599012812f396c66e104b3919fde9032",
+      "reason": "Required selected-profile guidance or return contract"
+    },
+    {
+      "module_id": "review-contract",
+      "version": null,
+      "path": "D:/WORK/Salvador/repo/writing/templates/README.md",
+      "content_sha256_lf": "7150a933ae6f710c2060b88cb931e9e582ed68ecf3c4f2cb656a6aab203619ae",
+      "reason": "Required selected-profile guidance or return contract"
+    },
+    {
+      "module_id": "general-writing",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+      "content_sha256_lf": "ca5df1e305d1f8e24a95b5cd61cb78ba33ac7bbb62175e4ff1cabf88da7cdf4e",
+      "reason": "Required selected-profile guidance or return contract"
+    },
+    {
+      "module_id": "writing-rules",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing-rules.md",
+      "content_sha256_lf": "a2453ef8d32953207e8e2c40932184e96cb8d357ee48c3f78c9302aa2abb4b9d",
+      "reason": "Required selected-profile guidance or return contract"
+    }
+  ],
+  "entries": [
+    {
+      "source_id": "E01-002-shared-v1",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/statements/section-2.md",
+      "location": null,
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "reason": "Fixed evaluation target"
+    },
+    {
+      "source_id": "section-1",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/statements/section-1.md",
+      "location": null,
+      "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "reason": "Preceding same-level argument and entry"
+    },
+    {
+      "source_id": "section-2-contract",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/planning-notes/section-2.md",
+      "location": null,
+      "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+      "reason": "Section role and development form; historical process is not new task authority"
+    },
+    {
+      "source_id": "model-terminology",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "location": null,
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "reason": "Mean-rate and state/regime distinctions"
+    },
+    {
+      "source_id": "wm-measures",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/terminology/wm-measures.md",
+      "location": null,
+      "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "reason": "Measured quantities and interpretation limits"
+    },
+    {
+      "source_id": "results-2-1",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-1.md",
+      "location": null,
+      "content_sha256_lf": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319",
+      "reason": "Existing derived Results context, not independently verified primary evidence"
+    },
+    {
+      "source_id": "results-2-3",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-3.md",
+      "location": null,
+      "content_sha256_lf": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "reason": "Existing derived Results context, not independently verified primary evidence"
+    },
+    {
+      "source_id": "results-2-4",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-4.md",
+      "location": null,
+      "content_sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "reason": "Existing derived Results context, not independently verified primary evidence"
+    },
+    {
+      "source_id": "results-2-5",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-5.md",
+      "location": null,
+      "content_sha256_lf": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411",
+      "reason": "Existing derived Results context, not independently verified primary evidence"
+    },
+    {
+      "source_id": "results-2-6",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-6.md",
+      "location": null,
+      "content_sha256_lf": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04",
+      "reason": "Existing derived Results context, not independently verified primary evidence"
+    },
+    {
+      "source_id": "results-2-7",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-7.md",
+      "location": null,
+      "content_sha256_lf": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650",
+      "reason": "Existing derived Results context, not independently verified primary evidence"
+    }
+  ],
+  "decision_ids": [],
+  "reading": {
+    "mode": "listed",
+    "allowed_sources": [
+      {
+        "source_id": "evaluator",
+        "span": "whole file"
+      },
+      {
+        "source_id": "development-levels",
+        "span": "whole file"
+      },
+      {
+        "source_id": "assignment-boundary",
+        "span": "whole file"
+      },
+      {
+        "source_id": "evaluator-sources",
+        "span": "whole file"
+      },
+      {
+        "source_id": "evaluation-policy",
+        "span": "whole file"
+      },
+      {
+        "source_id": "prototype-scoring",
+        "span": "whole file"
+      },
+      {
+        "source_id": "review-skeleton",
+        "span": "whole file"
+      },
+      {
+        "source_id": "review-contract",
+        "span": "Review section only"
+      },
+      {
+        "source_id": "general-writing",
+        "span": "whole file"
+      },
+      {
+        "source_id": "writing-rules",
+        "span": "whole file"
+      },
+      {
+        "source_id": "E01-002-shared-v1",
+        "span": "whole file"
+      },
+      {
+        "source_id": "section-1",
+        "span": "whole file"
+      },
+      {
+        "source_id": "section-2-contract",
+        "span": "whole file"
+      },
+      {
+        "source_id": "model-terminology",
+        "span": "whole file"
+      },
+      {
+        "source_id": "wm-measures",
+        "span": "whole file"
+      },
+      {
+        "source_id": "results-2-1",
+        "span": "whole file"
+      },
+      {
+        "source_id": "results-2-3",
+        "span": "whole file"
+      },
+      {
+        "source_id": "results-2-4",
+        "span": "whole file"
+      },
+      {
+        "source_id": "results-2-5",
+        "span": "whole file"
+      },
+      {
+        "source_id": "results-2-6",
+        "span": "whole file"
+      },
+      {
+        "source_id": "results-2-7",
+        "span": "whole file"
+      }
+    ]
+  },
+  "exclusions": [
+    {
+      "category": "primary literature and original figures",
+      "reason": "Outside assigned evidence scope"
+    },
+    {
+      "category": "recovery snapshot and management records",
+      "reason": "Management-only; evaluators read shared target directly"
+    }
+  ],
+  "size": {
+    "method": "not_measured",
+    "value": null,
+    "policy": "undecided"
+  }
+}

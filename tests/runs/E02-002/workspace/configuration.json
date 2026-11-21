@@ -1,0 +1,14 @@
+{
+  "record_version": "0.1",
+  "max_revisions": 0,
+  "evaluation_profiles": [
+    "general-writing",
+    "discussion-structure"
+  ],
+  "scientific_evidence_scope": "Preservation against the supplied original and manuscript context; independent citation verification excluded.",
+  "target_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-002\\workspace\\work\\C02-002\\outputs\\writer\\section-2-statements-v02.md",
+  "comparison_path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\statements\\section-2.md",
+  "original_writing_request_ref": "writing-request.md",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "medium"
+}

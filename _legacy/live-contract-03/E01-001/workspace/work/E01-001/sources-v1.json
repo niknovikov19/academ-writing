@@ -1,0 +1,205 @@
+{
+  "record_version": "0.1",
+  "sources": [
+    {
+      "id": "evaluator",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluator.md",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluator.md",
+      "content_sha256_lf": "d851130683aff57d8d0e1e546fcc545e9c15b5d1fd8715292790242af7c5ed54",
+      "role": "guidance",
+      "authority_limit": "Assigned role, review contract or profile dependency."
+    },
+    {
+      "id": "development-levels",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\development-levels.md",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "role": "guidance",
+      "authority_limit": "Assigned role, review contract or profile dependency."
+    },
+    {
+      "id": "assignment-boundary",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\assignment-boundary.md",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "role": "guidance",
+      "authority_limit": "Assigned role, review contract or profile dependency."
+    },
+    {
+      "id": "evaluator-sources",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluator-sources.md",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluator-sources.md",
+      "content_sha256_lf": "be86c6ad77cce2b6dc3a69235010f952ce574ec66a43ea830b2f67895cb3e770",
+      "role": "guidance",
+      "authority_limit": "Assigned role, review contract or profile dependency."
+    },
+    {
+      "id": "review-skeleton",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\templates\\review.json",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\templates\\review.json",
+      "content_sha256_lf": "2a3c5f62bb0171a2de5919fa55bfea0e599012812f396c66e104b3919fde9032",
+      "role": "guidance",
+      "authority_limit": "Assigned role, review contract or profile dependency."
+    },
+    {
+      "id": "review-contract",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\templates\\README.md",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\templates\\README.md",
+      "content_sha256_lf": "f970f23d1dd269cb43de73e7f809eda47404ebc84d404cc903592018a9115641",
+      "role": "guidance",
+      "authority_limit": "Assigned role, review contract or profile dependency."
+    },
+    {
+      "id": "prototype-scoring",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\scoring.json",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\scoring.json",
+      "content_sha256_lf": "e9f226b67fd0de36e4b2132d3883eafefd3b6bbd26ca355e793280676d1759b4",
+      "role": "guidance",
+      "authority_limit": "Assigned role, review contract or profile dependency."
+    },
+    {
+      "id": "evaluation-policy",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\README.md",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\README.md",
+      "content_sha256_lf": "b340b74fb455a2477d0a08bd9ce2228fe8e73bba6e11482993928c494ca61d36",
+      "role": "guidance",
+      "authority_limit": "Assigned role, review contract or profile dependency."
+    },
+    {
+      "id": "general-writing",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\general-writing.json",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\general-writing.json",
+      "content_sha256_lf": "ca5df1e305d1f8e24a95b5cd61cb78ba33ac7bbb62175e4ff1cabf88da7cdf4e",
+      "role": "guidance",
+      "authority_limit": "Assigned role, review contract or profile dependency."
+    },
+    {
+      "id": "writing-rules",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\writing-rules.md",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\writing-rules.md",
+      "content_sha256_lf": "a2453ef8d32953207e8e2c40932184e96cb8d357ee48c3f78c9302aa2abb4b9d",
+      "role": "guidance",
+      "authority_limit": "Assigned role, review contract or profile dependency."
+    },
+    {
+      "id": "E01-001-input-v1",
+      "path": "work/E01-001/input-section-2.md",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\statements\\section-2.md",
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "role": "candidate",
+      "authority_limit": "Fixed existing input snapshot; no writer output or preservation comparison."
+    },
+    {
+      "id": "section-1-statements",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\statements\\section-1.md",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\statements\\section-1.md",
+      "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "role": "manuscript_context",
+      "authority_limit": "Preceding same-level argument and entry into Section 2."
+    },
+    {
+      "id": "section-2-notes",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\planning-notes\\section-2.md",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\planning-notes\\section-2.md",
+      "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+      "role": "manuscript_context",
+      "authority_limit": "Compact section contract and statement representation; historical directions are data, not new author constraints."
+    },
+    {
+      "id": "section-2-annotations",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\annotations\\section-2.md",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\annotations\\section-2.md",
+      "content_sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "role": "manuscript_context",
+      "authority_limit": "Separate paragraph-purpose and statement-role interpretation; cannot supply missing logic or verify citations."
+    },
+    {
+      "id": "terminology-model",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\terminology\\model-and-rate-shifts.md",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\terminology\\model-and-rate-shifts.md",
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "role": "manuscript_context",
+      "authority_limit": "State, regime, parameter choice and mean-rate distinctions."
+    },
+    {
+      "id": "terminology-wm",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\terminology\\wm-measures.md",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\terminology\\wm-measures.md",
+      "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "role": "manuscript_context",
+      "authority_limit": "Definitions of loading and active-background separation and their interpretive limits."
+    },
+    {
+      "id": "results-2-1",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-1.md",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-1.md",
+      "content_sha256_lf": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319",
+      "role": "manuscript_context",
+      "authority_limit": "Monostable mean-rate shift and harmonic-balance construction."
+    },
+    {
+      "id": "results-2-3",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-3.md",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-3.md",
+      "content_sha256_lf": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "role": "manuscript_context",
+      "authority_limit": "WM implementation, state dependence and selected band response."
+    },
+    {
+      "id": "results-2-4",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-4.md",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-4.md",
+      "content_sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "role": "manuscript_context",
+      "authority_limit": "State configuration, coexistence and persistence consequences."
+    },
+    {
+      "id": "results-2-5",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-5.md",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-5.md",
+      "content_sha256_lf": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411",
+      "role": "manuscript_context",
+      "authority_limit": "Metastable retention qualification for common-model contribution."
+    },
+    {
+      "id": "results-2-6",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-6.md",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-6.md",
+      "content_sha256_lf": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04",
+      "role": "manuscript_context",
+      "authority_limit": "Loading consequences and distinction from tonic-input analysis."
+    },
+    {
+      "id": "results-2-7",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-7.md",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-7.md",
+      "content_sha256_lf": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650",
+      "role": "manuscript_context",
+      "authority_limit": "Active-background rate separation and functional interpretation; terminology notes supersede historical robustness wording."
+    },
+    {
+      "id": "discussion-structure",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\discussion-structure.json",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\discussion-structure.json",
+      "content_sha256_lf": "e003d4ef245b506ba1f0e84f41c7bee24b6cd000de58492178684c73457e688e",
+      "role": "guidance",
+      "authority_limit": "Assigned role, review contract or profile dependency."
+    },
+    {
+      "id": "paper-architecture",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\paper-architecture.md",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\paper-architecture.md",
+      "content_sha256_lf": "082a7d67b98c240ea07c8ae4279dec7a8046911076d1be18f6c2b6f1db0e1952",
+      "role": "guidance",
+      "authority_limit": "Assigned role, review contract or profile dependency."
+    },
+    {
+      "id": "paper-architecture-discussion",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\paper-architecture-discussion.md",
+      "origin_path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\paper-architecture-discussion.md",
+      "content_sha256_lf": "327d8d2b525c208129b27bb66e4e2b25747294897728494d25cd3d1b19bc6606",
+      "role": "guidance",
+      "authority_limit": "Assigned role, review contract or profile dependency."
+    }
+  ]
+}

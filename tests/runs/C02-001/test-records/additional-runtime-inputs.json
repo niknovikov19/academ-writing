@@ -1,0 +1,30 @@
+{
+  "origin": "Writer chose the available academic-writing skill during the actual revision. These files were not supplied to evaluators.",
+  "measurement": "Post-read raw hashes, not pre-dispatch pins.",
+  "files": [
+    {
+      "path": "C:\\Users\\aleks\\.codex\\skills\\academic-writing\\SKILL.md",
+      "sha256_bytes": "1eeccc0b55ac30cace01e2f9f0536eac9194b0e9772e28618adca3d02099e18a"
+    },
+    {
+      "path": "C:\\Users\\aleks\\.codex\\skills\\academic-writing\\references\\core-style.md",
+      "sha256_bytes": "d7e1522126a2889c59121638f6a27cf8bc718d4e4dcd9966b98687472725f7cd"
+    },
+    {
+      "path": "C:\\Users\\aleks\\.codex\\skills\\academic-writing\\references\\field-physics-chem-materials.md",
+      "sha256_bytes": "09bb3e311a5d8e705ed13764da55a323893640950e764c4d917c22ba90dba989"
+    },
+    {
+      "path": "C:\\Users\\aleks\\.codex\\skills\\academic-writing\\references\\section-conventions.md",
+      "sha256_bytes": "534683ecc7c8b1fc84c31445ec8f0fe931acf5c8f04a6525c3cd38dab2953381"
+    },
+    {
+      "path": "C:\\Users\\aleks\\.codex\\skills\\academic-writing\\references\\revision-checklist.md",
+      "sha256_bytes": "dbeeff2007cd013170a193ec66ba2464b5a1eaf0ab6da3c2c896e5422ec6da87"
+    },
+    {
+      "path": "C:\\Users\\aleks\\.codex\\skills\\academic-writing\\references\\voice-failures.md",
+      "sha256_bytes": "70f2538ad4fd5bbc03826f094093285324fdc6466f3163f4c10240a04e163688"
+    }
+  ]
+}

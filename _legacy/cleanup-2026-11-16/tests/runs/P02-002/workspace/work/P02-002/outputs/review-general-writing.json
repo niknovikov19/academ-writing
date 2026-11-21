@@ -1,0 +1,65 @@
+{
+  "record_version": "0.2",
+  "record_type": "review",
+  "review_id": "P02-002-review-general-writing-1",
+  "task_id": "P02-002",
+  "candidate_id": "P02-002-candidate-1",
+  "candidate_sha256_lf": "0d3dcd309b2713310bf349004b47e4951a6ea52fc4ec17237fa5f58f6f7bf641",
+  "context_id": "P02-002-evaluation-general-writing-v1",
+  "profile": {"id": "general-writing", "version": "0.1"},
+  "evaluator_id": "/root/p02_002_evaluation_main/general_writing",
+  "coverage": {"assessed": ["G1", "G2", "G3", "G4"], "inapplicable": [], "not_assessed": []},
+  "scores": [
+    {
+      "criterion_id": "G1",
+      "value": 2,
+      "rationale": "Comparison with the original finds the scientific claims, attribution, qualifications and comparison baselines preserved. P1 retains the classical attractor correspondence, the shared power-law gain form and the bistability-specific STP rationale. P2 preserves state-dependent entrainment and mean shifts, separation from the unstable state, tonic-input boundaries and coexistence, explicitly placing the geometry in the time-averaged firing-rate plane. P3 keeps empirical associations separate from the imposed-input modeling choice, preserves the unforced-active-state E-rate baseline, AB grouping and theta scope boundary, and retains deliberate parameter selection as the qualification on the common-model contribution. The supplied Results and terminology support coherence within the assigned preservation scope; no independent literature verification is claimed.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2",
+      "value": 2,
+      "rationale": "Subjects and verbs identify the intended actors and relations at statement level. P1 distinguishes the classical representation from its implementation. P2.2 now makes the active-versus-background comparison explicit, while P2.4 keeps the two geometric effects parallel. P3.1 directly identifies the authors' input choice and purpose, and P3.6 identifies the tuned object, measured population, effect directions and baseline. Multi-clause statements retain clear scientific hierarchy and do not require division into final prose sentences.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3",
+      "value": 2,
+      "rationale": "The three original paragraph groups and their ordered argument steps remain intact. P1 introduces the memory-state correspondence and implementation before P2 relies on distinct operating points. P2 proceeds from the reason for state dependence to its circuit illustration and prior-model use, then to changed geometry, existence boundaries and harmonic-balance capability; 'all three states' has a recoverable antecedent in P2.4. P3 introduces the imposed input and the experiments' measurements before the band associations, grouping and tuning rationale. 'Related firing-rate associations' clarifies the literature connection. Connectors and references express the supported local relations without missing premises.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G4",
+      "value": 2,
+      "rationale": "Established terms remain stable, including parameter tuning, mean-rate shifts, nullcline-like curves and active–background E-rate separation. P2's explicit time-averaged frame supports its use of 'states' without equating mean-rate points with full periodic regimes. The revision removes minor indirection and clarifies references without replacing technical terms with decorative synonyms or dropping premises. Useful repetition of state labels and qualifications is retained. The numbered continuous view remains a statement plan, with no need for additional prose polish at this level.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [],
+  "disposition": "satisfactory",
+  "sources_used": [
+    {"source_id": "evaluator", "span": "whole file"},
+    {"source_id": "development-levels", "span": "whole file"},
+    {"source_id": "assignment-boundaries", "span": "whole file"},
+    {"source_id": "evaluator-sources", "span": "whole file"},
+    {"source_id": "review-skeleton", "span": "whole file"},
+    {"source_id": "review-contract", "span": "## Review section only; from ## Review through EOF"},
+    {"source_id": "evaluation-policy", "span": "whole file"},
+    {"source_id": "prototype-scoring", "span": "whole file"},
+    {"source_id": "general-writing", "span": "whole file"},
+    {"source_id": "writing-rules", "span": "whole file"},
+    {"source_id": "P02-002-candidate-1", "span": "whole file"},
+    {"source_id": "section-2-statements", "span": "whole file"},
+    {"source_id": "section-2-statements-notes", "span": "whole file"},
+    {"source_id": "section-2-statements-annotations", "span": "whole file"},
+    {"source_id": "section-1-statements", "span": "whole file"},
+    {"source_id": "terminology-model-and-rate-shifts", "span": "whole file"},
+    {"source_id": "terminology-wm-measures", "span": "whole file"},
+    {"source_id": "results-2-3", "span": "whole file"},
+    {"source_id": "results-2-4", "span": "whole file"},
+    {"source_id": "terminology-wording", "span": "whole file"},
+    {"source_id": "results-2-1", "span": "whole file"}
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Satisfactory for the assigned statement-level preservation and general-writing checks. Independent citation verification was excluded by the author; original figures were unavailable, so figure-related coherence was checked against the supplied derived Results text and descriptions. This review does not establish independent correctness of cited papers, publication readiness or author acceptance."
+}

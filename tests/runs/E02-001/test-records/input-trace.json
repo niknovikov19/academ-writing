@@ -1,0 +1,23 @@
+{
+  "operator_request": "test run",
+  "main_launch": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E02-001\\test-records\\main-launch.md",
+  "current_request": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E02-001\\workspace\\request.md",
+  "configuration": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E02-001\\workspace\\configuration.json",
+  "writing_request_reference": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E02-001\\workspace\\writing-request.md",
+  "target_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-002\\workspace\\work\\C02-002\\outputs\\writer\\section-2-statements-v02.md",
+  "comparison_path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\statements\\section-2.md",
+  "workflow_root": "D:\\WORK\\Salvador\\repo\\writing",
+  "materials_root": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project",
+  "task_specific_preparation": [
+    "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E02-001\\test-records\\setup.py",
+    "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E02-001\\workspace\\request.md",
+    "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E02-001\\workspace\\writing-request.md",
+    "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E02-001\\workspace\\configuration.json"
+  ],
+  "observer_only": [
+    "case.json",
+    "input-manifest.json",
+    "input-trace.json"
+  ],
+  "boundary": "Main receives the request, configuration and exact input references; no prepared assignments, selected context list, prior verdicts or expected scores. Only the explicitly named prior writer file is supplied from another run."
+}

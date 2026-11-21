@@ -1,0 +1,18 @@
+[
+  {
+    "receipt_valid": true,
+    "review_id": "C02-001-general-writing-v02-review",
+    "disposition": "satisfactory",
+    "review_sha256_lf": "eae3668266063deb33fe1ef0eca75ffcee3e5f215270de05d54b2cdc9433d5ef",
+    "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit",
+    "path": "D:/WORK/Salvador/repo/writing/tests/runs/C02-001/workspace/work/C02-001/outputs/evaluators/general-writing/section-2-statements-v02-review.json"
+  },
+  {
+    "receipt_valid": true,
+    "review_id": "C02-001-discussion-structure-v02-review",
+    "disposition": "satisfactory",
+    "review_sha256_lf": "15a7b39fd967dba0bc5bcc0e4eb62c194c49c25854d86a5fac413fb1e994bae1",
+    "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit",
+    "path": "D:/WORK/Salvador/repo/writing/tests/runs/C02-001/workspace/work/C02-001/outputs/evaluators/discussion-structure/section-2-statements-v02-review.json"
+  }
+]

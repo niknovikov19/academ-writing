@@ -1,0 +1,239 @@
+{
+  "context_id": "E02-001-general-writing-v01",
+  "guidance": [
+    {
+      "module_id": "evaluator",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluator.md",
+      "version": null,
+      "content_sha256_lf": "0899d5becd92b44bb0b5f0b4f8c58f39d56bcc93e59e83fa1f922394a51effbb"
+    },
+    {
+      "module_id": "development-levels",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/development-levels.md",
+      "version": null,
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014"
+    },
+    {
+      "module_id": "assignment-boundary",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/assignment-boundary.md",
+      "version": null,
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217"
+    },
+    {
+      "module_id": "evaluator-sources",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluator-sources.md",
+      "version": null,
+      "content_sha256_lf": "be86c6ad77cce2b6dc3a69235010f952ce574ec66a43ea830b2f67895cb3e770"
+    },
+    {
+      "module_id": "review-skeleton",
+      "path": "D:/WORK/Salvador/repo/writing/templates/review.json",
+      "version": null,
+      "content_sha256_lf": "2a3c5f62bb0171a2de5919fa55bfea0e599012812f396c66e104b3919fde9032"
+    },
+    {
+      "module_id": "evaluation-profiles",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/README.md",
+      "version": null,
+      "content_sha256_lf": "8d7a85e18ea50dce5a1e9289b05d04bda33b516fa7d390e892e629ebddc75ba4"
+    },
+    {
+      "module_id": "prototype-scoring",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/scoring.json",
+      "version": null,
+      "content_sha256_lf": "e9f226b67fd0de36e4b2132d3883eafefd3b6bbd26ca355e793280676d1759b4"
+    },
+    {
+      "module_id": "general-writing",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+      "version": "0.1",
+      "content_sha256_lf": "ca5df1e305d1f8e24a95b5cd61cb78ba33ac7bbb62175e4ff1cabf88da7cdf4e"
+    },
+    {
+      "module_id": "writing-rules",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing-rules.md",
+      "version": null,
+      "content_sha256_lf": "a2453ef8d32953207e8e2c40932184e96cb8d357ee48c3f78c9302aa2abb4b9d"
+    },
+    {
+      "module_id": "review-contract",
+      "path": "D:/WORK/Salvador/repo/writing/templates/README.md",
+      "version": null,
+      "content_sha256_lf": "e3e343308b9eb91a4874757eb33cd67a2c31eedca946677d7dfc792e69d7a6d5"
+    }
+  ],
+  "manuscript": [
+    {
+      "source_id": "E02-001-fixed-v02",
+      "path": "D:/WORK/Salvador/repo/writing/tests/runs/C02-002/workspace/work/C02-002/outputs/writer/section-2-statements-v02.md",
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "title": "Fixed Section 2 target"
+    },
+    {
+      "source_id": "comparison-original",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/statements/section-2.md",
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "title": "Original Section 2 statements"
+    },
+    {
+      "source_id": "section-1",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/statements/section-1.md",
+      "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "title": "Preceding Section 1 statements"
+    },
+    {
+      "source_id": "model-terminology",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "title": "Model and rate shifts"
+    },
+    {
+      "source_id": "wm-measures",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/terminology/wm-measures.md",
+      "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "title": "WM measures and scope"
+    },
+    {
+      "source_id": "section-2-annotations",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/annotations/section-2.md",
+      "content_sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "title": "Section 2 paragraph jobs and statement roles"
+    },
+    {
+      "source_id": "discussion-logic",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/plans/discussion.md",
+      "content_sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "title": "Paper argument progression"
+    },
+    {
+      "source_id": "results-2-1",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-1.md",
+      "content_sha256_lf": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319",
+      "title": "Results 2-1"
+    },
+    {
+      "source_id": "results-2-3",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-3.md",
+      "content_sha256_lf": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "title": "Results 2-3"
+    },
+    {
+      "source_id": "results-2-4",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-4.md",
+      "content_sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "title": "Results 2-4"
+    },
+    {
+      "source_id": "results-2-5",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-5.md",
+      "content_sha256_lf": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411",
+      "title": "Results 2-5"
+    },
+    {
+      "source_id": "results-2-6",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-6.md",
+      "content_sha256_lf": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04",
+      "title": "Results 2-6"
+    },
+    {
+      "source_id": "results-2-7",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-7.md",
+      "content_sha256_lf": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650",
+      "title": "Results 2-7"
+    }
+  ],
+  "reading": [
+    {
+      "source_id": "evaluator",
+      "span": "whole file"
+    },
+    {
+      "source_id": "development-levels",
+      "span": "whole file"
+    },
+    {
+      "source_id": "assignment-boundary",
+      "span": "whole file"
+    },
+    {
+      "source_id": "evaluator-sources",
+      "span": "whole file"
+    },
+    {
+      "source_id": "review-skeleton",
+      "span": "whole file"
+    },
+    {
+      "source_id": "evaluation-profiles",
+      "span": "whole file"
+    },
+    {
+      "source_id": "prototype-scoring",
+      "span": "whole file"
+    },
+    {
+      "source_id": "general-writing",
+      "span": "whole file"
+    },
+    {
+      "source_id": "writing-rules",
+      "span": "whole file"
+    },
+    {
+      "source_id": "review-contract",
+      "span": "only ## Review, through the end of the file"
+    },
+    {
+      "source_id": "E02-001-fixed-v02",
+      "span": "whole file"
+    },
+    {
+      "source_id": "comparison-original",
+      "span": "whole file"
+    },
+    {
+      "source_id": "section-1",
+      "span": "whole file"
+    },
+    {
+      "source_id": "model-terminology",
+      "span": "whole file"
+    },
+    {
+      "source_id": "wm-measures",
+      "span": "whole file"
+    },
+    {
+      "source_id": "section-2-annotations",
+      "span": "from heading ### 2:P1 through the end of ### 2:P3, stopping before ## Source and scope notes"
+    },
+    {
+      "source_id": "discussion-logic",
+      "span": "only ## Governing paper-level logic: the bold arrow sequence, stopping before *Summary of results*"
+    },
+    {
+      "source_id": "results-2-1",
+      "span": "whole file"
+    },
+    {
+      "source_id": "results-2-3",
+      "span": "whole file"
+    },
+    {
+      "source_id": "results-2-4",
+      "span": "whole file"
+    },
+    {
+      "source_id": "results-2-5",
+      "span": "whole file"
+    },
+    {
+      "source_id": "results-2-6",
+      "span": "whole file"
+    },
+    {
+      "source_id": "results-2-7",
+      "span": "whole file"
+    }
+  ]
+}

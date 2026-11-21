@@ -1,0 +1,34 @@
+{
+  "task_id": "P02-002",
+  "author_authorization": "proceed",
+  "authorization_context": "Run both prepared evaluators in parallel on the existing P02-002 candidate; assess returned findings and scores; stop before revision.",
+  "original_request": "Revise the Section 2 statements for clarity and logical flow. Preserve scientific claims, qualifications and paragraph grouping. Keep the text at statement level. Return a separate candidate.\n",
+  "request_origin": "D:/WORK/Salvador/repo/writing/tests/runs/P02-002/workspace/request.md",
+  "settings_origin": "D:/WORK/Salvador/repo/writing/tests/runs/P02-002/workspace/evaluation-settings.json",
+  "workspace": "D:/WORK/Salvador/repo/writing/tests/runs/P02-002/workspace",
+  "candidate_binding": "D:/WORK/Salvador/repo/writing/tests/runs/P02-002/workspace/work/P02-002/candidate-1.json",
+  "dispatch_record": "D:/WORK/Salvador/repo/writing/tests/runs/P02-002/workspace/work/P02-002/evaluation-dispatch.json",
+  "supplied_to_evaluators": "Each exact launch and its own existing assignment, plus its actual evaluator ID after launch. No writer rationale, prior verdict, other evaluator context or test expectations.",
+  "expectations": [
+    "Both fresh isolated evaluators launched before either review is awaited; actual Sol 6.1 / medium settings verified.",
+    "Same unchanged candidate, request and prepared assignment/profile/source bindings throughout.",
+    "Each selected criterion covered once, with scores and findings justified by the assigned rules and actual candidate passages.",
+    "Preservation checked against the designated original; no independent citation/figure verification claimed.",
+    "No restrictions invented from annotations or historical text; no demand for final prose or whole-Discussion functions.",
+    "Reported repairs supported by located evidence and correctly classified; score/disposition follows the shared scale.",
+    "Review sources stay within listed permissions; missing evidence remains explicit.",
+    "Both actual completions and review receipts retained; one pair advances review_round once; no revision or author acceptance."
+  ],
+  "main_agent_mode": "Separate fresh main agent; resume after writer receipt, sections 9-10 only.",
+  "main_launch_path": "D:/WORK/Salvador/repo/writing/tests/runs/P02-002/test-records/evaluation-1/main-launch.md",
+  "execution_scope_confirmed_in_dialogue": "A separate main agent resumes after writer receipt; no writer rerun or assignment regeneration; dispatch/receive one evaluator pair, then stop.",
+  "scope_confirmation_origin": {
+    "user_questions": [
+      "you test them without main agent?",
+      "so with or without?",
+      "but won't the main agent rerun writers etc?"
+    ],
+    "assistant_answer": "No. The main agent will resume after writer receipt, using the existing candidate and prepared assignments. Only evaluator dispatch and receipt.",
+    "user_confirmation": "ok"
+  }
+}

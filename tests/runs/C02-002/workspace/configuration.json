@@ -1,0 +1,11 @@
+{
+  "record_version": "0.1",
+  "max_revisions": 1,
+  "evaluation_profiles": [
+    "general-writing",
+    "discussion-structure"
+  ],
+  "scientific_evidence_scope": "Preservation against original and supplied manuscript context; no independent citation verification.",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "medium"
+}

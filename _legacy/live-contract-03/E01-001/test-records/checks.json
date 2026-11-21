@@ -1,0 +1,103 @@
+{
+  "basis": "Exact supplied request/settings, prelaunch case expectations, current shared contract and recorded operator snapshot clarification.",
+  "supplied_inputs_unchanged": true,
+  "changed": [],
+  "saved_task": {
+    "task_id": "E01-001",
+    "task_markers_valid": true,
+    "spans_checked": 1,
+    "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+  },
+  "request_exact": true,
+  "evaluation_only": true,
+  "snapshot_matches_shared_source": true,
+  "actual_runtime_valid": true,
+  "two_fresh_evaluators_only": true,
+  "launched_before_first_completion": true,
+  "both_profiles_received": true,
+  "format_03_source_ids_only": true,
+  "first_returns_valid": true,
+  "review_receipts": [
+    {
+      "path": "work/E01-001/outputs/discussion_structure-review-v1.json",
+      "profile": "discussion-structure",
+      "result": {
+        "receipt_valid": true,
+        "review_id": "E01-001-discussion-structure-review-v1",
+        "disposition": "satisfactory",
+        "review_sha256_lf": "6037f11b543610329fd905b4c995fd9770c4b6a697160f29b5c2b837b9a02980",
+        "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+      },
+      "scores": [
+        {
+          "criterion_id": "D1",
+          "value": 2,
+          "rationale": "Each paragraph advances a coherent step at statement level. P1 establishes the adopted WM representation and why the gain/STP implementation supports bistability. P2 derives state dependence and develops its consequences for mean-state separation, proximity and coexistence before identifying WM relevance. P3 connects physiological motivation, band selection and parameter choice to the bounded common-model contribution. Setup, results and methodological statements serve these jobs rather than form detached inventories.",
+          "finding_ids": []
+        },
+        {
+          "criterion_id": "D2",
+          "value": 2,
+          "rationale": "The preceding Section 1 ends with background, unstable and active solutions in a common geometric representation; P1 supplies their WM meaning and implementation. P2 builds on those operating points to explain the geometry relevant to WM control. P3 then motivates the selected bands and distinguishes naturally arising rate shifts from deliberately selected physiological-band responses. P2.7 and P3.7 establish loading, persistence and E-rate separation as the consequences developed later under the supplied section contract. The brief return to harmonic balance in P2.6 applies the earlier method to the present question without rebuilding its construction.",
+          "finding_ids": []
+        },
+        {
+          "criterion_id": "D3",
+          "value": 2,
+          "rationale": "The passage performs Discussion work appropriate to this three-paragraph unit. The reported entrainment and state-position changes support an account of how periodic input changes the available WM configurations, while P1 supplies the interpretation of state occupancy as memory status. P3 explains why these effects were selected and what the common circuit contributes beyond a set of band associations. The mean-rate plane and coexistence claims match the supplied Results and terminology; detailed transient-loading and quantitative separation arguments appropriately remain for later units.",
+          "finding_ids": []
+        },
+        {
+          "criterion_id": "D4",
+          "value": 2,
+          "rationale": "Literature has explicit argumentative roles: attractor and gain/STP precedents in P1, prior state-dependent WM control in P2.3, and empirical band associations plus an attributed functional proposal in P3.2-4. The observational wording does not identify recorded power as the imposed drive or claim experimental causal validation. The passage states the sinusoidal-input modeling assumption, theta scope boundary and deliberate parameter selection, and distinguishes general rate-shift behavior from the selected WM response pattern. It avoids treating mean-state distance as a measured loading threshold or active-background separation as verified decoding or distractor resistance. Citation accuracy itself was not independently verified.",
+          "finding_ids": []
+        }
+      ],
+      "findings": [],
+      "source_ids_only": true
+    },
+    {
+      "path": "work/E01-001/outputs/general_writing-review-v1.json",
+      "profile": "general-writing",
+      "result": {
+        "receipt_valid": true,
+        "review_id": "E01-001-general-writing-review-v1",
+        "disposition": "satisfactory",
+        "review_sha256_lf": "c03d41818414623264551fa7259c887b6047bd16102567281ca0a38ceb871fc9",
+        "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+      },
+      "scores": [
+        {
+          "criterion_id": "G1",
+          "rationale": "Scientific formulation is satisfactory against the supplied manuscript context. P1 distinguishes the attributed attractor representation from the present implementation and limits the STP rationale to obtaining bistability. P2 treats state dependence as an operating-point consequence, illustrates it with the selected circuit, and keeps changes in mean-rate positions and coexistence distinct from a direct finite-stimulus threshold claim. Its harmonic-balance capability agrees with Results 2.1 and 2.3-2.4 without claiming full basin or transient analysis. P3 describes physiological observations as associations and the sinusoidal input as a modeling choice; its active-state comparison has an explicit unforced baseline. The distinction between readily occurring rate shifts and deliberately tuned band-specific WM effects agrees with the terminology reference. The common-model conclusion is compatible with the tonic-input variant in Results 2.5 and does not claim that every effect occurs under identical conditions. No preservation comparison or independent citation verification is claimed.",
+          "finding_ids": [],
+          "value": 2
+        },
+        {
+          "criterion_id": "G2",
+          "rationale": "Subjects, verbs, and qualifiers make the scientific actors and claim hierarchy clear at statement level. P1 separates the gain choice from the STP rationale; P2 assigns differences to gains and effective weights, geometric changes to mean-rate shifts, and analytical tracking to harmonic balance. P3 distinguishes experiments, an attributed functional proposal, and the authors' parameter selection. Coordinated contrasts and definitions are grammatically parallel, and the multi-clause statements retain recoverable conditions and emphasis. No sentence-construction repair is required before further statement-level work.",
+          "finding_ids": [],
+          "value": 2
+        },
+        {
+          "criterion_id": "G3",
+          "rationale": "Local connections are recoverable from the candidate and the supplied Section 1 entry. P1 introduces the memory-state correspondence and circuit ingredients before P2 invokes their operating-point differences. P2 proceeds from expected state dependence to its illustration, prior modeling use, present geometric consequences, analytical capability, and WM relevance. The time-averaged interpretation is available from Section 1 and explicit in P2.6. P3 introduces the external-input assumption and recorded quantities before using their associations to motivate band selection and tuning. References such as these changes in P2.7 and the experimental associations in P3.6 have clear antecedents; connectors do not substitute for a missing premise.",
+          "finding_ids": [],
+          "value": 2
+        },
+        {
+          "criterion_id": "G4",
+          "rationale": "Terms remain specific and consistent with the supplied definitions. State is appropriate to the unforced operating points and the explicitly time-averaged geometric representation; mean-rate shift, parameter choices, and the active-background E-rate separation remain distinct. AB is introduced as a modeling grouping, theta as a scope boundary, and the directly measured rate separation is not promoted to verified decoding accuracy or distractor resistance. Necessary repetitions preserve the state and rate identities. Numbering and paragraph labels belong to the statement representation; final-prose rhythm and compression are not required. No terminology or concision repair is necessary.",
+          "finding_ids": [],
+          "value": 2
+        }
+      ],
+      "findings": [],
+      "source_ids_only": true
+    }
+  ],
+  "one_pair_no_revision": true,
+  "recorded_state_valid": true,
+  "limits": "Snapshot delivery explicitly clarified; direct external-candidate validation not covered. Wording and relevance assessed manually in assessment.md."
+}

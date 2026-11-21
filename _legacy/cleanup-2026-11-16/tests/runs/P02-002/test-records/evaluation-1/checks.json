@@ -1,0 +1,103 @@
+{
+  "basis": "Exact original author request, evaluation settings, unchanged prepared assignments and prelaunch expectations in input-trace.json.",
+  "saved_task": {
+    "task_id": "P02-002",
+    "task_markers_valid": true,
+    "spans_checked": 4,
+    "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+  },
+  "receipts": [
+    {
+      "profile": "general-writing",
+      "review_path": "D:/WORK/Salvador/repo/writing/tests/runs/P02-002/workspace/work/P02-002/outputs/review-general-writing.json",
+      "result": {
+        "receipt_valid": true,
+        "review_id": "P02-002-review-general-writing-1",
+        "disposition": "satisfactory",
+        "review_sha256_lf": "e7398650649e1a7ca0a6236ab5e1316017b78c481d871a15274f3c3ff94860ea",
+        "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+      },
+      "scores": [
+        {
+          "criterion_id": "G1",
+          "value": 2,
+          "rationale": "Comparison with the original finds the scientific claims, attribution, qualifications and comparison baselines preserved. P1 retains the classical attractor correspondence, the shared power-law gain form and the bistability-specific STP rationale. P2 preserves state-dependent entrainment and mean shifts, separation from the unstable state, tonic-input boundaries and coexistence, explicitly placing the geometry in the time-averaged firing-rate plane. P3 keeps empirical associations separate from the imposed-input modeling choice, preserves the unforced-active-state E-rate baseline, AB grouping and theta scope boundary, and retains deliberate parameter selection as the qualification on the common-model contribution. The supplied Results and terminology support coherence within the assigned preservation scope; no independent literature verification is claimed.",
+          "finding_ids": []
+        },
+        {
+          "criterion_id": "G2",
+          "value": 2,
+          "rationale": "Subjects and verbs identify the intended actors and relations at statement level. P1 distinguishes the classical representation from its implementation. P2.2 now makes the active-versus-background comparison explicit, while P2.4 keeps the two geometric effects parallel. P3.1 directly identifies the authors' input choice and purpose, and P3.6 identifies the tuned object, measured population, effect directions and baseline. Multi-clause statements retain clear scientific hierarchy and do not require division into final prose sentences.",
+          "finding_ids": []
+        },
+        {
+          "criterion_id": "G3",
+          "value": 2,
+          "rationale": "The three original paragraph groups and their ordered argument steps remain intact. P1 introduces the memory-state correspondence and implementation before P2 relies on distinct operating points. P2 proceeds from the reason for state dependence to its circuit illustration and prior-model use, then to changed geometry, existence boundaries and harmonic-balance capability; 'all three states' has a recoverable antecedent in P2.4. P3 introduces the imposed input and the experiments' measurements before the band associations, grouping and tuning rationale. 'Related firing-rate associations' clarifies the literature connection. Connectors and references express the supported local relations without missing premises.",
+          "finding_ids": []
+        },
+        {
+          "criterion_id": "G4",
+          "value": 2,
+          "rationale": "Established terms remain stable, including parameter tuning, mean-rate shifts, nullcline-like curves and active–background E-rate separation. P2's explicit time-averaged frame supports its use of 'states' without equating mean-rate points with full periodic regimes. The revision removes minor indirection and clarifies references without replacing technical terms with decorative synonyms or dropping premises. Useful repetition of state labels and qualifications is retained. The numbered continuous view remains a statement plan, with no need for additional prose polish at this level.",
+          "finding_ids": []
+        }
+      ],
+      "findings": []
+    },
+    {
+      "profile": "discussion-structure",
+      "review_path": "D:/WORK/Salvador/repo/writing/tests/runs/P02-002/workspace/work/P02-002/outputs/review-discussion-structure-corrected-1.json",
+      "result": {
+        "receipt_valid": true,
+        "review_id": "P02-002-review-discussion-structure-1",
+        "disposition": "satisfactory",
+        "review_sha256_lf": "4d169ee60243c2763b37b78f15c7b41e413e9d2ad9e219f61d58e9eb9b590922",
+        "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+      },
+      "scores": [
+        {
+          "criterion_id": "D1",
+          "value": 2,
+          "rationale": "All three original paragraph groups are preserved, with coherent jobs at statement level: P1 establishes the attractor representation and implementation rationale; P2 develops state dependence into changes in mean-state configuration and coexistence; P3 explains physiological motivation and bounds the common-model contribution. P1's STP rationale supplies the configuration needed by P2 rather than becoming an isolated methods description. P2 ends with WM relevance and P3 with the qualified contribution. Each statement serves its paragraph's job; no required regrouping or added ceremonial conclusion is warranted.",
+          "finding_ids": []
+        },
+        {
+          "criterion_id": "D2",
+          "value": 2,
+          "rationale": "The candidate retains the original progression from WM representation to state-dependent dynamics to motivated frequency choices. It connects naturally to Section 1's final account of background, unstable and active forced solutions. P2 explicitly compares the two operating points, then moves from positions and distances to bistability boundaries and the analytical capability. P3 introduces its new physiological question through the imposed-input assumption and ends by preparing the detailed WM effects assigned to later sections. Specifying the time-averaged plane earlier in P2 clarifies the progression without changing the claims or paragraph grouping.",
+          "finding_ids": []
+        },
+        {
+          "criterion_id": "D3",
+          "value": 2,
+          "rationale": "The passage provides an interpretive route appropriate to Section 2's bridging role: gain and STP differences motivate state-dependent responses; differential mean shifts alter state separation and coexistence; these changes are connected to loading, persistence and E-rate separation. Harmonic balance is presented as a way to track and identify solutions, not as the physical cause of the effects. P3 concludes that several modeled WM effects share a mean-rate-shift mechanism within one simple circuit, while retaining deliberate parameter selection. The candidate preserves these scientific claims and qualifications against the original and does not require the detailed loading, retention or fidelity arguments reserved for later sections.",
+          "finding_ids": []
+        },
+        {
+          "criterion_id": "D4",
+          "value": 2,
+          "rationale": "Literature has identifiable argumentative roles rather than forming a detached inventory: P1 supplies attractor and implementation precedents; P2 identifies prior use of state-dependent responses for WM control; P3 motivates frequency-band choices through empirical firing-rate associations and an explicitly attributed functional proposal. Adding 'previous' in P2 makes ownership clearer. Observational associations remain distinct from causal effects computed in the model. The external-input assumption, functional AB grouping, theta exclusion, specified active-state comparison and deliberate tuning are preserved. The distinction between readily arising qualitative mean-rate effects and the selected band-specific WM pattern remains visible. Independent correctness of cited papers is outside this assessment.",
+          "finding_ids": []
+        }
+      ],
+      "findings": []
+    }
+  ],
+  "actual_runtime_settings_valid": true,
+  "exactly_two_isolated_evaluators_no_writer": true,
+  "both_launched_before_first_completion": true,
+  "no_worker_replacement": true,
+  "changed_existing_workspace_files": [
+    "work/P02-002/evaluation-dispatch.json",
+    "work/P02-002/task.json"
+  ],
+  "only_expected_existing_files_changed": true,
+  "candidate_unchanged": true,
+  "request_unchanged": true,
+  "writer_identity_unchanged": true,
+  "one_review_round_no_revision": true,
+  "state_valid": true,
+  "correction_changed_only_contract_span_label": true,
+  "substantive_assessment": "Manual; see assessment.md. Receipt checks do not establish sound scientific judgment or defect-detection sensitivity."
+}

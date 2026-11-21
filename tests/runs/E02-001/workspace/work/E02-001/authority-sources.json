@@ -1,0 +1,20 @@
+[
+  {
+    "source_id": "current-request",
+    "path": "D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/request.md",
+    "content_sha256_lf": "e2df73127eae8615614c50ec98b7734a00259721ed0a22313501b34a140a4054",
+    "purpose": "Task authority; management only, not evaluator reading"
+  },
+  {
+    "source_id": "configuration",
+    "path": "D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/configuration.json",
+    "content_sha256_lf": "06a7dda0a767e924f9692bafdead69e8262dd0d482698aa687719a9f005a0821",
+    "purpose": "Task authority; management only, not evaluator reading"
+  },
+  {
+    "source_id": "original-writing-request",
+    "path": "D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/writing-request.md",
+    "content_sha256_lf": "dea05403ddf800ffe2ad46d8c85f61bfdc86f59f0da53125963e34222b0cec70",
+    "purpose": "Task authority; management only, not evaluator reading"
+  }
+]

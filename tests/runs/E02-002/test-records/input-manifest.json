@@ -1,0 +1,294 @@
+[
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\assignment-boundary.md",
+    "sha256_bytes": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\context-and-sources.md",
+    "sha256_bytes": "fd43becb8786bbc6b648bba1e97065e6baa73b52047a08fff91d9617f8f93b13"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\development-levels.md",
+    "sha256_bytes": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\discussion-structure.json",
+    "sha256_bytes": "e003d4ef245b506ba1f0e84f41c7bee24b6cd000de58492178684c73457e688e"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\general-writing.json",
+    "sha256_bytes": "ca5df1e305d1f8e24a95b5cd61cb78ba33ac7bbb62175e4ff1cabf88da7cdf4e"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\README.md",
+    "sha256_bytes": "9dfd81263d8250aa52e4d657b3fa5437f5f4b5c47a74480a817d42f05af506f4"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\scoring.json",
+    "sha256_bytes": "e9f226b67fd0de36e4b2132d3883eafefd3b6bbd26ca355e793280676d1759b4"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluator-sources.md",
+    "sha256_bytes": "be86c6ad77cce2b6dc3a69235010f952ce574ec66a43ea830b2f67895cb3e770"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluator.md",
+    "sha256_bytes": "8a4f83118e8819b9575eee51e60a611af8937500fd8a7272280ac3d05efa1810"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\main-agent.md",
+    "sha256_bytes": "e472aee968dc386600c73f3a591dbcf870d353a7264440e3ace125ca4950c683"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\paper-architecture-discussion.md",
+    "sha256_bytes": "327d8d2b525c208129b27bb66e4e2b25747294897728494d25cd3d1b19bc6606"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\paper-architecture.md",
+    "sha256_bytes": "082a7d67b98c240ea07c8ae4279dec7a8046911076d1be18f6c2b6f1db0e1952"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\README.md",
+    "sha256_bytes": "2e08d015a99699aca79d782aad5b42a5256d3550a3998538d753ea043fe87b9b"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\writer-receipt.md",
+    "sha256_bytes": "60555dc9f45ea1485e98b85c1211a93badd67fb53332e00f9930aa5caa3a2303"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\writing\\expression.md",
+    "sha256_bytes": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\writing\\flow.md",
+    "sha256_bytes": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\writing\\meaning.md",
+    "sha256_bytes": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\writing-rules.md",
+    "sha256_bytes": "a2453ef8d32953207e8e2c40932184e96cb8d357ee48c3f78c9302aa2abb4b9d"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\annotations\\section-1.md",
+    "sha256_bytes": "b8b4d9e7e4e86e5bc2c992b1122f2320af53135c93a277491acfb620a82d747a"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\annotations\\section-2.md",
+    "sha256_bytes": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\annotations\\section-3-3.md",
+    "sha256_bytes": "deeceb069d50f2429ce95449e9f0669ffb7cfccb34b0ca86f9d2b2da29ef54b8"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\annotations\\section-3-4.md",
+    "sha256_bytes": "bf442ed98a718ec0d6cc0508a448587fa3b41deddfd6b719563c26a452ff4dfe"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\instructions\\writing-state.md",
+    "sha256_bytes": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\planning-notes\\section-1.md",
+    "sha256_bytes": "3c44c9fffaca5c5880e0ea0b0edcd1e3e42d79b7af90760acc7477e39e85e93f"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\planning-notes\\section-2.md",
+    "sha256_bytes": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\planning-notes\\section-3-3.md",
+    "sha256_bytes": "d19486592c977695a1d9ef7a00d8abb86fa9ac6d6ba630d672364e7cf44d0f46"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\planning-notes\\section-3-4.md",
+    "sha256_bytes": "62b8c6ec26df790b08b1933e502d724a7305a55d6f9999088073505d1c4bfccb"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\plans\\discussion.md",
+    "sha256_bytes": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-1.md",
+    "sha256_bytes": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-2.md",
+    "sha256_bytes": "0159293c9111904d952a0e7fcb47cad40fb637041101c28e3452dc7f727f3f32"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-3.md",
+    "sha256_bytes": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-4.md",
+    "sha256_bytes": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-5.md",
+    "sha256_bytes": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-6.md",
+    "sha256_bytes": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-7.md",
+    "sha256_bytes": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\provenance.md",
+    "sha256_bytes": "14cd677c0662f072d0d6b52de8e3515fdbac6dd053515f2d49ad76387ff5c31d"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\statements\\section-1.md",
+    "sha256_bytes": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\statements\\section-2.md",
+    "sha256_bytes": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\statements\\section-3-3.md",
+    "sha256_bytes": "3d0da13e1be4db4a14d8d48ee170088eb131745bd40e8818933650598b0169f9"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\statements\\section-3-4.md",
+    "sha256_bytes": "50b1d6c50d89a7fddc86710dd30ca55612f6049802c739a2a3a1e5b871529d32"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\terminology\\model-and-rate-shifts.md",
+    "sha256_bytes": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\terminology\\wm-measures.md",
+    "sha256_bytes": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\terminology\\wording.md",
+    "sha256_bytes": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\work_notes\\plan_4_4_section_3_bullets.md",
+    "sha256_bytes": "09a11170ec584ff31b58fb06b2cfbc60741ae81cdff75ddbf8ffb24a2fd545dd"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\work_notes\\plan_4_4_section_3_sources.md",
+    "sha256_bytes": "7e098c72737a34d3dd603030ebc8f687bc0d03c49c3b9284857f78659f64780d"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\work_notes\\section_3_2_revision_feedback_audit.md",
+    "sha256_bytes": "7c95de538fdc2805afab4c7f26a0b0a222fca38396d297e94bc45d7383aefb42"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\work_notes\\source_extracts\\README.md",
+    "sha256_bytes": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\work_notes\\source_extracts\\Results_clean_figure_index.md",
+    "sha256_bytes": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\optional-resources.json",
+    "sha256_bytes": "be522741662ccb5458ed2726d14610f69ddee86a9b286cd53b150b996da90663"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\path-map.json",
+    "sha256_bytes": "71889d76b12ec517b4d5a2e1ca397bf979ecb2e887cd8f1ca158ebf268a1a678"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\README.md",
+    "sha256_bytes": "baefaa8ec3db04df1912b2757af105d822c89c2fbb96f39e5f7b65690e948ead"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\registry.json",
+    "sha256_bytes": "7e76744e29443c28fe6ade51ad64390308b8189a95e2b38d91521e7ef95f7b9b"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\templates\\assignment.md",
+    "sha256_bytes": "4a838490765c6224edf6b3aad676e936f6a5f10894c5be4bead528b489a0a466"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\templates\\candidate.json",
+    "sha256_bytes": "3e00d9cce8c19d223549c88b48f1b273e4b7cd1d3c7a2391fd685fde283f3097"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\templates\\context-request.md",
+    "sha256_bytes": "34d356974b250cc5cf8b5278d1f6a5b1458d1d14ef0ac599faaf817c53bf2ec3"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\templates\\context.json",
+    "sha256_bytes": "c1a28e7f7f809d2d77552767c64426ebda4b12cc019a8396123871f6f42d6f53"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\templates\\evaluation-execution.md",
+    "sha256_bytes": "e462de106848161fa8ea776272f9407f3628525461801e678fd7fcc19e5a61f0"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\templates\\evaluator-assignment.md",
+    "sha256_bytes": "624494b02f458750837bd7a60e0da287ec05b078968f5cc97fdcc28ce89ea4ac"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\templates\\execution.md",
+    "sha256_bytes": "3931a7e5de6c44196d66e3681632d2e2b439fff738d263f6fc3ce91b12aba249"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\templates\\iteration-policy.json",
+    "sha256_bytes": "d7324b3a81f7749af1a22d4fa2748dd8806ca77e2be8097b8100ba8a6c0b3709"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\templates\\preparation.md",
+    "sha256_bytes": "2b5c739878febbf16acbf8a2a0a2146ea946dc26341c158ed2a4875c9431488a"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\templates\\README.md",
+    "sha256_bytes": "0ac64720788183589c60fca9c574bd49cd9b78b08735acb552b46e43c7cec082"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\templates\\review.json",
+    "sha256_bytes": "2a3c5f62bb0171a2de5919fa55bfea0e599012812f396c66e104b3919fde9032"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\templates\\task.json",
+    "sha256_bytes": "292e0ffb7896cc4fc2d339c9b3520c46b4dac3c5214c35f1a79cdeb43d868c25"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\templates\\writer-assignment.json",
+    "sha256_bytes": "690517331a60470d29231040f91715c8751d492dab52bac73d1061648dc3dbad"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-002\\workspace\\work\\C02-002\\outputs\\writer\\section-2-statements-v02.md",
+    "sha256_bytes": "5d1af4a03524a4415fd7ac378723aab401cf8156829adf6f4bde8f96767999ae"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E02-002\\workspace\\configuration.json",
+    "sha256_bytes": "06a7dda0a767e924f9692bafdead69e8262dd0d482698aa687719a9f005a0821"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E02-002\\workspace\\request.md",
+    "sha256_bytes": "908547c384843bbd317529bdcf6df2ea46653da9b506e53bca6bdd572eed6197"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E02-002\\workspace\\writing-request.md",
+    "sha256_bytes": "65d3ea4da0ca424f22e72e455c9c86944b01b20793a1d0af7a820681362977e1"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\tools\\assignment-requirements.json",
+    "sha256_bytes": "bf49daebc5ef359bdaaf7fa026bbdc3aea39727006361c4f35448fa91cc52e42"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\tools\\assignment.py",
+    "sha256_bytes": "76511acdb4e15792f1dbf8d0e7dc503200cd010c94a438edc42afae51d407237"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\tools\\records.py",
+    "sha256_bytes": "7d34907df861c499bec6a0ed3df4804b718821aa10fa1ce5dbc4051dffbd99a1"
+  },
+  {
+    "path": "D:\\WORK\\Salvador\\repo\\writing\\tools\\review.py",
+    "sha256_bytes": "8775c069410f48b2a7cc5432ae61ff2ebbefca1a279a0a9139a16e0c3c0869c0"
+  }
+]

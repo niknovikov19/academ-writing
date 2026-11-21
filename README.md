@@ -1,25 +1,26 @@
 # Academic writing workflow
 
-The workflow will support author requests through main-agent preparation, writing, evaluation, revision and author review. Preparation and reusable writer-facing instructions exist. Main-agent instructions now cover writer dispatch and result handling. Evaluator execution and the revision loop still need implementation. One live writer trial has run; no evaluator has run.
+This repository develops an AI workflow for academic manuscript revision. The main agent manages the author's request, delegates writing and evaluation, validates returns and reports results to the author.
 
-Current files:
+The [current evaluator retest](tests/runs/E02-002/README.md) passed the reading-boundary and completion-message checks and awaits author review. Earlier tests remain available for review: [E02-001](tests/runs/E02-001/README.md), [C02-002](tests/runs/C02-002/README.md), [C02-001](tests/runs/C02-001/README.md), [C01-001](tests/runs/C01-001/README.md).
+
+Implemented: writer preparation/execution, two parallel evaluator profiles, scoring and review validation. New reviews use format 0.3 and report source IDs only; the main agent defines the corresponding files and reading boundaries. A bounded revision cycle is implemented: the same writer receives repairs, fresh evaluators review the revision, and the main agent returns the result for author review. The agreed prototype allows at most one revision. In-place manuscript placement remains unimplemented.
 
 | Location | Purpose |
 | --- | --- |
-| [instructions/](instructions/README.md) | Main-agent preparation, writer execution and shared writing instructions. |
-| [templates/](templates/README.md) | Task, assignment, candidate and review contracts. |
-| [tools/assignment.py](tools/assignment.py) | Generate/check assignments and check returned manuscript files. |
-| [tools/records.py](tools/records.py) | UTF-8 JSON read/write helpers and saved task-marker checks. |
-| [materials/](materials/README.md) | Existing manuscript sources available for prototype work. |
-| [tests/](tests/README.md) | Mechanical checks for assignment handling and task records. |
-| [Corrected assessments](docs/stage-2-assessment-correction.md) | Current conclusion from the completed preparation trials. |
+| [instructions/](instructions/README.md) | Active main-agent, writer and evaluator instructions. |
+| [Evaluation profiles](instructions/evaluation/README.md) | General writing and Discussion structure; four criteria each, scored 0-2. |
+| [templates/](templates/README.md) | Current assignment and record formats. |
+| [tools/](tools/) | Assignment handling, UTF-8 records and review validation. |
+| [Evaluation contract](docs/main-evaluator-validator-contract.md) | Explanation of inputs, outputs and responsibilities. |
+| [materials/](materials/README.md) | Manuscript sources for prototype work. |
+| [tests/](tests/README.md) | Current automated checks. |
 
-Three plans govern development:
+Current plans:
 
-- [Next steps](plans/next-steps.md): assessment correction and repository cleanup, now complete.
-- [Minimal prototype](plans/minimal-prototype.md): implement and exercise the complete writing, evaluation and revision cycle.
-- [Later work](plans/later-work.md): follow-ups that can wait.
+- [Minimal prototype](plans/minimal-prototype.md): remaining work toward a complete writing/evaluation/revision cycle.
+- [Later work](plans/later-work.md): identified follow-ups outside that immediate path.
 
-The author approved a clarity-and-flow revision of the Section 2 statements as the [prototype task](plans/minimal-prototype.md#agreed-prototype-task). The [first live writer trial](tests/runs/W01-001/README.md) completed the handoff and exposed an encoding defect in a management record. The record-handling fix is implemented with UTF-8 helpers and saved task-marker checks; W01-001 remains unchanged as evidence. No live rerun has been performed. Evaluation scope and scoring remain for evaluator implementation.
+Writing, parallel evaluation and the current source-ID reporting contract have live evidence. Evaluators can read an explicitly bound shared target directly. Controlled continuations exercised a self-contained repair task, revision by the same writer and fresh parallel reevaluation. A focused unchanged-content trial exercised the distinction between current-text scores and comparison observations. General defect-detection sensitivity, scientific-disagreement handling and return with unresolved repairs at the revision limit remain untested. The current retest recorded complete evaluation-profile metadata. Earlier runs sometimes omitted IDs, versions and hashes from the task summary.
 
-[_postpone/](./_postpone/README.md) contains useful deferred reference material. Do not update its contents with routine project progress. [_legacy/](./_legacy/README.md) contains previous runs, historical logs and superseded records. Do not read its contents during ordinary project work.
+[_legacy/](./_legacy/README.md) holds completed runs, superseded documents and historical records. Do not read it during ordinary project work. [_postpone/](./_postpone/README.md) holds useful deferred reference material; do not update it with routine progress.

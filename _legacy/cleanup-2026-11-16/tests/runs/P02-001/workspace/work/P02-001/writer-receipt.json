@@ -1,0 +1,40 @@
+{
+  "return_check": {
+    "brief": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\P02-001\\workspace\\work\\P02-001\\contexts\\writer-v1\\assignment.md",
+    "mechanically_complete": true,
+    "assignment_sha256_lf": "53543d60db6b2a04974aea5e6eee19cdc44cbd5585310cc31a049b5136a1ac6e",
+    "brief_sha256_lf": "65d12b9e9713222dfd1c74eed65de4d7c2013b964a4c59db500efb83ef7f7b76",
+    "handoff_blocked": false,
+    "scientific_sufficiency": "not assessed",
+    "remote_source_availability": "not checked",
+    "return_file": "work/P02-001/outputs/section-2-candidate.md",
+    "content_sha256_lf": "2c9ad97519972d79a2925246569b4302a2d00004f7cfa1806504e349602a18e1",
+    "return_checks": "file and assignment structure only; not source identity, scope or writing quality"
+  },
+  "dispatch_digests_match": true,
+  "source_and_instruction_identities_unchanged": true,
+  "input_snapshot_unchanged": true,
+  "protected_framing_match": true,
+  "statement_group_counts": [
+    3,
+    7,
+    7
+  ],
+  "manuscript_report_separated": true,
+  "before_acceptance_saved_task": {
+    "task_id": "P02-001",
+    "task_markers_valid": true,
+    "spans_checked": 3,
+    "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+  },
+  "report_path": "work/P02-001/outputs/section-2-writer-report.md",
+  "completion_received": true,
+  "followups": [],
+  "quality_assessed": false,
+  "persisted_candidate_task_check": {
+    "task_id": "P02-001",
+    "task_markers_valid": true,
+    "spans_checked": 3,
+    "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+  }
+}

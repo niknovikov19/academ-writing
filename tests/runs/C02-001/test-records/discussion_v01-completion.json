@@ -1,0 +1,15 @@
+[
+  {
+    "type": "message",
+    "role": "assistant",
+    "phase": "final_answer",
+    "content": [
+      {
+        "type": "output_text",
+        "text": "Review written: `work/C02-001/outputs/evaluators/discussion-structure/section-2-statements-v01-review.json`.\n\nDisposition: `repair_needed`; one local finding for the duplicated P2 conclusion. Evaluation covers preservation and supplied manuscript context, without independent citation or figure verification.",
+        "annotations": [],
+        "logprobs": []
+      }
+    ]
+  }
+]

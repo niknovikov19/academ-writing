@@ -1,0 +1,9 @@
+# Preparation
+
+Evaluation only: existing external Section 2 statements are protected in full. No writer dispatch, revision or manuscript placement is authorized. The private exact-byte recovery snapshot is not evaluator context. The current candidate is independently bound to the selected shared target, with input_snapshot origin and author_status unreviewed.
+
+Both configured profile packets are prepared and independently prechecked before launch. The current request is preserved verbatim in task.json; the original writing request is quoted verbatim in each assignment for assessment only. No consequential scope conflict was found.
+
+Source selection: the original establishes preservation; Section 1 supplies preceding detailed argument; Section 2 annotations supply paragraph jobs and bounded scientific qualifications; current model and WM-measure terminology resolves distinctions in the passage; Results 2.3–2.4 supplies circuit/state/forcing evidence. The Discussion plan is restricted to governing paper logic because its Section 2 organization predates the designated three-paragraph source. Results are derived text extracts with pagination and figure-caption artifacts and older terminology, explicitly limited in the assignment. No extraction inventories or historical process records are assigned. Independent citation and original figure verification are excluded.
+
+Each evaluator receives only its selected profile and dependencies. Source identities, reading boundaries, assignment/context digests and unused result destinations are retained in prechecks.json. These checks establish identity and scope structure, not substantive manuscript quality or actual source access. Context counts are not measured. Next action: parallel dispatch of the prepared pair, then receipt checks and author review. No revision loop.

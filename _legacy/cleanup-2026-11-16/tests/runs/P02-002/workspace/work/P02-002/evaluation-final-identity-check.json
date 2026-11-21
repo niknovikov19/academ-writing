@@ -1,0 +1,20 @@
+{
+  "saved_task": {
+    "task_id": "P02-002",
+    "task_markers_valid": true,
+    "spans_checked": 4,
+    "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+  },
+  "packets": [
+    {
+      "profile_id": "general-writing",
+      "all_pinned_identities_unchanged": true,
+      "allowed_set_unchanged": true
+    },
+    {
+      "profile_id": "discussion-structure",
+      "all_pinned_identities_unchanged": true,
+      "allowed_set_unchanged": true
+    }
+  ]
+}

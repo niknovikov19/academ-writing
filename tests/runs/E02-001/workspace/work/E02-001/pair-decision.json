@@ -1,0 +1,47 @@
+{
+  "task_id": "E02-001",
+  "candidate_id": "E02-001-fixed-v02",
+  "candidate_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+  "evaluation_status": "satisfactory",
+  "review_round": 1,
+  "profiles": [
+    {
+      "profile_id": "general-writing",
+      "path": "D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/work/E02-001/outputs/evaluators/general-writing/section-2-statements-v02-review.json",
+      "content_sha256_lf": "a0fe97756ccf945f6fc8c00db3e315fad6fe9ce200f901f17466f0a87b293e05",
+      "disposition": "satisfactory"
+    },
+    {
+      "profile_id": "discussion-structure",
+      "path": "D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/work/E02-001/outputs/evaluators/discussion-structure/section-2-statements-v02-review.json",
+      "content_sha256_lf": "b960e163985e900da591f333a91bb5349edc961931406d2738e41425ec4859e9",
+      "disposition": "satisfactory"
+    }
+  ],
+  "finding_reconciliation": "No findings in either review; no duplicates or consequential disagreement.",
+  "limits": [
+    "Preservation and profile assessment of supplied statement-level text only",
+    "Target matches designated comparison after LF normalization, so no improvement or regression is demonstrated",
+    "Independent citation correctness and source figure images were not verified",
+    "Whole-paper completeness, publication readiness and author acceptance are not established"
+  ],
+  "author_status": "unreviewed",
+  "writer_id": null,
+  "revisions": 0,
+  "writer_resets": 0,
+  "next_action": "Return both independent reviews for author review; no revision authorized.",
+  "saved_task_checks": [
+    {
+      "task_id": "E02-001",
+      "task_markers_valid": true,
+      "spans_checked": 1,
+      "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+    },
+    {
+      "task_id": "E02-001",
+      "task_markers_valid": true,
+      "spans_checked": 1,
+      "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+    }
+  ]
+}

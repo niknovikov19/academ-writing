@@ -1,0 +1,7 @@
+{
+  "receipt_valid": true,
+  "review_id": "C02-002-discussion-structure-v01-review",
+  "disposition": "repair_needed",
+  "review_sha256_lf": "3f81012e0778fa8b64298e84d783f01a717ed4b22be3b4af6ae18255963fec91",
+  "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+}

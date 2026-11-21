@@ -1,0 +1,113 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "C02-001-general-writing-v02-review",
+  "task_id": "C02-001",
+  "candidate_id": "C02-001-writer-v02",
+  "candidate_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+  "context_id": "C02-001-general-writing-v02",
+  "profile": {
+    "id": "general-writing",
+    "version": "0.1"
+  },
+  "evaluator_id": "/root/c02_001_main/general_v02",
+  "coverage": {
+    "assessed": [
+      "G1",
+      "G2",
+      "G3",
+      "G4"
+    ],
+    "inapplicable": [],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "G1",
+      "value": 2,
+      "rationale": "The candidate matches the comparison original after line-ending normalization, preserving all claims, qualifications, citations and the three paragraph groups. The attractor interpretation remains attributed to prior work; circuit implementation and STP rationale remain model claims. P2 distinguishes expected state dependence from its selected-circuit illustration, and confines harmonic balance to mean-state positions and coexistence. P3 keeps empirical associations separate from the imposed-input modeling choice, preserves the unforced-active-state comparison and deliberately selected parameters, and does not promote the model mechanism to a demonstrated physiological cause. These formulations are satisfactory within preservation and supplied-context checks.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2",
+      "value": 2,
+      "rationale": "Statements have explicit subjects, verbs and qualifier scope. P1 moves from the adopted representation to gain functions and STP; its semicolon connects the STP rationale with the resulting geometry without obscuring their hierarchy. P2 separates state dependence, its illustration, literature precedent, geometric changes and analytical capability into ordered steps. P3 uses parallel gamma/alpha-beta comparisons, distinguishes observational predicates from parameter tuning, and specifies population and baseline in statement 6. Multi-sentence statements and numbered steps are appropriate at statement level.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3",
+      "value": 2,
+      "rationale": "Section 1 supplies the recurrent E/I and time-averaged harmonic-balance context. P1 then supplies WM-state meaning before P2 relies on it; P2's 'this state dependence' and 'these changes' have recoverable antecedents. 'Also' joins state-existence changes to the preceding position changes. P3 introduces the external-input assumption and the experimental measurements before using them to motivate frequency selection, defines AB before its later use, and distinguishes the broad sign-change observation from band-specific tuning. No missing premise or ambiguous negation requiring repair was identified.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G4",
+      "value": 2,
+      "rationale": "Established terms remain stable: background/active states, mean-rate shift, entrainment, STP and active–background E-rate separation. Mean-state geometry is understood within the time-averaged representation introduced in Section 1 and specified in P2; no unsupported identification with full oscillatory trajectories or basin boundaries is made. Repetition connects the dynamical argument to WM relevance and keeps the measured E-rate quantity explicit. The statements contain sufficient technical detail and qualifications without unnecessary framing; further final-prose compression is not required for this development level.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [],
+  "disposition": "satisfactory",
+  "sources_used": [
+    {
+      "source_id": "evaluator"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "general-writing"
+    },
+    {
+      "source_id": "prototype-scoring"
+    },
+    {
+      "source_id": "profile-policy"
+    },
+    {
+      "source_id": "writing-rules"
+    },
+    {
+      "source_id": "C02-001-writer-v02"
+    },
+    {
+      "source_id": "section-2-original"
+    },
+    {
+      "source_id": "section-1"
+    },
+    {
+      "source_id": "section-2-plan"
+    },
+    {
+      "source_id": "section-2-annotations"
+    },
+    {
+      "source_id": "model-terms"
+    },
+    {
+      "source_id": "wm-measures"
+    },
+    {
+      "source_id": "results-2-3"
+    },
+    {
+      "source_id": "results-2-4"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Assessment is at statement level and limited to preservation against the original and supplied manuscript context. The candidate is unchanged from the original after line-ending normalization; no new clarity improvement is therefore claimed. Derived Results text was consulted, without independent figure or citation verification. This verdict does not establish author acceptance."
+}

@@ -1,0 +1,57 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "E02-001",
+  "manuscript_id": "paper-project-v1",
+  "status": "awaiting author review",
+  "preceding_task_id": null,
+  "request": "Evaluate the existing Section 2 statements using the general-writing and Discussion-structure profiles. Assess the current text at statement level against the applicable writing requirements. Use the supplied original and manuscript context to check scientific preservation. Return two separate reviews. Do not revise the manuscript.\r\n",
+  "operation": "evaluate",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "section-2-fixed",
+    "view": "continuous",
+    "editable_spans": [],
+    "protected_spans": [
+      {
+        "start": "# Discussion Section 2 statement plan — continuous view",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "current-request",
+      "configuration",
+      "original-writing-request"
+    ],
+    "decision_ids": [],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "assessment",
+    "path": "work/E02-001/outputs/evaluators"
+  },
+  "context_ids": [
+    "E02-001-general-writing-v01",
+    "E02-001-discussion-structure-v01"
+  ],
+  "evaluation": {
+    "profile_refs": [
+      "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+      "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json"
+    ],
+    "status": "satisfactory"
+  },
+  "configuration_ref": "configuration.json",
+  "progress": {
+    "candidate_id": "E02-001-fixed-v02",
+    "writer_id": null,
+    "review_round": 1,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "Return both independent reviews for author review; no revision authorized."
+  }
+}

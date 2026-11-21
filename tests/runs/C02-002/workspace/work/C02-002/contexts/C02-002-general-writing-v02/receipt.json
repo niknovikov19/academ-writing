@@ -1,0 +1,7 @@
+{
+  "receipt_valid": true,
+  "review_id": "C02-002-general-writing-v02-review",
+  "disposition": "satisfactory",
+  "review_sha256_lf": "e46ea5f46abdb9ba37077d11c563a43ee1194c4c2760d1035459264552ff871c",
+  "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+}

@@ -1,0 +1,11 @@
+# Preparation
+
+Fresh revision of the designated Section 2 continuous statements. The author preserves claims, qualifications, three paragraphs and statement level; internal statement order may change. Separate candidate only. Title/section heading are outside the editable span and preserved in the complete return.
+
+Writer packet: prepared, subject to source/assignment/task checks. The preceding statement section supplies entry context; compact Section 2 notes and annotations identify its role; model terminology supplies state/regime distinctions. The broad paragraph plan is optional for neighboring jobs. WM measures, wording and Results 2.3–2.4 are optional concrete terminology/geometry clarification. No historical working-state or extraction-administration source is recommended.
+
+No unresolved scope or scientific conflict identified during preparation. Context sufficiency is for clarity/preservation, not an independent scientific audit. Two configured profiles depend on the completed fixed writer candidate and will have separate listed contexts. Independent citation verification is excluded by author direction. One writer and one parallel review pair; no revision loop or final placement.
+
+Context-size observation: linked sources versus actual reads are distinct; exact tokens and worker actual-read totals unavailable. Context records use not_measured rather than zero.
+
+Final preparation/execution state: both evaluator packets were prepared and inspected against the fixed writer candidate before parallel launch. Both received contract-only v2 context expansions adding templates/review.json at the same workers' request; originals retained. The general-writing context selected the original, preceding Section 1, Section 2 compact notes/annotations, terminology, and Results 2.3/2.4 for preservation/formulation. The Discussion context additionally selected the broad plan for section role and neighboring jobs. These are concrete assessment needs; writer rationale was excluded. Both first reviews passed receipt, each criterion scored 2, and the pair is satisfactory. No scientific gap, repair finding or consequential disagreement was reported. See evaluation-execution.md and evaluation-receipts.json.

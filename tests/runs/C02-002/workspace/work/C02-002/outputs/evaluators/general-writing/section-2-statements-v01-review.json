@@ -1,0 +1,74 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "C02-002-general-writing-v01-review",
+  "task_id": "C02-002",
+  "candidate_id": "C02-002-writer-v01",
+  "candidate_sha256_lf": "5188183b0c8f99608b61843f08505c3354e4c879536398d143db18a8f16792d0",
+  "context_id": "C02-002-general-writing-v01",
+  "profile": {"id": "general-writing", "version": "0.1"},
+  "evaluator_id": "/root/c02_002_main/general_v01",
+  "coverage": {"assessed": ["G1", "G2", "G3", "G4"], "inapplicable": [], "not_assessed": []},
+  "scores": [
+    {"criterion_id": "G1", "value": 2, "rationale": "The candidate retains the original scientific claims, attribution, comparison baselines and qualifications, including the associative physiological evidence, deliberate parameter selection and time-averaged analytical scope. Paragraph grouping and statement level are preserved. This assesses preservation and consistency with supplied context, without independent citation verification.", "finding_ids": []},
+    {"criterion_id": "G2", "value": 1, "rationale": "Statement construction remains explicit at the requested level, but P1 statement 2 introduces a subject-verb agreement error requiring local repair.", "finding_ids": ["F1"]},
+    {"criterion_id": "G3", "value": 2, "rationale": "The original information sequence and local logical relations remain recoverable: circuit implementation precedes state dependence and its consequences, followed by physiological motivation and the qualified selected-model contribution. Referents and comparisons have sufficient context. No required connection repair is identified; the exact repetition is assessed under G4.", "finding_ids": []},
+    {"criterion_id": "G4", "value": 1, "rationale": "Technical terminology remains stable and necessary qualifications are retained, but P2 statement 7 repeats its entire sentence verbatim. This adds no premise or qualification and requires local deletion. The candidate therefore does not improve clarity and concision over the original.", "finding_ids": ["F2"]}
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": ["G2"],
+      "location": "2:P1, statement 2, opening words: 'The circuit use rectified quadratic gain functions'",
+      "issue": "The singular subject 'circuit' takes the plural verb form 'use'.",
+      "explanation": "This introduced agreement error reduces grammatical clarity in the implementation statement. It is a local wording defect and does not require changing the scientific claim.",
+      "repair_size": "local",
+      "origin": "introduced",
+      "evidence": [
+        {"source_id": "C02-002-writer-v01", "location": "2:P1, statement 2", "support": "The candidate reads 'The circuit use'."},
+        {"source_id": "section-2-original", "location": "2:P1, statement 2", "support": "The original correctly reads 'The circuit uses'."},
+        {"source_id": "writing-rules", "location": "3.1, subject-verb-qualifier structure", "support": "Statement formulation requires deliberate grammatical construction expressing the intended actor and relation."}
+      ],
+      "repair": "Restore subject-verb agreement while preserving the statement's gain-function claim and attribution.",
+      "author_question": null
+    },
+    {
+      "id": "F2",
+      "criterion_ids": ["G4"],
+      "location": "2:P2, statement 7, the second occurrence of the complete sentence beginning 'In the WM model, these changes affect'",
+      "issue": "The paragraph's concluding sentence is duplicated verbatim within the same numbered statement.",
+      "explanation": "The second occurrence repeats memory loading, persistence and active-background E-rate separation without adding information or serving a connecting function. It makes this revision less concise than the original.",
+      "repair_size": "local",
+      "origin": "introduced",
+      "evidence": [
+        {"source_id": "C02-002-writer-v01", "location": "2:P2, statement 7", "support": "The identical concluding sentence appears twice consecutively."},
+        {"source_id": "section-2-original", "location": "2:P2, statement 7", "support": "The original contains the concluding sentence once."},
+        {"source_id": "writing-rules", "location": "5.1-5.2, stable terms and directness", "support": "Repetition without a function should be removed while retaining premises and qualifications."}
+      ],
+      "repair": "Remove one duplicate occurrence, retaining the single concluding statement and its full scientific scope.",
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {"source_id": "evaluator"},
+    {"source_id": "development-levels"},
+    {"source_id": "assignment-boundary"},
+    {"source_id": "evaluator-sources"},
+    {"source_id": "review-skeleton"},
+    {"source_id": "review-contract"},
+    {"source_id": "general-writing"},
+    {"source_id": "prototype-scoring"},
+    {"source_id": "evaluation-profiles"},
+    {"source_id": "writing-rules"},
+    {"source_id": "C02-002-writer-v01"},
+    {"source_id": "section-2-original"},
+    {"source_id": "section-2-annotations"},
+    {"source_id": "section-2-planning"},
+    {"source_id": "section-1-statements"},
+    {"source_id": "model-terminology"},
+    {"source_id": "wm-measures"}
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Complete within the assigned preservation-and-context scope. Independent verification of cited papers and publication readiness were not assessed. The candidate preserves scientific content and grouping but introduces an agreement error and a duplicated sentence, so the requested clarity improvement is not achieved."
+}

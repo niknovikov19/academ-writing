@@ -1,0 +1,100 @@
+{
+  "launch": "Act as the evaluator. Read the Markdown assignment at D:/WORK/Salvador/repo/writing/tests/runs/C02-002/workspace/work/C02-002/contexts/C02-002-general-writing-v02/assignment.md. Use D:/WORK/Salvador/repo/writing/tests/runs/C02-002/workspace as the working directory for your file tools. The assignment identifies the fixed target, comparison source, permitted manuscript context, shared evaluation profile and evaluator instructions. Read those files within the listed reading boundaries. Write the JSON review to the destination in the assignment's Return section, using its linked review skeleton and Review field contract. Request missing material through the main agent. Do not edit manuscript files or workflow records.",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "medium",
+  "fork_turns": "none",
+  "worker_id": "/root/c02_002_main/general_v02",
+  "bindings": {
+    "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-002\\workspace\\work\\C02-002\\outputs\\writer\\section-2-statements-v02.md": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+    "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\statements\\section-2.md": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+    "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\annotations\\section-2.md": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+    "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\planning-notes\\section-2.md": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+    "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\statements\\section-1.md": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+    "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\terminology\\model-and-rate-shifts.md": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+    "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\terminology\\wm-measures.md": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+    "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluator.md": "d851130683aff57d8d0e1e546fcc545e9c15b5d1fd8715292790242af7c5ed54",
+    "D:\\WORK\\Salvador\\repo\\writing\\instructions\\development-levels.md": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+    "D:\\WORK\\Salvador\\repo\\writing\\instructions\\assignment-boundary.md": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+    "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluator-sources.md": "be86c6ad77cce2b6dc3a69235010f952ce574ec66a43ea830b2f67895cb3e770",
+    "D:\\WORK\\Salvador\\repo\\writing\\templates\\review.json": "2a3c5f62bb0171a2de5919fa55bfea0e599012812f396c66e104b3919fde9032",
+    "D:\\WORK\\Salvador\\repo\\writing\\templates\\README.md": "b7a4028963df4af59976f184ade234072d120809d4037bd04d06ee290d27a304",
+    "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\general-writing.json": "ca5df1e305d1f8e24a95b5cd61cb78ba33ac7bbb62175e4ff1cabf88da7cdf4e",
+    "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\scoring.json": "e9f226b67fd0de36e4b2132d3883eafefd3b6bbd26ca355e793280676d1759b4",
+    "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\README.md": "8d7a85e18ea50dce5a1e9289b05d04bda33b516fa7d390e892e629ebddc75ba4",
+    "D:\\WORK\\Salvador\\repo\\writing\\instructions\\writing-rules.md": "a2453ef8d32953207e8e2c40932184e96cb8d357ee48c3f78c9302aa2abb4b9d",
+    "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-002\\workspace\\work\\C02-002\\contexts\\C02-002-general-writing-v02\\context.json": "e9567d7de2ac299df9536eac7422f0922aee876b82944e3ce7bed794ea12a938",
+    "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-002\\workspace\\work\\C02-002\\contexts\\C02-002-general-writing-v02\\assignment.md": "42f0f05f32e20978918ae4c5a62925090fb0de637b78fcc10098eca6123c3e4d"
+  },
+  "allowed_sources": [
+    {
+      "source_id": "evaluator",
+      "span": "whole file"
+    },
+    {
+      "source_id": "development-levels",
+      "span": "whole file"
+    },
+    {
+      "source_id": "assignment-boundary",
+      "span": "whole file"
+    },
+    {
+      "source_id": "evaluator-sources",
+      "span": "whole file"
+    },
+    {
+      "source_id": "review-skeleton",
+      "span": "whole file"
+    },
+    {
+      "source_id": "review-contract",
+      "span": "Review section only"
+    },
+    {
+      "source_id": "general-writing",
+      "span": "whole file"
+    },
+    {
+      "source_id": "prototype-scoring",
+      "span": "whole file"
+    },
+    {
+      "source_id": "evaluation-profiles",
+      "span": "whole file"
+    },
+    {
+      "source_id": "writing-rules",
+      "span": "whole file"
+    },
+    {
+      "source_id": "C02-002-writer-v02",
+      "span": "whole file"
+    },
+    {
+      "source_id": "section-2-original",
+      "span": "whole file"
+    },
+    {
+      "source_id": "section-2-annotations",
+      "span": "whole file"
+    },
+    {
+      "source_id": "section-2-planning",
+      "span": "whole file"
+    },
+    {
+      "source_id": "section-1-statements",
+      "span": "whole file"
+    },
+    {
+      "source_id": "model-terminology",
+      "span": "whole file"
+    },
+    {
+      "source_id": "wm-measures",
+      "span": "whole file"
+    }
+  ],
+  "prepared": true,
+  "identity_followup": "Identity-only follow-up: use evaluator_id `/root/c02_002_main/general_v02` in your review."
+}

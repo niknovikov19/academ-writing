@@ -1,0 +1,131 @@
+{
+  "record_version": "0.6",
+  "folders": {
+    "materials": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project",
+    "work": "work/P02-001",
+    "workflow": "D:/WORK/Salvador/repo/writing"
+  },
+  "target": {
+    "title": "Discussion Section 2 statements, continuous view",
+    "path": "manuscript/documents/statements/section-2.md",
+    "location": "### 2. State-dependent mean-rate shifts in a working-memory model"
+  },
+  "work": {
+    "request": "Revise the Section 2 statements for clarity and logical flow.",
+    "development_level": "statements"
+  },
+  "boundaries": {
+    "may_change": [
+      "Revise wording and order of statements within each of the three paragraphs."
+    ],
+    "must_stay": [
+      "Preserve scientific claims and qualifications, the three paragraph groups, and statement-level presentation."
+    ]
+  },
+  "output": {
+    "deliverable": "The complete revised Section 2 continuous statement plan, including its existing title and paragraph labels; manuscript text only.",
+    "destination": "outputs/section-2-candidate.md",
+    "report": {
+      "delivery": "return_to_main_agent",
+      "contents": [
+        "consulted_sources",
+        "consequential_notes"
+      ]
+    }
+  },
+  "materials": {
+    "common_instructions": [
+      {
+        "title": "Development levels",
+        "path": "instructions/development-levels.md",
+        "location": null
+      },
+      {
+        "title": "Assignment boundaries",
+        "path": "instructions/assignment-boundary.md",
+        "location": null
+      },
+      {
+        "title": "Writer receipt and context obligations",
+        "path": "instructions/writer-receipt.md",
+        "location": null
+      },
+      {
+        "title": "Scientific meaning",
+        "path": "instructions/writing/meaning.md",
+        "location": null
+      },
+      {
+        "title": "Argument flow",
+        "path": "instructions/writing/flow.md",
+        "location": null
+      },
+      {
+        "title": "Expression",
+        "path": "instructions/writing/expression.md",
+        "location": null
+      }
+    ],
+    "manuscript_context": {
+      "start_here": [
+        {
+          "title": "Discussion Section 1 statements",
+          "path": "manuscript/documents/statements/section-1.md",
+          "location": null,
+          "pointer": "Read the preceding argument, especially the final harmonic-balance statements."
+        },
+        {
+          "title": "Section 2 planning notes",
+          "path": "manuscript/documents/planning-notes/section-2.md",
+          "location": null,
+          "pointer": "Current Section contract and Form."
+        },
+        {
+          "title": "Section 2 supporting annotations",
+          "path": "manuscript/documents/annotations/section-2.md",
+          "location": null,
+          "pointer": "Paragraph jobs and statement roles; explanations are supporting context, not fixed wording."
+        },
+        {
+          "title": "Model and mean-rate terminology",
+          "path": "manuscript/documents/terminology/model-and-rate-shifts.md",
+          "location": null,
+          "pointer": "Levels that must remain distinct and State dependence in the WM model."
+        }
+      ],
+      "consult_as_needed": [
+        {
+          "title": "WM measures",
+          "path": "manuscript/documents/terminology/wm-measures.md",
+          "location": null,
+          "pointer": "Definitions of active-background E-rate separation and loading threshold."
+        },
+        {
+          "title": "Wording conventions",
+          "path": "manuscript/documents/terminology/wording.md",
+          "location": null,
+          "pointer": null
+        },
+        {
+          "title": "Results: working memory model",
+          "path": "manuscript/documents/results/2-3.md",
+          "location": null,
+          "pointer": "Model implementation and Fig. 3. Derived text, with interleaved PDF-page material and legacy terminology; use current terminology notes."
+        },
+        {
+          "title": "Results: oscillations and retention",
+          "path": "manuscript/documents/results/2-4.md",
+          "location": null,
+          "pointer": "Time-averaged configuration and coexistence in Fig. 4. Derived text retains legacy robustness wording; use current WM-measure definitions."
+        }
+      ]
+    },
+    "local_conversation": {
+      "links": [],
+      "notes": []
+    }
+  },
+  "management": {
+    "issues": []
+  }
+}

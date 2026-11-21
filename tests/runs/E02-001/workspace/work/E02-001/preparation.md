@@ -1,0 +1,9 @@
+# Evaluation preparation
+
+Evaluation only. The current request and original writing task are retained verbatim. The fixed target is bound directly with origin input_snapshot; a single private byte-exact recovery snapshot is management-only. No writer is assigned. No manuscript edits or revision are authorized.
+
+Both profile packets are prepared and independently prechecked before launch. Shared rules, profiles, templates and manuscript sources remain in place. Section 1 supplies preceding same-level context; the governing paper-logic passage supplies broader argument; Section 2 annotations supply paragraph purposes without treating historical process as active direction. The comparison original enables preservation attribution. Model/WM terminology separates mean geometry, regimes and functional interpretation. Results 2.1 and 2.3–2.7 cover monostable sign reversal, circuit states, coexistence, loading, retention and rate separation. Planning notes and source-extraction administration are omitted because focused scientific units suffice. The annotations are restricted to the three paragraph-role sections, excluding source/scope history. Linked papers are not permitted and independent verification is excluded.
+
+No blocking evidence or authority conflict was identified during preparation. Reviewers must request any additional evidence needed. Figures are available only as supplied text captions, so no visual verification can be claimed. Context size policy remains undecided; linked whole-file size and actual evaluator access are distinct and no exact token measurement is available.
+
+Completed: both fresh evaluators launched before either was awaited; both independent reviews passed receipt. See pair-decision.json and evaluation-execution.md. Next: author review of the two reports. Author status remains unreviewed.

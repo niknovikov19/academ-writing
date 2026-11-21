@@ -1,0 +1,63 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "E02-002-general-writing-review-v01",
+  "task_id": "E02-002",
+  "candidate_id": "E02-002-fixed-section-2-statements-v02",
+  "candidate_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+  "context_id": "E02-002-general-writing-v01",
+  "profile": {"id": "general-writing", "version": "0.1"},
+  "evaluator_id": "/root/e02_002_main/general_evaluator",
+  "coverage": {"assessed": ["G1", "G2", "G3", "G4"], "inapplicable": [], "not_assessed": []},
+  "scores": [
+    {
+      "criterion_id": "G1",
+      "value": 2,
+      "rationale": "Claims, qualifications, attribution, paragraph grouping and statement-level representation are preserved exactly against comparison-original. Within the supplied context, P1 distinguishes the adopted attractor representation from this implementation; P2 separates expected state dependence, the selected response, prior modeling capabilities and time-averaged geometry; P3 distinguishes empirical associations, an attributed functional proposal and deliberately tuned model effects. The unforced active-state baseline and selected-parameter qualification are explicit. No required scientific formulation repair was identified within the assigned preservation scope.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2",
+      "value": 2,
+      "rationale": "Subjects and main verbs identify the relevant circuit, states, method, measurements and authors' modeling choices. Conditions and qualifiers attach clearly, including the STP rationale, time-averaged harmonic-balance capability and parameter-selection qualification. Parallel gamma versus alpha/beta associations and model effects are grammatically clear. Numbered statements can contain related sentences at this development level; their load does not obscure the argument hierarchy.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3",
+      "value": 2,
+      "rationale": "P1 supplies memory-state meanings and implementation before P2 relies on state-dependent gains and recurrent weights. P2 progresses from their expected response consequences to the selected illustration, related modeling use, state positions, coexistence and WM relevance; its referents are recoverable. P3 establishes imposed rhythmic input before frequency-band motivation, observational associations, AB grouping, the broader sign-change pattern and deliberate tuning. Connectors express recoverable inference, addition and contrast without demanding final-prose transitions.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G4",
+      "value": 2,
+      "rationale": "Mean-rate shift, entrainment, background and active operating points, STP and active-background E-rate separation are used consistently. P2 explicitly locates the geometric analysis in time-averaged firing-rate space, consistent with the terminology's permitted use of state for the corresponding points. P3 defines AB and retains necessary distinctions between broadly occurring frequency effects and deliberately selected physiological-band effects. Repetition preserves technical identity and links the argument; no empty framing or avoidable complexity requires repair at statement level.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [],
+  "disposition": "satisfactory",
+  "sources_used": [
+    {"source_id": "evaluator"},
+    {"source_id": "development-levels"},
+    {"source_id": "assignment-boundary"},
+    {"source_id": "evaluator-sources"},
+    {"source_id": "review-skeleton"},
+    {"source_id": "review-contract"},
+    {"source_id": "evaluation-profiles"},
+    {"source_id": "prototype-scoring"},
+    {"source_id": "general-writing"},
+    {"source_id": "writing-rules"},
+    {"source_id": "E02-002-fixed-section-2-statements-v02"},
+    {"source_id": "comparison-original"},
+    {"source_id": "section-1"},
+    {"source_id": "section-2-annotations"},
+    {"source_id": "terminology-model"},
+    {"source_id": "terminology-wm"},
+    {"source_id": "results-2-3"},
+    {"source_id": "results-2-4"},
+    {"source_id": "discussion-logic"}
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "The fixed candidate is identical to comparison-original (the original Section 2 statements) after LF normalization, so no improvement or regression is demonstrated. All four general-writing criteria are satisfactory for the current statement-level text; an editing difference is not a pass condition. The scientific check assessed preservation against the supplied original and manuscript context, not independent correctness or verification of cited papers. Results support was derived text, without direct figure-image verification. This verdict does not establish author acceptance or publication readiness."
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "assignment preparation only",
+  "preparation_request": "we should achieve normal assignments for evaluators first, without running actual evaluation. proceed",
+  "prepared_by": "repository development agent acting directly; no delegated main-agent trial",
+  "original_writing_request": "Revise the Section 2 statements for clarity and logical flow. Preserve scientific claims, qualifications and paragraph grouping. Keep the text at statement level. Return a separate candidate.\n",
+  "original_writing_request_path": "D:/WORK/Salvador/repo/writing/tests/runs/P01-001/workspace/request.md",
+  "applicable_author_clarification": "citations should be a separate evaluation, usually low-priority. skip for now",
+  "clarification_provenance": {
+    "origin": "author message in current dialogue",
+    "retained_at": "D:/WORK/Salvador/repo/writing/tests/runs/P01-001/workspace/author-directions.md"
+  },
+  "candidate_binding": "D:/WORK/Salvador/repo/writing/tests/runs/P01-001/workspace/work/P01-001/candidate.json",
+  "source_selection_basis": "P01-001 v2 evaluator contexts; same candidate, profiles, evidence scope and manuscript source selection",
+  "shared_inputs": "current instructions/main-agent.md, templates/evaluator-assignment.md, instructions/evaluator.md, selected profiles and their dependencies",
+  "additional_test_specific_material": "P01-001 request, directions (provenance and scope only), candidate binding and original v2 contexts; no review files or prior scores used to prepare assignments",
+  "evaluators_launched": false,
+  "review_files_created": false,
+  "original_run_modified": false,
+  "expectations": [
+    {
+      "requirement": "Request assessment explicitly; quote the writing task as reference only",
+      "basis": "author concern that the revision imperative may be taken as an evaluator instruction"
+    },
+    {
+      "requirement": "Use exact provenance paths; define named folders before use",
+      "basis": "author question about the location of Workspace request.md"
+    },
+    {
+      "requirement": "Omit approval history and trial-management directions",
+      "basis": "author question about the profile-approval sentence; role-specific context policy"
+    },
+    {
+      "requirement": "Permit both the review skeleton and field contract initially",
+      "basis": "P01-001 missing-template requests"
+    },
+    {
+      "requirement": "Prepare both profile assignments without evaluating the manuscript",
+      "basis": "current preparation request"
+    }
+  ]
+}

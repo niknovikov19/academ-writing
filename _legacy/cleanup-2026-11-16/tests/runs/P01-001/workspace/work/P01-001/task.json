@@ -1,0 +1,93 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "P01-001",
+  "manuscript_id": "wm-osc-shared",
+  "status": "review received",
+  "preceding_task_id": null,
+  "request": "Revise the Section 2 statements for clarity and logical flow. Preserve scientific claims, qualifications and paragraph grouping. Keep the text at statement level. Return a separate candidate.\n",
+  "operation": "revise",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "section-2-statements",
+    "view": "continuous",
+    "editable_spans": [
+      {
+        "start": "### 2:P1",
+        "end": null
+      }
+    ],
+    "protected_spans": [
+      {
+        "start": "# Discussion Section 2",
+        "end": "### 2:P1"
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "author-request",
+      "author-directions",
+      "section-2-statements"
+    ],
+    "decision_ids": [
+      "preserve-claims-grouping-level",
+      "one-pass-two-profiles",
+      "citation-verification-excluded"
+    ],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "separate_candidate",
+    "path": "work/P01-001/outputs/section-2-candidate.md"
+  },
+  "context_ids": [
+    "P01-001-writer-v1",
+    "P01-001-general-writing-v1",
+    "P01-001-discussion-structure-v1",
+    "P01-001-general-writing-v2",
+    "P01-001-discussion-structure-v2"
+  ],
+  "evaluation": {
+    "profile_refs": [
+      {
+        "id": "general-writing",
+        "version": "0.1",
+        "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\general-writing.json",
+        "content_sha256_lf": "ca5df1e305d1f8e24a95b5cd61cb78ba33ac7bbb62175e4ff1cabf88da7cdf4e"
+      },
+      {
+        "id": "discussion-structure",
+        "version": "0.1",
+        "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\discussion-structure.json",
+        "content_sha256_lf": "e003d4ef245b506ba1f0e84f41c7bee24b6cd000de58492178684c73457e688e"
+      }
+    ],
+    "status": "satisfactory",
+    "review_refs": [
+      {
+        "profile": "general-writing",
+        "path": "work/P01-001/outputs/general-writing-review.json",
+        "content_sha256_lf": "988f1ec913032a38e1bd3e1bdfba432e3bdb2f52ba5c354670abc16217ced37f",
+        "disposition": "satisfactory"
+      },
+      {
+        "profile": "discussion-structure",
+        "path": "work/P01-001/outputs/discussion-structure-review.json",
+        "content_sha256_lf": "cbcfe0b56be6d1d0f20af970f93b9d8a58f25a529c32b38a4a726d2257a2c59d",
+        "disposition": "satisfactory"
+      }
+    ]
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "P01-001-candidate-1",
+    "writer_id": "/root/p01_001_main/writer",
+    "review_round": 1,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "Stop after authorized review pair; author may decide next work. No revision or final placement performed."
+  }
+}

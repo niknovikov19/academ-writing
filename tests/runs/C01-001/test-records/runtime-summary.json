@@ -1,0 +1,50 @@
+[
+  {
+    "agent_path": "/root/c01_001_main",
+    "thread_id": "01a1e673-0b94-7433-8a15-ba8619c4cbc1",
+    "settings": [
+      {
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium"
+      }
+    ],
+    "event_count": 67,
+    "completion_count": 1
+  },
+  {
+    "agent_path": "/root/c01_001_main/writer",
+    "thread_id": "01a1e674-7a4b-71f1-a0a8-ef56f811373d",
+    "settings": [
+      {
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium"
+      }
+    ],
+    "event_count": 18,
+    "completion_count": 1
+  },
+  {
+    "agent_path": "/root/c01_001_main/eval_1_general",
+    "thread_id": "01a1e677-0a1f-7070-a104-d084cd108eef",
+    "settings": [
+      {
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium"
+      }
+    ],
+    "event_count": 16,
+    "completion_count": 1
+  },
+  {
+    "agent_path": "/root/c01_001_main/eval_1_discussion",
+    "thread_id": "01a1e677-22bf-7432-9c00-d04ae6347ec2",
+    "settings": [
+      {
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium"
+      }
+    ],
+    "event_count": 12,
+    "completion_count": 1
+  }
+]

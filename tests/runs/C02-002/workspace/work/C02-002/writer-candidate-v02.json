@@ -1,0 +1,19 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "C02-002-writer-v02",
+  "task_id": "C02-002",
+  "origin": "writer_output",
+  "parent_candidate_id": "C02-002-writer-v01",
+  "source_id": "section-2-original",
+  "path": "work/C02-002/outputs/writer/section-2-statements-v02.md",
+  "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+  "level": "statements",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [
+    "Corrected subject–verb agreement in P1 statement 2.",
+    "Removed redundant duplicate conclusion in P2 statement 7."
+  ],
+  "unresolved_issues": []
+}

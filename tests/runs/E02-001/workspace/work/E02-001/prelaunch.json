@@ -1,0 +1,62 @@
+{
+  "saved_task_check": {
+    "task_id": "E02-001",
+    "task_markers_valid": true,
+    "spans_checked": 1,
+    "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+  },
+  "pair_prepared_before_launch": true,
+  "dispatch": [
+    {
+      "profile_id": "general-writing",
+      "assignment_path": "D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/work/E02-001/contexts/general-writing/assignment.md",
+      "assignment_sha256_lf": "eed46ae4faad6ca3cafce482ac8d9697c1a033afc9aa97ac19f4540d7577b6bb",
+      "context_path": "D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/work/E02-001/contexts/general-writing/context.json",
+      "context_sha256_lf": "f04891473d647025b85ead4f07380ef024368c38462a0a8bb1d38b570487e91d",
+      "sources_path": "D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/work/E02-001/contexts/general-writing/sources.json",
+      "sources_sha256_lf": "efea504a5291161177bac8ce6cc3020398576548f7a2f91d10286aa52f06de5e",
+      "profile_sha256_lf": "ca5df1e305d1f8e24a95b5cd61cb78ba33ac7bbb62175e4ff1cabf88da7cdf4e",
+      "candidate_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "original_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "review_path": "D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/work/E02-001/outputs/evaluators/general-writing/section-2-statements-v02-review.json",
+      "review_destination_unused": true,
+      "launch": "Act as the evaluator. Read the Markdown assignment at D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/work/E02-001/contexts/general-writing/assignment.md. Use D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace as the working directory for your file tools. The assignment identifies the fixed target, comparison source, permitted manuscript context, shared evaluation profile and evaluator instructions. Read those files within the listed reading boundaries. Write the JSON review to the destination in the assignment's Return section, using its linked review skeleton and Review field contract. Request missing material through the main agent. Do not edit manuscript files or workflow records.",
+      "worker_id": null,
+      "settings": {
+        "fork_turns": "none",
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium",
+        "other_runtime_settings": "unavailable"
+      },
+      "followups": [],
+      "precheck": "All linked paths and canonical digests verified; whole-file and restricted boundaries registered; assignment inspected for assessment-only task, quoted request, complete profile dependencies and field contract permission."
+    },
+    {
+      "profile_id": "discussion-structure",
+      "assignment_path": "D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/work/E02-001/contexts/discussion-structure/assignment.md",
+      "assignment_sha256_lf": "5d05ee552e027dbfa7a2d5002d4f444eeb4993326962462c4b3e6049f946e84e",
+      "context_path": "D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/work/E02-001/contexts/discussion-structure/context.json",
+      "context_sha256_lf": "9239959465410e80c9ac7c085e6527b0a6398317747161528157ecd1eec63641",
+      "sources_path": "D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/work/E02-001/contexts/discussion-structure/sources.json",
+      "sources_sha256_lf": "a116edc40336610bf8a65ef15cd2164ea62939eeb974cd329c2b80bc989b5711",
+      "profile_sha256_lf": "e003d4ef245b506ba1f0e84f41c7bee24b6cd000de58492178684c73457e688e",
+      "candidate_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "original_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "review_path": "D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/work/E02-001/outputs/evaluators/discussion-structure/section-2-statements-v02-review.json",
+      "review_destination_unused": true,
+      "launch": "Act as the evaluator. Read the Markdown assignment at D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/work/E02-001/contexts/discussion-structure/assignment.md. Use D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace as the working directory for your file tools. The assignment identifies the fixed target, comparison source, permitted manuscript context, shared evaluation profile and evaluator instructions. Read those files within the listed reading boundaries. Write the JSON review to the destination in the assignment's Return section, using its linked review skeleton and Review field contract. Request missing material through the main agent. Do not edit manuscript files or workflow records.",
+      "worker_id": null,
+      "settings": {
+        "fork_turns": "none",
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium",
+        "other_runtime_settings": "unavailable"
+      },
+      "followups": [],
+      "precheck": "All linked paths and canonical digests verified; whole-file and restricted boundaries registered; assignment inspected for assessment-only task, quoted request, complete profile dependencies and field contract permission."
+    }
+  ],
+  "candidate_binding_sha256_lf": "ec7182477ad00fffa424d76abeda4f6008b496f3e735170cf30ddf1c25447ff8",
+  "input_binding_sha256_lf": "f292a7df20426d67e38b6ff01d6b4b83af21084479464356eb693d2ed290b0bc",
+  "configuration_sha256_lf": "06a7dda0a767e924f9692bafdead69e8262dd0d482698aa687719a9f005a0821"
+}

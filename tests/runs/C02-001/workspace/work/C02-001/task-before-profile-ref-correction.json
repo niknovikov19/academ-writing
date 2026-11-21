@@ -1,0 +1,62 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "C02-001",
+  "manuscript_id": "paper-project-v1",
+  "status": "evaluating",
+  "preceding_task_id": null,
+  "request": "Revise the Section 2 statements for clarity and logical flow. Preserve scientific claims, qualifications and paragraph grouping. Keep the text at statement level. Return a separate candidate.\n",
+  "operation": "revise",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "section-2-original",
+    "view": "continuous",
+    "editable_spans": [
+      {
+        "start": "# Discussion Section 2 statement plan — continuous view",
+        "end": null
+      }
+    ],
+    "protected_spans": []
+  },
+  "authority": {
+    "source_ids": [
+      "section-2-original"
+    ],
+    "decision_ids": [],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "separate_candidate",
+    "path": "work/C02-001/outputs/writer/section-2-statements-v02.md"
+  },
+  "context_ids": [
+    "C02-001-general-writing-v01",
+    "C02-001-discussion-structure-v01",
+    "C02-001-writer-v02",
+    "C02-001-general-writing-v02",
+    "C02-001-discussion-structure-v02"
+  ],
+  "evaluation": {
+    "profile_refs": [
+      "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\general-writing.json",
+      "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\discussion-structure.json"
+    ],
+    "status": "in_progress"
+  },
+  "configuration_ref": "configuration.json",
+  "progress": {
+    "candidate_id": "C02-001-writer-v02",
+    "writer_id": "/root/c02_001_writer",
+    "review_round": 1,
+    "revisions": 1,
+    "writer_resets": 0,
+    "unresolved_issues": [
+      "C02-001-general-writing-v01-review/F1",
+      "C02-001-general-writing-v01-review/F2",
+      "C02-001-discussion-structure-v01-review/DS-01"
+    ],
+    "next_action": "Await both independent reviews of v02."
+  }
+}

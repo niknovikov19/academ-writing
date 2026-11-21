@@ -1,0 +1,138 @@
+{
+  "record_version": "0.6",
+  "folders": {
+    "materials": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project",
+    "workflow": "D:\\WORK\\Salvador\\repo\\writing",
+    "work": "work/P01-001"
+  },
+  "target": {
+    "title": "Discussion Section 2 statements, continuous view",
+    "path": "manuscript/documents/statements/section-2.md",
+    "location": null
+  },
+  "work": {
+    "request": "Revise the Section 2 statements for clarity and logical flow.",
+    "development_level": "statements"
+  },
+  "boundaries": {
+    "may_change": [
+      "Revise wording and the order of statements within each paragraph."
+    ],
+    "must_stay": [
+      "Preserve scientific claims, qualifications and the three-paragraph grouping.",
+      "Keep the text at statement level."
+    ]
+  },
+  "output": {
+    "deliverable": "The complete Section 2 statement plan in continuous view, retaining the title, section heading and paragraph labels; manuscript text only.",
+    "destination": "outputs/section-2-candidate.md",
+    "report": {
+      "delivery": "return_to_main_agent",
+      "contents": [
+        "consulted_sources",
+        "consequential_notes"
+      ]
+    }
+  },
+  "materials": {
+    "common_instructions": [
+      {
+        "title": "Development levels",
+        "path": "instructions/development-levels.md",
+        "location": null
+      },
+      {
+        "title": "Assignment boundaries",
+        "path": "instructions/assignment-boundary.md",
+        "location": null
+      },
+      {
+        "title": "Writer receipt and context obligations",
+        "path": "instructions/writer-receipt.md",
+        "location": null
+      },
+      {
+        "title": "Scientific meaning",
+        "path": "instructions/writing/meaning.md",
+        "location": null
+      },
+      {
+        "title": "Argument flow",
+        "path": "instructions/writing/flow.md",
+        "location": null
+      },
+      {
+        "title": "Expression",
+        "path": "instructions/writing/expression.md",
+        "location": null
+      }
+    ],
+    "manuscript_context": {
+      "start_here": [
+        {
+          "title": "Section 1 statements",
+          "path": "manuscript/documents/statements/section-1.md",
+          "location": null,
+          "pointer": "Read the preceding statement-level argument, especially its final paragraph."
+        },
+        {
+          "title": "Section 2 planning notes",
+          "path": "manuscript/documents/planning-notes/section-2.md",
+          "location": null,
+          "pointer": "Section contract and form."
+        },
+        {
+          "title": "Section 2 annotations",
+          "path": "manuscript/documents/annotations/section-2.md",
+          "location": null,
+          "pointer": "Paragraph jobs and statement roles; annotations are separate from the revision target."
+        },
+        {
+          "title": "Model and rate-shift terminology",
+          "path": "manuscript/documents/terminology/model-and-rate-shifts.md",
+          "location": null,
+          "pointer": "State/regime distinction and state dependence."
+        }
+      ],
+      "consult_as_needed": [
+        {
+          "title": "Discussion paragraph plan",
+          "path": "manuscript/documents/plans/discussion.md",
+          "location": null,
+          "pointer": "Section 2 and its neighboring section purposes."
+        },
+        {
+          "title": "WM measures",
+          "path": "manuscript/documents/terminology/wm-measures.md",
+          "location": null,
+          "pointer": "Active–background E-rate separation and loading threshold."
+        },
+        {
+          "title": "Wording conventions",
+          "path": "manuscript/documents/terminology/wording.md",
+          "location": null,
+          "pointer": null
+        },
+        {
+          "title": "Working-memory model Results",
+          "path": "manuscript/documents/results/2-3.md",
+          "location": null,
+          "pointer": "Model implementation and Fig. 3; supplied text extract, not independently verified primary evidence."
+        },
+        {
+          "title": "Retention Results",
+          "path": "manuscript/documents/results/2-4.md",
+          "location": null,
+          "pointer": "State positions and coexistence in Fig. 4; supplied text extract."
+        }
+      ]
+    },
+    "local_conversation": {
+      "links": [],
+      "notes": []
+    }
+  },
+  "management": {
+    "issues": []
+  }
+}

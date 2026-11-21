@@ -1,0 +1,1 @@
+Evaluate the existing Section 2 statements for general writing and Discussion structure at statement level. Assess scientific formulation and coherence against the supplied manuscript context, without independent citation verification. Return two separate reviews. Do not revise the manuscript.

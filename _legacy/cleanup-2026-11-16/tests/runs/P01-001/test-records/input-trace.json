@@ -1,0 +1,44 @@
+{
+  "run_id": "P01-001",
+  "case_path": "D:/WORK/Salvador/repo/writing/tests/cases/parallel-evaluation/case.json",
+  "main_launch_path": "D:/WORK/Salvador/repo/writing/tests/runs/P01-001/test-records/main-launch.md",
+  "author_request_path": "D:/WORK/Salvador/repo/writing/tests/runs/P01-001/workspace/request.md",
+  "author_directions_path": "D:/WORK/Salvador/repo/writing/tests/runs/P01-001/workspace/author-directions.md",
+  "roots": {
+    "workspace": "D:/WORK/Salvador/repo/writing/tests/runs/P01-001/workspace",
+    "workflow": "D:/WORK/Salvador/repo/writing",
+    "materials": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project"
+  },
+  "requested_runtime": {
+    "main": {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "medium",
+      "fork_turns": "none"
+    },
+    "writer": {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "medium",
+      "fork_turns": "none"
+    },
+    "general-writing": {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "medium",
+      "fork_turns": "none"
+    },
+    "discussion-structure": {
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "medium",
+      "fork_turns": "none"
+    }
+  },
+  "task_specific_preparation": [
+    "Exact agreed request",
+    "Current author runtime, one-pass and citation-scope directions",
+    "Empty working workspace and supplied shared roots; no prepared task, assignment or source shortlist"
+  ],
+  "operator_only": [
+    "tests/cases/parallel-evaluation/case.json",
+    "test-records/* including setup.py, expectations, manifest, patch and assessment"
+  ],
+  "provenance": "Manifest plus Git base and workflow-changes.patch preserve the uncommitted supplied workflow. Platform instructions and runtime-available skills are additional inputs; observed usage will be recorded."
+}

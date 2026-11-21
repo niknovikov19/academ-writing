@@ -1,0 +1,16 @@
+{
+  "decisions": [
+    {
+      "id": "author-request",
+      "statement": "Revise the Section 2 statements for clarity and logical flow. Preserve scientific claims, qualifications and paragraph grouping. Keep the text at statement level. Return a separate candidate.\n",
+      "scope": "Section 2 revision",
+      "provenance": "D:/WORK/Salvador/repo/writing/tests/runs/P02-002/workspace/request.md"
+    },
+    {
+      "id": "citation-scope",
+      "text": "citations should be a separate evaluation, usually low-priority. skip for now",
+      "origin": "Author message in the current dialogue; still applies to this prototype task.",
+      "scope": "Evaluation excludes independent citation verification"
+    }
+  ]
+}

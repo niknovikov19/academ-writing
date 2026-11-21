@@ -1,0 +1,108 @@
+{
+  "main": {
+    "session": {
+      "id": "01a1aabf-15e7-7623-871f-695337ac4b47",
+      "cwd": "D:\\WORK\\Salvador\\repo\\writing",
+      "model_provider": "openai",
+      "agent_path": "/root/p02_001_main",
+      "source": {
+        "subagent": {
+          "thread_spawn": {
+            "parent_thread_id": "01a1995b-55a5-7d12-bd7c-2742937645cc",
+            "depth": 1,
+            "agent_path": "/root/p02_001_main",
+            "agent_nickname": "Euler",
+            "agent_role": null
+          }
+        }
+      }
+    },
+    "runtime_settings": [
+      {
+        "source_line": 10,
+        "timestamp": "2026-11-05T08:06:53.622Z",
+        "model": "gpt-6.1-sol",
+        "effort": "medium"
+      }
+    ],
+    "captured_items": 51,
+    "tool_calls": {
+      "exec": 20,
+      "send_message": 4,
+      "spawn_agent": 1
+    },
+    "spawn_calls": [
+      {
+        "source_line": 96,
+        "timestamp": "2026-11-05T08:09:47.212Z",
+        "arguments": {
+          "task_name": "writer",
+          "fork_turns": "none",
+          "model": "gpt-6.1-sol",
+          "reasoning_effort": "medium",
+          "message": "[encrypted content excluded]"
+        }
+      }
+    ],
+    "tool_truncation_source_lines": [
+      17,
+      51
+    ],
+    "observed_total_token_usage": {
+      "input_tokens": 1679491,
+      "cached_input_tokens": 1598080,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 13216,
+      "reasoning_output_tokens": 1408,
+      "total_tokens": 1692707
+    },
+    "api_turns_truncated": true,
+    "usage_note": "Runtime-reported totals; not an independently verified bill or context-size measurement."
+  },
+  "writer": {
+    "session": {
+      "id": "01a1aac1-c1e1-7fb0-8494-943590fe363a",
+      "cwd": "D:\\WORK\\Salvador\\repo\\writing",
+      "model_provider": "openai",
+      "agent_path": "/root/p02_001_main/writer",
+      "source": {
+        "subagent": {
+          "thread_spawn": {
+            "parent_thread_id": "01a1aabf-15e7-7623-871f-695337ac4b47",
+            "depth": 2,
+            "agent_path": "/root/p02_001_main/writer",
+            "agent_nickname": "Parfit",
+            "agent_role": null
+          }
+        }
+      }
+    },
+    "runtime_settings": [
+      {
+        "source_line": 10,
+        "timestamp": "2026-11-05T08:09:48.577Z",
+        "model": "gpt-6.1-sol",
+        "effort": "medium"
+      }
+    ],
+    "captured_items": 17,
+    "tool_calls": {
+      "exec": 7
+    },
+    "spawn_calls": [],
+    "tool_truncation_source_lines": [
+      23,
+      38
+    ],
+    "observed_total_token_usage": {
+      "input_tokens": 298078,
+      "cached_input_tokens": 253312,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 3143,
+      "reasoning_output_tokens": 272,
+      "total_tokens": 301221
+    },
+    "api_turns_truncated": true,
+    "usage_note": "Runtime-reported totals; not an independently verified bill or context-size measurement."
+  }
+}

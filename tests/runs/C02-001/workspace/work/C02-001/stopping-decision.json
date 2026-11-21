@@ -1,0 +1,22 @@
+{
+  "decision": "Return v02 for author review under section 11; stop after one revision and its fresh pair.",
+  "candidate_id": "C02-001-writer-v02",
+  "evaluation_status": "satisfactory",
+  "author_status": "unreviewed",
+  "review_round": 2,
+  "revisions": 1,
+  "writer_resets": 0,
+  "remaining_findings": [],
+  "unassessed_criteria": [],
+  "limits": [
+    "Preservation and supplied context only; no independent citation or figure verification.",
+    "Controlled v01 staging did not exercise ordinary initial writing.",
+    "v02 restores original canonical content; no new improvement over original is claimed."
+  ],
+  "checks": {
+    "task_id": "C02-001",
+    "task_markers_valid": true,
+    "spans_checked": 1,
+    "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+  }
+}

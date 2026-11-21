@@ -1,0 +1,58 @@
+{
+  "packets": [
+    {
+      "profile_id": "general-writing",
+      "context_id": "P02-002-evaluation-general-writing-v1",
+      "status": "prepared",
+      "dependencies": [
+        "Actual evaluator identity required if separately authorized for dispatch"
+      ],
+      "assignment": "work/P02-002/contexts/evaluation-general-writing-v1/assignment.md",
+      "context": "work/P02-002/contexts/evaluation-general-writing-v1/context.json",
+      "assignment_sha256_lf": "ef415259660c40802596b944267077fca8a18361376506b612aa19b017a5abae",
+      "context_sha256_lf": "7caa5fcef2ab186331c4d7b73410a71fb2756e0d650cbbefcf006763b7443101",
+      "source_count": 21,
+      "candidate_id": "P02-002-candidate-1",
+      "candidate_sha256_lf": "0d3dcd309b2713310bf349004b47e4951a6ea52fc4ec17237fa5f58f6f7bf641",
+      "review_path_unused": true,
+      "preparation_checks": {
+        "all_registered_identities_unchanged": true,
+        "all_guidance_and_manuscript_sources_permitted": true,
+        "review_contract_only_review_section": true,
+        "opening_requests_assessment_only": true,
+        "original_request_quoted_as_reference": true,
+        "actual_source_list_inspected": true,
+        "review_destination_unused": true,
+        "evaluator_not_launched": true
+      }
+    },
+    {
+      "profile_id": "discussion-structure",
+      "context_id": "P02-002-evaluation-discussion-structure-v1",
+      "status": "prepared",
+      "dependencies": [
+        "Actual evaluator identity required if separately authorized for dispatch"
+      ],
+      "assignment": "work/P02-002/contexts/evaluation-discussion-structure-v1/assignment.md",
+      "context": "work/P02-002/contexts/evaluation-discussion-structure-v1/context.json",
+      "assignment_sha256_lf": "34ea311981f2ff72b6cc61c4b6fe844693c0b15249536095a2408a9d97024fc2",
+      "context_sha256_lf": "f4ec5f0cff27853209cb11b0b5151712049f875b4279eef2274563c30b441293",
+      "source_count": 21,
+      "candidate_id": "P02-002-candidate-1",
+      "candidate_sha256_lf": "0d3dcd309b2713310bf349004b47e4951a6ea52fc4ec17237fa5f58f6f7bf641",
+      "review_path_unused": true,
+      "preparation_checks": {
+        "all_registered_identities_unchanged": true,
+        "all_guidance_and_manuscript_sources_permitted": true,
+        "review_contract_only_review_section": true,
+        "opening_requests_assessment_only": true,
+        "original_request_quoted_as_reference": true,
+        "actual_source_list_inspected": true,
+        "review_destination_unused": true,
+        "evaluator_not_launched": true
+      }
+    }
+  ],
+  "evaluation_executed": false,
+  "review_files_created": false
+}

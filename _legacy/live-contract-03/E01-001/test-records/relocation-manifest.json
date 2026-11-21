@@ -1,0 +1,166 @@
+{
+  "original_path": "tests/runs/E01-001",
+  "archive_path": "_legacy/live-contract-03/E01-001",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256_raw": "a8047b1dae2781ce8d0651d380ac385cf9ecaa9607024437271cb3dd53b3068a"
+    },
+    {
+      "path": "test-records/archive-status.json",
+      "sha256_raw": "ba6ed1cd435667b7a8f2e32bb6af566dcc1d66b7d06c69d2e95c99d70bca608a"
+    },
+    {
+      "path": "test-records/assessment.md",
+      "sha256_raw": "458cee592479e63a3585fbaba46b560b6d86d2b464e3138091257c41ba25d7f8"
+    },
+    {
+      "path": "test-records/capture_runtime.py",
+      "sha256_raw": "986d671d7a9071a1b4ef40814a69a42050793ad77e705b7e2fd7da2cc01eb1ca"
+    },
+    {
+      "path": "test-records/case.json",
+      "sha256_raw": "2ee7c21d2f3cfe5aa42c7103b3784a6fe2f1585c9b43375f36ac2e24787eba1c"
+    },
+    {
+      "path": "test-records/check_results.py",
+      "sha256_raw": "d1aabb0eba9aa870589676cac8b01edf04b0ad128f0c46f5789750a8139fa21d"
+    },
+    {
+      "path": "test-records/checks.json",
+      "sha256_raw": "bd380dc4da5a8999925db0a1d93b12ac23c8829a5ff2e3618506da36be713af3"
+    },
+    {
+      "path": "test-records/discussion_structure-completion.md",
+      "sha256_raw": "df0a53c994769196f9f3faa901bd87ad4da297df79dca3ccb24e98809839afb4"
+    },
+    {
+      "path": "test-records/discussion_structure-runtime.json",
+      "sha256_raw": "82e8c0f92c0d93aa59239036024d82bb45fce744afca0f916fa132b87cdf97a2"
+    },
+    {
+      "path": "test-records/general_writing-completion.md",
+      "sha256_raw": "a6f1d87e03a709354c9561dcb433b8384947f691e426a3b190193b500cfd523d"
+    },
+    {
+      "path": "test-records/general_writing-runtime.json",
+      "sha256_raw": "20cf96d88a45cd72b3d88731cca14e75e0fe1d2bcc31c2c7097339646c7a59d4"
+    },
+    {
+      "path": "test-records/input-manifest.json",
+      "sha256_raw": "5c5323d4bc8db35be917598927b7d14d02c95d4b369478377db531ced74b053c"
+    },
+    {
+      "path": "test-records/input-trace.json",
+      "sha256_raw": "fb9ea331754f6d85c8b9439fe7d87776377bc9e479883488dba87d49d222f8a7"
+    },
+    {
+      "path": "test-records/main-completion.md",
+      "sha256_raw": "c361979d6b1d4600dc20a481d0d8c1615395f6a6754a3d83c0b851e0ccff2705"
+    },
+    {
+      "path": "test-records/main-launch.md",
+      "sha256_raw": "5726fac63e2abd0e67e808823d846b6d1cc0525173ece977618534c6004997fb"
+    },
+    {
+      "path": "test-records/main-runtime.json",
+      "sha256_raw": "8ad05ed3a9e359cc614bd9348adf101f4179c13a7be8a77086bc02a9bca96a59"
+    },
+    {
+      "path": "test-records/operator-followups.json",
+      "sha256_raw": "0dcf19d2ddd382caf54106fec3d713edd6f5790d455c87c35dff0f2d4dc18f9f"
+    },
+    {
+      "path": "test-records/runtime-summary.json",
+      "sha256_raw": "c342f4e535529da0dc33aed419dddfb6334596542593c586318db1038c9bd401"
+    },
+    {
+      "path": "test-records/setup.py",
+      "sha256_raw": "69114b5e23f11d059805040c8ea33f5df7c9b274f3fdcfd269dc72be5d8340fc"
+    },
+    {
+      "path": "workspace/evaluation-settings.json",
+      "sha256_raw": "5b30303bf5a05a46b08edf477725a7dbd7414f737fea42e5ae13fba888a60848"
+    },
+    {
+      "path": "workspace/finish_notes.py",
+      "sha256_raw": "e0891f5ca1fe1713f641b0717737d7ae2baae74c2c4db3f99aafbb891b3d9032"
+    },
+    {
+      "path": "workspace/log_messages.py",
+      "sha256_raw": "a89d446b45642abf419428d94822539feed689697bd93709efa7a81b6624e64a"
+    },
+    {
+      "path": "workspace/manage_run.py",
+      "sha256_raw": "1fe6d9a32378015e6f701f5133f3e31ad8e8ae46365641dd5cbd91f7df76be31"
+    },
+    {
+      "path": "workspace/prepare_run.py",
+      "sha256_raw": "6f25d139b3c8bda27910b4945ec66549282996ae369e907cce1dd1ceda751f4f"
+    },
+    {
+      "path": "workspace/request.md",
+      "sha256_raw": "86f70695ff49ef0a46a5e20b7fef7827ee50d801e27bf2fc83bbbf3cde011950"
+    },
+    {
+      "path": "workspace/work/E01-001/contexts/discussion_structure-context-v1.json",
+      "sha256_raw": "05143425fb516a8acff0e05a74dac60fd7dc43b8bf4c9f37284da1255d00bff9"
+    },
+    {
+      "path": "workspace/work/E01-001/contexts/general_writing-context-v1.json",
+      "sha256_raw": "657934cbcd838a2de2593719811a773d22a1f744c5523bf2a458c0596aae7de7"
+    },
+    {
+      "path": "workspace/work/E01-001/discussion_structure-assignment-v1.md",
+      "sha256_raw": "211041dad67cbbf4d5983bbecf8bbceceaa41ef55b75dfe0c5044ca894cdcc2a"
+    },
+    {
+      "path": "workspace/work/E01-001/discussion_structure-completion.txt",
+      "sha256_raw": "df0a53c994769196f9f3faa901bd87ad4da297df79dca3ccb24e98809839afb4"
+    },
+    {
+      "path": "workspace/work/E01-001/evaluation-execution.md",
+      "sha256_raw": "18f51b05f1f40423f0f0bb5b29d8c2b9d81d1b1fc9d42055535b87bd081a2c09"
+    },
+    {
+      "path": "workspace/work/E01-001/execution-receipts.json",
+      "sha256_raw": "457386a0842b6122918c41580a72388f965d8da29d04a66ab38e00e98ab355ae"
+    },
+    {
+      "path": "workspace/work/E01-001/general_writing-assignment-v1.md",
+      "sha256_raw": "8651777bb5dcf2689ecee3f268fe3cef8897929231e614e1a720db5c73433fd1"
+    },
+    {
+      "path": "workspace/work/E01-001/general_writing-completion.txt",
+      "sha256_raw": "a6f1d87e03a709354c9561dcb433b8384947f691e426a3b190193b500cfd523d"
+    },
+    {
+      "path": "workspace/work/E01-001/input-candidate.json",
+      "sha256_raw": "16ec6cc7149b44c62ddde2f0d725e92667e88905574d9c924aea9f058335ce88"
+    },
+    {
+      "path": "workspace/work/E01-001/input-section-2.md",
+      "sha256_raw": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f"
+    },
+    {
+      "path": "workspace/work/E01-001/outputs/discussion_structure-review-v1.json",
+      "sha256_raw": "6037f11b543610329fd905b4c995fd9770c4b6a697160f29b5c2b837b9a02980"
+    },
+    {
+      "path": "workspace/work/E01-001/outputs/general_writing-review-v1.json",
+      "sha256_raw": "0995774454f54864c5d721a67d028f025548b416bf5511c6aaa988a396bc97da"
+    },
+    {
+      "path": "workspace/work/E01-001/preparation.md",
+      "sha256_raw": "92567698f9b80db7b84b24dd3d074e196a1e1d3844af72b11b967ff0e3843155"
+    },
+    {
+      "path": "workspace/work/E01-001/sources-v1.json",
+      "sha256_raw": "e4ef341fc0b25a7ddb6e7c118e19da25a504c8f5854e6a935f3d96870f931e5a"
+    },
+    {
+      "path": "workspace/work/E01-001/task.json",
+      "sha256_raw": "9da2ced58a17911225707ff9e0042f4cf7170b6c1002251c529b1106c3e5281b"
+    }
+  ]
+}

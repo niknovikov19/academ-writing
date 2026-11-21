@@ -1,0 +1,9 @@
+{
+  "operator_launch_file": "test-records/main-launch.md",
+  "scope": "One evaluation-only trial under current instructions. No subsequent observer message or correction request to main.",
+  "workflow_changes_during_run": false,
+  "writer_dispatches": 0,
+  "evaluation_pairs": 1,
+  "worker_restarts": 0,
+  "trace_limit": "Operator-authored launch and main-recorded worker messages retained. Opaque native message bodies omitted; settings, identities, timings and visible outputs retained."
+}

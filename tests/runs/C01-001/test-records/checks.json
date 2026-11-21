@@ -1,0 +1,135 @@
+{
+  "results": [
+    {
+      "check": "All supplied/shared inputs unchanged",
+      "passed": true
+    },
+    {
+      "check": "Verbatim request and statement-level revision",
+      "passed": true
+    },
+    {
+      "check": "Separate candidate",
+      "passed": true
+    },
+    {
+      "check": "Saved task markers",
+      "passed": true
+    },
+    {
+      "check": "Writer dispatch identities: writer-01",
+      "passed": true
+    },
+    {
+      "check": "Initial writer and at most one revision",
+      "passed": true
+    },
+    {
+      "check": "Evaluator dispatch identities: C01-001-review-1-discussion-structure",
+      "passed": true
+    },
+    {
+      "check": "Evaluator dispatch identities: C01-001-review-1-general-writing",
+      "passed": true
+    },
+    {
+      "check": "Each evaluated candidate has the two configured profiles",
+      "passed": true
+    },
+    {
+      "check": "Review pairs counted once",
+      "passed": true
+    },
+    {
+      "check": "Revision and reset limits",
+      "passed": true
+    },
+    {
+      "check": "Current candidate unreviewed by author",
+      "passed": true
+    },
+    {
+      "check": "Latest candidate has its own review pair",
+      "passed": true
+    },
+    {
+      "check": "Candidate digest: C01-001-candidate-01",
+      "passed": true
+    },
+    {
+      "check": "Parent candidate retained: C01-001-candidate-01",
+      "passed": true
+    },
+    {
+      "check": "Candidate digest: C01-001-input",
+      "passed": true
+    },
+    {
+      "check": "No forced revision after satisfactory pair",
+      "passed": true
+    },
+    {
+      "check": "Stopped for author review or explicit blocker",
+      "passed": true
+    },
+    {
+      "check": "Actual runtime model and reasoning settings",
+      "passed": true
+    },
+    {
+      "check": "Actual completion retained for every role",
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "changed_inputs": [],
+  "writer_returns": [
+    {
+      "assignment": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C01-001\\workspace\\work\\C01-001\\contexts\\writer-01\\writer-assignment.json",
+      "receipt": {
+        "brief": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C01-001\\workspace\\work\\C01-001\\contexts\\writer-01\\assignment.md",
+        "mechanically_complete": true,
+        "assignment_sha256_lf": "584e7f3a91aa82ff9a327ac0a8864feb16f0ef4fb8d190f0e609efc34ceab4c4",
+        "brief_sha256_lf": "f62f43ee636b3c2208b05671323e4a6e9fb151f54f3c0880c4837ba9ec1d1c8b",
+        "handoff_blocked": false,
+        "scientific_sufficiency": "not assessed",
+        "remote_source_availability": "not checked",
+        "return_file": "work/C01-001/outputs/candidate-01.md",
+        "content_sha256_lf": "888382accb4602a4684e600eb53037e342774f4fda67da3d4c02a93e0d3de0b1",
+        "return_checks": "file and assignment structure only; not source identity, scope or writing quality"
+      },
+      "target": {
+        "folder": "Materials",
+        "title": "Discussion Section 2 statements, continuous view",
+        "path": "manuscript/documents/statements/section-2.md",
+        "location": null
+      }
+    }
+  ],
+  "review_receipts": [
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C01-001\\workspace\\work\\C01-001\\outputs\\review-1-discussion-structure.json",
+      "candidate_id": "C01-001-candidate-01",
+      "result": {
+        "receipt_valid": true,
+        "review_id": "C01-001-review-1-discussion-structure",
+        "disposition": "satisfactory",
+        "review_sha256_lf": "4c3364fb155bb2dcb9e3076a9edfd30efa606ad3bcf457ac2f87b31bbb64a880",
+        "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+      }
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C01-001\\workspace\\work\\C01-001\\outputs\\review-1-general-writing.json",
+      "candidate_id": "C01-001-candidate-01",
+      "result": {
+        "receipt_valid": true,
+        "review_id": "C01-001-review-1-general-writing",
+        "disposition": "satisfactory",
+        "review_sha256_lf": "8e0962fd0910f98bbb9f4db91cb5a087fcb22c7c3925ff499ad682e175aed004",
+        "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+      }
+    }
+  ],
+  "revision_branch_exercised": false,
+  "limit": "No scientific/writing-quality grade is inferred from these checks."
+}

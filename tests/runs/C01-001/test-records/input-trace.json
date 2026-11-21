@@ -1,0 +1,20 @@
+{
+  "main_launch": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C01-001\\test-records\\main-launch.md",
+  "author_request": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C01-001\\workspace\\request.md",
+  "task_configuration": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C01-001\\workspace\\configuration.json",
+  "task_specific_preparation": [
+    "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C01-001\\test-records\\setup.py",
+    "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C01-001\\workspace\\request.md",
+    "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C01-001\\workspace\\configuration.json"
+  ],
+  "shared_sources": {
+    "workflow": "D:\\WORK\\Salvador\\repo\\writing",
+    "materials": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project"
+  },
+  "observer_only": [
+    "test-records/case.json",
+    "test-records/input-manifest.json",
+    "test-records/input-trace.json"
+  ],
+  "note": "No assignment, source shortlist, expected scores or prior reviews are prepared for main. Sources are read at their shared paths."
+}

@@ -1,0 +1,29 @@
+{
+  "task_id": "P02-002",
+  "stopped_after_section": 8,
+  "writer_id": "/root/p02_002_main/writer",
+  "candidate_id": "P02-002-candidate-1",
+  "candidate_sha256_lf": "0d3dcd309b2713310bf349004b47e4951a6ea52fc4ec17237fa5f58f6f7bf641",
+  "receipt_passed": true,
+  "saved_task_check": {
+    "task_id": "P02-002",
+    "task_markers_valid": true,
+    "spans_checked": 4,
+    "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+  },
+  "evaluation_packets_prepared": 2,
+  "evaluators_launched": 0,
+  "review_files_created": 0,
+  "source_manuscript_unchanged": true,
+  "counters": {
+    "review_round": 0,
+    "revisions": 0,
+    "writer_resets": 0
+  },
+  "limitations": [
+    "Unevaluated candidate, not author-accepted or a completed writing workflow.",
+    "No independent verification of cited papers; original figures unavailable.",
+    "Evaluator IDs remain unset because dispatch was not authorized."
+  ],
+  "command_recovery_ref": "work/P02-002/command-recovery.json"
+}

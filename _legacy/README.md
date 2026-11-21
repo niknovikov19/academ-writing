@@ -4,9 +4,19 @@ This directory holds historical logs, previous test runs, superseded reports and
 
 **Do not read its contents during ordinary project work.** Open an archived file only for a historical investigation explicitly requested by the author. Archived outputs and expectations are not current instructions.
 
-Original file contents are preserved. The six corrected run verdicts have separate correction records; the [current assessment summary](../docs/stage-2-assessment-correction.md) identifies them. Recorded paths, timestamps and embedded links retain the layout in which the records were produced. Some historical links no longer resolve from the archived location. Use the table below to locate a record; do not rewrite old agent outputs to match the new layout.
+Original file contents are preserved. The six corrected run verdicts have separate correction records; the [archived assessment summary](cleanup-2026-11-16/docs/stage-2-assessment-correction.md) identifies them. Recorded paths, timestamps and embedded links retain the layout in which the records were produced. Some historical links no longer resolve from the archived location. Use the table below to locate a record; do not rewrite old agent outputs to match the new layout.
 
-## Relocated paths
+## Live evaluation contract trial
+
+[live-contract-03/E01-001/](live-contract-03/E01-001/README.md) retains the completed format-0.3 evaluation-only trial, its exact inputs and follow-ups, original submissions/returns, visible runtime and assessment. It is historical evidence; do not use it as current task context or a supported runner.
+
+[E01-002](live-contract-03/E01-002/README.md) retains the completed direct shared-target validation rerun and its checks, without a snapshot-delivery exception.
+
+## 2026-11-16 cleanup
+
+[cleanup-2026-11-16/ARCHIVE.md](cleanup-2026-11-16/ARCHIVE.md) indexes completed writing/evaluation trials, their cases and preparation previews, the completed cleanup plan, assessment correction and prior active documentation. Files retain their original bytes and recorded paths. They are historical records, not active examples or runnable current tests.
+
+## Earlier relocated paths
 
 | Earlier location | Location after cleanup |
 | --- | --- |
@@ -14,7 +24,7 @@ Original file contents are preserved. The six corrected run verdicts have separa
 | `tests/fixtures/` | `_legacy/tests/fixtures/`, except `paper-project-v1/`, which moved unchanged to `materials/paper-project-v1/`. |
 | Earlier test scripts and test README | `_legacy/tests/`; the current `tests/test_assignment.py` remains active. |
 | `examples/` | `_legacy/examples/` (format 0.4 demonstration). |
-| Earlier `docs/` reports and interview reviews | `_legacy/docs/`; the current assessment correction stays in `docs/`. |
+| Earlier `docs/` reports and interview reviews | `_legacy/docs/`; the assessment correction was subsequently archived in the 2026-11-16 batch. |
 | Three large main-agent specifications/plans in `docs/` | `_postpone/docs/`. |
 | `workflow-plan.md` | `_legacy/workflow-plan.md`. |
 | `project-understanding.md` | `_postpone/project-understanding.md`. |

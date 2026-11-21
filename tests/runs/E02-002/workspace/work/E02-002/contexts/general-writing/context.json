@@ -1,0 +1,242 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "E02-002-general-writing-v01",
+  "task_id": "E02-002",
+  "role": "evaluator",
+  "candidate_id": "E02-002-fixed-section-2-statements-v02",
+  "operation": "evaluate",
+  "output_level": "statements",
+  "scope_ref": "work/E02-002/task.json#/target",
+  "assignment_ref": "work/E02-002/contexts/general-writing/assignment.md",
+  "guidance_refs": [
+    {
+      "module_id": "evaluator",
+      "version": "0.6",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluator.md",
+      "content_sha256_lf": "8a4f83118e8819b9575eee51e60a611af8937500fd8a7272280ac3d05efa1810",
+      "reason": "Evaluator procedure"
+    },
+    {
+      "module_id": "development-levels",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "reason": "Development levels"
+    },
+    {
+      "module_id": "assignment-boundary",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "reason": "Assignment boundaries"
+    },
+    {
+      "module_id": "evaluator-sources",
+      "version": "0.3",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluator-sources.md",
+      "content_sha256_lf": "be86c6ad77cce2b6dc3a69235010f952ce574ec66a43ea830b2f67895cb3e770",
+      "reason": "Evaluator source boundaries"
+    },
+    {
+      "module_id": "review-skeleton",
+      "version": "0.3",
+      "path": "D:/WORK/Salvador/repo/writing/templates/review.json",
+      "content_sha256_lf": "2a3c5f62bb0171a2de5919fa55bfea0e599012812f396c66e104b3919fde9032",
+      "reason": "Review skeleton"
+    },
+    {
+      "module_id": "review-contract",
+      "version": null,
+      "path": "D:/WORK/Salvador/repo/writing/templates/README.md",
+      "content_sha256_lf": "e3e343308b9eb91a4874757eb33cd67a2c31eedca946677d7dfc792e69d7a6d5",
+      "reason": "Review field contract"
+    },
+    {
+      "module_id": "evaluation-profiles",
+      "version": null,
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/README.md",
+      "content_sha256_lf": "8d7a85e18ea50dce5a1e9289b05d04bda33b516fa7d390e892e629ebddc75ba4",
+      "reason": "Evaluation profile policy"
+    },
+    {
+      "module_id": "prototype-scoring",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/scoring.json",
+      "content_sha256_lf": "e9f226b67fd0de36e4b2132d3883eafefd3b6bbd26ca355e793280676d1759b4",
+      "reason": "Scoring scale"
+    },
+    {
+      "module_id": "general-writing",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+      "content_sha256_lf": "ca5df1e305d1f8e24a95b5cd61cb78ba33ac7bbb62175e4ff1cabf88da7cdf4e",
+      "reason": "General academic writing"
+    },
+    {
+      "module_id": "writing-rules",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing-rules.md",
+      "content_sha256_lf": "a2453ef8d32953207e8e2c40932184e96cb8d357ee48c3f78c9302aa2abb4b9d",
+      "reason": "Writing Rules"
+    }
+  ],
+  "entries": [
+    {
+      "source_id": "E02-002-fixed-section-2-statements-v02",
+      "path": "D:/WORK/Salvador/repo/writing/tests/runs/C02-002/workspace/work/C02-002/outputs/writer/section-2-statements-v02.md",
+      "location": "whole file",
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "reason": "Current fixed target; read directly at selected external path"
+    },
+    {
+      "source_id": "comparison-original",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/statements/section-2.md",
+      "location": "whole file",
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "reason": "Preservation and attribution of differences"
+    },
+    {
+      "source_id": "section-1",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/statements/section-1.md",
+      "location": "whole file",
+      "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "reason": "Entry context and established terminology"
+    },
+    {
+      "source_id": "section-2-annotations",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/annotations/section-2.md",
+      "location": "whole file",
+      "content_sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "reason": "Paragraph roles and claim qualifications; annotations do not require fixed wording"
+    },
+    {
+      "source_id": "terminology-model",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "location": "whole file",
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "reason": "Model/time-averaged state distinctions and parameter tuning"
+    },
+    {
+      "source_id": "terminology-wm",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/terminology/wm-measures.md",
+      "location": "whole file",
+      "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "reason": "Scope of E-rate separation and loading interpretations"
+    },
+    {
+      "source_id": "results-2-3",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-3.md",
+      "location": "whole file",
+      "content_sha256_lf": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "reason": "Circuit, state correspondence, entrainment and selected response pattern"
+    },
+    {
+      "source_id": "results-2-4",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-4.md",
+      "location": "whole file",
+      "content_sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "reason": "Time-averaged state positions and coexistence"
+    },
+    {
+      "source_id": "discussion-logic",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/plans/discussion.md",
+      "location": "Section \"## Governing paper-level logic\" through immediately before \"## 1. Frequency-dependent mean-rate shifts\"",
+      "content_sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "reason": "Broader contribution and passage handoff; excludes superseded Section 2 plan"
+    }
+  ],
+  "decision_ids": [],
+  "reading": {
+    "mode": "listed",
+    "allowed_sources": [
+      {
+        "source_id": "evaluator",
+        "span": "whole file"
+      },
+      {
+        "source_id": "development-levels",
+        "span": "whole file"
+      },
+      {
+        "source_id": "assignment-boundary",
+        "span": "whole file"
+      },
+      {
+        "source_id": "evaluator-sources",
+        "span": "whole file"
+      },
+      {
+        "source_id": "review-skeleton",
+        "span": "whole file"
+      },
+      {
+        "source_id": "review-contract",
+        "span": "Review section, from \"## Review\" through end of file"
+      },
+      {
+        "source_id": "evaluation-profiles",
+        "span": "whole file"
+      },
+      {
+        "source_id": "prototype-scoring",
+        "span": "whole file"
+      },
+      {
+        "source_id": "general-writing",
+        "span": "whole file"
+      },
+      {
+        "source_id": "writing-rules",
+        "span": "whole file"
+      },
+      {
+        "source_id": "E02-002-fixed-section-2-statements-v02",
+        "span": "whole file"
+      },
+      {
+        "source_id": "comparison-original",
+        "span": "whole file"
+      },
+      {
+        "source_id": "section-1",
+        "span": "whole file"
+      },
+      {
+        "source_id": "section-2-annotations",
+        "span": "whole file"
+      },
+      {
+        "source_id": "terminology-model",
+        "span": "whole file"
+      },
+      {
+        "source_id": "terminology-wm",
+        "span": "whole file"
+      },
+      {
+        "source_id": "results-2-3",
+        "span": "whole file"
+      },
+      {
+        "source_id": "results-2-4",
+        "span": "whole file"
+      },
+      {
+        "source_id": "discussion-logic",
+        "span": "Section \"## Governing paper-level logic\" through immediately before \"## 1. Frequency-dependent mean-rate shifts\""
+      }
+    ]
+  },
+  "exclusions": [
+    {
+      "category": "unlisted sources and management records",
+      "reason": "Independent evaluation within explicit source boundaries; no previous reviews or writer rationale"
+    }
+  ],
+  "size": {
+    "method": "not_measured",
+    "value": null,
+    "policy": "undecided"
+  }
+}

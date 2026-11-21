@@ -1,0 +1,7 @@
+{
+  "failed_command": "python receipt.py",
+  "exit_code": 1,
+  "first_output": "Traceback (most recent call last):\n  File \"receipt.py\", line 3, in <module>\n    from assignment import check_return\nImportError: cannot import name 'check_return' from 'assignment' (D:\\WORK\\Salvador\\repo\\writing\\tools\\assignment.py)\n",
+  "effect": "Failed before receipt record updates or candidate binding.",
+  "recovery": "Removed the unused nonexistent function import. The required command-line check-return had already passed independently. Reran receipt.py successfully without changing candidate or assignment."
+}

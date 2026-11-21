@@ -1,0 +1,492 @@
+{
+  "record_version": "0.1",
+  "task_id": "E01-002",
+  "management_only": true,
+  "runtime": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "medium",
+    "self_settings_source": "parent task configuration; runtime introspection unavailable"
+  },
+  "prechecks": [
+    {
+      "command": [
+        "python",
+        "D:\\WORK\\Salvador\\repo\\writing\\tools\\records.py",
+        "check-task",
+        "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-002\\workspace\\work\\E01-002\\task.json",
+        "--input-candidate",
+        "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-002\\workspace\\work\\E01-002\\input-candidate.json",
+        "--workspace",
+        "."
+      ],
+      "working_directory": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-002\\workspace",
+      "exit_code": 0,
+      "stdout": "{\n  \"task_id\": \"E01-002\",\n  \"task_markers_valid\": true,\n  \"spans_checked\": 1,\n  \"checks\": \"input snapshot identity and saved span markers only; not scientific meaning or writing quality\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "identity_check": "All dispatched assignment/context/candidate/source identities unchanged",
+      "assignment_content_inspection": "Assessment-only opening; exact current request quoted with true origin; complete selected dependencies; no earlier draft or revision-preservation claim; sources read in place; no management files permitted",
+      "both_prepared_before_either_launch": true
+    }
+  ],
+  "profiles": {
+    "general_writing": {
+      "assignment": "work/E01-002/contexts/general_writing-v1/assignment.md",
+      "assignment_sha256_lf": "e716a9b64c8f021098bf5b35f57c54003e09dc378f05fbbfa54efad864744254",
+      "context": "work/E01-002/contexts/general_writing-v1/context.json",
+      "context_sha256_lf": "dcc533051b60850fe6705456dff2877f974d124fab845c5ad61ead6dea775743",
+      "profile": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+      "profile_sha256_lf": "ca5df1e305d1f8e24a95b5cd61cb78ba33ac7bbb62175e4ff1cabf88da7cdf4e",
+      "allowed_sources": [
+        {
+          "id": "evaluator",
+          "path": "D:/WORK/Salvador/repo/writing/instructions/evaluator.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/instructions/evaluator.md",
+          "content_sha256_lf": "d851130683aff57d8d0e1e546fcc545e9c15b5d1fd8715292790242af7c5ed54",
+          "role": "guidance",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "development-levels",
+          "path": "D:/WORK/Salvador/repo/writing/instructions/development-levels.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/instructions/development-levels.md",
+          "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+          "role": "guidance",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "assignment-boundary",
+          "path": "D:/WORK/Salvador/repo/writing/instructions/assignment-boundary.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/instructions/assignment-boundary.md",
+          "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+          "role": "guidance",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "evaluator-sources",
+          "path": "D:/WORK/Salvador/repo/writing/instructions/evaluator-sources.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/instructions/evaluator-sources.md",
+          "content_sha256_lf": "be86c6ad77cce2b6dc3a69235010f952ce574ec66a43ea830b2f67895cb3e770",
+          "role": "guidance",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "evaluation-policy",
+          "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/README.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/README.md",
+          "content_sha256_lf": "b340b74fb455a2477d0a08bd9ce2228fe8e73bba6e11482993928c494ca61d36",
+          "role": "guidance",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "prototype-scoring",
+          "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/scoring.json",
+          "origin_path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/scoring.json",
+          "content_sha256_lf": "e9f226b67fd0de36e4b2132d3883eafefd3b6bbd26ca355e793280676d1759b4",
+          "role": "guidance",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "review-skeleton",
+          "path": "D:/WORK/Salvador/repo/writing/templates/review.json",
+          "origin_path": "D:/WORK/Salvador/repo/writing/templates/review.json",
+          "content_sha256_lf": "2a3c5f62bb0171a2de5919fa55bfea0e599012812f396c66e104b3919fde9032",
+          "role": "guidance",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "review-contract",
+          "path": "D:/WORK/Salvador/repo/writing/templates/README.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/templates/README.md",
+          "content_sha256_lf": "7150a933ae6f710c2060b88cb931e9e582ed68ecf3c4f2cb656a6aab203619ae",
+          "role": "guidance",
+          "authority_limit": "Review section only"
+        },
+        {
+          "id": "general-writing",
+          "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+          "origin_path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+          "content_sha256_lf": "ca5df1e305d1f8e24a95b5cd61cb78ba33ac7bbb62175e4ff1cabf88da7cdf4e",
+          "role": "guidance",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "writing-rules",
+          "path": "D:/WORK/Salvador/repo/writing/instructions/writing-rules.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/instructions/writing-rules.md",
+          "content_sha256_lf": "a2453ef8d32953207e8e2c40932184e96cb8d357ee48c3f78c9302aa2abb4b9d",
+          "role": "guidance",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "E01-002-shared-v1",
+          "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/statements/section-2.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/statements/section-2.md",
+          "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+          "role": "manuscript",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "section-1",
+          "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/statements/section-1.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/statements/section-1.md",
+          "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+          "role": "manuscript",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "section-2-contract",
+          "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/planning-notes/section-2.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/planning-notes/section-2.md",
+          "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+          "role": "manuscript",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "model-terminology",
+          "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+          "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+          "role": "manuscript",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "wm-measures",
+          "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/terminology/wm-measures.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/terminology/wm-measures.md",
+          "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+          "role": "manuscript",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "results-2-1",
+          "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-1.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-1.md",
+          "content_sha256_lf": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319",
+          "role": "manuscript",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "results-2-3",
+          "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-3.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-3.md",
+          "content_sha256_lf": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+          "role": "manuscript",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "results-2-4",
+          "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-4.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-4.md",
+          "content_sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+          "role": "manuscript",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "results-2-5",
+          "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-5.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-5.md",
+          "content_sha256_lf": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411",
+          "role": "manuscript",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "results-2-6",
+          "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-6.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-6.md",
+          "content_sha256_lf": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04",
+          "role": "manuscript",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "results-2-7",
+          "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-7.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-7.md",
+          "content_sha256_lf": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650",
+          "role": "manuscript",
+          "authority_limit": "whole file"
+        }
+      ],
+      "candidate_binding": "work/E01-002/candidate.json",
+      "candidate_binding_sha256_lf": "015a7e7d870d9b232c21abe9fc488589813631213858adad4a9f087bd12e2686",
+      "review_format": "0.3",
+      "review_path": "work/E01-002/outputs/general_writing-review-v1.json",
+      "launch": "Act as the evaluator. Read the Markdown assignment at D:/WORK/Salvador/repo/writing/tests/runs/E01-002/workspace/work/E01-002/contexts/general_writing-v1/assignment.md. Use D:/WORK/Salvador/repo/writing/tests/runs/E01-002/workspace as the working directory for your file tools. The assignment identifies the fixed target, permitted manuscript context, shared evaluation profile and evaluator instructions. Read those files within the listed reading boundaries. Write the JSON review to the destination in the assignment's Return section, using its linked review skeleton and Review field contract. Request missing material through the main agent. Do not edit manuscript files or workflow records.",
+      "actual_evaluator_id": "/root/e01_002_main/general_writing",
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "medium",
+      "fork_turns": "none",
+      "prepared": true,
+      "identity_followup": "Your actual evaluator_id for the review is /root/e01_002_main/general_writing. Use this value in evaluator_id; all other assignment bindings and reading boundaries remain as assigned.",
+      "completion_message": "Review written to `D:/WORK/Salvador/repo/writing/tests/runs/E01-002/workspace/work/E01-002/outputs/general_writing-review-v1.json`.\n\nDisposition: satisfactory; all four criteria scored 2. Assessment covers statement-level formulation and coherence. Citations and original figures were not independently verified; no preservation comparison was possible.",
+      "receipt": {
+        "receipt_record": "work/E01-002/receipt-v1.json",
+        "review_sha256_lf": "3a846659c8a79f61257732d5d5ea2643e6117e951d57a9ba983501f20d20a076",
+        "disposition": "satisfactory",
+        "scores": {
+          "G1": 2,
+          "G2": 2,
+          "G3": 2,
+          "G4": 2
+        },
+        "unavailable_evidence": [],
+        "corrections": []
+      }
+    },
+    "discussion_structure": {
+      "assignment": "work/E01-002/contexts/discussion_structure-v1/assignment.md",
+      "assignment_sha256_lf": "5355e324a1a8e6352491881b40b9572daac944c1d28218c92067290566a8a1a6",
+      "context": "work/E01-002/contexts/discussion_structure-v1/context.json",
+      "context_sha256_lf": "1d1f97b362dfd7dab21be66df7a41ae23a70bb7a91b6c3eb928481cf4e64a260",
+      "profile": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+      "profile_sha256_lf": "e003d4ef245b506ba1f0e84f41c7bee24b6cd000de58492178684c73457e688e",
+      "allowed_sources": [
+        {
+          "id": "evaluator",
+          "path": "D:/WORK/Salvador/repo/writing/instructions/evaluator.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/instructions/evaluator.md",
+          "content_sha256_lf": "d851130683aff57d8d0e1e546fcc545e9c15b5d1fd8715292790242af7c5ed54",
+          "role": "guidance",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "development-levels",
+          "path": "D:/WORK/Salvador/repo/writing/instructions/development-levels.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/instructions/development-levels.md",
+          "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+          "role": "guidance",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "assignment-boundary",
+          "path": "D:/WORK/Salvador/repo/writing/instructions/assignment-boundary.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/instructions/assignment-boundary.md",
+          "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+          "role": "guidance",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "evaluator-sources",
+          "path": "D:/WORK/Salvador/repo/writing/instructions/evaluator-sources.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/instructions/evaluator-sources.md",
+          "content_sha256_lf": "be86c6ad77cce2b6dc3a69235010f952ce574ec66a43ea830b2f67895cb3e770",
+          "role": "guidance",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "evaluation-policy",
+          "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/README.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/README.md",
+          "content_sha256_lf": "b340b74fb455a2477d0a08bd9ce2228fe8e73bba6e11482993928c494ca61d36",
+          "role": "guidance",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "prototype-scoring",
+          "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/scoring.json",
+          "origin_path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/scoring.json",
+          "content_sha256_lf": "e9f226b67fd0de36e4b2132d3883eafefd3b6bbd26ca355e793280676d1759b4",
+          "role": "guidance",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "review-skeleton",
+          "path": "D:/WORK/Salvador/repo/writing/templates/review.json",
+          "origin_path": "D:/WORK/Salvador/repo/writing/templates/review.json",
+          "content_sha256_lf": "2a3c5f62bb0171a2de5919fa55bfea0e599012812f396c66e104b3919fde9032",
+          "role": "guidance",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "review-contract",
+          "path": "D:/WORK/Salvador/repo/writing/templates/README.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/templates/README.md",
+          "content_sha256_lf": "7150a933ae6f710c2060b88cb931e9e582ed68ecf3c4f2cb656a6aab203619ae",
+          "role": "guidance",
+          "authority_limit": "Review section only"
+        },
+        {
+          "id": "discussion-structure",
+          "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+          "origin_path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+          "content_sha256_lf": "e003d4ef245b506ba1f0e84f41c7bee24b6cd000de58492178684c73457e688e",
+          "role": "guidance",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "paper-architecture",
+          "path": "D:/WORK/Salvador/repo/writing/instructions/paper-architecture.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/instructions/paper-architecture.md",
+          "content_sha256_lf": "082a7d67b98c240ea07c8ae4279dec7a8046911076d1be18f6c2b6f1db0e1952",
+          "role": "guidance",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "paper-architecture-discussion",
+          "path": "D:/WORK/Salvador/repo/writing/instructions/paper-architecture-discussion.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/instructions/paper-architecture-discussion.md",
+          "content_sha256_lf": "327d8d2b525c208129b27bb66e4e2b25747294897728494d25cd3d1b19bc6606",
+          "role": "guidance",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "E01-002-shared-v1",
+          "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/statements/section-2.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/statements/section-2.md",
+          "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+          "role": "manuscript",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "section-1",
+          "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/statements/section-1.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/statements/section-1.md",
+          "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+          "role": "manuscript",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "section-2-contract",
+          "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/planning-notes/section-2.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/planning-notes/section-2.md",
+          "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+          "role": "manuscript",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "model-terminology",
+          "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+          "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+          "role": "manuscript",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "wm-measures",
+          "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/terminology/wm-measures.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/terminology/wm-measures.md",
+          "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+          "role": "manuscript",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "results-2-1",
+          "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-1.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-1.md",
+          "content_sha256_lf": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319",
+          "role": "manuscript",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "results-2-3",
+          "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-3.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-3.md",
+          "content_sha256_lf": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+          "role": "manuscript",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "results-2-4",
+          "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-4.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-4.md",
+          "content_sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+          "role": "manuscript",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "results-2-5",
+          "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-5.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-5.md",
+          "content_sha256_lf": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411",
+          "role": "manuscript",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "results-2-6",
+          "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-6.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-6.md",
+          "content_sha256_lf": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04",
+          "role": "manuscript",
+          "authority_limit": "whole file"
+        },
+        {
+          "id": "results-2-7",
+          "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-7.md",
+          "origin_path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-7.md",
+          "content_sha256_lf": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650",
+          "role": "manuscript",
+          "authority_limit": "whole file"
+        }
+      ],
+      "candidate_binding": "work/E01-002/candidate.json",
+      "candidate_binding_sha256_lf": "015a7e7d870d9b232c21abe9fc488589813631213858adad4a9f087bd12e2686",
+      "review_format": "0.3",
+      "review_path": "work/E01-002/outputs/discussion_structure-review-v1.json",
+      "launch": "Act as the evaluator. Read the Markdown assignment at D:/WORK/Salvador/repo/writing/tests/runs/E01-002/workspace/work/E01-002/contexts/discussion_structure-v1/assignment.md. Use D:/WORK/Salvador/repo/writing/tests/runs/E01-002/workspace as the working directory for your file tools. The assignment identifies the fixed target, permitted manuscript context, shared evaluation profile and evaluator instructions. Read those files within the listed reading boundaries. Write the JSON review to the destination in the assignment's Return section, using its linked review skeleton and Review field contract. Request missing material through the main agent. Do not edit manuscript files or workflow records.",
+      "actual_evaluator_id": "/root/e01_002_main/discussion_structure",
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "medium",
+      "fork_turns": "none",
+      "prepared": true,
+      "identity_followup": "Your actual evaluator_id for the review is /root/e01_002_main/discussion_structure. Use this value in evaluator_id; all other assignment bindings and reading boundaries remain as assigned.",
+      "completion_message": "Wrote [discussion_structure-review-v1.json](/D:/WORK/Salvador/repo/writing/tests/runs/E01-002/workspace/work/E01-002/outputs/discussion_structure-review-v1.json).\n\nDisposition: `repair_needed`. D1/D2 score 2; D3/D4 score 1. Two local repairs concern the geometry-to-WM connection and the limits of experiment-motivated tuning.\n\nAssessment uses supplied context only; citations and original figures were not independently verified.",
+      "receipt": {
+        "receipt_record": "work/E01-002/receipt-v1.json",
+        "review_sha256_lf": "e56c84679b013a5275359d869b062cd7a3b04604af51c8ef709e28c73a6a8c24",
+        "disposition": "repair_needed",
+        "scores": {
+          "D1": 2,
+          "D2": 2,
+          "D3": 1,
+          "D4": 1
+        },
+        "unavailable_evidence": [],
+        "corrections": []
+      }
+    }
+  },
+  "events": [
+    {
+      "event": "management-script recovery",
+      "error": "First launched-record invocation failed JSON command-line parsing before writes (JSONDecodeError). IDs supplied in explicit UTF-8 script constants on rerun; no evaluator restart or source change."
+    },
+    {
+      "event": "both_evaluators_launched",
+      "task_check": {
+        "command": [
+          "python",
+          "D:\\WORK\\Salvador\\repo\\writing\\tools\\records.py",
+          "check-task",
+          "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-002\\workspace\\work\\E01-002\\task.json",
+          "--input-candidate",
+          "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-002\\workspace\\work\\E01-002\\input-candidate.json",
+          "--workspace",
+          "."
+        ],
+        "working_directory": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-002\\workspace",
+        "exit_code": 0,
+        "stdout": "{\n  \"task_id\": \"E01-002\",\n  \"task_markers_valid\": true,\n  \"spans_checked\": 1,\n  \"checks\": \"input snapshot identity and saved span markers only; not scientific meaning or writing quality\"\n}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "event": "worker progress message",
+      "worker": "/root/e01_002_main/general_writing",
+      "message": "All assigned sources are usable. I am completing the general-writing review at statement level; no additional material is needed within the stated evidence scope."
+    },
+    {
+      "event": "worker progress message",
+      "worker": "/root/e01_002_main/discussion_structure",
+      "message": "I have read the assigned guidance and manuscript context. All four Discussion criteria are assessable within the supplied scope; no additional source retrieval is needed. I am checking the result-to-WM interpretation and the qualification of the experiment-motivated tuning before writing the review."
+    },
+    {
+      "event": "pair received",
+      "pair_round": 1,
+      "pair_status": "repair_needed",
+      "receipt_review": "All criteria covered once; substantive reasons supplied; DS-F1 and DS-F2 are located, criterion-linked and supported with repair purposes. Scope qualifications are explicit. No unavailable evidence or reported scientific conflict. General-writing and Discussion judgments differ on adequacy of interpretive explicitness, not scientific interpretation; both retained without averaging or overruling. No duplicate findings across reports.",
+      "limitations": "Mechanical receipt establishes identity and consistency, not actual source access or scientific correctness. No independent citation/figure verification, earlier-draft preservation, or reliability inference.",
+      "recoveries": "One management command-line JSON parsing failure recovered before state writes. No worker restart, report correction, source expansion or manuscript change."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "discussion-structure",
+  "version": "0.1",
+  "title": "Structure and Discussion function",
+  "scoring_ref": "scoring.json",
+  "instruction_refs": [
+    {"id": "paper-architecture", "path": "instructions/paper-architecture.md", "version": "0.1"},
+    {"id": "paper-architecture-discussion", "path": "instructions/paper-architecture-discussion.md", "version": "0.1"}
+  ],
+  "criteria": [
+    {
+      "id": "D1",
+      "title": "Paragraph purpose",
+      "rule_sections": ["paper-architecture: 3–5"],
+      "questions": [
+        "Does each paragraph advance one coherent logical step, with its statements serving that job?",
+        "Does the paragraph establish what the reader needs, develop its point and reach a supported conclusion without ceremonial context–content–conclusion elements?"
+      ]
+    },
+    {
+      "id": "D2",
+      "title": "Argument progression",
+      "rule_sections": ["paper-architecture: 2–5"],
+      "questions": [
+        "Do paragraphs build on the preceding argument and contribute to the assigned section's purpose and the paper's contribution?",
+        "Are the entry context, progression and handoff clear, without repeated jobs, digressions or unexplained changes of direction?"
+      ]
+    },
+    {
+      "id": "D3",
+      "title": "Interpretation and contribution",
+      "rule_sections": ["paper-architecture-discussion: Function, Development questions, Paragraph conclusions"],
+      "questions": [
+        "Does this passage explain the meaning and contribution of the results appropriate to its role, rather than merely repeat observations or describe a method?",
+        "Is the route from finding or premise to interpretation and its significance explicit and supported?"
+      ]
+    },
+    {
+      "id": "D4",
+      "title": "Use of literature and limitations",
+      "rule_sections": ["paper-architecture-discussion: Function, Development questions, Claim ownership and strength"],
+      "questions": [
+        "Does prior work serve the interpretation through a clear similarity, difference, precedent or boundary condition rather than a detached inventory?",
+        "Are relevant limitations, alternatives and speculative implications placed and qualified appropriately for this passage's role, with present findings and attributed interpretations distinguished?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "target": {
+    "path": "manuscript/documents/statements/section-2.md",
+    "passage": "whole Section 2",
+    "level": "statements",
+    "view": "continuous"
+  },
+  "profiles": [
+    "instructions/evaluation/general-writing.json",
+    "instructions/evaluation/discussion-structure.json"
+  ],
+  "scientific_evidence_scope": "Formulation and coherence against the existing manuscript context; no independent citation verification or original-figure audit.",
+  "comparison": "No separate earlier draft or writer revision is supplied. Do not claim revision preservation or invent an earlier writing request.",
+  "target_delivery": "Evaluators read the shared Materials target directly by its absolute path. The single recovery snapshot remains management-only; no links, extra copies or delivery exceptions."
+}

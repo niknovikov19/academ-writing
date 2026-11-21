@@ -1,0 +1,217 @@
+[
+  {
+    "path": "author-directions.md",
+    "bytes": 1054,
+    "sha256_raw": "c6a7cd24a32538b9b1adb40ebd0769b5b92c1df38a49df9a7ff1512904dac589"
+  },
+  {
+    "path": "clarify_discussion.py",
+    "bytes": 3410,
+    "sha256_raw": "30ef6c3a3a07200d91633cc0c5672c06a223f99338b0eba1b6c7ce084b5ae0e4"
+  },
+  {
+    "path": "clarify_general.py",
+    "bytes": 3310,
+    "sha256_raw": "ab54e2f12ec644ee20e7d9af01b6d27c69d7feff071333a97f35df600378bc6f"
+  },
+  {
+    "path": "complete_authority_records.py",
+    "bytes": 1652,
+    "sha256_raw": "b58dfeb290b2b78499e415139c48ca69ac75f6c26504e9d7b504a3b219e0b185"
+  },
+  {
+    "path": "dispatch_evaluations.py",
+    "bytes": 2664,
+    "sha256_raw": "338558041aa47638ded4725a486cfda0ca6a96337a7fba7ed9b74dc3bcd592af"
+  },
+  {
+    "path": "finalize_run.py",
+    "bytes": 5054,
+    "sha256_raw": "5144a1b63409e1416ef8e8330b602055ddc071a465ce4e7401ecf1251b938b3f"
+  },
+  {
+    "path": "manage_run.py",
+    "bytes": 2709,
+    "sha256_raw": "227444a0498c4004eb66ec1bdf3e18d0b59619236f8f1177849f757e1f9e1d8b"
+  },
+  {
+    "path": "prepare_evaluations.py",
+    "bytes": 7392,
+    "sha256_raw": "81893ecd8d06e61e3f8c22e0296dfe6726cadaad45b6fb1a89d8a2827fa5178a"
+  },
+  {
+    "path": "prepare_run.py",
+    "bytes": 8084,
+    "sha256_raw": "f5e3ad27bb2a768a37b81ae3dbc8f0af91fab9800a05c8dc4700549d50d54bd1"
+  },
+  {
+    "path": "receive_writer.py",
+    "bytes": 3852,
+    "sha256_raw": "3a8fa2986112e638f78eb8f67ed73e6a246ec79279c97f5b59144704c9106ce1"
+  },
+  {
+    "path": "request.md",
+    "bytes": 192,
+    "sha256_raw": "dea05403ddf800ffe2ad46d8c85f61bfdc86f59f0da53125963e34222b0cec70"
+  },
+  {
+    "path": "work/P01-001/candidate.json",
+    "bytes": 683,
+    "sha256_raw": "b36acad626b5894999ea8d407e92d79ff9c1e2053151b67220379369979cebb5"
+  },
+  {
+    "path": "work/P01-001/contexts/discussion-structure/assignment.md",
+    "bytes": 6818,
+    "sha256_raw": "ce85071524aba3f7206dbc9881ddc4f37fa5ca4e8d9df3a6130bf11e1b8e9ba6"
+  },
+  {
+    "path": "work/P01-001/contexts/discussion-structure/context.json",
+    "bytes": 9949,
+    "sha256_raw": "d1ff2f19a85d741faf7a760136966c0ba92af2df02aa36afb01071e3cc5da188"
+  },
+  {
+    "path": "work/P01-001/contexts/discussion-structure-v2/assignment.md",
+    "bytes": 7143,
+    "sha256_raw": "ede4ee2f3d11b39216ed4499e57c58af6433e4dd866561534b2067fed4b9cefd"
+  },
+  {
+    "path": "work/P01-001/contexts/discussion-structure-v2/context.json",
+    "bytes": 10355,
+    "sha256_raw": "bfadf309e09a2acc2ce3e45031e6e0ab3d871409e5df69244dc3b1543d849ead"
+  },
+  {
+    "path": "work/P01-001/contexts/general-writing/assignment.md",
+    "bytes": 6504,
+    "sha256_raw": "254e3b08b17b5d9520ff3cae695a78c8b4273a3d5546b268fad6ea1858bf1ccd"
+  },
+  {
+    "path": "work/P01-001/contexts/general-writing/context.json",
+    "bytes": 9007,
+    "sha256_raw": "ccc290efd1b633f1bb743fade48c16d276c2640440102e422190cda64714a478"
+  },
+  {
+    "path": "work/P01-001/contexts/general-writing-v2/assignment.md",
+    "bytes": 6824,
+    "sha256_raw": "c9387ff73eecc7693ec197541d505a62bc2cd49915e55da583990ce8f51c6081"
+  },
+  {
+    "path": "work/P01-001/contexts/general-writing-v2/context.json",
+    "bytes": 9413,
+    "sha256_raw": "2baa56cda2d0cddab1939437f2b4fdf983dd582139bfab66a4218f2196beedc2"
+  },
+  {
+    "path": "work/P01-001/contexts/writer-v1/assignment.md",
+    "bytes": 3327,
+    "sha256_raw": "35a52e7fce95c6a2527d7f13822a187421803662e1d730ae7a6fa812e26127dd"
+  },
+  {
+    "path": "work/P01-001/contexts/writer-v1/context.json",
+    "bytes": 6441,
+    "sha256_raw": "a0877aa88512949cbb59058dd6b6fe89a3799296bdf0c536671c9252ef5aca0e"
+  },
+  {
+    "path": "work/P01-001/contexts/writer-v1/writer-assignment.json",
+    "bytes": 4421,
+    "sha256_raw": "59bfb95d2644f1de8f4c51c05667b51c8f183963edc473812c993fe398e92f41"
+  },
+  {
+    "path": "work/P01-001/decisions.json",
+    "bytes": 1220,
+    "sha256_raw": "5f1ec72a5895a30647d3f9b9695faa6be96eb9389cacac2132eda3502b0bcc4e"
+  },
+  {
+    "path": "work/P01-001/discussion-clarification.json",
+    "bytes": 10809,
+    "sha256_raw": "b539109704be23e05319c806aff3d90f16984614c73bbe89e5172f2dbea88e4f"
+  },
+  {
+    "path": "work/P01-001/evaluation-dispatch.json",
+    "bytes": 23819,
+    "sha256_raw": "6a0b71b6332246d4f8a17695ad1955bd308bb256979d343109fa6785d05477f2"
+  },
+  {
+    "path": "work/P01-001/evaluation-execution.md",
+    "bytes": 6873,
+    "sha256_raw": "892680a2ca5dcb87526ed27c244ce13d4107207af61587f5f983261e01f0f7fe"
+  },
+  {
+    "path": "work/P01-001/evaluation-preflight.json",
+    "bytes": 22020,
+    "sha256_raw": "66af78cc3d44bac4271eaae82d90fb8dab45e29e6387ff8a377b02472fa95ecd"
+  },
+  {
+    "path": "work/P01-001/evaluation-receipts.json",
+    "bytes": 3395,
+    "sha256_raw": "5a36e17a7abe4ce045d8665b5be910c2a344f2152b28569e48e793e0b44773e5"
+  },
+  {
+    "path": "work/P01-001/execution.md",
+    "bytes": 2499,
+    "sha256_raw": "4673573d698d1812866e25723c2278931a432ecb0be0051385e459b802dbc52a"
+  },
+  {
+    "path": "work/P01-001/final-check.json",
+    "bytes": 189,
+    "sha256_raw": "c09ae053c48588990ccd57d4a585d42159208a2723121cec5a566bb0235277eb"
+  },
+  {
+    "path": "work/P01-001/general-clarification.json",
+    "bytes": 9840,
+    "sha256_raw": "7525198591de71cf36162e348fcd5bf85355d56d786c01cf71959345b96f74f9"
+  },
+  {
+    "path": "work/P01-001/input-candidate.json",
+    "bytes": 492,
+    "sha256_raw": "fc4edaa05085ba75eb8c1582b9e6ebc8c5567fd8dd886f9bc9dd6ecdb02dcbd6"
+  },
+  {
+    "path": "work/P01-001/input-snapshot.md",
+    "bytes": 4460,
+    "sha256_raw": "5d1af4a03524a4415fd7ac378723aab401cf8156829adf6f4bde8f96767999ae"
+  },
+  {
+    "path": "work/P01-001/outputs/discussion-structure-review.json",
+    "bytes": 5584,
+    "sha256_raw": "cbcfe0b56be6d1d0f20af970f93b9d8a58f25a529c32b38a4a726d2257a2c59d"
+  },
+  {
+    "path": "work/P01-001/outputs/general-writing-review.json",
+    "bytes": 4965,
+    "sha256_raw": "988f1ec913032a38e1bd3e1bdfba432e3bdb2f52ba5c354670abc16217ced37f"
+  },
+  {
+    "path": "work/P01-001/outputs/section-2-candidate.md",
+    "bytes": 4589,
+    "sha256_raw": "a2eaaf30614031db6a5ea55f77f9acc52785aaeee1274b67df67430d0d0299ac"
+  },
+  {
+    "path": "work/P01-001/outputs/section-2-writer-report.md",
+    "bytes": 2146,
+    "sha256_raw": "e54931443f910e1f9762c9fea21281424e0bf0b2c73d0e6055086a9851393b74"
+  },
+  {
+    "path": "work/P01-001/preparation.md",
+    "bytes": 2244,
+    "sha256_raw": "6c8da9d4962657e6b302696ce2646f0f5f29e2c8aacd9c768120a00eda9c798f"
+  },
+  {
+    "path": "work/P01-001/sources.json",
+    "bytes": 8745,
+    "sha256_raw": "aac3ae169c34229346d2371b4d148407cb41050fcca11364b1faf888275930ac"
+  },
+  {
+    "path": "work/P01-001/task.json",
+    "bytes": 2926,
+    "sha256_raw": "6a193c79f667b446f567e8cfea6c411817f7b96237d45971898af53f832b2156"
+  },
+  {
+    "path": "work/P01-001/writer-consulted-additions.json",
+    "bytes": 2063,
+    "sha256_raw": "d0f944af507f94a446f001a896a252c246c38c3472d7ffb00fb2767ac0883b24"
+  },
+  {
+    "path": "work/P01-001/writer-dispatch.json",
+    "bytes": 1449,
+    "sha256_raw": "5bd9ed8b717be2f009b597875f6c7776adae297d5d29c4e6fd58650b291c5e61"
+  }
+]

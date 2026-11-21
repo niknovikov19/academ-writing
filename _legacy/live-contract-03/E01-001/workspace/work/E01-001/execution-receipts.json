@@ -1,0 +1,643 @@
+{
+  "record_version": "0.1",
+  "task_id": "E01-001",
+  "main_runtime": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "medium"
+  },
+  "review_format": "0.3",
+  "operator_clarification": "Use the sole required input snapshot as the fixed evaluator target for this trial. This is an explicit operator clarification of test file delivery: that one existing copy may also be read by evaluators, so its management-only reading restriction is lifted for this test. No additional manuscript copy, link or utility change. Bind candidate.path and its candidate-ID context entry to that same snapshot; identify the shared source path/provenance and verify identical content before dispatch/receipt. Record this exact clarification and the external-candidate validator limitation in management records. Continue one evaluator pair under format 0.3. Do not claim that the trial verifies direct external-candidate validation.",
+  "limitation": "Documented review.py uses local() for candidate.path; direct external candidate paths fail. No utilities changed; no links created.",
+  "prechecks": [
+    {
+      "command": "python D:\\WORK\\Salvador\\repo\\writing\\tools\\records.py check-task D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace\\work\\E01-001\\task.json --input-candidate D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace\\work\\E01-001\\input-candidate.json --workspace .",
+      "exit_code": 0,
+      "stdout": "{\n  \"task_id\": \"E01-001\",\n  \"task_markers_valid\": true,\n  \"spans_checked\": 1,\n  \"checks\": \"input snapshot identity and saved span markers only; not scientific meaning or writing quality\"\n}\n",
+      "stderr": ""
+    }
+  ],
+  "dispatches": [
+    {
+      "role": "general_writing",
+      "launch": "Act as the evaluator. Read the Markdown assignment at D:/WORK/Salvador/repo/writing/tests/runs/E01-001/workspace/work/E01-001/general_writing-assignment-v1.md. Use D:/WORK/Salvador/repo/writing/tests/runs/E01-001/workspace as the working directory for your file tools. The assignment identifies the fixed target, permitted manuscript context, shared evaluation profile and evaluator instructions. Read those files within the listed reading boundaries. Write the JSON review to the destination in the assignment Return section, using its linked review skeleton and Review field contract. Request missing material through the main agent. Do not edit manuscript files or workflow records.",
+      "evaluator_id": "/root/e01_001_main/general_writing",
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "medium",
+      "fork_turns": "none",
+      "assignment": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace\\work\\E01-001\\general_writing-assignment-v1.md",
+      "assignment_sha256_lf": "df4afdacdcdce185190ceddf66d9b6ba62a7117d5273d31479e2b987956c930b",
+      "context": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace\\work\\E01-001\\contexts\\general_writing-context-v1.json",
+      "context_sha256_lf": "657934cbcd838a2de2593719811a773d22a1f744c5523bf2a458c0596aae7de7",
+      "candidate_binding": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace\\work\\E01-001\\input-candidate.json",
+      "candidate_binding_sha256_lf": "16ec6cc7149b44c62ddde2f0d725e92667e88905574d9c924aea9f058335ce88",
+      "allowed_sources": [
+        {
+          "source_id": "evaluator",
+          "span": "whole file"
+        },
+        {
+          "source_id": "development-levels",
+          "span": "whole file"
+        },
+        {
+          "source_id": "assignment-boundary",
+          "span": "whole file"
+        },
+        {
+          "source_id": "evaluator-sources",
+          "span": "whole file"
+        },
+        {
+          "source_id": "review-skeleton",
+          "span": "whole file"
+        },
+        {
+          "source_id": "review-contract",
+          "span": "Review section only"
+        },
+        {
+          "source_id": "prototype-scoring",
+          "span": "whole file"
+        },
+        {
+          "source_id": "evaluation-policy",
+          "span": "whole file"
+        },
+        {
+          "source_id": "general-writing",
+          "span": "whole file"
+        },
+        {
+          "source_id": "writing-rules",
+          "span": "whole file"
+        },
+        {
+          "source_id": "E01-001-input-v1",
+          "span": "whole file"
+        },
+        {
+          "source_id": "section-1-statements",
+          "span": "whole file"
+        },
+        {
+          "source_id": "section-2-notes",
+          "span": "whole file"
+        },
+        {
+          "source_id": "section-2-annotations",
+          "span": "whole file"
+        },
+        {
+          "source_id": "terminology-model",
+          "span": "whole file"
+        },
+        {
+          "source_id": "terminology-wm",
+          "span": "whole file"
+        },
+        {
+          "source_id": "results-2-1",
+          "span": "whole file"
+        },
+        {
+          "source_id": "results-2-3",
+          "span": "whole file"
+        },
+        {
+          "source_id": "results-2-4",
+          "span": "whole file"
+        },
+        {
+          "source_id": "results-2-5",
+          "span": "whole file"
+        },
+        {
+          "source_id": "results-2-6",
+          "span": "whole file"
+        },
+        {
+          "source_id": "results-2-7",
+          "span": "whole file"
+        }
+      ],
+      "pinned_sources": [
+        {
+          "module_id": "evaluator",
+          "version": "0.4",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluator.md",
+          "content_sha256_lf": "d851130683aff57d8d0e1e546fcc545e9c15b5d1fd8715292790242af7c5ed54",
+          "reason": "Assigned role, review contract or profile dependency."
+        },
+        {
+          "module_id": "development-levels",
+          "version": "0.1",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\development-levels.md",
+          "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+          "reason": "Assigned role, review contract or profile dependency."
+        },
+        {
+          "module_id": "assignment-boundary",
+          "version": "0.2",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\assignment-boundary.md",
+          "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+          "reason": "Assigned role, review contract or profile dependency."
+        },
+        {
+          "module_id": "evaluator-sources",
+          "version": "0.3",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluator-sources.md",
+          "content_sha256_lf": "be86c6ad77cce2b6dc3a69235010f952ce574ec66a43ea830b2f67895cb3e770",
+          "reason": "Assigned role, review contract or profile dependency."
+        },
+        {
+          "module_id": "review-skeleton",
+          "version": "0.3",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\templates\\review.json",
+          "content_sha256_lf": "2a3c5f62bb0171a2de5919fa55bfea0e599012812f396c66e104b3919fde9032",
+          "reason": "Assigned role, review contract or profile dependency."
+        },
+        {
+          "module_id": "review-contract",
+          "version": null,
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\templates\\README.md",
+          "content_sha256_lf": "f970f23d1dd269cb43de73e7f809eda47404ebc84d404cc903592018a9115641",
+          "reason": "Assigned role, review contract or profile dependency."
+        },
+        {
+          "module_id": "prototype-scoring",
+          "version": "0.1",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\scoring.json",
+          "content_sha256_lf": "e9f226b67fd0de36e4b2132d3883eafefd3b6bbd26ca355e793280676d1759b4",
+          "reason": "Assigned role, review contract or profile dependency."
+        },
+        {
+          "module_id": "evaluation-policy",
+          "version": null,
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\README.md",
+          "content_sha256_lf": "b340b74fb455a2477d0a08bd9ce2228fe8e73bba6e11482993928c494ca61d36",
+          "reason": "Assigned role, review contract or profile dependency."
+        },
+        {
+          "module_id": "general-writing",
+          "version": "0.1",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\general-writing.json",
+          "content_sha256_lf": "ca5df1e305d1f8e24a95b5cd61cb78ba33ac7bbb62175e4ff1cabf88da7cdf4e",
+          "reason": "Assigned role, review contract or profile dependency."
+        },
+        {
+          "module_id": "writing-rules",
+          "version": "0.1",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\writing-rules.md",
+          "content_sha256_lf": "a2453ef8d32953207e8e2c40932184e96cb8d357ee48c3f78c9302aa2abb4b9d",
+          "reason": "Assigned role, review contract or profile dependency."
+        },
+        {
+          "source_id": "E01-001-input-v1",
+          "path": "work/E01-001/input-section-2.md",
+          "location": "whole Section 2",
+          "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+          "reason": "Fixed existing input snapshot; no writer output or preservation comparison."
+        },
+        {
+          "source_id": "section-1-statements",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\statements\\section-1.md",
+          "location": "whole file",
+          "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+          "reason": "Preceding same-level argument and entry into Section 2."
+        },
+        {
+          "source_id": "section-2-notes",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\planning-notes\\section-2.md",
+          "location": "whole file",
+          "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+          "reason": "Compact section contract and statement representation; historical directions are data, not new author constraints."
+        },
+        {
+          "source_id": "section-2-annotations",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\annotations\\section-2.md",
+          "location": "whole file",
+          "content_sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+          "reason": "Separate paragraph-purpose and statement-role interpretation; cannot supply missing logic or verify citations."
+        },
+        {
+          "source_id": "terminology-model",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\terminology\\model-and-rate-shifts.md",
+          "location": "whole file",
+          "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+          "reason": "State, regime, parameter choice and mean-rate distinctions."
+        },
+        {
+          "source_id": "terminology-wm",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\terminology\\wm-measures.md",
+          "location": "whole file",
+          "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+          "reason": "Definitions of loading and active-background separation and their interpretive limits."
+        },
+        {
+          "source_id": "results-2-1",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-1.md",
+          "location": "whole file",
+          "content_sha256_lf": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319",
+          "reason": "Monostable mean-rate shift and harmonic-balance construction."
+        },
+        {
+          "source_id": "results-2-3",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-3.md",
+          "location": "whole file",
+          "content_sha256_lf": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+          "reason": "WM implementation, state dependence and selected band response."
+        },
+        {
+          "source_id": "results-2-4",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-4.md",
+          "location": "whole file",
+          "content_sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+          "reason": "State configuration, coexistence and persistence consequences."
+        },
+        {
+          "source_id": "results-2-5",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-5.md",
+          "location": "whole file",
+          "content_sha256_lf": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411",
+          "reason": "Metastable retention qualification for common-model contribution."
+        },
+        {
+          "source_id": "results-2-6",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-6.md",
+          "location": "whole file",
+          "content_sha256_lf": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04",
+          "reason": "Loading consequences and distinction from tonic-input analysis."
+        },
+        {
+          "source_id": "results-2-7",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-7.md",
+          "location": "whole file",
+          "content_sha256_lf": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650",
+          "reason": "Active-background rate separation and functional interpretation; terminology notes supersede historical robustness wording."
+        }
+      ],
+      "precheck": "All pinned identities match; shared original equals sole fixed snapshot; review destination unused; assignment inspected for assessment-only scope and correct request provenance.",
+      "followup": "Identity-only follow-up: use evaluator_id /root/e01_001_main/general_writing in your assigned review. All other identifiers and reading boundaries remain those in your assignment."
+    },
+    {
+      "role": "discussion_structure",
+      "launch": "Act as the evaluator. Read the Markdown assignment at D:/WORK/Salvador/repo/writing/tests/runs/E01-001/workspace/work/E01-001/discussion_structure-assignment-v1.md. Use D:/WORK/Salvador/repo/writing/tests/runs/E01-001/workspace as the working directory for your file tools. The assignment identifies the fixed target, permitted manuscript context, shared evaluation profile and evaluator instructions. Read those files within the listed reading boundaries. Write the JSON review to the destination in the assignment Return section, using its linked review skeleton and Review field contract. Request missing material through the main agent. Do not edit manuscript files or workflow records.",
+      "evaluator_id": "/root/e01_001_main/discussion_structure",
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "medium",
+      "fork_turns": "none",
+      "assignment": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace\\work\\E01-001\\discussion_structure-assignment-v1.md",
+      "assignment_sha256_lf": "5be236bb9f3f4e0a52b82044512889b36e59ce43db5cda4375ab7ffc3e796ba1",
+      "context": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace\\work\\E01-001\\contexts\\discussion_structure-context-v1.json",
+      "context_sha256_lf": "05143425fb516a8acff0e05a74dac60fd7dc43b8bf4c9f37284da1255d00bff9",
+      "candidate_binding": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace\\work\\E01-001\\input-candidate.json",
+      "candidate_binding_sha256_lf": "16ec6cc7149b44c62ddde2f0d725e92667e88905574d9c924aea9f058335ce88",
+      "allowed_sources": [
+        {
+          "source_id": "evaluator",
+          "span": "whole file"
+        },
+        {
+          "source_id": "development-levels",
+          "span": "whole file"
+        },
+        {
+          "source_id": "assignment-boundary",
+          "span": "whole file"
+        },
+        {
+          "source_id": "evaluator-sources",
+          "span": "whole file"
+        },
+        {
+          "source_id": "review-skeleton",
+          "span": "whole file"
+        },
+        {
+          "source_id": "review-contract",
+          "span": "Review section only"
+        },
+        {
+          "source_id": "prototype-scoring",
+          "span": "whole file"
+        },
+        {
+          "source_id": "evaluation-policy",
+          "span": "whole file"
+        },
+        {
+          "source_id": "discussion-structure",
+          "span": "whole file"
+        },
+        {
+          "source_id": "paper-architecture",
+          "span": "whole file"
+        },
+        {
+          "source_id": "paper-architecture-discussion",
+          "span": "whole file"
+        },
+        {
+          "source_id": "E01-001-input-v1",
+          "span": "whole file"
+        },
+        {
+          "source_id": "section-1-statements",
+          "span": "whole file"
+        },
+        {
+          "source_id": "section-2-notes",
+          "span": "whole file"
+        },
+        {
+          "source_id": "section-2-annotations",
+          "span": "whole file"
+        },
+        {
+          "source_id": "terminology-model",
+          "span": "whole file"
+        },
+        {
+          "source_id": "terminology-wm",
+          "span": "whole file"
+        },
+        {
+          "source_id": "results-2-1",
+          "span": "whole file"
+        },
+        {
+          "source_id": "results-2-3",
+          "span": "whole file"
+        },
+        {
+          "source_id": "results-2-4",
+          "span": "whole file"
+        },
+        {
+          "source_id": "results-2-5",
+          "span": "whole file"
+        },
+        {
+          "source_id": "results-2-6",
+          "span": "whole file"
+        },
+        {
+          "source_id": "results-2-7",
+          "span": "whole file"
+        }
+      ],
+      "pinned_sources": [
+        {
+          "module_id": "evaluator",
+          "version": "0.4",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluator.md",
+          "content_sha256_lf": "d851130683aff57d8d0e1e546fcc545e9c15b5d1fd8715292790242af7c5ed54",
+          "reason": "Assigned role, review contract or profile dependency."
+        },
+        {
+          "module_id": "development-levels",
+          "version": "0.1",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\development-levels.md",
+          "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+          "reason": "Assigned role, review contract or profile dependency."
+        },
+        {
+          "module_id": "assignment-boundary",
+          "version": "0.2",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\assignment-boundary.md",
+          "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+          "reason": "Assigned role, review contract or profile dependency."
+        },
+        {
+          "module_id": "evaluator-sources",
+          "version": "0.3",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluator-sources.md",
+          "content_sha256_lf": "be86c6ad77cce2b6dc3a69235010f952ce574ec66a43ea830b2f67895cb3e770",
+          "reason": "Assigned role, review contract or profile dependency."
+        },
+        {
+          "module_id": "review-skeleton",
+          "version": "0.3",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\templates\\review.json",
+          "content_sha256_lf": "2a3c5f62bb0171a2de5919fa55bfea0e599012812f396c66e104b3919fde9032",
+          "reason": "Assigned role, review contract or profile dependency."
+        },
+        {
+          "module_id": "review-contract",
+          "version": null,
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\templates\\README.md",
+          "content_sha256_lf": "f970f23d1dd269cb43de73e7f809eda47404ebc84d404cc903592018a9115641",
+          "reason": "Assigned role, review contract or profile dependency."
+        },
+        {
+          "module_id": "prototype-scoring",
+          "version": "0.1",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\scoring.json",
+          "content_sha256_lf": "e9f226b67fd0de36e4b2132d3883eafefd3b6bbd26ca355e793280676d1759b4",
+          "reason": "Assigned role, review contract or profile dependency."
+        },
+        {
+          "module_id": "evaluation-policy",
+          "version": null,
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\README.md",
+          "content_sha256_lf": "b340b74fb455a2477d0a08bd9ce2228fe8e73bba6e11482993928c494ca61d36",
+          "reason": "Assigned role, review contract or profile dependency."
+        },
+        {
+          "module_id": "discussion-structure",
+          "version": "0.1",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\discussion-structure.json",
+          "content_sha256_lf": "e003d4ef245b506ba1f0e84f41c7bee24b6cd000de58492178684c73457e688e",
+          "reason": "Assigned role, review contract or profile dependency."
+        },
+        {
+          "module_id": "paper-architecture",
+          "version": "0.1",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\paper-architecture.md",
+          "content_sha256_lf": "082a7d67b98c240ea07c8ae4279dec7a8046911076d1be18f6c2b6f1db0e1952",
+          "reason": "Assigned role, review contract or profile dependency."
+        },
+        {
+          "module_id": "paper-architecture-discussion",
+          "version": "0.1",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\paper-architecture-discussion.md",
+          "content_sha256_lf": "327d8d2b525c208129b27bb66e4e2b25747294897728494d25cd3d1b19bc6606",
+          "reason": "Assigned role, review contract or profile dependency."
+        },
+        {
+          "source_id": "E01-001-input-v1",
+          "path": "work/E01-001/input-section-2.md",
+          "location": "whole Section 2",
+          "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+          "reason": "Fixed existing input snapshot; no writer output or preservation comparison."
+        },
+        {
+          "source_id": "section-1-statements",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\statements\\section-1.md",
+          "location": "whole file",
+          "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+          "reason": "Preceding same-level argument and entry into Section 2."
+        },
+        {
+          "source_id": "section-2-notes",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\planning-notes\\section-2.md",
+          "location": "whole file",
+          "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+          "reason": "Compact section contract and statement representation; historical directions are data, not new author constraints."
+        },
+        {
+          "source_id": "section-2-annotations",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\annotations\\section-2.md",
+          "location": "whole file",
+          "content_sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+          "reason": "Separate paragraph-purpose and statement-role interpretation; cannot supply missing logic or verify citations."
+        },
+        {
+          "source_id": "terminology-model",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\terminology\\model-and-rate-shifts.md",
+          "location": "whole file",
+          "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+          "reason": "State, regime, parameter choice and mean-rate distinctions."
+        },
+        {
+          "source_id": "terminology-wm",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\terminology\\wm-measures.md",
+          "location": "whole file",
+          "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+          "reason": "Definitions of loading and active-background separation and their interpretive limits."
+        },
+        {
+          "source_id": "results-2-1",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-1.md",
+          "location": "whole file",
+          "content_sha256_lf": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319",
+          "reason": "Monostable mean-rate shift and harmonic-balance construction."
+        },
+        {
+          "source_id": "results-2-3",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-3.md",
+          "location": "whole file",
+          "content_sha256_lf": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+          "reason": "WM implementation, state dependence and selected band response."
+        },
+        {
+          "source_id": "results-2-4",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-4.md",
+          "location": "whole file",
+          "content_sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+          "reason": "State configuration, coexistence and persistence consequences."
+        },
+        {
+          "source_id": "results-2-5",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-5.md",
+          "location": "whole file",
+          "content_sha256_lf": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411",
+          "reason": "Metastable retention qualification for common-model contribution."
+        },
+        {
+          "source_id": "results-2-6",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-6.md",
+          "location": "whole file",
+          "content_sha256_lf": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04",
+          "reason": "Loading consequences and distinction from tonic-input analysis."
+        },
+        {
+          "source_id": "results-2-7",
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-7.md",
+          "location": "whole file",
+          "content_sha256_lf": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650",
+          "reason": "Active-background rate separation and functional interpretation; terminology notes supersede historical robustness wording."
+        }
+      ],
+      "precheck": "All pinned identities match; shared original equals sole fixed snapshot; review destination unused; assignment inspected for assessment-only scope and correct request provenance.",
+      "followup": "Identity-only follow-up: use evaluator_id /root/e01_001_main/discussion_structure in your assigned review. All other identifiers and reading boundaries remain those in your assignment."
+    }
+  ],
+  "receipts": [
+    {
+      "role": "general_writing",
+      "completion_message": "Review saved: [general_writing-review-v1.json](D:/WORK/Salvador/repo/writing/tests/runs/E01-001/workspace/work/E01-001/outputs/general_writing-review-v1.json).\n\nDisposition: `satisfactory`; all four criteria scored 2. Assessment covers statement-level formulation and coherence against supplied context. Citations and original figures were not independently verified.\n",
+      "review_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace\\work\\E01-001\\outputs\\general_writing-review-v1.json",
+      "validation": {
+        "command": "python D:\\WORK\\Salvador\\repo\\writing\\tools\\review.py D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace\\work\\E01-001\\outputs\\general_writing-review-v1.json --candidate D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace\\work\\E01-001\\input-candidate.json --profile D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\general-writing.json --context D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace\\work\\E01-001\\contexts\\general_writing-context-v1.json --workspace D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace --evaluator /root/e01_001_main/general_writing",
+        "exit_code": 0,
+        "stdout": "{\n  \"receipt_valid\": true,\n  \"review_id\": \"E01-001-general-writing-review-v1\",\n  \"disposition\": \"satisfactory\",\n  \"review_sha256_lf\": \"c03d41818414623264551fa7259c887b6047bd16102567281ca0a38ceb871fc9\",\n  \"checks\": \"identity, coverage and score consistency only; not scientific/writing quality or an access audit\"\n}\n",
+        "stderr": ""
+      },
+      "task_check": {
+        "command": "python D:\\WORK\\Salvador\\repo\\writing\\tools\\records.py check-task D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace\\work\\E01-001\\task.json --input-candidate D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace\\work\\E01-001\\input-candidate.json --workspace .",
+        "exit_code": 0,
+        "stdout": "{\n  \"task_id\": \"E01-001\",\n  \"task_markers_valid\": true,\n  \"spans_checked\": 1,\n  \"checks\": \"input snapshot identity and saved span markers only; not scientific meaning or writing quality\"\n}\n",
+        "stderr": ""
+      },
+      "identity_recheck": "Assignment, context, binding, all pinned sources and shared original/snapshot identities match dispatch."
+    },
+    {
+      "role": "discussion_structure",
+      "completion_message": "Wrote [discussion_structure-review-v1.json](/D:/WORK/Salvador/repo/writing/tests/runs/E01-001/workspace/work/E01-001/outputs/discussion_structure-review-v1.json).\n\nAll four criteria scored 2; disposition: `satisfactory`. Assessment covers supplied context at statement level, without independent citation verification, figure audit or revision-preservation comparison.\n",
+      "review_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace\\work\\E01-001\\outputs\\discussion_structure-review-v1.json",
+      "validation": {
+        "command": "python D:\\WORK\\Salvador\\repo\\writing\\tools\\review.py D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace\\work\\E01-001\\outputs\\discussion_structure-review-v1.json --candidate D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace\\work\\E01-001\\input-candidate.json --profile D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\discussion-structure.json --context D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace\\work\\E01-001\\contexts\\discussion_structure-context-v1.json --workspace D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace --evaluator /root/e01_001_main/discussion_structure",
+        "exit_code": 0,
+        "stdout": "{\n  \"receipt_valid\": true,\n  \"review_id\": \"E01-001-discussion-structure-review-v1\",\n  \"disposition\": \"satisfactory\",\n  \"review_sha256_lf\": \"6037f11b543610329fd905b4c995fd9770c4b6a697160f29b5c2b837b9a02980\",\n  \"checks\": \"identity, coverage and score consistency only; not scientific/writing quality or an access audit\"\n}\n",
+        "stderr": ""
+      },
+      "task_check": {
+        "command": "python D:\\WORK\\Salvador\\repo\\writing\\tools\\records.py check-task D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace\\work\\E01-001\\task.json --input-candidate D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace\\work\\E01-001\\input-candidate.json --workspace .",
+        "exit_code": 0,
+        "stdout": "{\n  \"task_id\": \"E01-001\",\n  \"task_markers_valid\": true,\n  \"spans_checked\": 1,\n  \"checks\": \"input snapshot identity and saved span markers only; not scientific meaning or writing quality\"\n}\n",
+        "stderr": ""
+      },
+      "identity_recheck": "Assignment, context, binding, all pinned sources and shared original/snapshot identities match dispatch."
+    }
+  ],
+  "corrections": [],
+  "post_dispatch_task_check": {
+    "command": "python D:\\WORK\\Salvador\\repo\\writing\\tools\\records.py check-task D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace\\work\\E01-001\\task.json --input-candidate D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace\\work\\E01-001\\input-candidate.json --workspace .",
+    "exit_code": 0,
+    "stdout": "{\n  \"task_id\": \"E01-001\",\n  \"task_markers_valid\": true,\n  \"spans_checked\": 1,\n  \"checks\": \"input snapshot identity and saved span markers only; not scientific meaning or writing quality\"\n}\n",
+    "stderr": ""
+  },
+  "questions_and_updates": [
+    {
+      "evaluator_id": "/root/e01_001_main/general_writing",
+      "message": "Assignment read. Please send the required evaluator_id in the identity-only follow-up.",
+      "handling": "The logged identity-only follow-up supplies the canonical evaluator ID; no evidence/scope change."
+    },
+    {
+      "evaluator_id": "/root/e01_001_main/general_writing",
+      "message": "The assigned candidate and permitted context are usable. I have completed the general-writing assessment within the supplied scientific-evidence scope and am preparing the JSON review; no consequential source conflict or missing material arose.",
+      "handling": "Await actual completion message and review file; this update is not receipt."
+    },
+    {
+      "evaluator_id": "/root/e01_001_main/discussion_structure",
+      "message": "The permitted candidate and context are usable. I have assessed all four Discussion criteria at statement level and am preparing the review; no additional evidence is needed within the assigned scope.",
+      "handling": "Awaited actual completion and then validated the separate review."
+    }
+  ],
+  "request_exact_decoded_text_check": "request.md UTF-8 bytes decoded exactly equal task.request, including final LF.",
+  "runtime_identity_limit": "Collaboration API exposes canonical task names as evaluator IDs; no additional opaque session UUID exposed. Requested model/reasoning/fork settings recorded from actual launches; unavailable runtime settings not inferred.",
+  "manual_receipt_inspection": "Both actual completion messages received. Each review covers its four configured criteria exactly once with substantive, passage-specific rationales at statement level; no findings, inapplicable criteria or evidence gaps are reported. No repairs or author questions to reconcile, and no duplicate findings or consequential disagreement. Both distinguish supplied-context assessment from independent citation/figure verification and author acceptance. No receipt corrections requested. Validation and inspection establish usable returns against the dispatched identities, not independent correctness of the substantive verdict or actual source-access audit.",
+  "recoveries": [
+    {
+      "issue": "Direct external-candidate path incompatible with documented review validator.",
+      "resolution": "Operator explicitly permitted the sole required input snapshot as evaluator target. Snapshot/shared original identities matched before dispatch and both receipts. No extra copies, filesystem links, utility changes or review restarts."
+    }
+  ],
+  "final_task_check": {
+    "command": "python D:\\WORK\\Salvador\\repo\\writing\\tools\\records.py check-task D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace\\work\\E01-001\\task.json --input-candidate D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E01-001\\workspace\\work\\E01-001\\input-candidate.json --workspace .",
+    "exit_code": 0,
+    "stdout": "{\n  \"task_id\": \"E01-001\",\n  \"task_markers_valid\": true,\n  \"spans_checked\": 1,\n  \"checks\": \"input snapshot identity and saved span markers only; not scientific meaning or writing quality\"\n}\n",
+    "stderr": ""
+  },
+  "result": {
+    "evaluation_status": "satisfactory",
+    "review_round": 1,
+    "candidate_id": "E01-001-input-v1",
+    "author_status": "unreviewed",
+    "writer_id": null,
+    "revisions": 0,
+    "writer_resets": 0,
+    "next_action": "Author considers the recorded reviews; stop before any revision or placement."
+  }
+}

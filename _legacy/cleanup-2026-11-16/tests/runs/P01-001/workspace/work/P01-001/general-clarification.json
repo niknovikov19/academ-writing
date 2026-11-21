@@ -1,0 +1,233 @@
+{
+  "basis": "Same evaluator requested exact return-contract skeleton field names before first review file",
+  "message_received": "Assessment is complete within supplied evidence; preparing review JSON. The permitted templates/README.md defines component fields but does not show all top-level binding key names. Please supply the review v0.2 skeleton field names (or permit templates/review.json) so I can write the required record without inferring contract keys.",
+  "followup": "Return-contract clarification: use the updated assignment at D:/WORK/Salvador/repo/writing/tests/runs/P01-001/workspace/work/P01-001/contexts/general-writing-v2/assignment.md. Additional permitted guidance source `review-skeleton` is Workflow: templates/review.json, whole file. Use context_id `P01-001-general-writing-v2` in the review. All other identities, criteria, candidate and review destination remain unchanged. This supplies the requested field names; preserve your independent assessment.",
+  "context": "work/P01-001/contexts/general-writing-v2/context.json",
+  "context_sha256_lf": "2baa56cda2d0cddab1939437f2b4fdf983dd582139bfab66a4218f2196beedc2",
+  "assignment": "work/P01-001/contexts/general-writing-v2/assignment.md",
+  "assignment_sha256_lf": "024e850620bbe425b656a9d724fd9774df6b3ed735bd8e24943ac3d29b85abb2",
+  "source_bindings": [
+    {
+      "module_id": "evaluator",
+      "version": "as linked",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluator.md",
+      "content_sha256_lf": "3ef3c3526a63a8cef54f4b1eea36a15286cd850e9886b654f9669596d1c1a0a3",
+      "reason": "Selected profile or complete shared dependency"
+    },
+    {
+      "module_id": "development-levels",
+      "version": "as linked",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "reason": "Selected profile or complete shared dependency"
+    },
+    {
+      "module_id": "assignment-boundary",
+      "version": "as linked",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "reason": "Selected profile or complete shared dependency"
+    },
+    {
+      "module_id": "evaluator-sources",
+      "version": "as linked",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluator-sources.md",
+      "content_sha256_lf": "64943b2378d919502800816352024e1b239b27e985e3901ba1294b690ba87605",
+      "reason": "Selected profile or complete shared dependency"
+    },
+    {
+      "module_id": "record-contract",
+      "version": "as linked",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\templates\\README.md",
+      "content_sha256_lf": "21a2fd440936724190437ef800ef30a5557616de0bfb8f983704861a24403f37",
+      "reason": "Selected profile or complete shared dependency"
+    },
+    {
+      "module_id": "general-writing",
+      "version": "0.1",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\general-writing.json",
+      "content_sha256_lf": "ca5df1e305d1f8e24a95b5cd61cb78ba33ac7bbb62175e4ff1cabf88da7cdf4e",
+      "reason": "Selected profile or complete shared dependency"
+    },
+    {
+      "module_id": "prototype-scoring",
+      "version": "as linked",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\scoring.json",
+      "content_sha256_lf": "e9f226b67fd0de36e4b2132d3883eafefd3b6bbd26ca355e793280676d1759b4",
+      "reason": "Selected profile or complete shared dependency"
+    },
+    {
+      "module_id": "profile-policy",
+      "version": "as linked",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\evaluation\\README.md",
+      "content_sha256_lf": "d3d9eb07bc9257b824cddead4c27603b71d889c23a01bbf3e858483c9849a5b3",
+      "reason": "Selected profile or complete shared dependency"
+    },
+    {
+      "module_id": "writing-rules",
+      "version": "as linked",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\instructions\\writing-rules.md",
+      "content_sha256_lf": "a2453ef8d32953207e8e2c40932184e96cb8d357ee48c3f78c9302aa2abb4b9d",
+      "reason": "Selected profile or complete shared dependency"
+    },
+    {
+      "module_id": "review-skeleton",
+      "version": "0.2",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\templates\\review.json",
+      "content_sha256_lf": "c805fe39637534721403f9c38f82b0c7a98224cadda2f7cc258040adc0b85164",
+      "reason": "Requested exact top-level return-contract field names"
+    },
+    {
+      "source_id": "P01-001-candidate-1",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\P01-001\\workspace\\work\\P01-001\\outputs\\section-2-candidate.md",
+      "location": null,
+      "content_sha256_lf": "a2eaaf30614031db6a5ea55f77f9acc52785aaeee1274b67df67430d0d0299ac",
+      "reason": "Fixed candidate"
+    },
+    {
+      "source_id": "section-2-statements",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\statements\\section-2.md",
+      "location": null,
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "reason": "Designated original comparison"
+    },
+    {
+      "source_id": "section-1-statements",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\statements\\section-1.md",
+      "location": null,
+      "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "reason": "Preceding statement-level argument"
+    },
+    {
+      "source_id": "section-2-notes",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\planning-notes\\section-2.md",
+      "location": null,
+      "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+      "reason": "Section contract and form"
+    },
+    {
+      "source_id": "section-2-annotations",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\annotations\\section-2.md",
+      "location": null,
+      "content_sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "reason": "Paragraph/statement roles; explanatory annotations, not fixed wording"
+    },
+    {
+      "source_id": "terminology-model",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\terminology\\model-and-rate-shifts.md",
+      "location": null,
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "reason": "State/regime and rate-shift distinctions"
+    },
+    {
+      "source_id": "terminology-wm",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\terminology\\wm-measures.md",
+      "location": null,
+      "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "reason": "Measured WM quantities"
+    },
+    {
+      "source_id": "terminology-wording",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\terminology\\wording.md",
+      "location": null,
+      "content_sha256_lf": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88",
+      "reason": "Established wording"
+    },
+    {
+      "source_id": "results-2-3",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-3.md",
+      "location": null,
+      "content_sha256_lf": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "reason": "Implementation and Fig. 3; supplied text extract"
+    },
+    {
+      "source_id": "results-2-4",
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project\\manuscript\\documents\\results\\2-4.md",
+      "location": null,
+      "content_sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "reason": "Geometry and coexistence; supplied text extract"
+    }
+  ],
+  "allowed_sources": [
+    {
+      "source_id": "evaluator",
+      "span": "whole file"
+    },
+    {
+      "source_id": "development-levels",
+      "span": "whole file"
+    },
+    {
+      "source_id": "assignment-boundary",
+      "span": "whole file"
+    },
+    {
+      "source_id": "evaluator-sources",
+      "span": "whole file"
+    },
+    {
+      "source_id": "record-contract",
+      "span": "whole file"
+    },
+    {
+      "source_id": "general-writing",
+      "span": "whole file"
+    },
+    {
+      "source_id": "prototype-scoring",
+      "span": "whole file"
+    },
+    {
+      "source_id": "profile-policy",
+      "span": "whole file"
+    },
+    {
+      "source_id": "writing-rules",
+      "span": "whole file"
+    },
+    {
+      "source_id": "P01-001-candidate-1",
+      "span": "whole file"
+    },
+    {
+      "source_id": "section-2-statements",
+      "span": "whole file"
+    },
+    {
+      "source_id": "section-1-statements",
+      "span": "whole file"
+    },
+    {
+      "source_id": "section-2-notes",
+      "span": "whole file"
+    },
+    {
+      "source_id": "section-2-annotations",
+      "span": "whole file"
+    },
+    {
+      "source_id": "terminology-model",
+      "span": "whole file"
+    },
+    {
+      "source_id": "terminology-wm",
+      "span": "whole file"
+    },
+    {
+      "source_id": "terminology-wording",
+      "span": "whole file"
+    },
+    {
+      "source_id": "results-2-3",
+      "span": "whole file"
+    },
+    {
+      "source_id": "results-2-4",
+      "span": "whole file"
+    },
+    {
+      "source_id": "review-skeleton",
+      "span": "whole file"
+    }
+  ]
+}

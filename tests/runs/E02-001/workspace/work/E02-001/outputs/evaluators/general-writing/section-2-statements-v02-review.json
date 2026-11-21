@@ -1,0 +1,67 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "E02-001-general-writing-review-v01",
+  "task_id": "E02-001",
+  "candidate_id": "E02-001-fixed-v02",
+  "candidate_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+  "context_id": "E02-001-general-writing-v01",
+  "profile": {"id": "general-writing", "version": "0.1"},
+  "evaluator_id": "/root/e02_001_main/general_writing",
+  "coverage": {"assessed": ["G1", "G2", "G3", "G4"], "inapplicable": [], "not_assessed": []},
+  "scores": [
+    {
+      "criterion_id": "G1",
+      "value": 2,
+      "rationale": "Claims, qualifications, attribution, paragraph grouping and statement level are preserved against comparison-original; the files match after line-ending normalization. Within the supplied context, P1 distinguishes attractor-model representation from the present implementation; P2 separates expected state dependence, illustrated entrainment, time-averaged geometry and harmonic-balance capability; P3 distinguishes physiological associations and an attributed hypothesis from imposed input and deliberately tuned model effects. P3:6 explicitly gives the E-population and unforced active-state baseline. The statements retain the monostable precedent and parameter-selection qualification rather than asserting generic co-occurrence of all WM effects. No scientific-meaning repair is supported within the assigned preservation scope.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2",
+      "value": 2,
+      "rationale": "Subjects and main verbs identify the relevant model components, authors' choices and measured relations. Qualifiers such as around the two states, in our circuit, relative to the unforced active state and with deliberately selected parameters have clear targets. Parallel contrasts between background and active states and between gamma and alpha/beta effects make the scientific hierarchy recoverable. Multi-sentence statements, especially P3:2-3, remain explicit argument steps; they do not require splitting merely to impose final-prose sentence boundaries. No construction repair is required at statement level.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3",
+      "value": 2,
+      "rationale": "P1 establishes the background/active representation and STP before P2 relies on their different operating points. P2 moves from the reason for state dependence to its illustration, related modeling capability, state positions and coexistence, then their WM relevance. Such state-dependent responses and these changes have recoverable antecedents, and also and thereby express supported extension and consequence. P3 introduces the modeled input before its band selection, distinguishes empirical associations from model tuning, and closes with the qualified common-mechanism contribution. Section 1 supplies the preceding account of harmonic balance and time-averaged states. No missing local premise or misleading connector requires repair.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G4",
+      "value": 2,
+      "rationale": "Mean-rate shifts, population gains, STP-dependent weights, nullcline-like curves and active-background E-rate separation are stable and specific within the supplied terminology. AB is explicitly introduced as the alpha/beta grouping; theta is explicitly outside the WM scope. P2's forced-state geometry is identifiable as the time-averaged representation from its firing-rate-plane formulation and the preceding Section 1 context. Repeated state names and rate-shift terms maintain technical identity and argument connections. The statements contain no empty framing or avoidable complexity that warrants a required repair at this development level.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [],
+  "disposition": "satisfactory",
+  "sources_used": [
+    {"source_id": "evaluator"},
+    {"source_id": "development-levels"},
+    {"source_id": "assignment-boundary"},
+    {"source_id": "evaluator-sources"},
+    {"source_id": "review-skeleton"},
+    {"source_id": "evaluation-profiles"},
+    {"source_id": "prototype-scoring"},
+    {"source_id": "general-writing"},
+    {"source_id": "writing-rules"},
+    {"source_id": "review-contract"},
+    {"source_id": "E02-001-fixed-v02"},
+    {"source_id": "comparison-original"},
+    {"source_id": "section-1"},
+    {"source_id": "model-terminology"},
+    {"source_id": "wm-measures"},
+    {"source_id": "section-2-annotations"},
+    {"source_id": "discussion-logic"},
+    {"source_id": "results-2-1"},
+    {"source_id": "results-2-3"},
+    {"source_id": "results-2-4"},
+    {"source_id": "results-2-5"},
+    {"source_id": "results-2-6"},
+    {"source_id": "results-2-7"}
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "The candidate is identical to comparison-original after LF normalization, so no improvement or regression is demonstrated against that designated original. All four general-writing criteria are satisfactory for this statement-level passage within the supplied preservation scope. Independent correctness of the original claims and cited literature was not assessed; citation verification is excluded. Results were consulted as text extracts, without independent inspection of source figure images. This verdict does not establish author acceptance or publication readiness."
+}

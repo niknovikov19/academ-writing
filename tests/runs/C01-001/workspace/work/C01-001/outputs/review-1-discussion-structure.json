@@ -1,0 +1,62 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "C01-001-review-1-discussion-structure",
+  "task_id": "C01-001",
+  "candidate_id": "C01-001-candidate-01",
+  "candidate_sha256_lf": "888382accb4602a4684e600eb53037e342774f4fda67da3d4c02a93e0d3de0b1",
+  "context_id": "C01-001-eval-1-discussion-structure",
+  "profile": {"id": "discussion-structure", "version": "0.1"},
+  "evaluator_id": "/root/c01_001_main/eval_1_discussion",
+  "coverage": {"assessed": ["D1", "D2", "D3", "D4"], "inapplicable": [], "not_assessed": []},
+  "scores": [
+    {
+      "criterion_id": "D1",
+      "value": 2,
+      "rationale": "The three original paragraph groups remain intact and each advances a coherent step. P1 establishes the adopted WM representation and the circuit choices that provide bistability. P2 derives state dependence, illustrates it, and develops its consequences for time-averaged state positions and coexistence before naming WM relevance. P3 connects physiological motivation and scope to deliberate band-specific tuning and the common-model contribution. The retained numbered statements express ordered argument steps without requiring final-prose sentence boundaries. No required repair is identified.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D2",
+      "value": 2,
+      "rationale": "Section 1 ends by identifying background, unstable and active solutions in a mean-rate representation; P1 supplies their WM meaning, P2 explains state-dependent changes in that configuration, and P3 motivates the particular frequency effects selected for the WM application. This progression serves the Section 2 planning contract while leaving detailed loading, retention and fidelity arguments to later sections. P2's harmonic-balance statement connects the geometric argument to analytical capability rather than repeating Section 1's construction. The candidate clarifies the active-versus-background comparison in P2 statement 2 and the time-averaged setting in statement 4. The revision preserves the original progression and improves these local connections without a new digression or repeated paragraph job.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D3",
+      "value": 2,
+      "rationale": "The passage uses circuit implementation and response observations as premises for interpretation: differing operating points motivate state-dependent responses, changes in solution configuration matter for modeled loading and persistence and active-background E-rate separation, and deliberately chosen band effects support mechanistic unification within a simple model. P2 statement 7 and P3 statement 7 state these contributions at the appropriate introductory scope. The candidate's explicit time-averaged representation and modeled-memory wording sharpen the route from dynamics to WM interpretation without adding a basin-boundary, finite-stimulus threshold or behavioral-performance claim. Relative to the original and supplied context, scientific meaning is preserved within this profile's checks.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D4",
+      "value": 2,
+      "rationale": "Literature serves identifiable argumentative roles: P1 cites attractor representation and implementation precedents; P2 statement 3 explicitly locates oscillatory WM control in previous models; P3 uses WM and broader physiological associations to motivate input bands and separately attributes the Jensen-Mazaheri functional proposal. These are integrated premises rather than a detached inventory. Association language, possible external control signals, theta exclusion, the distinction between readily arising sign changes and band-specific tuning, and deliberately selected parameters preserve the original qualifications. The text does not turn observational power-rate associations into physiological causal validation or imply that every modeled effect is generic. No additional limitation is required for this passage's assigned role on the supplied evidence.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [],
+  "disposition": "satisfactory",
+  "sources_used": [
+    {"source_id": "evaluator"},
+    {"source_id": "development-levels"},
+    {"source_id": "assignment-boundary"},
+    {"source_id": "evaluator-sources"},
+    {"source_id": "review-skeleton"},
+    {"source_id": "review-contract"},
+    {"source_id": "evaluation-profiles"},
+    {"source_id": "discussion-structure"},
+    {"source_id": "prototype-scoring"},
+    {"source_id": "paper-architecture"},
+    {"source_id": "paper-architecture-discussion"},
+    {"source_id": "C01-001-candidate-01"},
+    {"source_id": "section-2-original"},
+    {"source_id": "section-1"},
+    {"source_id": "section-2-planning"},
+    {"source_id": "section-2-annotations"},
+    {"source_id": "model-terminology"},
+    {"source_id": "wm-measures"}
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Assessment is limited to the discussion-structure profile at statement level and scientific preservation against the original and supplied manuscript context. Cited primary studies and figure evidence were not independently verified; this verdict does not establish independent scientific correctness, publication readiness or author acceptance."
+}

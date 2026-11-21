@@ -1,0 +1,68 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "E02-001-discussion-structure-review-v01",
+  "task_id": "E02-001",
+  "candidate_id": "E02-001-fixed-v02",
+  "candidate_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+  "context_id": "E02-001-discussion-structure-v01",
+  "profile": {"id": "discussion-structure", "version": "0.1"},
+  "evaluator_id": "/root/e02_001_main/discussion_structure",
+  "coverage": {"assessed": ["D1", "D2", "D3", "D4"], "inapplicable": [], "not_assessed": []},
+  "scores": [
+    {
+      "criterion_id": "D1",
+      "value": 2,
+      "rationale": "Each preserved paragraph advances a coherent step at statement level. P1 establishes the attractor representation and explains the gain and STP choices through their bistability role. P2 develops the consequences of distinct operating points for entrainment, time-averaged state geometry and coexistence, ending with WM relevance. P3 connects physiological motivation to frequency-band selection and deliberate tuning, then states the bounded common-model contribution. The implementation details and literature statements serve those paragraph jobs rather than constituting independent digressions.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D2",
+      "value": 2,
+      "rationale": "The sequence builds on Section 1's mean-rate and harmonic-balance account: P1 introduces the bistable WM implementation, P2 applies that account to distinct background and active operating points, and P3 explains the physiological targets and scope of the selected response pattern. P2 explicitly connects state geometry to loading, persistence and E-rate separation; P3 concludes with the common mechanism that organizes their later development. The move from general state dependence to band-specific motivation is signaled, and the three paragraphs retain distinct jobs and their original grouping.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D3",
+      "value": 2,
+      "rationale": "The passage uses results as premises for interpretation rather than replaying the Results sequence. Distinct gains and STP-dependent weights explain state dependence; changes in state positions and coexistence connect the analysis to memory loading and persistence. Harmonic balance is presented as the capability for examining that geometry, with its time-averaged scope explicit in P2.6. P3.5-7 distinguishes the broader availability of rate shifts from deliberate selection of the combined WM response pattern and identifies mechanistic unification as the contribution. The supplied Results extracts and terminology support this interpretive route within the assigned preservation scope.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D4",
+      "value": 2,
+      "rationale": "Literature has identifiable argumentative roles: attractor and implementation precedents in P1, prior computational control through state-dependent responses in P2, and empirical band motivation followed by an attributed functional proposal in P3. Experimental power-rate associations remain associations; the imposed sinusoidal input remains an author's modeling choice. The AB grouping, exclusion of theta-related WM effects, selected circuit and deliberately tuned parameters provide relevant boundaries. Present model findings, previous work and the Jensen-Mazaheri interpretation remain distinguishable. No unqualified decoding, competitive distractor resistance, generic co-occurrence of all effects or physiological causal mechanism is claimed.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [],
+  "disposition": "satisfactory",
+  "sources_used": [
+    {"source_id": "evaluator"},
+    {"source_id": "development-levels"},
+    {"source_id": "assignment-boundary"},
+    {"source_id": "evaluator-sources"},
+    {"source_id": "review-skeleton"},
+    {"source_id": "evaluation-profiles"},
+    {"source_id": "prototype-scoring"},
+    {"source_id": "discussion-structure"},
+    {"source_id": "paper-architecture"},
+    {"source_id": "paper-architecture-discussion"},
+    {"source_id": "review-contract"},
+    {"source_id": "E02-001-fixed-v02"},
+    {"source_id": "comparison-original"},
+    {"source_id": "section-1"},
+    {"source_id": "model-terminology"},
+    {"source_id": "wm-measures"},
+    {"source_id": "section-2-annotations"},
+    {"source_id": "discussion-logic"},
+    {"source_id": "results-2-1"},
+    {"source_id": "results-2-3"},
+    {"source_id": "results-2-4"},
+    {"source_id": "results-2-5"},
+    {"source_id": "results-2-6"},
+    {"source_id": "results-2-7"}
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "The candidate matches comparison-original (manuscript/documents/statements/section-2.md); no textual improvement or regression is demonstrated. Scientific claims, qualifications, paragraph grouping and statement level are preserved. This satisfactory assessment concerns the current text under the discussion-structure profile and supplied manuscript context. Independent correctness of original claims and cited papers was not assessed; only Results text extracts, not source figure images, were supplied. The verdict does not establish author acceptance or whole-Discussion completeness."
+}

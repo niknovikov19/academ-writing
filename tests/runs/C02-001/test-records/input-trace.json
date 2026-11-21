@@ -1,0 +1,24 @@
+{
+  "operator_request": "test revision loop. last one stopped without revision",
+  "main_launch": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-001\\test-records\\main-launch.md",
+  "author_task_request": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-001\\workspace\\request.md",
+  "configuration": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-001\\workspace\\configuration.json",
+  "resume_records": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-001\\workspace\\work\\C02-001",
+  "current_candidate": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-001\\workspace\\work\\C02-001\\outputs\\writer\\section-2-statements-v01.md",
+  "existing_writer": "/root/c02_001_writer",
+  "shared_workflow": "D:\\WORK\\Salvador\\repo\\writing",
+  "shared_materials": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project",
+  "test_specific_preparation": [
+    "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-001\\test-records\\setup.py",
+    "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-001\\test-records\\bootstrap.py",
+    "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-001\\setup\\section-2-statements-rough.md",
+    "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C02-001\\test-records\\seed-writer-launch.md"
+  ],
+  "observer_only": [
+    "case.json",
+    "input-manifest.json",
+    "initial-task.json",
+    "input-trace.json"
+  ],
+  "boundary": "Main receives compact resumed-task records and creates its own evaluator and revision assignments. Evaluators receive neither the defect key nor staging directions. No earlier test verdict is supplied."
+}

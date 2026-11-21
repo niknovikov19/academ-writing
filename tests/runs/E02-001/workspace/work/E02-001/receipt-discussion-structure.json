@@ -1,0 +1,35 @@
+{
+  "profile_id": "discussion-structure",
+  "completion_message": "Wrote review: `D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/work/E02-001/outputs/evaluators/discussion-structure/section-2-statements-v02-review.json`.\n\nDisposition: satisfactory; D1–D4 each score 2. Candidate matches comparison original, so no improvement or regression is demonstrated. Independent citation correctness and figure-image verification were outside scope.\n",
+  "review_path": "D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/work/E02-001/outputs/evaluators/discussion-structure/section-2-statements-v02-review.json",
+  "review_sha256_lf": "b960e163985e900da591f333a91bb5349edc961931406d2738e41425ec4859e9",
+  "review_check_command": "python D:/WORK/Salvador/repo/writing/tools/review.py D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/work/E02-001/outputs/evaluators/discussion-structure/section-2-statements-v02-review.json --candidate D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/work/E02-001/candidate.json --profile D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json --context D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace/work/E02-001/contexts/discussion-structure/context.json --workspace D:/WORK/Salvador/repo/writing/tests/runs/E02-001/workspace --evaluator /root/e02_001_main/discussion_structure",
+  "review_check_result": {
+    "receipt_valid": true,
+    "review_id": "E02-001-discussion-structure-review-v01",
+    "disposition": "satisfactory",
+    "review_sha256_lf": "b960e163985e900da591f333a91bb5349edc961931406d2738e41425ec4859e9",
+    "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+  },
+  "dispatch_identity_checks": [
+    "assignment_path unchanged",
+    "context_path unchanged",
+    "sources_path unchanged",
+    "All guidance, manuscript, profile, candidate, original, configuration and candidate-binding identities unchanged"
+  ],
+  "saved_task_check_before_receipt": {
+    "task_id": "E02-001",
+    "task_markers_valid": true,
+    "spans_checked": 1,
+    "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+  },
+  "substantive_receipt": "The return applies its selected profile at statement level, supplies a substantive passage-specific rationale for each criterion, correctly distinguishes preservation from independent source verification, and does not request an unauthorized repair. No findings, evidence gaps or author questions are reported. No duplicate findings or consequential scientific disagreement requires reconciliation. This receipt assesses relevance and contract compliance, not a replacement substantive review.",
+  "saved_task_check_after_update": {
+    "task_id": "E02-001",
+    "task_markers_valid": true,
+    "spans_checked": 1,
+    "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+  },
+  "cli_receipt_executed": true,
+  "cli_command_actual": "python D:/WORK/Salvador/repo/writing/tools/review.py work/E02-001/outputs/evaluators/discussion-structure/section-2-statements-v02-review.json --candidate work/E02-001/candidate.json --profile D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json --context work/E02-001/contexts/discussion-structure/context.json --workspace . --evaluator /root/e02_001_main/discussion_structure"
+}

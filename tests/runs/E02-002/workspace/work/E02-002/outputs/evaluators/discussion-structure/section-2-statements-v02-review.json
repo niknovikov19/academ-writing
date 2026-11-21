@@ -1,0 +1,64 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "E02-002-discussion-structure-review-v01",
+  "task_id": "E02-002",
+  "candidate_id": "E02-002-fixed-section-2-statements-v02",
+  "candidate_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+  "context_id": "E02-002-discussion-structure-v01",
+  "profile": {"id": "discussion-structure", "version": "0.1"},
+  "evaluator_id": "/root/e02_002_main/discussion_evaluator",
+  "coverage": {"assessed": ["D1", "D2", "D3", "D4"], "inapplicable": [], "not_assessed": []},
+  "scores": [
+    {
+      "criterion_id": "D1",
+      "value": 2,
+      "rationale": "Each paragraph advances one identifiable step. P1 establishes the memory-state representation and explains the implementation choices needed for bistability. P2 develops state-dependent responses into changes in mean-state geometry and coexistence, ending with their WM relevance. P3 links physiological motivation and frequency-band selection to the deliberately tuned common-model contribution. Their statements serve these respective jobs without requiring final-prose transitions or additional ceremonial conclusions.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D2",
+      "value": 2,
+      "rationale": "The preceding Section 1 supplies the joint mean-response framework and ends with its application to WM-state geometry. P1 gives those states their memory interpretation; P2 explains the consequences of their distinct operating points; P3 then motivates the particular band-specific response pattern. This progression distinguishes general state dependence from physiological-band tuning and prepares the broader paper's loading, retention and firing-rate-separation argument. The brief harmonic-balance capability statement applies the preceding framework rather than repeating its derivation.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D3",
+      "value": 2,
+      "rationale": "The passage makes its interpretive route explicit at statement level: different gains and effective recurrent weights permit different state-dependent responses; mean-rate shifts alter state separation and existence; those changes matter for loading, persistence and active-background E-rate separation. P1's implementation details explain why this model supports the relevant memory states. P3 concludes with the bounded contribution of reproducing several WM effects through one mean-rate-shift mechanism. This is an interpretive argument appropriate to the unit's role, with detailed functional analyses reserved for later units, rather than a replay of the Results.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D4",
+      "value": 2,
+      "rationale": "Literature is attached to specific argumentative functions: the adopted attractor representation, gain and STP precedents, state-dependent oscillatory control, and the physiological associations motivating band selection. Observational associations remain distinguished from Jensen and Mazaheri's attributed proposal and from effects computed in the present model. The text qualifies external control signals as possible, excludes theta-related WM effects, and explicitly identifies deliberate parameter selection. It preserves the distinction between changing state geometry and measuring a finite-stimulus loading threshold, and makes no claim of behavioral fidelity or competitive distractor resistance. No further limitation is required for this passage's assigned role on the supplied preservation evidence.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [],
+  "disposition": "satisfactory",
+  "sources_used": [
+    {"source_id": "evaluator"},
+    {"source_id": "development-levels"},
+    {"source_id": "assignment-boundary"},
+    {"source_id": "evaluator-sources"},
+    {"source_id": "review-skeleton"},
+    {"source_id": "review-contract"},
+    {"source_id": "evaluation-profiles"},
+    {"source_id": "prototype-scoring"},
+    {"source_id": "discussion-structure"},
+    {"source_id": "paper-architecture"},
+    {"source_id": "paper-architecture-discussion"},
+    {"source_id": "E02-002-fixed-section-2-statements-v02"},
+    {"source_id": "comparison-original"},
+    {"source_id": "section-1"},
+    {"source_id": "section-2-annotations"},
+    {"source_id": "terminology-model"},
+    {"source_id": "terminology-wm"},
+    {"source_id": "results-2-3"},
+    {"source_id": "results-2-4"},
+    {"source_id": "discussion-logic"}
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "The candidate matches comparison-original in wording, statement order and paragraph grouping; no improvement or regression is demonstrated against that comparison. Its current statement-level argument is satisfactory under all four discussion-structure criteria. The scientific check establishes preservation against the supplied original and manuscript context, not independent correctness of cited papers. Results were assessed through the supplied derived text without direct figure-image verification. This profile verdict does not establish author acceptance or publication readiness."
+}

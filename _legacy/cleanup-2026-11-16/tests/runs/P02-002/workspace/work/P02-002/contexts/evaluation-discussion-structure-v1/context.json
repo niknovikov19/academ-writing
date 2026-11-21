@@ -1,0 +1,271 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "P02-002-evaluation-discussion-structure-v1",
+  "task_id": "P02-002",
+  "role": "evaluator",
+  "candidate_id": "P02-002-candidate-1",
+  "operation": "evaluate",
+  "output_level": "statements",
+  "scope_ref": "work/P02-002/task.json",
+  "assignment_ref": "work/P02-002/contexts/evaluation-discussion-structure-v1/assignment.md",
+  "guidance_refs": [
+    {
+      "module_id": "evaluator",
+      "version": "0.3",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluator.md",
+      "content_sha256_lf": "dd78fc5a3f020a92bf0589e47f07402d222a7200f5f5a19d51fbad77f6122a4e",
+      "reason": "Selected evaluation profile or required role/return guidance"
+    },
+    {
+      "module_id": "development-levels",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "reason": "Selected evaluation profile or required role/return guidance"
+    },
+    {
+      "module_id": "assignment-boundaries",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "reason": "Selected evaluation profile or required role/return guidance"
+    },
+    {
+      "module_id": "evaluator-sources",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluator-sources.md",
+      "content_sha256_lf": "64943b2378d919502800816352024e1b239b27e985e3901ba1294b690ba87605",
+      "reason": "Selected evaluation profile or required role/return guidance"
+    },
+    {
+      "module_id": "review-skeleton",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/templates/review.json",
+      "content_sha256_lf": "c805fe39637534721403f9c38f82b0c7a98224cadda2f7cc258040adc0b85164",
+      "reason": "Selected evaluation profile or required role/return guidance"
+    },
+    {
+      "module_id": "review-contract",
+      "version": "current",
+      "path": "D:/WORK/Salvador/repo/writing/templates/README.md",
+      "content_sha256_lf": "75851604286e38aa92ad1a877ceba4c8badfcd16b7f4a2e69ab8bdba7fa9c3d8",
+      "reason": "Selected evaluation profile or required role/return guidance"
+    },
+    {
+      "module_id": "evaluation-policy",
+      "version": "current",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/README.md",
+      "content_sha256_lf": "d3d9eb07bc9257b824cddead4c27603b71d889c23a01bbf3e858483c9849a5b3",
+      "reason": "Selected evaluation profile or required role/return guidance"
+    },
+    {
+      "module_id": "prototype-scoring",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/scoring.json",
+      "content_sha256_lf": "e9f226b67fd0de36e4b2132d3883eafefd3b6bbd26ca355e793280676d1759b4",
+      "reason": "Selected evaluation profile or required role/return guidance"
+    },
+    {
+      "module_id": "discussion-structure",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+      "content_sha256_lf": "e003d4ef245b506ba1f0e84f41c7bee24b6cd000de58492178684c73457e688e",
+      "reason": "Selected evaluation profile or required role/return guidance"
+    },
+    {
+      "module_id": "paper-architecture",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/paper-architecture.md",
+      "content_sha256_lf": "082a7d67b98c240ea07c8ae4279dec7a8046911076d1be18f6c2b6f1db0e1952",
+      "reason": "Selected evaluation profile or required role/return guidance"
+    },
+    {
+      "module_id": "paper-architecture-discussion",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/paper-architecture-discussion.md",
+      "content_sha256_lf": "327d8d2b525c208129b27bb66e4e2b25747294897728494d25cd3d1b19bc6606",
+      "reason": "Selected evaluation profile or required role/return guidance"
+    }
+  ],
+  "entries": [
+    {
+      "source_id": "P02-002-candidate-1",
+      "path": "work/P02-002/outputs/section-2-candidate.md",
+      "location": null,
+      "content_sha256_lf": "0d3dcd309b2713310bf349004b47e4951a6ea52fc4ec17237fa5f58f6f7bf641",
+      "reason": "Fixed newly returned manuscript to assess"
+    },
+    {
+      "source_id": "section-2-statements",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/statements/section-2.md",
+      "location": null,
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "reason": "Designated original preservation comparison"
+    },
+    {
+      "source_id": "section-2-statements-notes",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/planning-notes/section-2.md",
+      "location": null,
+      "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+      "reason": "Manuscript context for assigned profile"
+    },
+    {
+      "source_id": "section-2-statements-annotations",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/annotations/section-2.md",
+      "location": null,
+      "content_sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "reason": "Manuscript context for assigned profile"
+    },
+    {
+      "source_id": "section-1-statements",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/statements/section-1.md",
+      "location": null,
+      "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "reason": "Manuscript context for assigned profile"
+    },
+    {
+      "source_id": "terminology-model-and-rate-shifts",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "location": null,
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "reason": "Manuscript context for assigned profile"
+    },
+    {
+      "source_id": "terminology-wm-measures",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/terminology/wm-measures.md",
+      "location": null,
+      "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "reason": "Manuscript context for assigned profile"
+    },
+    {
+      "source_id": "results-2-3",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-3.md",
+      "location": null,
+      "content_sha256_lf": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "reason": "Manuscript context for assigned profile"
+    },
+    {
+      "source_id": "results-2-4",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-4.md",
+      "location": null,
+      "content_sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "reason": "Manuscript context for assigned profile"
+    },
+    {
+      "source_id": "discussion-plan",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/plans/discussion.md",
+      "location": null,
+      "content_sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "reason": "Manuscript context for assigned profile"
+    }
+  ],
+  "decision_ids": [
+    "author-request",
+    "citation-scope"
+  ],
+  "reading": {
+    "mode": "listed",
+    "allowed_sources": [
+      {
+        "source_id": "evaluator",
+        "span": "whole file"
+      },
+      {
+        "source_id": "development-levels",
+        "span": "whole file"
+      },
+      {
+        "source_id": "assignment-boundaries",
+        "span": "whole file"
+      },
+      {
+        "source_id": "evaluator-sources",
+        "span": "whole file"
+      },
+      {
+        "source_id": "review-skeleton",
+        "span": "whole file"
+      },
+      {
+        "source_id": "review-contract",
+        "span": "## Review section only; from ## Review through EOF"
+      },
+      {
+        "source_id": "evaluation-policy",
+        "span": "whole file"
+      },
+      {
+        "source_id": "prototype-scoring",
+        "span": "whole file"
+      },
+      {
+        "source_id": "discussion-structure",
+        "span": "whole file"
+      },
+      {
+        "source_id": "paper-architecture",
+        "span": "whole file"
+      },
+      {
+        "source_id": "paper-architecture-discussion",
+        "span": "whole file"
+      },
+      {
+        "source_id": "P02-002-candidate-1",
+        "span": "whole file"
+      },
+      {
+        "source_id": "section-2-statements",
+        "span": "whole file"
+      },
+      {
+        "source_id": "section-2-statements-notes",
+        "span": "whole file"
+      },
+      {
+        "source_id": "section-2-statements-annotations",
+        "span": "whole file"
+      },
+      {
+        "source_id": "section-1-statements",
+        "span": "whole file"
+      },
+      {
+        "source_id": "terminology-model-and-rate-shifts",
+        "span": "whole file"
+      },
+      {
+        "source_id": "terminology-wm-measures",
+        "span": "whole file"
+      },
+      {
+        "source_id": "results-2-3",
+        "span": "whole file"
+      },
+      {
+        "source_id": "results-2-4",
+        "span": "whole file"
+      },
+      {
+        "source_id": "discussion-plan",
+        "span": "whole file"
+      }
+    ]
+  },
+  "exclusions": [
+    {
+      "category": "Independent citation verification",
+      "reason": "Current author direction and configured evidence scope"
+    },
+    {
+      "category": "Writer rationale, other evaluator packets, historical management and reviews",
+      "reason": "Independent listed-source assessment only"
+    }
+  ],
+  "size": {
+    "method": "not_measured",
+    "value": null,
+    "policy": "undecided"
+  }
+}

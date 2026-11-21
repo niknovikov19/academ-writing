@@ -1,0 +1,136 @@
+{
+  "record_version": "0.2",
+  "record_type": "review",
+  "review_id": "P01-001-general-writing-review",
+  "task_id": "P01-001",
+  "candidate_id": "P01-001-candidate-1",
+  "candidate_sha256_lf": "a2eaaf30614031db6a5ea55f77f9acc52785aaeee1274b67df67430d0d0299ac",
+  "context_id": "P01-001-general-writing-v2",
+  "profile": {
+    "id": "general-writing",
+    "version": "0.1"
+  },
+  "evaluator_id": "/root/p01_001_main/general_evaluator",
+  "coverage": {
+    "assessed": [
+      "G1",
+      "G2",
+      "G3",
+      "G4"
+    ],
+    "inapplicable": [],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "G1",
+      "value": 2,
+      "rationale": "Comparison with the original and supplied context identifies no required scientific repair. The candidate preserves the attributed attractor representation, STP rationale, conditional state-dependence claim, geometric and coexistence claims, observational physiological associations, AB/theta scope, unforced-active-state comparison, and deliberate parameter-selection qualification. P2 explicitly identifies the time-averaged representation before referring to forced-state positions. The shared power-law form remains a bounded commonality rather than identity of implementations.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2",
+      "value": 2,
+      "rationale": "Subjects, verbs, and qualifiers express the intended model actions and scientific relations clearly at statement level. Splitting the STP rationale from its selected-circuit illustration clarifies scope; gamma/alpha associations and the tuning statement retain parallel construction. Ordered statements carry related claims without requiring final-prose sentence boundaries.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3",
+      "value": 2,
+      "rationale": "Local connections are recoverable throughout. P1 establishes the WM interpretation and circuit features before P2 derives state dependence. P2 supplies an explicit active-versus-background baseline and places the harmonic-balance representation before changes in separation and coexistence; its concluding reference to the time-averaged configuration is clear. P3 introduces imposed input, measured physiological associations, band grouping, the existing monostable pattern, and the motivated parameter choice in a coherent order.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G4",
+      "value": 2,
+      "rationale": "Technical terms remain stable and appropriately scoped: STP, population gains, mean-rate shifts, the time-averaged firing-rate plane, tonic input, AB, and active–background E-rate separation. Useful repetition preserves scientific identity and the distinction between the general rate-shift phenomenon and the tuned WM response pattern. No empty framing or unnecessary complexity requires repair at the requested development level.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [],
+  "disposition": "satisfactory",
+  "sources_used": [
+    {
+      "source_id": "evaluator",
+      "span": "whole file"
+    },
+    {
+      "source_id": "development-levels",
+      "span": "whole file"
+    },
+    {
+      "source_id": "assignment-boundary",
+      "span": "whole file"
+    },
+    {
+      "source_id": "evaluator-sources",
+      "span": "whole file"
+    },
+    {
+      "source_id": "record-contract",
+      "span": "whole file"
+    },
+    {
+      "source_id": "general-writing",
+      "span": "whole file"
+    },
+    {
+      "source_id": "prototype-scoring",
+      "span": "whole file"
+    },
+    {
+      "source_id": "profile-policy",
+      "span": "whole file"
+    },
+    {
+      "source_id": "writing-rules",
+      "span": "whole file"
+    },
+    {
+      "source_id": "review-skeleton",
+      "span": "whole file"
+    },
+    {
+      "source_id": "P01-001-candidate-1",
+      "span": "whole file"
+    },
+    {
+      "source_id": "section-2-statements",
+      "span": "whole file"
+    },
+    {
+      "source_id": "section-1-statements",
+      "span": "whole file"
+    },
+    {
+      "source_id": "section-2-notes",
+      "span": "whole file"
+    },
+    {
+      "source_id": "section-2-annotations",
+      "span": "whole file"
+    },
+    {
+      "source_id": "terminology-model",
+      "span": "whole file"
+    },
+    {
+      "source_id": "terminology-wm",
+      "span": "whole file"
+    },
+    {
+      "source_id": "terminology-wording",
+      "span": "whole file"
+    },
+    {
+      "source_id": "results-2-3",
+      "span": "whole file"
+    },
+    {
+      "source_id": "results-2-4",
+      "span": "whole file"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "This review establishes preservation and general-writing satisfaction at statement level against the original and supplied manuscript context. Independent scientific correctness and verification of cited papers are outside the assigned scope; the verdict does not establish author acceptance or publication readiness."
+}

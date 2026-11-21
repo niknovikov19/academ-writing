@@ -1,0 +1,1 @@
+Evaluate the existing Section 2 statements using the general-writing and Discussion-structure profiles. Assess the current text at statement level against the applicable writing requirements. Use the supplied original and manuscript context to check scientific preservation. Return two separate reviews. Do not revise the manuscript.

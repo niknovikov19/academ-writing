@@ -42,6 +42,37 @@ class AssignmentChecks(unittest.TestCase):
     def save(self):
         self.path.write_text(json.dumps(self.record), encoding="utf-8")
 
+    def test_revision_targets_existing_work_candidate_without_overwriting_it(self):
+        self.record['record_version'] = '0.7'
+        self.record['folders']['workflow'] = '.'
+        del self.record['output']['mode']
+        self.record['target'] = {'folder': 'Work', 'title': 'Current candidate',
+                                 'path': 'candidate-v1.md', 'location': '# Section 2'}
+        candidate = self.root / 'task/candidate-v1.md'
+        original = b'# Section 2\n\nFirst candidate.\n'
+        candidate.write_bytes(original)
+        self.save()
+        assignment.process('build', self.path, self.root)
+        assignment.process('check', self.path, self.root)
+        self.assertIn('File (inside Work): `candidate-v1.md`',
+                      self.path.with_name('assignment.md').read_text(encoding='utf-8'))
+        (self.root / 'task/candidate.md').write_text('Revised candidate.\n', encoding='utf-8')
+        assignment.process('check-return', self.path, self.root)
+        self.assertEqual(candidate.read_bytes(), original)
+        self.record['output']['destination'] = 'candidate-v1.md'
+        with self.assertRaisesRegex(assignment.AssignmentError, 'overwrite'):
+            assignment.validate(self.record, self.root)
+        with self.assertRaisesRegex(assignment.AssignmentError, 'overwrite'):
+            assignment.validate(self.record, self.root, returned=True)
+        self.record['output']['destination'] = 'new.md'
+        self.record['target']['path'] = '../text.md'
+        with self.assertRaisesRegex(assignment.AssignmentError, 'traversal'):
+            assignment.validate(self.record, self.root)
+        self.record['target']['path'] = 'candidate-v1.md'
+        self.record['target']['folder'] = 'Workflow'
+        with self.assertRaisesRegex(assignment.AssignmentError, 'Materials or Work'):
+            assignment.validate(self.record, self.root)
+
     def test_external_materials_and_separate_workflow(self):
         project = self.root / 'paper-project'
         project.mkdir()

@@ -1,0 +1,1255 @@
+diff --git a/README.md b/README.md
+index a0b09eb..854e2eb 100644
+--- a/README.md
++++ b/README.md
+@@ -1,15 +1,17 @@
+ # Academic writing workflow
+ 
+-The workflow will support author requests through main-agent preparation, writing, evaluation, revision and author review. Preparation and reusable writer-facing instructions exist. Main-agent instructions now cover writer dispatch and result handling. Evaluator execution and the revision loop still need implementation. One live writer trial has run; no evaluator has run.
++The workflow will support author requests through main-agent preparation, writing, evaluation, revision and author review. Main-agent instructions cover preparation, writer dispatch/receipt and two parallel evaluator reviews. The approved evaluation profiles, scoring and receipt checks are implemented; the revision loop remains unimplemented. One live writer trial has run; no evaluator has run.
+ 
+ Current files:
+ 
+ | Location | Purpose |
+ | --- | --- |
+-| [instructions/](instructions/README.md) | Main-agent preparation, writer execution and shared writing instructions. |
++| [instructions/](instructions/README.md) | Main-agent procedure, writer/evaluator instructions and shared writing rules. |
++| [Evaluation profiles](instructions/evaluation/README.md) | General writing and Discussion structure; four criteria each, scored 0–2. |
+ | [templates/](templates/README.md) | Task, assignment, candidate and review contracts. |
+ | [tools/assignment.py](tools/assignment.py) | Generate/check assignments and check returned manuscript files. |
+ | [tools/records.py](tools/records.py) | UTF-8 JSON read/write helpers and saved task-marker checks. |
++| [tools/review.py](tools/review.py) | Review identity, coverage and score-consistency checks. |
+ | [materials/](materials/README.md) | Existing manuscript sources available for prototype work. |
+ | [tests/](tests/README.md) | Mechanical checks for assignment handling and task records. |
+ | [Corrected assessments](docs/stage-2-assessment-correction.md) | Current conclusion from the completed preparation trials. |
+@@ -20,6 +22,6 @@ Three plans govern development:
+ - [Minimal prototype](plans/minimal-prototype.md): implement and exercise the complete writing, evaluation and revision cycle.
+ - [Later work](plans/later-work.md): follow-ups that can wait.
+ 
+-The author approved a clarity-and-flow revision of the Section 2 statements as the [prototype task](plans/minimal-prototype.md#agreed-prototype-task). The [first live writer trial](tests/runs/W01-001/README.md) completed the handoff and exposed an encoding defect in a management record. The record-handling fix is implemented with UTF-8 helpers and saved task-marker checks; W01-001 remains unchanged as evidence. No live rerun has been performed. Evaluation scope and scoring remain for evaluator implementation.
++The author approved a clarity-and-flow revision of the Section 2 statements as the [prototype task](plans/minimal-prototype.md#agreed-prototype-task). The [first live writer trial](tests/runs/W01-001/README.md) completed the handoff and exposed an encoding defect in a management record. The record-handling fix is implemented with UTF-8 helpers and saved task-marker checks; W01-001 remains unchanged as evidence. The next authorized trial uses a fresh main agent, writer and two parallel evaluators on Sol 6.1 / medium: one writer pass and one review pair, with no revision loop. Scientific checks compare the revision with the original and supplied manuscript context. Independent citation verification is a separate, usually low-priority evaluation and is skipped here.
+ 
+ [_postpone/](./_postpone/README.md) contains useful deferred reference material. Do not update its contents with routine project progress. [_legacy/](./_legacy/README.md) contains previous runs, historical logs and superseded records. Do not read its contents during ordinary project work.
+diff --git a/_postpone/README.md b/_postpone/README.md
+index 6633857..f36ccc8 100644
+--- a/_postpone/README.md
++++ b/_postpone/README.md
+@@ -4,7 +4,7 @@ This directory holds useful reference material outside the current prototype's s
+ 
+ - `docs/`: the detailed main-agent specification, implementation plan and test plan.
+ - `project-understanding.md`: the earlier account of project goals and design decisions.
+-- `writing-guides/instructions/`: reusable writing rules, edge cases, paper architecture and DOCX guidance from the earlier workflow.
++- `writing-guides/instructions/`: remaining section guides, edge cases and DOCX guidance from the earlier workflow. The selected `writing-rules.md`, `paper-architecture.md` and `paper-architecture-discussion.md` moved to active `instructions/` for prototype evaluation; they are maintained there, not duplicated here.
+ - `writing-guides/writing_tips/`: local writing-guide PDFs, excluded from Git tracking.
+ 
+ Read a specific file only when the current task needs it. These files are reference snapshots, not current status reports or active task lists. Their contents are preserved, including earlier status claims and paths. The [relocation table](../_legacy/README.md#relocated-paths) explains where referenced files moved.
+diff --git a/_postpone/writing-guides/instructions/paper-architecture-discussion.md b/_postpone/writing-guides/instructions/paper-architecture-discussion.md
+deleted file mode 100644
+index f4d3cb7..0000000
+--- a/_postpone/writing-guides/instructions/paper-architecture-discussion.md
++++ /dev/null
+@@ -1,58 +0,0 @@
+-# Paper architecture — Discussion
+-
+-During candidate evaluation, immediately before applying this module, send this exact standalone progress line once for that evaluation phase:
+-
+-`PAPER-PART-CHECK: Discussion`
+-
+-## Function
+-
+-A Discussion develops the meaning, contribution, limits, and implications of the reported results. It should advance an argument rather than replay the Results or assemble a detached literature review.
+-
+-Treat this function as an independent acceptance criterion. A Discussion fails even when its sentences are accurate and polished if it reproduces the Results sequence, appends a reorderable list of literature facts, or describes a method without explaining what the resulting analysis means. Present results as evidence or premises for interpretation. Organize prior work by its role in that interpretation—such as direct precedent, mechanistic contrast, boundary condition, or broader implication—rather than by paper. If removing citations leaves only a fact inventory, the paragraph has not performed Discussion work.
+-
+-A Discussion normally performs several distinct jobs:
+-
+-- state the main conclusion without replaying the Results;
+-- explain the interpretation and mechanism supported by the findings;
+-- relate the contribution to prior work with exact similarities and differences;
+-- consider credible alternatives and limitations;
+-- explain implications at the appropriate scope;
+-- and end with the most defensible broader conclusion or next question.
+-
+-Order these jobs to serve the actual argument. The main conclusion often belongs early, but not every Discussion requires the same opening. Separate a limitation of the evidence from a limitation of the method, and separate both from an alternative interpretation.
+-
+-Keep speculation close to the evidence. One explicit inferential step is often enough; further steps require additional support or clear labeling. Address plausible criticisms that affect the conclusion, but do not turn the Discussion into a catalogue of every imaginable objection.
+-
+-Provide enough local explanation for non-specialist readers while preserving the distinctions experts need. Do not insert a literature tour that interrupts the interpretation being developed.
+-
+-## Development questions
+-
+-Use the questions relevant to the current unit:
+-
+-- What did we do or establish?
+-- Why is the result important for the paper's question?
+-- How does it relate to previous experimental and modeling work?
+-- What does the present work add beyond those studies?
+-- What are the evidential or methodological strengths and limitations?
+-- Which broader implications follow, and which remain speculative?
+-
+-These questions identify functions, not mandatory paragraph slots. Several may be answered within one paragraph, or one may require several paragraphs, provided that each paragraph still advances one main logical step.
+-
+-Across a Discussion paragraph or paragraph sequence, make the route from result to meaning visible: establish the relevant finding or premise, explain its interpretation or importance, position that interpretation relative to the most relevant prior work, and state what follows for the larger argument. These functions may be distributed flexibly, but clean sentences or explicit C-C-C labels do not compensate when the interpretive route is absent.
+-
+-## Claim ownership and strength
+-
+-Make visible who performed an action, what system exhibited a behavior, and whose interpretation is being presented.
+-
+-- Use first-person constructions such as `we found`, `we showed`, or `we demonstrate in the model` when the authors' contribution is the topic and the verb matches the evidence.
+-- Use the model, circuit, activity, or analysis as the subject when describing behavior or operations that entity can literally exhibit or perform.
+-- Identify previous experimental or modeling studies as the source of prior findings, proposals, or interpretations.
+-- Use `we suggest`, `we interpret`, or an equivalent construction for the authors' interpretation when it is not a direct result.
+-- Reserve `prove` for an actual mathematical or logical proof.
+-- Do not use `obvious` or `well-known` as substitutes for establishing or supporting a premise.
+-
+-These are defaults, not a ban on constructions such as `the analysis shows` or on every non-first-person sentence. The governing requirements are accurate agency, evidence-matched strength, and a clear distinction among present findings, prior findings, and the authors' interpretation.
+-
+-## Paragraph conclusions
+-
+-A Discussion paragraph should ideally conclude by connecting its local result, comparison, or qualification to the larger Discussion argument. The conclusion need not mechanically preview the next paragraph or repeat the opening. It may instead establish the premise or interpretive state that the next unit requires.
+diff --git a/_postpone/writing-guides/instructions/paper-architecture.md b/_postpone/writing-guides/instructions/paper-architecture.md
+deleted file mode 100644
+index dd46727..0000000
+--- a/_postpone/writing-guides/instructions/paper-architecture.md
++++ /dev/null
+@@ -1,114 +0,0 @@
+-# Paper architecture — core
+-
+-## 1. How to use this reference
+-
+-This file defines the general rhetorical jobs of papers and their components. It supplies functional defaults, not rigid templates. Scientific meaning and the actual needs of the argument take precedence over a familiar shape.
+-
+-Interpret recommendations as one of four types:
+-
+-- **Invariant:** a condition that must hold, such as evidence supporting the stated claim.
+-- **Default:** the normal starting structure, used unless the material gives a reason to differ.
+-- **Triggered procedure:** a method used when a specified problem occurs.
+-- **Optional technique:** a planning aid, not an acceptance criterion.
+-
+-Do not convert defaults such as C-C-C, one contribution, or one result per figure into numerical rules.
+-
+-## 2. The document-level contract
+-
+-A scientific paper makes an argument about the meaning of its results. A proposal makes an argument that a defined goal is important, feasible, and worth pursuing. Maintain the best current one-sentence formulation of that central contribution or goal.
+-
+-The central statement should be:
+-
+-- accurate enough to survive comparison with the evidence or aims;
+-- comprehensive enough to organize the main parts;
+-- specific enough to guide inclusion and order;
+-- direct enough to be remembered;
+-- and no stronger than the evidence permits.
+-
+-Treat it as provisional while the argument is developing. Lower-level work may reveal a need to revise it; follow the workflow's scope and authority rules before changing an accepted plan. A paper may contain several linked contributions, but their relation must be explicit; do not force unrelated results under a falsely singular slogan.
+-
+-Every major unit should help establish the central contribution. Material can be scientifically correct and still be structurally unnecessary.
+-
+-## 3. Contracts at each unit
+-
+-### Paper
+-
+-Organizes the problem, evidence, and interpretation so that the reader can understand and assess the central contribution.
+-
+-### Section
+-
+-Performs one recognizable part of the document-level argument. Its internal sequence should prepare the state needed by the next section.
+-
+-### Subsection
+-
+-Develops one coherent part of the section argument. Its scope should justify a distinct heading and its conclusion should contribute visibly to the section's progression.
+-
+-### Paragraph
+-
+-Advances one logical step. Its sentences may perform different functions, but those functions must converge on one paragraph job. For grouping, splitting, or combining paragraphs, use the workflow's “From broad outline to paragraph-grouped bullets” procedure.
+-
+-### Statement
+-
+-Performs an identifiable function within a particular paragraph's argument: context, premise, claim, evidence, interpretation, qualification, contrast, consequence, bridge, or conclusion. Its content and position must serve the paragraph's job and connect logically to neighboring statements. Evaluate these relationships together, not just the statement's isolated accuracy.
+-
+-### Sentence
+-
+-Expresses one or more statements in a form that preserves their meaning and hierarchy and places the intended topic and action or relation in visible grammatical positions.
+-
+-### Figure or table
+-
+-Makes the evidence for one communicative result or a tightly related result set interpretable. Its design, title, caption, and position must support the narrative rather than merely store data.
+-
+-## 4. Multiscale C-C-C
+-
+-Use the workflow's `LOW-LEVEL-STRUCTURE-CHECK` message when evaluating these functions.
+-
+-Context → content → conclusion is a useful default at paper, section, paragraph, and some sentence-sequence levels:
+-
+-- **Context:** gives the reader the established information and question needed to interpret what follows.
+-- **Content:** presents the approach, reasoning, evidence, or new information.
+-- **Conclusion:** states what follows and why it matters at the current scale.
+-
+-At paragraph level, establish this progression when formulating statements; do not defer it to prose drafting. Each statement must contribute to the paragraph's development.
+-
+-Use the pattern functionally. Do not force three visibly separate parts, repeat a conclusion that is already unmistakable, or add generic context merely to complete the pattern. A conclusion may also prepare the next unit, but it should not become a mechanical preview.
+-
+-At every scale, evaluate the unit against the function of the level above and the logical adequacy of the level below.
+-
+-## 5. Architectural evaluation
+-
+-For any plan or draft, ask the questions relevant to its scope and working form:
+-
+-- What is the current central contribution or goal?
+-- What job does this unit perform in establishing it?
+-- What does the reader know at the start of the unit?
+-- What new state should the reader reach at the end?
+-- Are the necessary premises and evidence present?
+-- Does each paragraph perform one main logical step?
+-- Do adjacent units build rather than repeat, compete, or zig-zag?
+-- Does the conclusion match the question and evidence?
+-- Are figures and tables integrated into the same argumentative sequence?
+-- Could any material be removed without weakening the argument? If so, why is it present?
+-
+-Content bullets need enough substance to support the intended argument, not final narrative order. Statements and prose must express that argument in sequence. If a draft's structure is unclear, use the workflow's diagnosis procedure before polishing sentences.
+-
+-## 6. High-leverage components
+-
+-For a full paper, prioritize the central contribution, title, abstract, figures, and section sequence. These components shape the reader's first and often strongest model of the work. Revisit them after the body stabilizes so that they describe the same argument at different resolutions.
+-
+-## 7. Section-specific modules
+-
+-Load only the modules relevant to the current academic-writing task, in addition to this core file:
+-
+-- `instructions/paper-architecture-introduction.md` for Introductions and rationale;
+-- `instructions/paper-architecture-results.md` for Results, figures, tables, and Results captions;
+-- `instructions/paper-architecture-discussion.md` for Discussions;
+-- `instructions/paper-architecture-methods.md` for Methods;
+-- `instructions/paper-architecture-summaries.md` for abstracts, titles, section summaries, and conclusions;
+-- `instructions/paper-architecture-proposals.md` for proposals and specific aims.
+-
+-Load more than one module when the task coordinates several paper components. A task that evaluates only general organization may require the core file alone.
+-
+-## 8. Conceptual basis
+-
+-This architecture synthesizes the supplied writing guides on getting started, displaying data, explaining rationale, putting results in context, summarizing, organization within sections, and sentence clarity, together with Mensh and Kording's multiscale account of scientific-paper structure. The procedures here adapt those recommendations to a bidirectional workflow rather than treating them as fixed templates.
+diff --git a/_postpone/writing-guides/instructions/writing-rules.md b/_postpone/writing-guides/instructions/writing-rules.md
+deleted file mode 100644
+index 995054e..0000000
+--- a/_postpone/writing-guides/instructions/writing-rules.md
++++ /dev/null
+@@ -1,103 +0,0 @@
+-# Academic-writing rules
+-
+-## 1. Scope and priorities
+-
+-This file defines acceptance criteria for scientific meaning, expression, and local coherence. `writing-workflow.md` governs development, structural revision, source verification, and evaluation. `paper-architecture.md` defines rhetorical functions, including paragraph-level C-C-C and statements' roles within an argument.
+-
+-Preserve, in order: scientific accuracy and evidence; rhetorical function and logic; unambiguous grammar and established terminology; clarity and concision; rhythm and elegance. A lower-priority improvement must not damage a higher-priority property.
+-
+-Meaning requirements apply to all working forms. Statements already require deliberate grammatical construction and coherent connections; do not defer these to prose polishing. Bullets may remain incomplete and unordered, but their intended content and qualifications must be clear. Apply semantic and grammatical checks to headings, labels, captions, and outline summaries as well; brevity does not excuse ambiguity.
+-
+-Use the workflow's `STYLE-CHECK` message when evaluating grammatical construction, terminology, and style. Use `writing-edge-cases.md` as a regression check for recurring failures that ordinary rule checking may miss.
+-
+-## 2. Scientific meaning
+-
+-### 2.1 Evidence, modality, and attribution
+-
+-Distinguish demonstrated results, interpretations, hypotheses, possibilities, capabilities, and proof. Make clear whether a claim concerns the present work, prior work, or the authors' interpretation whenever context does not already establish this.
+-
+-- State established results directly.
+-- Use `suggests`, `is consistent with`, or equivalent language for supported but non-unique inferences.
+-- Use `may` or `could` for possibilities and `can` for adequately established capability or general possibility; choose by meaning.
+-- Resolve ambiguous negatives such as `may not` when they could mean possible failure, impossibility, or lack of permission.
+-
+-Match causal strength to the evidence. Do not promote association or a contributing factor to a demonstrated mechanism or sole cause, absence of evidence to proof of absence, or difference to superiority. Avoid reflexive hedging: prefer a confident claim at the supported scope to several hedges around an unsupported generalization.
+-
+-### 2.2 Scope and comparisons
+-
+-Make the relevant system, condition, quantity, and comparison recoverable. Distinguish a result for the present model or implementation from a claim about a class of methods or biological systems. Generalization requires support; a conditional limitation must remain conditional. Temporal wording must not imply an unsupported sequence or history.
+-
+-Specify the baseline and dimension for comparisons such as `higher`, `closer`, `different`, or `same` when more than one reading is plausible. Compare appropriate entities and quantities, and name the exact relation: support, difference, extension, or another justified relation. State direction and magnitude when supported and relevant.
+-
+-### 2.3 Literature comparisons
+-
+-Identify the exact commonality and difference between the present and prior work. Distinguish what a study demonstrated, how the present work relates to it, and what inference follows. Do not exaggerate novelty, similarity, or superiority.
+-
+-Integrate references into the claims they support. Include the methodological context needed to understand the comparison; a citation alone does not provide that context. Avoid detached study summaries whose relevance is unstated. Follow the workflow for source checks, bullet source links, and in-text citations.
+-
+-## 3. Statement and sentence construction
+-
+-### 3.1 Choose the subject–verb–qualifier structure
+-
+-Apply this requirement during statement formulation as well as prose drafting. Deliberately choose:
+-
+-- **Subject:** identifies the intended topic and assigns actions or properties to the appropriate entity.
+-- **Main verb:** expresses the principal action or relation, with modality matched to the evidence.
+-- **Qualifiers:** preserve necessary conditions, scope, timing, and limits of the claim, with unambiguous attachment.
+-
+-Choose these together so the grammatical structure expresses the intended point and serves its argumentative role. Keep the subject reasonably close to the verb. Passive voice and forms of `be` remain appropriate when they preserve the intended topic and information structure.
+-
+-### 3.2 Preserve emphasis and grammatical relations
+-
+-Put the principal claim in the main clause. Use subordinate clauses for background, conditions, qualifications, or genuinely secondary content. Grammatical emphasis should reflect conceptual importance.
+-
+-Check each action's actor and each modifier's target. Revise plausible readings that assign a property or action to the wrong entity, even if an expert could repair the meaning. Keep defining qualifiers close to their referents; resolve dangling modifiers, ambiguous relative clauses, and noun phrases with unclear internal relations. Headings must also support the intended reading without relying on later text to repair it.
+-
+-### 3.3 Parallelism and sentence load
+-
+-Use parallel syntax for parallel conceptual functions. Repeat enough structure in coordinated definitions to prevent one definition from absorbing part of another; use separate sentences when needed.
+-
+-A sentence may express several related statements when their hierarchy is clear. Split it when independent claims, contrasts, or qualifications compete for emphasis; combine short sentences when fragmentation obscures their logical relation. Sentence length alone is not a quality criterion.
+-
+-## 4. Information flow and connections
+-
+-### 4.1 Establish what the reader needs
+-
+-As a default, connect to information already active and place important new information where it receives emphasis. A new concept may be the subject if the sentence introduces it clearly. Do not presuppose an explanation that has not been supplied.
+-
+-Provide the context needed to interpret a claim before requiring the reader to retain its details. Minimize unresolved threads. Introduce an abstract label only when it has a clear meaning and helps the argument; do not invent one merely to bridge topics.
+-
+-### 4.2 Express the actual logical relation
+-
+-Make relations among statements recoverable from their content and arrangement. Preserve the supported links in premise → consequence → implication. A connector cannot supply a missing premise or repair misplaced content; use the workflow's structural diagnosis when needed.
+-
+-- `Therefore` and `thus` require a supported inference.
+-- `However` and `but` require a real contrast, qualification, or violated expectation.
+-- `Instead` requires identifiable alternatives and substitution or opposition.
+-- `Also`, `similarly`, and `another` require a recoverable basis of addition, similarity, or grouping. Name it when distant or unclear.
+-
+-Check what coordination implies: `and` can suggest grouping, sequence, simultaneity, or causality. Use a more exact relation or separate sentences if that implication is unsupported. Add connectors only when they clarify the intended relation. If a connector refers to a larger passage, make its scope clear.
+-
+-### 4.3 Resolve references and negation
+-
+-Pronouns, demonstratives, and backward references need unambiguous, readily recoverable antecedents. Replace `this result` or similar wording with a specific noun phrase when several referents are plausible or the intended referent is a relation between findings.
+-
+-Use negative constructions for actual absences, exclusions, contrasts, or corrections. When argumentative negation rejects an alternative, make that alternative understandable from context or state the positive relation directly. Reporting a new absence does not require a previously stated expectation. Ensure that negation and modal words have clear scope.
+-
+-## 5. Terminology and economy
+-
+-### 5.1 Stable terms and useful repetition
+-
+-Use established terminology consistently. A near-synonym may imply a scientific distinction; change a term only for a conceptual reason and explain the relation. Introduce new labels only when their boundaries and purpose are clear.
+-
+-Retain repetition that preserves technical identity, connects ideas, supports parallelism, or lets an opening frame a question that a conclusion answers. Remove repetition that adds no function, empty repeated sentence frames, and distracting echoes. Prefer deletion or restructuring to decorative synonyms.
+-
+-### 5.2 Directness and concision
+-
+-Use the simplest wording that preserves the scientific relation. Prefer concrete verbs to nominalizations that obscure actions; retain useful technical nouns and abstractions. Expand noun stacks or overloaded prepositional phrases when their relations or qualifier scope are unclear.
+-
+-Remove empty framing, generic claims of importance, redundant qualifiers, and details already established. Preserve necessary premises, contrasts, qualifications, and causal links. Compression is unsuccessful if the reader must reconstruct the intended meaning.
+-
+-### 5.3 Rhythm
+-
+-After meaning and logic are sound, check for abrupt fragments, monotonous syntax, awkward echoes, crowded auxiliaries, and distracting shifts of grammatical focus. Improve rhythm without changing an exact term, claim strength, or intended emphasis.
+diff --git a/instructions/README.md b/instructions/README.md
+index d9d983b..db5ad3e 100644
+--- a/instructions/README.md
++++ b/instructions/README.md
+@@ -1,6 +1,6 @@
+-# Main-agent instructions, version 1.0
++# Workflow instructions, version 1.1
+ 
+-Invoke explicitly for manuscript preparation or authorized writer execution. Developing this repository does not invoke manuscript work. No automatic repository-wide routing is active.
++Invoke explicitly for manuscript preparation, authorized writer execution or configured evaluation. Developing this repository does not invoke manuscript work. No automatic repository-wide routing is active.
+ 
+ Start with [main-agent.md](main-agent.md), the author's request, relevant dialogue/current task state, and the manuscript workspace location. The main agent reads [development-levels](development-levels.md) and [context-and-sources](context-and-sources.md). Do not load design/interview history as routine manuscript context.
+ 
+@@ -11,8 +11,10 @@ Every writer assignment links these shared modules in full:
+ - [Writer receipt/context obligations](writer-receipt.md), version 0.4.
+ - Writing core: [scientific meaning](writing/meaning.md), [argument flow](writing/flow.md), and [expression](writing/expression.md), version 0.2.
+ 
+-The three writing units adapt the reusable substance of `_postpone/writing-guides/instructions/writing-rules.md`; archived workflow commands and manuscript-specific corrections are not imported. This initial core is reviewable through upcoming trials, not an approved evaluation inventory. Link applicable additions separately. Shared instructions remain at their shared paths: do not extract, paraphrase, or copy them into task-local guidance.
++The three writing units adapt the reusable substance of [academic-writing rules](writing-rules.md); archived workflow commands and manuscript-specific corrections are not imported. These existing writer links remain unchanged. Link applicable additions separately. Shared instructions remain at their shared paths: do not extract, paraphrase or copy them into task-local guidance.
+ 
+-Use [record contracts](../templates/README.md). The writer receives the generated brief and shared references; context/source/decision records remain management-only. Format 0.6 declares Materials (existing manuscript project, possibly external), Workflow (reusable instructions/templates/tools, possibly external) and Work (generated task folder). References are relative to their named root; common instructions use Workflow and manuscript files use Materials. Tools stay outside writer reading. Keep generated records and writer return files inside the working workspace and reference external sources in place. Writer assignments contain no final-placement mode: the main agent preserves the original and handles final placement according to the request. The main-agent procedure now supports dispatch and receipt of a writer result; evaluation and final placement remain later work. Management bindings may use absolute paths for external sources. Format 0.4 remains supported for earlier evidence.
++For evaluation, use [evaluator.md](evaluator.md) and the two approved [prototype profiles](evaluation/README.md): general writing and Discussion structure. The profiles use the fuller academic-writing rules, [architecture core](paper-architecture.md) and [Discussion guidance](paper-architecture-discussion.md), restored from deferred reference material. They score four criteria each on the shared 0–2 scale and run independently against the same fixed candidate. This subset is not a complete evaluation inventory. Main-agent sections 8–10 govern parallel dispatch and receipt; the revision loop remains later work. No live evaluator has run.
++
++Use [record contracts](../templates/README.md). The writer receives the generated brief and shared references; context/source/decision records remain management-only. Format 0.6 declares Materials (existing manuscript project, possibly external), Workflow (reusable instructions/templates/tools, possibly external) and Work (generated task folder). References are relative to their named root; common instructions use Workflow and manuscript files use Materials. Tools stay outside writer reading. Keep generated records and writer return files inside the working workspace and reference external sources in place. Writer assignments contain no final-placement mode: the main agent preserves the original and handles final placement according to the request. The main-agent procedure supports writer and evaluator dispatch/receipt; automatic revision and final placement remain later work. Management bindings may use absolute paths for external sources. Format 0.4 remains supported for earlier evidence.
+ 
+ Management JSON updates use the explicit UTF-8 helpers in Workflow/tools/records.py. The main agent checks saved task markers after updates, before writer dispatch and before accepting a return. Tools remain outside writer reading.
+diff --git a/instructions/main-agent.md b/instructions/main-agent.md
+index 42183d6..86ea623 100644
+--- a/instructions/main-agent.md
++++ b/instructions/main-agent.md
+@@ -1,8 +1,8 @@
+-# Main agent: preparation and writer execution, version 1.0
++# Main agent: preparation, writing and evaluation, version 1.1
+ 
+ Use this procedure when explicitly invoked to prepare or execute an academic-writing task. Repository development does not itself invoke manuscript work. Read [development-levels](development-levels.md) and [context-and-sources](context-and-sources.md). Use the [record contracts](../templates/README.md) for field meanings; do not load design documents, interview history, or archived procedures as routine task context.
+ 
+-You manage the request. Writers and evaluators perform manuscript writing and substantive evaluation. Preparation-only requests stop after section 4. For an authorized writing request, continue through sections 5-7 to dispatch one writer and receive its result. Substantive evaluation, automatic revision/reset loops and final manuscript placement remain outside this implementation step. Do not rewrite the manuscript yourself or present an unevaluated candidate as a completed workflow.
++You manage the request. Writers and evaluators perform manuscript writing and substantive evaluation. Preparation-only requests stop after section 4. For authorized writing, sections 5-7 cover one writer dispatch and receipt. Sections 8-10 cover a separately authorized evaluation when a configured profile is available. Evaluation-only requests skip writer dispatch. Automatic revision/reset loops and final manuscript placement remain outside this implementation step. Do not rewrite the manuscript or perform its substantive evaluation yourself. Do not present an unevaluated candidate as a completed workflow.
+ 
+ ## Record encoding and saved task checks
+ 
+@@ -108,4 +108,56 @@ Preserve consulted-source references and consequential additions/gaps in the man
+ 
+ After receipt passes, populate the existing [candidate template](../templates/candidate.json) as a new, immutable record: a new candidate ID, this task ID, `origin: writer_output`, the prior input/current candidate as `parent_candidate_id`, the target source ID, the workspace-relative returned-file path, its canonical digest, and the assigned output level and view. Set `author_status: unreviewed`. Record factual substantive changes and unresolved limitations without turning them into a quality verdict. Preserve the input candidate and earlier records. Do not alter the returned file after binding its digest.
+ 
+-Set `progress.candidate_id` to the new binding, retain the writer identifier, and use task status `awaiting evaluation`. After saving the task update, run the saved task check again. Report receipt passed only if that persisted task is valid. Record both the task-marker and return-file check commands/results, remaining gaps and next action. Initial drafting does not increment `revisions`; no evaluation has occurred, so leave review counters and evaluation status unchanged. Return links to the candidate and the management execution record, explaining that the text is unevaluated. Stop before evaluator dispatch, automatic revision or final placement. Keep the source manuscript and its recovery snapshot intact.
++Set `progress.candidate_id` to the new binding, retain the writer identifier, and use task status `awaiting evaluation`. After saving the task update, run the saved task check again. Report receipt passed only if that persisted task is valid. Record both the task-marker and return-file check commands/results, remaining gaps and next action. Initial drafting does not increment `revisions`; no evaluation has occurred, so leave review counters and evaluation status unchanged. Return links to the candidate and management execution record, explaining that the text is unevaluated. Continue below only when evaluation is authorized and a configured profile is available; otherwise stop. Keep the source manuscript and its recovery snapshot intact. Do not start automatic revision or final placement.
++
++## 8. Prepare an evaluation
++
++Use the existing fixed candidate and the author request. Select an existing evaluation profile explicitly configured for this task; do not invent questions, score definitions or thresholds during a run. Missing criteria or a consequential uncertainty about evaluation scope require resolution before dispatch. Record the profile ID, version, path and canonical digest in `evaluation.profile_refs`. Evaluation compares the candidate with the designated original where preservation is required; it does not treat an old grade as evidence.
++
++For the approved prototype, configure both [general writing](evaluation/general-writing.json) and [Discussion structure](evaluation/discussion-structure.json), using their shared [scale](evaluation/scoring.json) and [profile policy](evaluation/README.md). Both reviews assess the same fixed candidate under the same author request, development level and relevant directions. Give each profile its own context, assignment, evaluator and unused review path. Register the candidate as a source under its candidate ID. Pin the selected profile and scoring files in each context's guidance_refs under their own IDs, alongside their complete instruction dependencies. Include all permitted guidance as well as manuscript sources in reading.allowed_sources. Permission spans are explicit strings, with `whole file` for unrestricted file access.
++
++State the scientific evidence scope explicitly in the assignment. Whether the trial checks preservation against the original/context or additionally verifies primary literature remains a task setup choice to settle before live dispatch; profile selection does not silently decide it.
++
++Prepare a concise [evaluator assignment](../templates/evaluator-assignment.md) and a separate context record with `role: evaluator`, the fixed candidate ID and `reading.mode: listed`. Link [evaluator.md](evaluator.md), development levels, assignment boundaries, evaluator source boundaries, the review contract, the selected profile and its complete writing units. List these as permitted guidance. Register the candidate, original comparison and necessary manuscript context individually, with exact permitted spans or whole-file access. Record their canonical digests and source IDs in the context/source manifest. The original comparison is an explicitly permitted assessment source; its use does not authorize modifying it.
++
++Give the evaluator the exact author request and relevant subsequent directions, with origins. Do not pass writer rationale, previous verdicts, test controls, management history or personal writing guidance as default context. Relevance and sufficiency govern selection, not the writer's entire read list. Sources consulted by the writer are not automatically evaluator sources. A profile that requires unavailable evidence is not ready for a complete assessment; resolve the gap or obtain an explicit narrower scope without misrepresenting what that scope can establish.
++
++Keep shared rules and manuscript context at their shared paths. Declare named roots and use straightforward paths, as for the writer; no parent-directory navigation. Keep the manifest, digests and dispatch checks management-only. Supply the review identity fields and a separate unused review-file destination. These are review output bindings, not manuscript-editing instructions. Do not use the writer generator for evaluator assignments.
++
++## 9. Dispatch and handle questions
++
++Run the saved task check and recheck candidate, original, assignment, profile and allowed-source identities. Retain those identities and the exact allowed set with the launch in [evaluation-execution.md](../templates/evaluation-execution.md). A changed candidate or profile requires reconciliation before dispatch. An old trial with invalid management records cannot be resumed as a valid task: preserve it and prepare a separate evaluation-only task against its identity-checked manuscript when that assessment is authorized. Do not repair archived evidence silently.
++
++Prepare and precheck both profile assignments before launching either. Start two fresh evaluators in parallel, without the main conversation, writer conversation or each other's assignments/results. Start the second without waiting for the first review. Supply each its own assignment path and working workspace. Record actual worker IDs/settings, including any unavailable information. Provide the evaluator ID needed for its return in a focused follow-up if it was unavailable at launch. If parallel execution is unavailable, report that limitation rather than claim the parallel trial ran. Use this launch form for each:
++
++> Act as the evaluator for the assignment at <absolute assignment path>. Your working workspace is <absolute workspace path>. Follow the linked evaluator instructions and selected profile. Read only listed sources and permitted spans; request additions through the main agent. Return the separate review as assigned. Do not edit manuscript files.
++
++Save task status `evaluating`, evaluation status `in_progress`, the new context ID and next action; check the saved task. Do not increment the review round merely for launch. Use the same evaluator for source questions and receipt corrections within this assessment; do not silently duplicate or restart it.
++
++The main agent alone saves shared task/candidate state; evaluators write only their separate review files. Keep the candidate fixed while either review is pending. A blocker in one review must be reported promptly and must prevent a complete round verdict; retain independent work already returned by the other evaluator. No revision begins while a review or consequential conflict remains unresolved.
++
++Resolve routine retrieval yourself. Any additional permitted source or changed premise requires a new retained context version and explicit follow-up to the evaluator. Record the exact message and basis; do not replay old history. Present consequential scientific disagreements and choices about author intent to the author and wait. Missing evidence must not be converted into a pass. If evidence cannot be supplied, retain an incomplete review and the affected criteria. Preserve interruptions and failures without promoting partial results.
++
++## 10. Receive and record the evaluation
++
++Wait for the actual completion response and separate UTF-8 review file. Check it against the [review contract](../templates/README.md#review), the dispatched profile and the fixed inputs. Verify task, candidate ID/digest, context, profile version and evaluator identity. Recheck dispatched assignment/profile/source identities and the candidate digest. A changed input or mismatched binding prevents recording a valid review of the dispatched candidate.
++
++For each return, run the read-only command below, substituting the actual profile and dispatch bindings. Pin the context digest at dispatch and compare it separately; checking against a changed context cannot prove the original allowed set was retained.
++
++```powershell
++python <Workflow>/tools/review.py <review.json> --candidate <candidate.json> --profile <profile.json> --context <context.json> --workspace <workspace> --evaluator <actual-worker-id>
++```
++
++The command checks identity-bound local UTF-8 inputs, complete criterion coverage, allowed reported source spans, score/finding consistency and disposition. It does not assess the quality of reasons, actual source access, author authority or scientific correctness. For this prototype it supports the agreed 0–2 scale only. Remote evidence must be supplied as a pinned local passage with provenance before receipt can check it.
++
++Check that each selected criterion appears exactly once in assessed, inapplicable or not-assessed coverage. Every assessed criterion needs one profile-valid score and a substantive rationale. Every other criterion needs a reason and no score. Every repair finding needs a candidate location, governing criterion, explanation/support and a repair purpose or author question. Check referenced finding/source IDs, actual consulted spans and explicit unavailable evidence. Verify that the disposition follows the profile and evaluator procedure. A mechanical receipt check does not prove the substantive judgment correct.
++
++Ask the same evaluator to correct missing fields or inconsistent scoring/disposition, without supplying a preferred grade. Preserve the first return; use a new output path for a corrected review. If the report remains unusable, retain it as failed receipt with the candidate unchanged. Do not invent scores or rewrite findings yourself.
++
++After each valid receipt, record that immutable review's path/digest, disposition and unresolved issues. Keep the round pending until both returns have passed receipt or the remaining work is explicitly blocked; a single satisfactory profile does not pass the pair. After both usable reviews are received, increment `progress.review_round` once for the pair, including usable explicitly incomplete reviews. Receipt corrections do not create extra rounds. Failed receipt alone does not count as a completed round.
++
++Record the pair as `satisfactory` only when both profiles are satisfactory. If either review has missing evidence or an execution failure, use evaluation status `incomplete`; otherwise use `repair_needed` when either profile needs repair. A consequential scientific disagreement instead requires `waiting for author` and an explicit question, never a silently selected interpretation. Preserve both reports and cross-reference duplicate findings without erasing their independent judgments. Do not average scores or let one profile compensate for the other.
++
++Use task status `review received` for a received pair, or the appropriate waiting status for unresolved blockers. Save the next action and affected unresolved issues, then run the saved task check. Keep the candidate ID, author status, writer identity, revisions and writer-reset counters unchanged. A `satisfactory` pair is not author acceptance.
++
++Return the review link and a concise account of the findings, limits and next required action. Stop before automatic revision or final placement. The main agent must not resolve a scientific disagreement by selecting the preferred evaluator opinion.
+diff --git a/plans/minimal-prototype.md b/plans/minimal-prototype.md
+index 45b041a..b07d046 100644
+--- a/plans/minimal-prototype.md
++++ b/plans/minimal-prototype.md
+@@ -1,12 +1,12 @@
+ # Complete minimal prototype
+ 
+-[Assessment correction and cleanup](next-steps.md) are complete. Main-agent preparation and reusable writer-facing instructions exist. Main-agent instructions and the assignment utility now support writer dispatch and receipt. Evaluator execution and the revision loop remain unimplemented. One live writer trial has run; no evaluator has run.
++[Assessment correction and cleanup](next-steps.md) are complete. Main-agent instructions support preparation, writer dispatch/receipt and parallel evaluator dispatch/receipt. The two approved evaluation profiles and scoring are implemented; the revision loop remains unimplemented. One live writer trial has run; no evaluator has run.
+ 
+-1. **Choose the task and writing criteria.** Select one real passage, one development level and an explicit author request. Choose applicable units from the existing structured writing instructions: scientific meaning, argument flow and expression. Use the selected writing rules for the writer; define evaluation questions and scoring when implementing the evaluator.
++1. **Choose the task and writing criteria: selected.** The agreed task is below. Existing writer-facing rules remain in use. The author selected two evaluator sets: detailed general writing rules, and architecture core plus Discussion guidance. Each has four criteria, scored separately: 0 substantial repair, 1 local repair, 2 satisfactory; missing required evidence is unassessed. There is no average or compensation between criteria or profiles.
+ 
+ 2. **Implement writer execution: implemented; first live trial complete.** Inspect and reuse the existing writer-facing instructions, assignment and return requirements. Identify concrete gaps before proposing additions. Extend the main agent to dispatch the writer with the assignment and linked materials, handle consequential problems, and receive and record the candidate. Ask the author only about consequential unresolved design choices; individual test settings are separate. Implemented in [main-agent.md](../instructions/main-agent.md), [execution.md](../templates/execution.md) and the assignment utility's `check-return` command. Mechanical checks cover assignment/return handling and UTF-8 task-record updates. [W01-001](../tests/runs/W01-001/README.md) exercised live dispatch and writing; its saved task anchor was corrupted by default-encoding record reads. The subsequent fix adds UTF-8 JSON helpers and saved task-marker checks. All 27 mechanical checks pass, including preserved Unicode through status updates and rejection of corrupted markers. The new read-only check also rejects W01-001's original defect. The original run remains unchanged; the fixed procedure has not been tried in another live run.
+ 
+-3. **Implement the evaluator.** Define evaluation questions and score meanings for the selected writing rules, then define the evaluator's instructions, permitted sources and review format. Extend the main agent to submit a fixed candidate and the selected criteria. The evaluator returns scores, concrete findings and evidence gaps. Reuse the existing review template where suitable.
++3. **Implement the evaluator: implemented; live trial authorized.** [Profiles and scoring](../instructions/evaluation/README.md), [evaluator instructions](../instructions/evaluator.md), version 0.2 review contract and main-agent sections 8–10 define two independent parallel reviews against the same fixed candidate. The receipt utility checks identity, coverage and score/finding consistency; it does not grade writing quality. The author requested a fresh main agent, writer and two parallel evaluators, all Sol 6.1 / medium, for one writer pass followed by one review pair and no loops. Scientific checks compare with the original and supplied manuscript context; independent citation verification is a separate, usually low-priority evaluation and is skipped. Preserve W01-001. Assess direct outputs and saved reviews against the supplied request, rules and scoring.
+ 
+ 4. **Implement the revision loop.** The main agent sends actionable findings to the same writer. A fresh evaluator assesses the revised candidate. Define when the main agent returns the result to the author. The main agent presents consequential disagreements to the author and waits for a decision.
+ 
+@@ -20,4 +20,4 @@ The author approved this request:
+ 
+ > Revise the Section 2 statements for clarity and logical flow. Preserve scientific claims, qualifications and paragraph grouping. Keep the text at statement level. Return a separate candidate.
+ 
+-Input: [Section 2 statements](../materials/paper-project-v1/project/manuscript/documents/statements/section-2.md). This request defines the prototype exercise, not the reusable writer role. Writer execution now uses the existing shared instructions plus the main-agent dispatch/receipt procedure and return-file check. The first live trial exercised it; the author reviewed the result positively. This does not register formal manuscript acceptance or a scientific evaluation. Evaluation scope, scoring and loop stopping rules will be addressed at their implementation steps. The earlier interview questions about scientific verification and statement rearrangement have no agreed answers and establish no new policy.
++Input: [Section 2 statements](../materials/paper-project-v1/project/manuscript/documents/statements/section-2.md). This request defines the prototype exercise, not the reusable writer role. Writer execution uses the existing shared instructions plus the main-agent dispatch/receipt procedure and return-file check. The first live trial exercised it; the author reviewed the result positively. This does not register formal manuscript acceptance or a scientific evaluation. The two evaluation sets, 0–2 scoring and comparison-only scientific scope for the first parallel trial are agreed. Revision-loop stopping rules remain to be settled. The earlier unanswered interview questions establish no additional policy.
+diff --git a/templates/README.md b/templates/README.md
+index 206388a..b8aab55 100644
+--- a/templates/README.md
++++ b/templates/README.md
+@@ -2,7 +2,7 @@
+ 
+ These JSON skeletons define the initial task, context, candidate, and review records. They are data contracts, not executable orchestration. The record version is independent of later operational-configuration versions.
+ 
+-All keys shown are part of the contract. `null` means not yet set or unavailable; it never means approved, passed, or unlimited. Empty review arrays are not a completed evaluation. Templates are intentionally incomplete and must not be used as live completed records. Preparation supplies task/input-candidate records and a structured writer assignment with a generated brief. Main-agent instructions also cover writer dispatch and receipt; mechanical checks and live evidence remain distinct. Populated review records remain later work.
++All keys shown are part of the contract. `null` means not yet set or unavailable; it never means approved, passed, or unlimited. Empty review arrays are not a completed evaluation. Templates are intentionally incomplete and must not be used as live completed records. Preparation supplies task/input-candidate records and a structured writer assignment with a generated brief. Main-agent instructions cover writer dispatch/receipt and parallel evaluator dispatch/receipt. Mechanical checks and live evidence remain distinct; no live evaluator has run.
+ 
+ ## Record encoding and task validation
+ 
+@@ -30,7 +30,7 @@ Use `output.mode: separate_candidate` for the default writing output, `in_place`
+ 
+ ## Context, version 0.2
+ 
+-The task, candidate, and review skeletons remain version 0.1. Context version 0.2 replaces task-local guidance/source copies as the writer default. Do not use the old version's `allowed_sources` as a writer access boundary.
++Task and candidate skeletons remain version 0.1; review is now version 0.2. Context version 0.2 replaces task-local guidance/source copies as the writer default. Do not use the old version's `allowed_sources` as a writer access boundary.
+ 
+ Each `guidance_refs` entry has `module_id`, `version`, `path` (absolute for a shared external source, workspace-relative for a local file), `content_sha256_lf`, and `reason`. Each `entries` item has `source_id`, `path` (absolute for a shared external source, workspace-relative for a local file), readable `location` (or null), `content_sha256_lf`, and `reason`. Bind the linked file digest, not a manager-written summary. Technical target anchors remain in task.json. `assignment_ref` identifies the structured assignment; `scope_ref` points to the management task target.
+ 
+@@ -93,6 +93,21 @@ Candidate IDs are immutable bindings to a file's canonical text digest. Canonica
+ 
+ ## Review
+ 
+-A completed report binds a task, candidate digest, context, evaluator, and profile version. Dispositions are `satisfactory`, `repair_needed`, `insufficient_context`, or `unable_to_complete`. Scores follow the assigned profile and are never synthesized from missing data. An inapplicable criterion needs a reason and does not count as passed.
++A version 0.2 report binds a task, candidate ID/digest, context, evaluator and profile version. Each review covers exactly one of the two [prototype profiles](../instructions/evaluation/README.md). Separate reports against the same candidate form one evaluation round. Previous version 0.1 records are preserved and are not silently upgraded.
+ 
+-Each finding identifies its location, issue, explanation/support, and proposed repair or author question. `sources_used` lists registered source IDs and spans actually read. Profile contents, score structures, and final applicability rules remain evaluation-development work.
++- `coverage.assessed` lists criterion IDs. `inapplicable` and `not_assessed` contain objects with `criterion_id` and `reason`. Every profile criterion appears exactly once across these arrays.
++- Each `scores` entry has `criterion_id`, integer `value`, `rationale` and `finding_ids`. Only assessed criteria receive scores. Use 0 for substantial repair, 1 for local repair and 2 for satisfactory. Reasons are required for all scores; 0/1 require linked findings. No averages, totals or compensating scores are permitted.
++- Each `findings` entry has `id`, `criterion_ids`, `location`, `issue`, `explanation`, `repair_size` (`local` or `substantial`), `origin` (`introduced`, `preexisting` or `uncertain`), `evidence`, `repair` and `author_question`. Location identifies a precise candidate passage. Supply a repair purpose or an author question; the unused field is null. Do not infer introduced/preexisting status without a comparison basis.
++- Each evidence entry has `source_id`, `location` and `support`. The support explains the relevant observation or rule; it need not reproduce source text. Evidence sources must be reported as consulted. For a shared problem, link one finding to all affected criteria in that review. Each assessed criterion's `finding_ids` must identify exactly its findings. The largest required repair determines its score; no required repair means 2.
++- `sources_used` lists `source_id` and `span` for registered sources actually consulted, including shared guidance. Use the same permitted-span label as the assignment/manifest; `whole file` means whole-file permission, not proof that every word was read. The candidate is registered under its candidate ID. Main-agent records retain paths and hashes; no filesystem-access audit is implied by the source report.
++- Each `unavailable_evidence` entry has affected `criterion_ids`, `needed` and `reason`. A criterion whose judgment requires missing evidence is not assessed and receives no score. Retain supported findings even when that criterion cannot be fully assessed. `completion_note` is null or a concise limitation; it must explain an `unable_to_complete` result. Execution failure may leave criteria unassessed without falsely describing an evidence gap.
++
++Dispositions are `satisfactory`, `repair_needed`, `insufficient_context` or `unable_to_complete`. A satisfactory profile has at least one assessed criterion, all applicable criteria assessed and scoring 2, and no required repairs or evidence gaps. A complete review with repairs is `repair_needed`; missing required evidence gives `insufficient_context`. An inapplicable criterion needs a reason and does not count as passed. Neither profile nor pair satisfaction establishes author acceptance.
++
++Use [evaluator-assignment.md](evaluator-assignment.md) for the concise worker assignment and [evaluation-execution.md](evaluation-execution.md) for management-only launch/receipt evidence. The main agent prepares both contexts before parallel dispatch and checks each return:
++
++```powershell
++python <Workflow>/tools/review.py <review.json> --candidate <candidate.json> --profile <profile.json> --context <context.json> --workspace <workspace> --evaluator <actual-worker-id>
++```
++
++The check requires a version 0.2 listed evaluator context, the current fixed candidate, the selected profile and shared scoring file pinned in guidance_refs, and registered, pinned UTF-8 source files. It verifies identity, coverage, reported source permissions and score/finding/disposition consistency. It does not grade scientific correctness, relevance or clarity of reasons, prove actual source access, check the separate assignment's content, or establish author authority. The main agent compares assignment/context digests with dispatch records and performs the remaining receipt checks. The writer assignment generator does not generate evaluator assignments.
+diff --git a/templates/review.json b/templates/review.json
+index 1c78fc6..0fdced3 100644
+--- a/templates/review.json
++++ b/templates/review.json
+@@ -1,5 +1,5 @@
+ {
+-  "record_version": "0.1",
++  "record_version": "0.2",
+   "record_type": "review",
+   "review_id": null,
+   "task_id": null,
+@@ -13,5 +13,6 @@
+   "findings": [],
+   "disposition": null,
+   "sources_used": [],
+-  "unavailable_evidence": []
++  "unavailable_evidence": [],
++  "completion_note": null
+ }
+diff --git a/tests/README.md b/tests/README.md
+index f600d1f..52d3d2f 100644
+--- a/tests/README.md
++++ b/tests/README.md
+@@ -1,6 +1,6 @@
+ # Active checks
+ 
+-The active tests check assignment generation, pre-dispatch validation, returned-file validation and UTF-8 task-record updates. They do not run a main agent, writer or evaluator, and do not assess scientific content or writing quality.
++The active tests check assignment generation, pre-dispatch validation, returned-file validation, UTF-8 task-record updates and review receipt consistency. They do not run a main agent, writer or evaluator, and do not assess scientific content or writing quality.
+ 
+ From the repository root, using Python 3.8 or later and the standard library:
+ 
+@@ -18,4 +18,8 @@ Return checks exercise completed-file handling, canonical digests, missing/empty
+ 
+ [W01-001](runs/W01-001/README.md) ran one fresh main agent and one fresh writer on Sol 6.1 / medium. The handoff completed; independent inspection found an encoding defect in the final task anchor. The subsequent record-handling fix uses explicit UTF-8 JSON helpers and checks saved task markers; the original run remains unchanged. Its [case](cases/writer-handoff/case.json) retains the exact request and predeclared expectations. Run records preserve inputs, direct outputs and assessment separately from the writer workspace. No repair or rerun occurred.
+ 
+-The current suite passes 27 checks. The record regression checks exercise Unicode through status updates and reject corrupted markers. The read-only CLI also rejects the original W01-001 task marker; all 31 retained run files remain byte-for-byte unchanged. No live trial was rerun for this fix.
++The record regression checks exercise Unicode through status updates and reject corrupted markers. The read-only CLI also rejects the original W01-001 task marker. No live trial was rerun for that fix.
++
++## Review receipt checks
++
++`test_review.py` adds four focused checks using synthetic reviews and the actual profile files. They exercise both profiles, preservation of checked files, rejection of inconsistent passing verdicts, repair-size scoring, missing evidence, wrong bindings, incomplete coverage and unlisted reported sources. Together with the previous 27 checks, the suite contains 31 tests. These checks do not establish that an evaluator can apply the rules well, that a reported source was actually read or that the two runtime workers execute in parallel. That live trial is still pending. W01-001 remains unchanged.
+diff --git a/instructions/evaluation/discussion-structure.json b/instructions/evaluation/discussion-structure.json
+new file mode 100644
+--- /dev/null
++++ b/instructions/evaluation/discussion-structure.json
+@@ -0,0 +1,48 @@
++{
++  "id": "discussion-structure",
++  "version": "0.1",
++  "title": "Structure and Discussion function",
++  "scoring_ref": "scoring.json",
++  "instruction_refs": [
++    {"id": "paper-architecture", "path": "instructions/paper-architecture.md", "version": "0.1"},
++    {"id": "paper-architecture-discussion", "path": "instructions/paper-architecture-discussion.md", "version": "0.1"}
++  ],
++  "criteria": [
++    {
++      "id": "D1",
++      "title": "Paragraph purpose",
++      "rule_sections": ["paper-architecture: 3–5"],
++      "questions": [
++        "Does each paragraph advance one coherent logical step, with its statements serving that job?",
++        "Does the paragraph establish what the reader needs, develop its point and reach a supported conclusion without ceremonial context–content–conclusion elements?"
++      ]
++    },
++    {
++      "id": "D2",
++      "title": "Argument progression",
++      "rule_sections": ["paper-architecture: 2–5"],
++      "questions": [
++        "Do paragraphs build on the preceding argument and contribute to the assigned section's purpose and the paper's contribution?",
++        "Are the entry context, progression and handoff clear, without repeated jobs, digressions or unexplained changes of direction?"
++      ]
++    },
++    {
++      "id": "D3",
++      "title": "Interpretation and contribution",
++      "rule_sections": ["paper-architecture-discussion: Function, Development questions, Paragraph conclusions"],
++      "questions": [
++        "Does this passage explain the meaning and contribution of the results appropriate to its role, rather than merely repeat observations or describe a method?",
++        "Is the route from finding or premise to interpretation and its significance explicit and supported?"
++      ]
++    },
++    {
++      "id": "D4",
++      "title": "Use of literature and limitations",
++      "rule_sections": ["paper-architecture-discussion: Function, Development questions, Claim ownership and strength"],
++      "questions": [
++        "Does prior work serve the interpretation through a clear similarity, difference, precedent or boundary condition rather than a detached inventory?",
++        "Are relevant limitations, alternatives and speculative implications placed and qualified appropriately for this passage's role, with present findings and attributed interpretations distinguished?"
++      ]
++    }
++  ]
++}
+diff --git a/instructions/evaluation/general-writing.json b/instructions/evaluation/general-writing.json
+new file mode 100644
+--- /dev/null
++++ b/instructions/evaluation/general-writing.json
+@@ -0,0 +1,47 @@
++{
++  "id": "general-writing",
++  "version": "0.1",
++  "title": "General academic writing",
++  "scoring_ref": "scoring.json",
++  "instruction_refs": [
++    {"id": "writing-rules", "path": "instructions/writing-rules.md", "version": "0.1"}
++  ],
++  "criteria": [
++    {
++      "id": "G1",
++      "title": "Scientific meaning",
++      "rule_sections": ["writing-rules: 2.1–2.3"],
++      "questions": [
++        "Are claims, conditions, qualifications, comparison baselines, attribution and claim strength preserved where the author requires preservation?",
++        "Does the wording distinguish results, interpretations and possibilities, with scientific relations supported within the explicitly assigned evidence scope?"
++      ]
++    },
++    {
++      "id": "G2",
++      "title": "Statement and sentence construction",
++      "rule_sections": ["writing-rules: 3.1–3.3"],
++      "questions": [
++        "Do subjects, main verbs and qualifiers express the intended actors, relations, scope and emphasis unambiguously?",
++        "Do clause structure, parallelism and statement load make the scientific hierarchy clear at the requested development level?"
++      ]
++    },
++    {
++      "id": "G3",
++      "title": "Local information flow",
++      "rule_sections": ["writing-rules: 4.1–4.3"],
++      "questions": [
++        "Is information introduced before the reader must rely on it, with clear referents and enough preceding context?",
++        "Do neighboring statements and connectors express the actual logical relations without missing premises or ambiguous negation?"
++      ]
++    },
++    {
++      "id": "G4",
++      "title": "Terminology and concision",
++      "rule_sections": ["writing-rules: 5.1–5.3"],
++      "questions": [
++        "Are technical terms stable and specific, with repetition retained when it serves meaning or connection?",
++        "Does wording avoid empty framing, unnecessary complexity and repetition while preserving premises and qualifications? Assess rhythm only as appropriate to the requested level."
++      ]
++    }
++  ]
++}
+diff --git a/instructions/evaluation/README.md b/instructions/evaluation/README.md
+new file mode 100644
+--- /dev/null
++++ b/instructions/evaluation/README.md
+@@ -0,0 +1,27 @@
++# Prototype evaluation profiles
++
++The author selected two parallel reviews: [general writing](general-writing.json) and [structure and Discussion function](discussion-structure.json). Each has four scored criteria. Both use the shared [0–2 scale](scoring.json). These are a prototype subset, not the complete evaluation inventory.
++
++Read each profile's linked instruction units whole, at their shared paths. Paths in `instruction_refs` are relative to Workflow; `scoring_ref` is relative to the profile folder. The profiles identify evaluation questions and their rule sections without copying the writing rules into assignments. Shared role instructions and evidence sources must also be listed explicitly in each assignment. The three restored instruction units come from `_postpone/writing-guides/instructions/`; only obsolete process commands and references were adapted. Other deferred guides and the original teaching PDFs remain outside routine evaluator reading.
++
++## Scoring
++
++Score each criterion separately, using the largest repair required by its supported findings. A substantial repair scores 0, local repairs alone score 1, and no required repair scores 2. Number of findings alone does not determine repair size. The same problem may affect several criteria; reference it without inflating the number of distinct problems. Reasons and located findings must support judgments; a stylistic preference alone is not a required repair.
++
++Every assessed criterion has one score and a rationale. Scores 0 and 1 require at least one finding linked to that criterion. A finding records whether it needs local or substantial repair. A missing evidence item gives the affected criterion `not_assessed`, with a reason and no score. It does not lower the score of independently assessable criteria. An inapplicable criterion also has a reason and no score. Do not mark a missing required function inapplicable merely to obtain a pass.
++
++There are no means, totals, weights or compensating scores. A profile is satisfactory only when every applicable criterion was assessed and scored 2. An all-inapplicable review cannot establish a satisfactory result. A usable incomplete review has disposition `insufficient_context`, retaining any supported findings. A complete review with a required repair has disposition `repair_needed`. Execution failure uses `unable_to_complete`, with an explanation. See the [review contract](../../templates/README.md#review).
++
++## Scope and overlap
++
++The general-writing evaluator examines scientific formulation, grammar and local connections. The Discussion evaluator examines paragraph jobs, progression and interpretive function. Some overlap is expected; independence is more important than forcing an artificial partition. Neither evaluator reads the other's assignment, report or rationale. The main agent reconciles duplicate findings after both return and presents consequential disagreements to the author.
++
++Both assess the same fixed candidate, at the same development level and under the same author request. Each receives only the evidence needed for its criteria. The assignment must state the scientific evidence scope explicitly: preservation against the original and supplied context, verification against individually listed primary sources, or both. These profiles do not silently decide that scope or authorize retrieval. A preservation comparison cannot certify that the original claims or citations are correct. A claim of source verification needs the relevant source passages; missing required evidence remains unassessed.
++
++The author treats independent citation verification as a separate evaluation, usually low-priority. It is excluded from the first live parallel trial: assess preservation against the original and supplied manuscript context without independently verifying cited papers. Retain ordinary checks on attribution, qualifications and how literature is used in the argument. Do not report unverified citations as verified or invent a citation-verification profile during this trial.
++
++For statement-level work, require deliberate grammar and ordered argument steps, not final-prose polish or one statement per eventual sentence. Discussion jobs apply according to this passage's role in the larger section; every paragraph need not contain literature, limitations or every Discussion function. Whole-paper completeness is outside a passage review unless explicitly assigned. Annotations aid interpretation but cannot compensate for absent logic in the candidate or impose new fixed wording.
++
++## Parallel receipt
++
++Use two fresh evaluators with separate contexts and unused review paths. Prepare both before dispatch, then start both without waiting for the first result. Keep the candidate fixed until both have returned or a blocker is reported. Each review receives its own contract and identity check. The two reviews form one evaluation round; main-agent records are updated by the main agent only. No automatic revision, restart or final manuscript placement is implemented by these profiles.
+diff --git a/instructions/evaluation/scoring.json b/instructions/evaluation/scoring.json
+new file mode 100644
+--- /dev/null
++++ b/instructions/evaluation/scoring.json
+@@ -0,0 +1,11 @@
++{
++  "id": "prototype-scoring",
++  "version": "0.1",
++  "scores": {
++    "0": "Substantial repair needed: the problem requires rebuilding the affected argument or materially correcting scientific meaning, rather than a local wording or connection repair.",
++    "1": "Local repair needed: a specific wording, qualification or connection can be repaired without rebuilding the affected argument.",
++    "2": "Satisfactory within the assigned scope: no required repair identified."
++  },
++  "satisfactory_score": 2,
++  "aggregation": "all_applicable_criteria_must_be_satisfactory"
++}
+diff --git a/instructions/evaluator.md b/instructions/evaluator.md
+new file mode 100644
+--- /dev/null
++++ b/instructions/evaluator.md
+@@ -0,0 +1,40 @@
++# Evaluator, version 0.2
++
++Evaluate the fixed candidate named in your assignment. Follow the current author request, the selected evaluation profile, [development levels](development-levels.md), [assignment boundaries](assignment-boundary.md) and [source boundaries](evaluator-sources.md). Evaluation authorizes no manuscript changes. Do not write a replacement passage or advance its development level.
++
++## Establish the task
++
++Read the candidate, original request, assigned profile and necessary listed context. Check that the candidate and references are usable. Report problems only; a routine receipt acknowledgment is unnecessary. Ask the main agent for missing material, identifying the affected criterion and why the material matters. Do not retrieve unlisted papers, follow source links beyond the allowed spans, or import another rubric from a personal skill, old review or previous conversation.
++
++The author request governs the task. Supporting annotations explain intended structure; they do not impose additional editing restrictions. A record that someone edited or approved a sentence does not require verbatim preservation. Do not infer a restriction from historical data. Assess the assigned candidate itself, without seeing the writer's rationale or another evaluator's verdict.
++
++## Evaluate
++
++Apply every criterion in the assigned profile at the requested development level. For a revision, compare with the designated original where preservation is required. Distinguish a new defect, an existing defect and an improvement; an existing problem may still need repair, but must not be attributed to the revision. Respect permitted changes such as reordering statements within a paragraph.
++
++Use the profile's questions and score definitions. State the basis of each score. Do not average scores, invent weights or substitute your preferred stylistic rules. A satisfactory score means satisfactory within the assigned checks and available evidence; it does not establish publication readiness, author acceptance or verification of unread sources.
++
++The two prototype profiles and their common scale are defined in [evaluation profiles](evaluation/README.md). Read only your selected profile and its listed dependencies. Score every assessed criterion 0 for substantial repair, 1 for local repair or 2 for satisfactory. The largest supported repair determines the criterion's score; finding counts do not. Give each finding its repair size and link it from every affected criterion in your review. The parallel evaluator assesses the same candidate independently; do not inspect or infer its verdict.
++
++The general-writing profile covers scientific formulation, grammar and local flow. The Discussion profile covers paragraph jobs, progression and interpretive function. Apply the assigned profile at the passage's actual scope; do not demand that a three-paragraph unit contain every function of an entire Discussion. A rule's default structure or optional diagnostic method is not an invariant.
++
++For each actionable problem, identify a precise candidate location, the relevant criterion, the problematic wording or relation, its consequence and supporting evidence. Recommend the needed repair or state a question for the author. Describe the repair's purpose; do not rewrite the manuscript. Preferences without a rule- or request-based reason are not defects. Avoid duplicating one problem across findings merely because it affects several criteria; link the same finding where appropriate.
++
++Missing evidence is not a low score or a pass. Mark the affected criterion not assessed if a conclusion depends on that evidence. Retain supported observations separately. Record sources and spans actually consulted, including guidance; do not list every permitted source as read. Explain inapplicability rather than counting an inapplicable criterion as passed.
++
++Use the assignment's explicit scientific evidence scope. Comparison with an original establishes preservation, not independent correctness of the original or its citations. Do not require verification of every cited paper unless that verification is assigned. Conversely, do not claim source verification from the original text or annotations alone. A missing primary source blocks the checks that require that source, not unrelated grammar or argument checks.
++
++An unresolved consequential scientific conflict stops the assignment: report both positions and sources to the main agent and wait. Do not choose an interpretation or continue independent passages. A routine missing source can be requested through the main agent. If it cannot be supplied, return an explicitly incomplete review with the affected criteria unassessed.
++
++## Return
++
++Write the review to the separate unused file named in the assignment, using the [review contract](../templates/README.md#review). Return a short completion message with its path and consequential limitations. Do not alter the candidate, original, instructions or earlier review files. Do not substitute an empty record for a completed review.
++
++Use these dispositions:
++
++- `satisfactory`: every applicable criterion was assessed and met its profile threshold, with no unresolved repair or evidence gap affecting the verdict.
++- `repair_needed`: supported actionable problems require revision, and no unresolved evidence gap prevents the assigned assessment.
++- `insufficient_context`: evidence needed for at least one applicable criterion is unavailable; retain supported findings without claiming a complete verdict.
++- `unable_to_complete`: an execution problem prevents a usable assessment.
++
++An evaluator verdict never accepts the manuscript on the author's behalf. The main agent receives the review and determines the next authorized action.
+diff --git a/instructions/paper-architecture-discussion.md b/instructions/paper-architecture-discussion.md
+new file mode 100644
+--- /dev/null
++++ b/instructions/paper-architecture-discussion.md
+@@ -0,0 +1,56 @@
++# Paper architecture — Discussion, version 0.1
++
++Use with the assigned profile and [architecture core](paper-architecture.md). Apply section-wide functions to the current unit's role in the Discussion; do not demand that every passage perform every Discussion job. Restored from the earlier reusable guidance; the former progress-message requirement is not active.
++
++## Function
++
++A Discussion develops the meaning, contribution, limits, and implications of the reported results. It should advance an argument rather than replay the Results or assemble a detached literature review.
++
++Treat this function as an independent acceptance criterion. A Discussion fails even when its sentences are accurate and polished if it reproduces the Results sequence, appends a reorderable list of literature facts, or describes a method without explaining what the resulting analysis means. Present results as evidence or premises for interpretation. Organize prior work by its role in that interpretation—such as direct precedent, mechanistic contrast, boundary condition, or broader implication—rather than by paper. If removing citations leaves only a fact inventory, the paragraph has not performed Discussion work.
++
++A Discussion normally performs several distinct jobs:
++
++- state the main conclusion without replaying the Results;
++- explain the interpretation and mechanism supported by the findings;
++- relate the contribution to prior work with exact similarities and differences;
++- consider credible alternatives and limitations;
++- explain implications at the appropriate scope;
++- and end with the most defensible broader conclusion or next question.
++
++Order these jobs to serve the actual argument. The main conclusion often belongs early, but not every Discussion requires the same opening. Separate a limitation of the evidence from a limitation of the method, and separate both from an alternative interpretation.
++
++Keep speculation close to the evidence. One explicit inferential step is often enough; further steps require additional support or clear labeling. Address plausible criticisms that affect the conclusion, but do not turn the Discussion into a catalogue of every imaginable objection.
++
++Provide enough local explanation for non-specialist readers while preserving the distinctions experts need. Do not insert a literature tour that interrupts the interpretation being developed.
++
++## Development questions
++
++Use the questions relevant to the current unit:
++
++- What did we do or establish?
++- Why is the result important for the paper's question?
++- How does it relate to previous experimental and modeling work?
++- What does the present work add beyond those studies?
++- What are the evidential or methodological strengths and limitations?
++- Which broader implications follow, and which remain speculative?
++
++These questions identify functions, not mandatory paragraph slots. Several may be answered within one paragraph, or one may require several paragraphs, provided that each paragraph still advances one main logical step.
++
++Across a Discussion paragraph or paragraph sequence, make the route from result to meaning visible: establish the relevant finding or premise, explain its interpretation or importance, position that interpretation relative to the most relevant prior work, and state what follows for the larger argument. These functions may be distributed flexibly, but clean sentences or explicit C-C-C labels do not compensate when the interpretive route is absent.
++
++## Claim ownership and strength
++
++Make visible who performed an action, what system exhibited a behavior, and whose interpretation is being presented.
++
++- Use first-person constructions such as `we found`, `we showed`, or `we demonstrate in the model` when the authors' contribution is the topic and the verb matches the evidence.
++- Use the model, circuit, activity, or analysis as the subject when describing behavior or operations that entity can literally exhibit or perform.
++- Identify previous experimental or modeling studies as the source of prior findings, proposals, or interpretations.
++- Use `we suggest`, `we interpret`, or an equivalent construction for the authors' interpretation when it is not a direct result.
++- Reserve `prove` for an actual mathematical or logical proof.
++- Do not use `obvious` or `well-known` as substitutes for establishing or supporting a premise.
++
++These are defaults, not a ban on constructions such as `the analysis shows` or on every non-first-person sentence. The governing requirements are accurate agency, evidence-matched strength, and a clear distinction among present findings, prior findings, and the authors' interpretation.
++
++## Paragraph conclusions
++
++A Discussion paragraph should ideally conclude by connecting its local result, comparison, or qualification to the larger Discussion argument. The conclusion need not mechanically preview the next paragraph or repeat the opening. It may instead establish the premise or interpretive state that the next unit requires.
+diff --git a/instructions/paper-architecture.md b/instructions/paper-architecture.md
+new file mode 100644
+--- /dev/null
++++ b/instructions/paper-architecture.md
+@@ -0,0 +1,107 @@
++# Paper architecture — core, version 0.1
++
++## 1. How to use this reference
++
++This file defines the general rhetorical jobs of papers and their components. It supplies functional defaults, not rigid templates. Scientific meaning and the actual needs of the argument take precedence over a familiar shape.
++
++Interpret recommendations as one of four types:
++
++- **Invariant:** a condition that must hold, such as evidence supporting the stated claim.
++- **Default:** the normal starting structure, used unless the material gives a reason to differ.
++- **Triggered procedure:** a method used when a specified problem occurs.
++- **Optional technique:** a planning aid, not an acceptance criterion.
++
++Do not convert defaults such as C-C-C, one contribution, or one result per figure into numerical rules.
++
++## 2. The document-level contract
++
++A scientific paper makes an argument about the meaning of its results. A proposal makes an argument that a defined goal is important, feasible, and worth pursuing. Maintain the best current one-sentence formulation of that central contribution or goal.
++
++The central statement should be:
++
++- accurate enough to survive comparison with the evidence or aims;
++- comprehensive enough to organize the main parts;
++- specific enough to guide inclusion and order;
++- direct enough to be remembered;
++- and no stronger than the evidence permits.
++
++Treat it as provisional while the argument is developing. Lower-level work may reveal a need to revise it; follow the workflow's scope and authority rules before changing an accepted plan. A paper may contain several linked contributions, but their relation must be explicit; do not force unrelated results under a falsely singular slogan.
++
++Every major unit should help establish the central contribution. Material can be scientifically correct and still be structurally unnecessary.
++
++## 3. Contracts at each unit
++
++### Paper
++
++Organizes the problem, evidence, and interpretation so that the reader can understand and assess the central contribution.
++
++### Section
++
++Performs one recognizable part of the document-level argument. Its internal sequence should prepare the state needed by the next section.
++
++### Subsection
++
++Develops one coherent part of the section argument. Its scope should justify a distinct heading and its conclusion should contribute visibly to the section's progression.
++
++### Paragraph
++
++Advances one logical step. Its sentences may perform different functions, but those functions must converge on one paragraph job. Grouping, splitting or combining paragraphs requires authority in the assigned task. If a necessary change exceeds that scope, explain the problem to the main agent and wait.
++
++### Statement
++
++Performs an identifiable function within a particular paragraph's argument: context, premise, claim, evidence, interpretation, qualification, contrast, consequence, bridge, or conclusion. Its content and position must serve the paragraph's job and connect logically to neighboring statements. Evaluate these relationships together, not just the statement's isolated accuracy.
++
++### Sentence
++
++Expresses one or more statements in a form that preserves their meaning and hierarchy and places the intended topic and action or relation in visible grammatical positions.
++
++### Figure or table
++
++Makes the evidence for one communicative result or a tightly related result set interpretable. Its design, title, caption, and position must support the narrative rather than merely store data.
++
++## 4. Multiscale C-C-C
++
++Assess these functions through the assigned evaluation profile. Do not add ceremonial progress messages or grade the presence of structural labels.
++
++Context → content → conclusion is a useful default at paper, section, paragraph, and some sentence-sequence levels:
++
++- **Context:** gives the reader the established information and question needed to interpret what follows.
++- **Content:** presents the approach, reasoning, evidence, or new information.
++- **Conclusion:** states what follows and why it matters at the current scale.
++
++At paragraph level, establish this progression when formulating statements; do not defer it to prose drafting. Each statement must contribute to the paragraph's development.
++
++Use the pattern functionally. Do not force three visibly separate parts, repeat a conclusion that is already unmistakable, or add generic context merely to complete the pattern. A conclusion may also prepare the next unit, but it should not become a mechanical preview.
++
++At every scale, evaluate the unit against the function of the level above and the logical adequacy of the level below.
++
++## 5. Architectural evaluation
++
++For any plan or draft, ask the questions relevant to its scope and working form:
++
++- What is the current central contribution or goal?
++- What job does this unit perform in establishing it?
++- What does the reader know at the start of the unit?
++- What new state should the reader reach at the end?
++- Are the necessary premises and evidence present?
++- Does each paragraph perform one main logical step?
++- Do adjacent units build rather than repeat, compete, or zig-zag?
++- Does the conclusion match the question and evidence?
++- Are figures and tables integrated into the same argumentative sequence?
++- Could any material be removed without weakening the argument? If so, why is it present?
++
++Content bullets need enough substance to support the intended argument, not final narrative order. Statements and prose must express that argument in sequence. If a draft's structure is unclear, identify the affected unit's purpose and missing logical relations before polishing sentences. Follow [development levels](development-levels.md) and [assignment boundaries](assignment-boundary.md).
++
++## 6. High-leverage components
++
++For a full paper, prioritize the central contribution, title, abstract, figures, and section sequence. These components shape the reader's first and often strongest model of the work. Revisit them after the body stabilizes so that they describe the same argument at different resolutions.
++
++## 7. Section-specific modules
++
++The prototype uses [Discussion](paper-architecture-discussion.md) in addition to this core. Other section modules remain deferred under `_postpone/writing-guides/instructions/`; they are not required reading for this profile. A task that evaluates only general organization may require the core file alone. Evaluators read only modules explicitly permitted by their assignment.
++
++## 8. Conceptual basis
++
++This architecture synthesizes the supplied writing guides on getting started, displaying data, explaining rationale, putting results in context, summarizing, organization within sections, and sentence clarity, together with Mensh and Kording's multiscale account of scientific-paper structure. The procedures here adapt those recommendations to a bidirectional workflow rather than treating them as fixed templates.
++
++Restored from the earlier reusable guidance for the prototype. Obsolete workflow commands and references to unimplemented procedures have been removed; substantive architectural guidance is retained.
+diff --git a/instructions/writing-rules.md b/instructions/writing-rules.md
+new file mode 100644
+--- /dev/null
++++ b/instructions/writing-rules.md
+@@ -0,0 +1,103 @@
++# Academic-writing rules, version 0.1
++
++## 1. Scope and priorities
++
++This file defines requirements for scientific meaning, expression and local coherence. Follow [development levels](development-levels.md), [assignment boundaries](assignment-boundary.md) and the assigned role's context policy. [Paper architecture](paper-architecture.md) defines rhetorical functions, including paragraph-level context–content–conclusion and statements' roles within an argument. Reading a linked guide does not expand an evaluator's permitted sources.
++
++Preserve, in order: scientific accuracy and evidence; rhetorical function and logic; unambiguous grammar and established terminology; clarity and concision; rhythm and elegance. A lower-priority improvement must not damage a higher-priority property.
++
++Meaning requirements apply to all working forms. Statements already require deliberate grammatical construction and coherent connections; do not defer these to prose polishing. Bullets may remain incomplete and unordered, but their intended content and qualifications must be clear. Apply semantic and grammatical checks to headings, labels, captions, and outline summaries as well; brevity does not excuse ambiguity.
++
++For evaluation, use the assigned profile and [evaluator procedure](evaluator.md). Diagnostic techniques are aids, not additional manuscript requirements. This guide was restored from the earlier reusable guidance; obsolete workflow commands are not active.
++
++## 2. Scientific meaning
++
++### 2.1 Evidence, modality, and attribution
++
++Distinguish demonstrated results, interpretations, hypotheses, possibilities, capabilities, and proof. Make clear whether a claim concerns the present work, prior work, or the authors' interpretation whenever context does not already establish this.
++
++- State established results directly.
++- Use `suggests`, `is consistent with`, or equivalent language for supported but non-unique inferences.
++- Use `may` or `could` for possibilities and `can` for adequately established capability or general possibility; choose by meaning.
++- Resolve ambiguous negatives such as `may not` when they could mean possible failure, impossibility, or lack of permission.
++
++Match causal strength to the evidence. Do not promote association or a contributing factor to a demonstrated mechanism or sole cause, absence of evidence to proof of absence, or difference to superiority. Avoid reflexive hedging: prefer a confident claim at the supported scope to several hedges around an unsupported generalization.
++
++### 2.2 Scope and comparisons
++
++Make the relevant system, condition, quantity, and comparison recoverable. Distinguish a result for the present model or implementation from a claim about a class of methods or biological systems. Generalization requires support; a conditional limitation must remain conditional. Temporal wording must not imply an unsupported sequence or history.
++
++Specify the baseline and dimension for comparisons such as `higher`, `closer`, `different`, or `same` when more than one reading is plausible. Compare appropriate entities and quantities, and name the exact relation: support, difference, extension, or another justified relation. State direction and magnitude when supported and relevant.
++
++### 2.3 Literature comparisons
++
++Identify the exact commonality and difference between the present and prior work. Distinguish what a study demonstrated, how the present work relates to it, and what inference follows. Do not exaggerate novelty, similarity, or superiority.
++
++Integrate references into the claims they support. Include the methodological context needed to understand the comparison; a citation alone does not provide that context. Avoid detached study summaries whose relevance is unstated. Follow the assigned source-verification scope and [context policy](context-and-sources.md); do not imply that unread sources were verified.
++
++## 3. Statement and sentence construction
++
++### 3.1 Choose the subject–verb–qualifier structure
++
++Apply this requirement during statement formulation as well as prose drafting. Deliberately choose:
++
++- **Subject:** identifies the intended topic and assigns actions or properties to the appropriate entity.
++- **Main verb:** expresses the principal action or relation, with modality matched to the evidence.
++- **Qualifiers:** preserve necessary conditions, scope, timing, and limits of the claim, with unambiguous attachment.
++
++Choose these together so the grammatical structure expresses the intended point and serves its argumentative role. Keep the subject reasonably close to the verb. Passive voice and forms of `be` remain appropriate when they preserve the intended topic and information structure.
++
++### 3.2 Preserve emphasis and grammatical relations
++
++Put the principal claim in the main clause. Use subordinate clauses for background, conditions, qualifications, or genuinely secondary content. Grammatical emphasis should reflect conceptual importance.
++
++Check each action's actor and each modifier's target. Revise plausible readings that assign a property or action to the wrong entity, even if an expert could repair the meaning. Keep defining qualifiers close to their referents; resolve dangling modifiers, ambiguous relative clauses, and noun phrases with unclear internal relations. Headings must also support the intended reading without relying on later text to repair it.
++
++### 3.3 Parallelism and sentence load
++
++Use parallel syntax for parallel conceptual functions. Repeat enough structure in coordinated definitions to prevent one definition from absorbing part of another; use separate sentences when needed.
++
++A sentence may express several related statements when their hierarchy is clear. Split it when independent claims, contrasts, or qualifications compete for emphasis; combine short sentences when fragmentation obscures their logical relation. Sentence length alone is not a quality criterion.
++
++## 4. Information flow and connections
++
++### 4.1 Establish what the reader needs
++
++As a default, connect to information already active and place important new information where it receives emphasis. A new concept may be the subject if the sentence introduces it clearly. Do not presuppose an explanation that has not been supplied.
++
++Provide the context needed to interpret a claim before requiring the reader to retain its details. Minimize unresolved threads. Introduce an abstract label only when it has a clear meaning and helps the argument; do not invent one merely to bridge topics.
++
++### 4.2 Express the actual logical relation
++
++Make relations among statements recoverable from their content and arrangement. Preserve the supported links in premise → consequence → implication. A connector cannot supply a missing premise or repair misplaced content. Diagnose the underlying relation before changing its wording; a repair outside the assigned scope requires escalation.
++
++- `Therefore` and `thus` require a supported inference.
++- `However` and `but` require a real contrast, qualification, or violated expectation.
++- `Instead` requires identifiable alternatives and substitution or opposition.
++- `Also`, `similarly`, and `another` require a recoverable basis of addition, similarity, or grouping. Name it when distant or unclear.
++
++Check what coordination implies: `and` can suggest grouping, sequence, simultaneity, or causality. Use a more exact relation or separate sentences if that implication is unsupported. Add connectors only when they clarify the intended relation. If a connector refers to a larger passage, make its scope clear.
++
++### 4.3 Resolve references and negation
++
++Pronouns, demonstratives, and backward references need unambiguous, readily recoverable antecedents. Replace `this result` or similar wording with a specific noun phrase when several referents are plausible or the intended referent is a relation between findings.
++
++Use negative constructions for actual absences, exclusions, contrasts, or corrections. When argumentative negation rejects an alternative, make that alternative understandable from context or state the positive relation directly. Reporting a new absence does not require a previously stated expectation. Ensure that negation and modal words have clear scope.
++
++## 5. Terminology and economy
++
++### 5.1 Stable terms and useful repetition
++
++Use established terminology consistently. A near-synonym may imply a scientific distinction; change a term only for a conceptual reason and explain the relation. Introduce new labels only when their boundaries and purpose are clear.
++
++Retain repetition that preserves technical identity, connects ideas, supports parallelism, or lets an opening frame a question that a conclusion answers. Remove repetition that adds no function, empty repeated sentence frames, and distracting echoes. Prefer deletion or restructuring to decorative synonyms.
++
++### 5.2 Directness and concision
++
++Use the simplest wording that preserves the scientific relation. Prefer concrete verbs to nominalizations that obscure actions; retain useful technical nouns and abstractions. Expand noun stacks or overloaded prepositional phrases when their relations or qualifier scope are unclear.
++
++Remove empty framing, generic claims of importance, redundant qualifiers, and details already established. Preserve necessary premises, contrasts, qualifications, and causal links. Compression is unsuccessful if the reader must reconstruct the intended meaning.
++
++### 5.3 Rhythm
++
++After meaning and logic are sound, check for abrupt fragments, monotonous syntax, awkward echoes, crowded auxiliaries, and distracting shifts of grammatical focus. Improve rhythm without changing an exact term, claim strength, or intended emphasis.
+diff --git a/templates/evaluation-execution.md b/templates/evaluation-execution.md
+new file mode 100644
+--- /dev/null
++++ b/templates/evaluation-execution.md
+@@ -0,0 +1,23 @@
++# Evaluation execution
++
++Management only; do not supply this record to the evaluator.
++
++## Dispatch
++
++Record the exact launch and actual evaluator identifier/settings. Link the task, fixed candidate binding, original comparison binding, evaluator context, assignment, profile and allowed-source manifest. Save their versions and canonical digests. Record the saved-task check, source identity checks and unused review destination. Preserve the exact author request and consequential directions supplied.
++
++Keep separate dispatch/receipt entries for general writing and Discussion structure. Prepare both before parallel launch; neither worker receives the other worker's assignment or results. Only the main agent updates shared management records. One pair of reviews is one evaluation round.
++
++## Questions and interruptions
++
++Record consequential requests, replies and their basis. Preserve earlier contexts when the allowed set or premises change. Report scientific disagreements to the author and wait. Preserve partial or failed results; do not silently restart.
++
++## Receipt
++
++Preserve the actual completion message and review path. Record identity, coverage, score/finding and disposition checks against the dispatched profile and inputs. Missing evidence remains a gap. Record any request to the same evaluator for missing or inconsistent fields, without choosing its substantive judgment.
++
++Record the `review.py` receipt command/result for each return. Independently check scientific relevance of findings and the authority of requested repairs without replacing the evaluator's judgment. Cross-reference duplicate problems after both returns; retain both original reviews. Present consequential disagreements to the author. Do not combine scores into a numerical total.
++
++## Recorded result
++
++Link the immutable review, its digest, disposition and unresolved issues. Record the unchanged candidate, author status and revision counters. Save the task update and check its markers. State the next action: author decision, required evidence or later authorized revision. Receipt is not author acceptance and does not start a revision loop.
+diff --git a/templates/evaluator-assignment.md b/templates/evaluator-assignment.md
+new file mode 100644
+--- /dev/null
++++ b/templates/evaluator-assignment.md
+@@ -0,0 +1,45 @@
++# Evaluator assignment
++
++## Text to assess
++
++Candidate: <clear title, file and location on separate lines>.
++
++Development level: <level and view>.
++
++## Author request
++
++<Verbatim request and any applicable later author directions, with their origin.>
++
++## Evaluation
++
++Profile: <shared path, version and selected criteria>.
++
++Compare with: <designated original file and location, where required>.
++
++<Any task-specific evaluation scope and explicit limits, grounded in the request.>
++
++Scientific evidence scope: <preservation against the designated original and supplied context; verification against named primary-source passages; or both. State what this review can and cannot establish. Do not infer a full scientific audit from a preservation task.>
++
++## Return
++
++Review file: <unused Work-relative path>.
++
++Use the review contract. Return the review path and consequential limitations to the main agent. Do not edit manuscript files.
++
++Assess all four criteria in this profile with the shared scoring scale. Do not read another evaluator's assignment or results. Apply section-wide guidance to this passage's role, not as a requirement that it contain the entire Discussion.
++
++Review identifiers: <review_id, task_id, candidate_id, candidate_sha256_lf, context_id and evaluator_id; supplied by main, not inferred>.
++
++## Instructions and permitted sources
++
++<Define absolute Materials, Workflow and Work folders once. All following file paths are relative to a named folder; use no parent-directory traversal.>
++
++### Shared instructions
++
++<Link the evaluator procedure, development levels, assignment boundaries, evaluator source policy, Review section of the record contract, selected profile, shared scoring scale and evaluation-profile README. List every linked writing unit required by that profile. Give each entry a source ID and permitted span; writing units are permitted whole.>
++
++### Manuscript and local context
++
++<Individually list the candidate, comparison original and necessary context. Register the candidate under its candidate ID. Give each entry a source ID, title, named-root path and permitted span, or say whole file. Identify annotations separately. Include relevant source limitations briefly.>
++
++Only these listed files and spans are permitted. Links within a source do not expand permission. Request additional sources through the main agent. Do not read prior verdicts, writer rationale, test controls or historical process logs.
+diff --git a/tools/review.py b/tools/review.py
+new file mode 100644
+--- /dev/null
++++ b/tools/review.py
+@@ -0,0 +1,143 @@
++"""Read-only review receipt: identities, coverage and score consistency; never grade text."""
++import argparse
++import json
++from pathlib import Path
++
++from assignment import AssignmentError, local, nonempty, require, text_digest
++from records import read_json
++
++
++def check_review(review_path, candidate_path, profile_path, context_path, workspace, evaluator_id):
++    root = Path(workspace).resolve()
++    review_path = Path(review_path).resolve()
++    require(root in review_path.parents, "Review must be inside the working workspace")
++    review = read_json(review_path)
++    candidate, profile, context = map(read_json, (candidate_path, profile_path, context_path))
++    require(review["record_type"] == "review" and review["record_version"] == "0.2", "Expected review version 0.2")
++    require(candidate["record_type"] == "candidate", "Expected candidate binding")
++    require(context["record_type"] == "context" and context["role"] == "evaluator"
++            and context["reading"]["mode"] == "listed", "Expected listed evaluator context")
++    for key in ("task_id", "candidate_id"):
++        require(review[key] == candidate[key] == context[key], "Review binding mismatch: " + key)
++    require(nonempty(review["review_id"]) and nonempty(evaluator_id)
++            and review["evaluator_id"] == evaluator_id, "Missing or wrong review/evaluator identity")
++    require(review["context_id"] == context["context_id"], "Review context mismatch")
++    require(review["profile"] == {"id": profile["id"], "version": profile["version"]}, "Review profile mismatch")
++    manuscript = local(root, candidate["path"])
++    digest = text_digest(manuscript.read_text(encoding="utf-8"))
++    require(digest == candidate["content_sha256_lf"] == review["candidate_sha256_lf"], "Candidate identity mismatch")
++
++    # Guidance and manuscript entries are pinned separately but share source IDs in reviews.
++    sources = {}
++    for group, key in (("guidance_refs", "module_id"), ("entries", "source_id")):
++        for entry in context[group]:
++            sid = entry[key]
++            require(nonempty(sid) and sid not in sources, "Duplicate or missing context source ID")
++            path = Path(entry["path"])
++            path = path.resolve() if path.is_absolute() else local(root, entry["path"])
++            require(text_digest(path.read_text(encoding="utf-8")) == entry["content_sha256_lf"],
++                    "Context source changed: " + sid)
++            sources[sid] = path
++    scoring_path = local(Path(profile_path).resolve().parent, profile["scoring_ref"])
++    scoring = read_json(scoring_path)
++    require(set(scoring["scores"]) == {"0", "1", "2"} and scoring["satisfactory_score"] == 2
++            and scoring["aggregation"] == "all_applicable_criteria_must_be_satisfactory",
++            "Receipt checker supports the agreed prototype scale only")
++    for sid, expected_path in ((profile["id"], Path(profile_path).resolve()), (scoring["id"], scoring_path)):
++        require(sources.get(sid) == expected_path, "Profile/scoring must be pinned in evaluator context: " + sid)
++    permitted = set()
++    for entry in context["reading"]["allowed_sources"]:
++        require(entry["source_id"] in sources and nonempty(entry["span"]), "Unknown or missing allowed source/span")
++        permitted.add((entry["source_id"], entry["span"]))
++    used = set()
++    for entry in review["sources_used"]:
++        pair = (entry["source_id"], entry["span"])
++        require(pair in permitted and pair not in used, "Unlisted, duplicate or out-of-span consulted source")
++        used.add(pair)
++    require(bool(used), "Review must report consulted sources")
++    require(sources.get(candidate["candidate_id"]) == manuscript
++            and candidate["candidate_id"] in {sid for sid, span in used},
++            "Fixed candidate must be listed and reported as consulted under its candidate ID")
++
++    criteria = {item["id"] for item in profile["criteria"]}
++    require(criteria and len(criteria) == len(profile["criteria"]), "Invalid profile criteria")
++    coverage = review["coverage"]
++    covered = list(coverage["assessed"])
++    for kind in ("inapplicable", "not_assessed"):
++        for item in coverage[kind]:
++            require(nonempty(item["reason"]), "Unassessed/inapplicable criterion needs a reason")
++            covered.append(item["criterion_id"])
++    require(len(covered) == len(set(covered)) and set(covered) == criteria,
++            "Each profile criterion must appear exactly once in coverage")
++    assessed = set(coverage["assessed"])
++    scores = {}
++    for item in review["scores"]:
++        cid, value = item["criterion_id"], item["value"]
++        require(cid in assessed and cid not in scores, "Score duplicates or lacks assessed coverage")
++        require(type(value) is int and str(value) in scoring["scores"], "Score outside assigned scale")
++        require(nonempty(item["rationale"]), "Score needs a rationale")
++        scores[cid] = item
++    require(set(scores) == assessed, "Every assessed criterion needs exactly one score")
++    findings = {}
++    used_ids = {sid for sid, span in used}
++    for item in review["findings"]:
++        fid = item["id"]
++        require(nonempty(fid) and fid not in findings, "Duplicate or missing finding ID")
++        linked = item["criterion_ids"]
++        require(linked and len(linked) == len(set(linked)) and set(linked) <= criteria, "Unknown finding criterion")
++        require(all(nonempty(item[key]) for key in ("location", "issue", "explanation")), "Finding needs location and explanation")
++        require(item["repair_size"] in ("local", "substantial"), "Finding needs repair size")
++        require(item["origin"] in ("introduced", "preexisting", "uncertain"), "Finding needs origin classification")
++        require(nonempty(item["repair"]) or nonempty(item["author_question"]), "Finding needs repair purpose or author question")
++        require(item["evidence"], "Finding needs support")
++        for support in item["evidence"]:
++            require(support["source_id"] in used_ids and nonempty(support["location"])
++                    and nonempty(support["support"]), "Finding support must refer to consulted evidence")
++        findings[fid] = item
++    for cid, score in scores.items():
++        linked = {fid for fid, item in findings.items() if cid in item["criterion_ids"]}
++        require(len(score["finding_ids"]) == len(set(score["finding_ids"]))
++                and set(score["finding_ids"]) == linked, "Score/finding links disagree")
++        expected = 0 if any(findings[fid]["repair_size"] == "substantial" for fid in linked) else (1 if linked else 2)
++        require(score["value"] == expected, "Score inconsistent with required repairs")
++    gaps = set()
++    for item in review["unavailable_evidence"]:
++        require(item["criterion_ids"] and set(item["criterion_ids"]) <= criteria
++                and nonempty(item["needed"]) and nonempty(item["reason"]), "Invalid evidence gap")
++        gaps.update(item["criterion_ids"])
++    not_assessed = {item["criterion_id"] for item in coverage["not_assessed"]}
++    require(gaps <= not_assessed, "Missing required evidence cannot have an assessed score")
++    if review["disposition"] != "unable_to_complete":
++        require(gaps == not_assessed, "Evidence gaps must match not-assessed coverage")
++    inapplicable = {item["criterion_id"] for item in coverage["inapplicable"]}
++    require(all(not (set(item["criterion_ids"]) & inapplicable) for item in findings.values()),
++            "A criterion with a required repair cannot be inapplicable")
++    disposition = review["disposition"]
++    if disposition == "unable_to_complete":
++        require(nonempty(review["completion_note"]), "Execution failure needs an explanation")
++    else:
++        require(assessed or not_assessed, "All-inapplicable review cannot establish a result")
++        expected = "insufficient_context" if not_assessed else ("repair_needed" if findings else "satisfactory")
++        require(disposition == expected, "Disposition contradicts coverage or findings")
++    return {"receipt_valid": True, "review_id": review["review_id"], "disposition": disposition,
++            "review_sha256_lf": text_digest(review_path.read_text(encoding="utf-8")),
++            "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"}
++
++
++def main():
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("review", type=Path)
++    for name in ("candidate", "profile", "context", "workspace"):
++        parser.add_argument("--" + name, type=Path, required=True)
++    parser.add_argument("--evaluator", required=True)
++    args = parser.parse_args()
++    try:
++        result = check_review(args.review, args.candidate, args.profile, args.context, args.workspace, args.evaluator)
++        print(json.dumps(result, ensure_ascii=True, indent=2))
++    except (AssignmentError, OSError, ValueError, TypeError, KeyError) as error:
++        print(json.dumps({"receipt_valid": False, "error": str(error)}))
++        raise SystemExit(1)
++
++
++if __name__ == "__main__":
++    main()

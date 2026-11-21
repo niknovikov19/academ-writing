@@ -1,0 +1,22 @@
+{
+  "run_id": "E01-001",
+  "request_path": "D:/WORK/Salvador/repo/writing/tests/runs/E01-001/workspace/request.md",
+  "settings_path": "D:/WORK/Salvador/repo/writing/tests/runs/E01-001/workspace/evaluation-settings.json",
+  "exact_main_launch": "D:/WORK/Salvador/repo/writing/tests/runs/E01-001/test-records/main-launch.md",
+  "roots": {
+    "workspace": "D:/WORK/Salvador/repo/writing/tests/runs/E01-001/workspace",
+    "workflow": "D:/WORK/Salvador/repo/writing",
+    "materials": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project"
+  },
+  "operator_only": [
+    "test-records/*"
+  ],
+  "supplied": "Request, settings, roots and launch restrictions; no prepared assignments or prior verdicts.",
+  "requested_runtime": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "medium",
+    "fork_turns": "none"
+  },
+  "operator_followups_path": "D:/WORK/Salvador/repo/writing/tests/runs/E01-001/test-records/operator-followups.json",
+  "limitation": "Direct external-candidate validation is not covered; after explicit operator clarification evaluators read the single identity-bound input snapshot."
+}

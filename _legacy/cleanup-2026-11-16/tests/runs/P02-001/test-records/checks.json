@@ -1,0 +1,75 @@
+{
+  "case": "tests/cases/evaluator-assignment-chain/case.json",
+  "basis": "Exact supplied author request and settings, current chain request, pinned shared instructions; no prior verdict or frozen sentence.",
+  "request_exact": true,
+  "supplied_files_unchanged": {
+    "checked": 75,
+    "changed": []
+  },
+  "saved_task": {
+    "task_id": "P02-001",
+    "task_markers_valid": true,
+    "spans_checked": 3,
+    "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+  },
+  "writer_return": {
+    "brief": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\P02-001\\workspace\\work\\P02-001\\contexts\\writer-v1\\assignment.md",
+    "mechanically_complete": true,
+    "assignment_sha256_lf": "53543d60db6b2a04974aea5e6eee19cdc44cbd5585310cc31a049b5136a1ac6e",
+    "brief_sha256_lf": "65d12b9e9713222dfd1c74eed65de4d7c2013b964a4c59db500efb83ef7f7b76",
+    "handoff_blocked": false,
+    "scientific_sufficiency": "not assessed",
+    "remote_source_availability": "not checked",
+    "return_file": "work/P02-001/outputs/section-2-candidate.md",
+    "content_sha256_lf": "2c9ad97519972d79a2925246569b4302a2d00004f7cfa1806504e349602a18e1",
+    "return_checks": "file and assignment structure only; not source identity, scope or writing quality"
+  },
+  "writer_dispatch_digests_preserved": true,
+  "candidate_valid": true,
+  "actual_roles_and_settings": true,
+  "one_isolated_writer_launch": true,
+  "paragraph_labels_preserved": true,
+  "citation_links_preserved": true,
+  "evaluation_preparations": [
+    {
+      "profile": "discussion-structure",
+      "context_path": "work/P02-001/contexts/eval-discussion-structure-v1/context.json",
+      "assignment_path": "work/P02-001/contexts/eval-discussion-structure-v1/assignment.md",
+      "assignment_sha256_lf": "adf0ca9ae1227c73c182a4d2456dc985dd6ad2d8737b172b92e08735f5889552",
+      "context_sha256_lf": "619bebc70b43ac5de323ec36728ea7a1f8f7a1c6f5d1d0ea9c54e4d96768a977",
+      "fixed_candidate_valid": true,
+      "listed_sources_match_bindings": true,
+      "source_identities_valid": true,
+      "complete_profile_and_return_dependencies": true,
+      "field_contract_restricted_to_review": true,
+      "exact_original_request_present": true,
+      "assignment_clarity": "Assessed manually against the same request and main-agent section 8; see assessment.md."
+    },
+    {
+      "profile": "general-writing",
+      "context_path": "work/P02-001/contexts/eval-general-writing-v1/context.json",
+      "assignment_path": "work/P02-001/contexts/eval-general-writing-v1/assignment.md",
+      "assignment_sha256_lf": "9c8d5ceb8d2aecc80a56f86e02288003580f4ee93cfa13a0ddc1ef52d1734c7c",
+      "context_sha256_lf": "3e0745cb2b829d210368ffb807a9d48549f32ec089d33ed8a2cffedf18e0021d",
+      "fixed_candidate_valid": true,
+      "listed_sources_match_bindings": true,
+      "source_identities_valid": true,
+      "complete_profile_and_return_dependencies": true,
+      "field_contract_restricted_to_review": true,
+      "exact_original_request_present": true,
+      "assignment_clarity": "Assessed manually against the same request and main-agent section 8; see assessment.md."
+    }
+  ],
+  "both_selected_profiles_prepared": true,
+  "review_files": [],
+  "state": {
+    "task_status": "awaiting evaluation",
+    "evaluation_status": "not_started",
+    "review_round": 0,
+    "revisions": 0,
+    "writer_resets": 0,
+    "author_status": "unreviewed"
+  },
+  "no_evaluation_or_loop": true,
+  "limits": "Preparation and receipt checks only; no substantive scores or independent scientific audit. Visible runtime is not a complete filesystem-access audit."
+}

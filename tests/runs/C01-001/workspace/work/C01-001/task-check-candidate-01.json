@@ -1,0 +1,6 @@
+{
+  "task_id": "C01-001",
+  "task_markers_valid": true,
+  "spans_checked": 1,
+  "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+}

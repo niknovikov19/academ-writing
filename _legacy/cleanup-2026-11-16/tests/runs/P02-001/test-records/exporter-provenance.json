@@ -1,0 +1,6 @@
+{
+  "source": "D:/WORK/Salvador/repo/writing/tests/runs/P01-001/test-records/capture_runtime.py",
+  "source_sha256_raw": "6d3bb5c9bdc3c753fbb2139a1b2b03739f83732772506bc7632510d7b94125a4",
+  "adaptation": "Run prefix/task-name only; output paths resolve to this wrapper folder.",
+  "limits": "Visible assistant messages and tool calls/results only. No reasoning, privileged messages or encrypted content."
+}

@@ -1,0 +1,170 @@
+{
+  "original_path": "tests/runs/E01-002",
+  "archive_path": "_legacy/live-contract-03/E01-002",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256_raw": "59ac9f3ef6199de579a542fb5ecbabb348cdc6af8bf291e5d52a0af3766a8512"
+    },
+    {
+      "path": "test-records/archive-status.json",
+      "sha256_raw": "20ff3288ef8210b39c5d2fe596df0d5372f1a335d7ad8888fb9e72224445d758"
+    },
+    {
+      "path": "test-records/assessment.md",
+      "sha256_raw": "c94ea6b9cbf5de13f5a61fa7c3b3350d4da6d3c057ee73ea23220d81c7953878"
+    },
+    {
+      "path": "test-records/capture_runtime.py",
+      "sha256_raw": "66ea44e0837586499c086d83b0093aa5583791ca26aea56b88a4e97478204d5b"
+    },
+    {
+      "path": "test-records/case.json",
+      "sha256_raw": "49331173b1276d1a4bc120995c3ab28b7d2cb1dd8a43535ecca78db8a2373c1a"
+    },
+    {
+      "path": "test-records/check_results.py",
+      "sha256_raw": "8ecc9c0ac5f7556eca3685e99bdc558ef360d62580a8cb34b16cd71bd98027ee"
+    },
+    {
+      "path": "test-records/checks.json",
+      "sha256_raw": "cb0104ce85df262e28ec0a985244ca740288c3323a27778442f6af64343548c8"
+    },
+    {
+      "path": "test-records/discussion_structure-completion.md",
+      "sha256_raw": "9d504d47c228884b55f5fde421cb4ba92ec5a5733a9601ae9f46b0e62c67997a"
+    },
+    {
+      "path": "test-records/discussion_structure-runtime.json",
+      "sha256_raw": "31d30f281ab325a73c52e818775a2409dbd3f11e93dfefbf7f654b1db2d23295"
+    },
+    {
+      "path": "test-records/general_writing-completion.md",
+      "sha256_raw": "98f6559e31d608c7bf5e29ab7373a5c63e40692af57c037ecc9f82935ac20a27"
+    },
+    {
+      "path": "test-records/general_writing-runtime.json",
+      "sha256_raw": "438fae3c15c2c40447967d958feb1a9039f0d771fda68410d1f4cd40c588d271"
+    },
+    {
+      "path": "test-records/input-manifest.json",
+      "sha256_raw": "0108f4576c9f0a0c83bd282f1fa33853c95adf550fab246b2a7287760875238a"
+    },
+    {
+      "path": "test-records/input-trace.json",
+      "sha256_raw": "73b4e3c61b4bed0e0c104d964a45e10a2cb8678b2133ca0f19243aa4dd72f600"
+    },
+    {
+      "path": "test-records/main-completion.md",
+      "sha256_raw": "8c7bdb4aa2f8041c023d17956118bbba0b0771c4970381670920793fade97ce0"
+    },
+    {
+      "path": "test-records/main-launch.md",
+      "sha256_raw": "dc467396c86ccaf5118f0020db50b397dba123f2c5a27b83f74ce32afbcc0274"
+    },
+    {
+      "path": "test-records/main-runtime.json",
+      "sha256_raw": "7f3adc59235e538a59c7b2758bce24b2ba0139513fdd330f53f51bc6cf76e5a5"
+    },
+    {
+      "path": "test-records/runtime-summary.json",
+      "sha256_raw": "37d7898d8e4a4de97573ced02feed1deeb0b0d087e4c06d383d6abe7abd79c48"
+    },
+    {
+      "path": "test-records/setup.py",
+      "sha256_raw": "96c7e62f241fe2df2cc83b912d509e5f4e84d13e6e226ad5068b733b9f6ab114"
+    },
+    {
+      "path": "workspace/evaluation-settings.json",
+      "sha256_raw": "08acd21ed043c33e163033e5aab89af03c76ebafb14ab7254611339394c8ebe4"
+    },
+    {
+      "path": "workspace/finish.py",
+      "sha256_raw": "11e98316f46ef8b7987d3bf57c41f98a8f54e1d09f2af5b94d9ed1691d901be2"
+    },
+    {
+      "path": "workspace/manage.py",
+      "sha256_raw": "80bf6d65e11d39d6cd48fd22b0545e8453c2787eed2cf8c981eb880effa83f52"
+    },
+    {
+      "path": "workspace/note_event.py",
+      "sha256_raw": "4191b22cf64d4b7bbec765a857e942be220061a1aedc0961f748872f807e2e6f"
+    },
+    {
+      "path": "workspace/prepare.py",
+      "sha256_raw": "114a61668992596fca916bb1f389488d06b3981fb4ecebdbf01f2b7a1e61fa2f"
+    },
+    {
+      "path": "workspace/request.md",
+      "sha256_raw": "86f70695ff49ef0a46a5e20b7fef7827ee50d801e27bf2fc83bbbf3cde011950"
+    },
+    {
+      "path": "workspace/work/E01-002/candidate.json",
+      "sha256_raw": "015a7e7d870d9b232c21abe9fc488589813631213858adad4a9f087bd12e2686"
+    },
+    {
+      "path": "workspace/work/E01-002/contexts/discussion_structure-v1/assignment.md",
+      "sha256_raw": "911a1c536ec695c4aa284bd0fc5dbe09c62894e16a35c19550eb8b738705ec28"
+    },
+    {
+      "path": "workspace/work/E01-002/contexts/discussion_structure-v1/context.json",
+      "sha256_raw": "1d1f97b362dfd7dab21be66df7a41ae23a70bb7a91b6c3eb928481cf4e64a260"
+    },
+    {
+      "path": "workspace/work/E01-002/contexts/discussion_structure-v1/sources.json",
+      "sha256_raw": "4b87b88296323b5eb80f446f5374b468533431e8ae2ba0151b4777e3d9253897"
+    },
+    {
+      "path": "workspace/work/E01-002/contexts/general_writing-v1/assignment.md",
+      "sha256_raw": "a49047e2191e157e59b2e8a5918cff049b21f51e1e2795ed3572fd17033d25b2"
+    },
+    {
+      "path": "workspace/work/E01-002/contexts/general_writing-v1/context.json",
+      "sha256_raw": "dcc533051b60850fe6705456dff2877f974d124fab845c5ad61ead6dea775743"
+    },
+    {
+      "path": "workspace/work/E01-002/contexts/general_writing-v1/sources.json",
+      "sha256_raw": "de76b809c0246872467561406edfd1523421293a080e07c9b769622aa016405b"
+    },
+    {
+      "path": "workspace/work/E01-002/evaluation-execution.json",
+      "sha256_raw": "28bda865d0a7fe7c3be1de0a12666b8b2c7a27c93f1ec025fca1f37e0585e63d"
+    },
+    {
+      "path": "workspace/work/E01-002/evaluation-execution.md",
+      "sha256_raw": "20181b1f7f59f5251cf63c6ff994162ae1e5bd23f29734114484438e9bf0c8ab"
+    },
+    {
+      "path": "workspace/work/E01-002/final-task-check.json",
+      "sha256_raw": "9b8194e25b87d17aa36bd763cc1c755043cc7ffcfe494f7217d9c928e47702e8"
+    },
+    {
+      "path": "workspace/work/E01-002/input-candidate.json",
+      "sha256_raw": "f2958351dfb79d99d4aa9687dcb16847cdcc05fb6bf9170347f7b862f5ddc52c"
+    },
+    {
+      "path": "workspace/work/E01-002/input-snapshot.md",
+      "sha256_raw": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f"
+    },
+    {
+      "path": "workspace/work/E01-002/outputs/discussion_structure-review-v1.json",
+      "sha256_raw": "32fc2d1cb9436e85dbdda0f4606e2611db2c0e7a28159ca4bed3e17c07394ed0"
+    },
+    {
+      "path": "workspace/work/E01-002/outputs/general_writing-review-v1.json",
+      "sha256_raw": "3a846659c8a79f61257732d5d5ea2643e6117e951d57a9ba983501f20d20a076"
+    },
+    {
+      "path": "workspace/work/E01-002/preparation.md",
+      "sha256_raw": "7ce3e83ec18ac0358ac83b42116c5eed952d35ea0ed0f95ddbfad285c5df3be1"
+    },
+    {
+      "path": "workspace/work/E01-002/receipt-v1.json",
+      "sha256_raw": "f711cae709a3a10a42489e7d5eb625a197098f9274c8cca1185937151eadc741"
+    },
+    {
+      "path": "workspace/work/E01-002/task.json",
+      "sha256_raw": "cd8f6801d6af4a79aaf8b9efc88fa561ef5623b02f5f7359527c14ea18d3957e"
+    }
+  ]
+}

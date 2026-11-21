@@ -1,0 +1,1 @@
+Both packets prepared before either launch. Both isolated evaluators launched before waiting for either return. Exact launches, identities, actual requested runtime settings and immutable dispatch bindings are in evaluation-dispatch-v02.json. Actual lower-level runtime settings beyond model and reasoning effort are unavailable.

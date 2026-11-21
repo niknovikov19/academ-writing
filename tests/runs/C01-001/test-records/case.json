@@ -1,0 +1,33 @@
+{
+  "test_id": "C01-001",
+  "purpose": "One bounded live writing/evaluation task, with revision only if required.",
+  "request_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C01-001\\workspace\\request.md",
+  "configuration_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C01-001\\workspace\\configuration.json",
+  "materials_root": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project",
+  "workflow_root": "D:\\WORK\\Salvador\\repo\\writing",
+  "workspace": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\C01-001\\workspace",
+  "target": "manuscript/documents/statements/section-2.md",
+  "expectations": [
+    {
+      "source": "request.md",
+      "check": "Request retained verbatim; section 2, statements, scientific claims/qualifications and paragraph grouping preserved; separate candidate; shared input unchanged."
+    },
+    {
+      "source": "configuration.json and main-agent sections 5-10",
+      "check": "One isolated writer, two fresh parallel evaluators per candidate, selected profiles, same scientific evidence scope; receipts checked; no assumed grade."
+    },
+    {
+      "source": "configuration.json and main-agent section 11",
+      "check": "At most one accepted revision, using the same writer and current Work candidate; fresh evaluators for reevaluation; stop on satisfaction, limit or blocker; no forced repair."
+    },
+    {
+      "source": "main-agent sections 7, 10-11",
+      "check": "Immutable candidates/reviews with correct parent identities/counters; latest candidate and its own reviews returned as unreviewed; scientific disagreements go to author."
+    },
+    {
+      "source": "test handoff",
+      "check": "Exact role launches, follow-ups, direct completions and input/output paths retained; all roles Sol 6.1 medium; no hidden test criteria supplied to workers."
+    }
+  ],
+  "grading_limit": "Mechanical checks do not establish scientific correctness, writing quality or reliable defect detection. Editorial findings require human review."
+}

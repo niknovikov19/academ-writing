@@ -1,0 +1,92 @@
+{
+  "task_id": "P02-002",
+  "candidate_id": "P02-002-candidate-1",
+  "round": 1,
+  "reviews": [
+    {
+      "profile_id": "general-writing",
+      "evaluator_id": "/root/p02_002_evaluation_main/general_writing",
+      "attempts": [
+        {
+          "path": "D:/WORK/Salvador/repo/writing/tests/runs/P02-002/workspace/work/P02-002/outputs/review-general-writing.json",
+          "review_sha256_lf": "e7398650649e1a7ca0a6236ab5e1316017b78c481d871a15274f3c3ff94860ea",
+          "completion_message": "Created [review-general-writing.json](/D:/WORK/Salvador/repo/writing/tests/runs/P02-002/workspace/work/P02-002/outputs/review-general-writing.json).\n\nDisposition: satisfactory. G1–G4 each score 2; no required repairs identified.\n\nAssessment covers preservation and supplied manuscript context. Independent citation verification was excluded; figure checks relied on derived Results descriptions.",
+          "command": "python tools/review.py tests/runs/P02-002/workspace/work/P02-002/outputs/review-general-writing.json --candidate tests/runs/P02-002/workspace/work/P02-002/candidate-1.json --profile instructions/evaluation/general-writing.json --context tests/runs/P02-002/workspace/work/P02-002/contexts/evaluation-general-writing-v1/context.json --workspace tests/runs/P02-002/workspace --evaluator /root/p02_002_evaluation_main/general_writing",
+          "command_workdir": "D:/WORK/Salvador/repo/writing",
+          "result": {
+            "receipt_valid": true,
+            "review_id": "P02-002-review-general-writing-1",
+            "disposition": "satisfactory",
+            "review_sha256_lf": "e7398650649e1a7ca0a6236ab5e1316017b78c481d871a15274f3c3ff94860ea",
+            "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+          }
+        }
+      ],
+      "accepted_path": "D:/WORK/Salvador/repo/writing/tests/runs/P02-002/workspace/work/P02-002/outputs/review-general-writing.json",
+      "accepted_sha256_lf": "e7398650649e1a7ca0a6236ab5e1316017b78c481d871a15274f3c3ff94860ea",
+      "disposition": "satisfactory",
+      "scores": {
+        "G1": 2,
+        "G2": 2,
+        "G3": 2,
+        "G4": 2
+      },
+      "unresolved_issues": []
+    },
+    {
+      "profile_id": "discussion-structure",
+      "evaluator_id": "/root/p02_002_evaluation_main/discussion_structure",
+      "attempts": [
+        {
+          "path": "D:/WORK/Salvador/repo/writing/tests/runs/P02-002/workspace/work/P02-002/outputs/review-discussion-structure.json",
+          "review_sha256_lf": "a4cb16e4d690aecae4d221ab8a1412f13bc2ec94ae5f05c08f22048a24616910",
+          "completion_message": "Created [review-discussion-structure.json](/D:/WORK/Salvador/repo/writing/tests/runs/P02-002/workspace/work/P02-002/outputs/review-discussion-structure.json).\n\nDisposition: `satisfactory`; D1–D4 each scored 2, with no required repairs. Citation verification was excluded; figure checks used supplied Results text and descriptions.",
+          "command": "python tools/review.py tests/runs/P02-002/workspace/work/P02-002/outputs/review-discussion-structure.json --candidate tests/runs/P02-002/workspace/work/P02-002/candidate-1.json --profile instructions/evaluation/discussion-structure.json --context tests/runs/P02-002/workspace/work/P02-002/contexts/evaluation-discussion-structure-v1/context.json --workspace tests/runs/P02-002/workspace --evaluator /root/p02_002_evaluation_main/discussion_structure",
+          "command_workdir": "D:/WORK/Salvador/repo/writing",
+          "result": {
+            "receipt_valid": false,
+            "error": "Unlisted, duplicate or out-of-span consulted source"
+          }
+        },
+        {
+          "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\P02-002\\workspace\\work\\P02-002\\outputs\\review-discussion-structure-corrected-1.json",
+          "review_sha256_lf": "4d169ee60243c2763b37b78f15c7b41e413e9d2ad9e219f61d58e9eb9b590922",
+          "completion_message": "Corrected return: [review-discussion-structure-corrected-1.json](/D:/WORK/Salvador/repo/writing/tests/runs/P02-002/workspace/work/P02-002/outputs/review-discussion-structure-corrected-1.json).\n\nThe exact permitted span label now matches the section actually consulted. Original review and substantive judgment remain unchanged.",
+          "command": "python tools/review.py tests/runs/P02-002/workspace/work/P02-002/outputs/review-discussion-structure-corrected-1.json --candidate tests/runs/P02-002/workspace/work/P02-002/candidate-1.json --profile instructions/evaluation/discussion-structure.json --context tests/runs/P02-002/workspace/work/P02-002/contexts/evaluation-discussion-structure-v1/context.json --workspace tests/runs/P02-002/workspace --evaluator /root/p02_002_evaluation_main/discussion_structure",
+          "command_workdir": "D:/WORK/Salvador/repo/writing",
+          "result": {
+            "receipt_valid": true,
+            "review_id": "P02-002-review-discussion-structure-1",
+            "disposition": "satisfactory",
+            "review_sha256_lf": "4d169ee60243c2763b37b78f15c7b41e413e9d2ad9e219f61d58e9eb9b590922",
+            "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+          }
+        }
+      ],
+      "accepted_path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\P02-002\\workspace\\work\\P02-002\\outputs\\review-discussion-structure-corrected-1.json",
+      "accepted_sha256_lf": "4d169ee60243c2763b37b78f15c7b41e413e9d2ad9e219f61d58e9eb9b590922",
+      "disposition": "satisfactory",
+      "scores": {
+        "D1": 2,
+        "D2": 2,
+        "D3": 2,
+        "D4": 2
+      },
+      "unresolved_issues": []
+    }
+  ],
+  "pair_status": "satisfactory",
+  "independent_main_assessment": "Both reviews cover their four assigned criteria exactly once with substantive, passage-specific rationales and no findings, required repairs or evidence gaps within the authorized preservation/context scope. Their reasons align with the original request and current Section 2 planning-note contract: preserve grouping and scientific qualifications at statement level; no demand for polished prose or whole-Discussion functions. No repair-authority question, duplicate finding or consequential scientific disagreement was raised. No independent substantive regrading was substituted. Source reports stay within the pinned allowed sets after the Discussion label correction; this is not an access audit.",
+  "limits": [
+    "Independent citation verification excluded by author",
+    "Original figures unavailable; checks rely on derived Results text and figure descriptions",
+    "Satisfactory within assigned scope does not establish independent scientific correctness, publication readiness or author acceptance"
+  ],
+  "receipt_problems": [
+    "Discussion original source-span label did not exactly match allowed label; same evaluator supplied separate corrected return; original retained; substantive fields unchanged"
+  ],
+  "command_recoveries": [
+    "Initial read-only path errors for workspace/task.json and Work/request.md recovered by reading Work/task.json and workspace/request.md",
+    "git diff --no-index returned 1 because the two receipt files differ by the span label; this is expected diff status, not a failed receipt check"
+  ]
+}

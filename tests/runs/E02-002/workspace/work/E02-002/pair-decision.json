@@ -1,0 +1,30 @@
+{
+  "task_id": "E02-002",
+  "candidate_id": "E02-002-fixed-section-2-statements-v02",
+  "candidate_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+  "review_round": 1,
+  "evaluation_status": "satisfactory",
+  "review_refs": [
+    {
+      "profile_id": "general-writing",
+      "path": "work/E02-002/outputs/evaluators/general-writing/section-2-statements-v02-review.json",
+      "content_sha256_lf": "a194f1723248026e9ba25f3038e0a1a8a9bf847a56441f6b35572fca10fb0f42",
+      "disposition": "satisfactory"
+    },
+    {
+      "profile_id": "discussion-structure",
+      "path": "work/E02-002/outputs/evaluators/discussion-structure/section-2-statements-v02-review.json",
+      "content_sha256_lf": "6880c06bb1d5588fbcdb2591d41b3523472ac8a9d513363e1ba1398dd03390de",
+      "disposition": "satisfactory"
+    }
+  ],
+  "duplicate_findings": [],
+  "unresolved_issues": [],
+  "author_status": "unreviewed",
+  "revisions": 0,
+  "writer_resets": 0,
+  "writer_id": null,
+  "basis": "Both independent profile reviews passed receipt; all eight profile criteria scored 2, without repairs or missing evidence. No scores averaged. Both report no demonstrated change from the comparison original.",
+  "limits": "Preservation against supplied original and manuscript context only; independent citation verification and direct figure-image verification excluded. Not author acceptance or publication readiness.",
+  "next_action": "Author review; no manuscript revision authorized"
+}

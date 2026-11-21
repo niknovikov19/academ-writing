@@ -1,0 +1,11 @@
+{
+  "routing": "Actual writer revision completion forwarded unchanged to main because the staging writer was originally spawned by the observer. No other follow-up or correction request was sent.",
+  "operator_launch_files": [
+    "test-records/main-launch.md",
+    "test-records/seed-writer-launch.md"
+  ],
+  "trace_limit": "Launch files retain operator-authored text. Native runtime records omit opaque message bodies; call identities/settings/timings remain available.",
+  "workflow_changes_during_run": false,
+  "worker_restarts": 0,
+  "extra_writing_or_evaluation_rounds": 0
+}

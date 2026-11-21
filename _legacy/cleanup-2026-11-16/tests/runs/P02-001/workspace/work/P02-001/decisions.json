@@ -1,0 +1,10 @@
+{
+  "decisions": [
+    {
+      "id": "citation-scope",
+      "statement": "citations should be a separate evaluation, usually low-priority. skip for now",
+      "scope": "Evaluation only; ordinary attribution and literature-function checks remain.",
+      "provenance": "Author message in the current dialogue; still applies to this prototype task."
+    }
+  ]
+}

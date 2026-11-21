@@ -1,0 +1,104 @@
+[
+  {
+    "profile": "general-writing",
+    "review_id": "C02-001-general-writing-v01-review",
+    "finding": {
+      "id": "F1",
+      "criterion_ids": [
+        "G2"
+      ],
+      "location": "2:P1, statement 2, opening clause: 'The circuit use rectified quadratic gain functions'",
+      "issue": "The singular subject 'circuit' is paired with the plural-form verb 'use'.",
+      "explanation": "This introduced agreement error makes an otherwise explicit implementation statement grammatically defective. It does not change the scientific claim and can be repaired locally.",
+      "repair_size": "local",
+      "origin": "introduced",
+      "evidence": [
+        {
+          "source_id": "C02-001-writer-v01",
+          "location": "2:P1, statement 2",
+          "support": "The candidate has 'The circuit use'."
+        },
+        {
+          "source_id": "section-2-original",
+          "location": "2:P1, statement 2",
+          "support": "The original has the grammatical singular agreement 'The circuit uses'."
+        },
+        {
+          "source_id": "writing-rules",
+          "location": "Sections 1 and 3.1",
+          "support": "Statements require deliberate grammatical construction and an appropriate subject–verb structure."
+        }
+      ],
+      "repair": "Restore singular subject–verb agreement while preserving the implementation claim.",
+      "author_question": null
+    }
+  },
+  {
+    "profile": "general-writing",
+    "review_id": "C02-001-general-writing-v01-review",
+    "finding": {
+      "id": "F2",
+      "criterion_ids": [
+        "G4"
+      ],
+      "location": "2:P2, statement 7, second occurrence of the complete sentence beginning 'In the WM model, these changes affect'",
+      "issue": "The paragraph's concluding sentence appears twice consecutively, verbatim.",
+      "explanation": "The second occurrence adds no qualification, premise or argumentative step. It needlessly repeats the paragraph's conclusion and impedes its concise close.",
+      "repair_size": "local",
+      "origin": "introduced",
+      "evidence": [
+        {
+          "source_id": "C02-001-writer-v01",
+          "location": "2:P2, statement 7",
+          "support": "The same full sentence about memory loading, persistence and active–background E-rate separation is repeated consecutively."
+        },
+        {
+          "source_id": "section-2-original",
+          "location": "2:P2, statement 7",
+          "support": "The original contains this concluding sentence once."
+        },
+        {
+          "source_id": "writing-rules",
+          "location": "Sections 5.1–5.2",
+          "support": "Repetition without a meaning or connection function should be removed, while necessary premises and qualifications are preserved."
+        }
+      ],
+      "repair": "Remove the duplicate occurrence, retaining one complete concluding statement and its scientific scope.",
+      "author_question": null
+    }
+  },
+  {
+    "profile": "discussion-structure",
+    "review_id": "C02-001-discussion-structure-v01-review",
+    "finding": {
+      "id": "DS-01",
+      "criterion_ids": [
+        "D1"
+      ],
+      "location": "C02-001-writer-v01, 2:P2 statement 7, line 19",
+      "issue": "The paragraph's closing interpretive statement is duplicated verbatim.",
+      "explanation": "The second occurrence of 'In the WM model, these changes affect memory loading and persistence as well as the active–background E-rate separation' performs exactly the same conclusion job as the first. It adds no premise, qualification or implication and needlessly repeats the paragraph's final logical step. The original contains one occurrence, so the redundancy is introduced by this candidate.",
+      "repair_size": "local",
+      "origin": "introduced",
+      "evidence": [
+        {
+          "source_id": "C02-001-writer-v01",
+          "location": "2:P2 statement 7, line 19",
+          "support": "The complete closing sentence occurs twice consecutively within one numbered statement."
+        },
+        {
+          "source_id": "section-2-original",
+          "location": "2:P2 statement 7, line 19",
+          "support": "The comparison original gives this functional conclusion once."
+        },
+        {
+          "source_id": "paper-architecture",
+          "location": "Sections 3–4, Paragraph/Statement contracts and Multiscale C-C-C",
+          "support": "Statements must serve the paragraph job; a conclusion should not repeat a conclusion already unmistakable."
+        }
+      ],
+      "repair": "Remove the redundant occurrence so that P2 ends with one functional conclusion while preserving its scientific content and paragraph grouping.",
+      "author_question": null
+    }
+  }
+]

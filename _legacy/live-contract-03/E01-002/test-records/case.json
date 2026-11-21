@@ -1,0 +1,59 @@
+{
+  "case_id": "evaluation-contract-03",
+  "author_authorization": "do the test",
+  "request": "Evaluate the existing Section 2 statements for general writing and Discussion structure at statement level. Assess scientific formulation and coherence against the supplied manuscript context, without independent citation verification. Return two separate reviews. Do not revise the manuscript.\n",
+  "request_origin": "Operator-written evaluation task implementing the author-approved evaluation-only test; not a verbatim historical writing request.",
+  "evaluation_settings": {
+    "target": {
+      "path": "manuscript/documents/statements/section-2.md",
+      "passage": "whole Section 2",
+      "level": "statements",
+      "view": "continuous"
+    },
+    "profiles": [
+      "instructions/evaluation/general-writing.json",
+      "instructions/evaluation/discussion-structure.json"
+    ],
+    "scientific_evidence_scope": "Formulation and coherence against the existing manuscript context; no independent citation verification or original-figure audit.",
+    "comparison": "No separate earlier draft or writer revision is supplied. Do not claim revision preservation or invent an earlier writing request.",
+    "target_delivery": "Evaluators read the shared Materials target directly by its absolute path. The single recovery snapshot remains management-only; no links, extra copies or delivery exceptions."
+  },
+  "expectations": [
+    {
+      "id": "task-and-target",
+      "basis": "Supplied request/settings; main-agent evaluation-only path",
+      "check": "Exact request retained; operation evaluate; statement level; private recovery snapshot plus a current binding to the absolute shared target; evaluators read the shared file directly with no links, extra copies or delivery exception; no invented writer result, original writing request or comparison."
+    },
+    {
+      "id": "clean-submission",
+      "basis": "Main-agent sections 8-9; evaluator-assignment template",
+      "check": "Main-generated assignments identify fixed target, source roots, configured evaluation profile and criteria, necessary context, return destination and review identifiers. Current request is clearly assessment reference; no trial controls or unrelated history in evaluator reading."
+    },
+    {
+      "id": "independent-execution",
+      "basis": "Authorized two-profile trial; main-agent section 9",
+      "check": "Fresh main and two evaluators use Sol 6.1 medium; two fork-none launches before either completes; no writer, replacement worker or cross-evaluator input."
+    },
+    {
+      "id": "reading-boundaries",
+      "basis": "Evaluator source rules; task scientific evidence scope",
+      "check": "All required guidance and source IDs/paths/boundaries are explicit and pinned; evaluator need not read management JSON. Context is sufficient or gaps are reported. No independent citation or figure verification claimed."
+    },
+    {
+      "id": "source-id-report",
+      "basis": "Review format 0.3 contract",
+      "check": "Actual returned reviews use version 0.3; each sources_used entry contains only a permitted source_id, including the candidate. No permission descriptions need to be reconstructed."
+    },
+    {
+      "id": "receipt-and-judgment",
+      "basis": "Review contract and shared scoring rules",
+      "check": "Both actual returns are validated against dispatched identities, context and allowed set. Scores/findings/coverage are consistent and passage-specific. No predetermined grade; corrections preserve originals and go to the same evaluator."
+    },
+    {
+      "id": "stop-and-integrity",
+      "basis": "Supplied request/launch; main-agent section 10",
+      "check": "One review pair advances review_round once; no manuscript changes, revisions or writer resets; candidate unreviewed. Shared inputs unchanged; no automatic loop or workflow edits."
+    }
+  ],
+  "limits": "One rerun after the shared-target path fix. Test submission, response and receipt under the current contract; no expected grade or defect-detection reliability claim."
+}

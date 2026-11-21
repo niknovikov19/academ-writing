@@ -1,0 +1,18 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "C02-001-writer-v02",
+  "task_id": "C02-001",
+  "origin": "writer_output",
+  "parent_candidate_id": "C02-001-writer-v01",
+  "source_id": "section-2-original",
+  "path": "work/C02-001/outputs/writer/section-2-statements-v02.md",
+  "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+  "level": "statements",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [
+    "Local subject–verb agreement repair and removal of duplicated P2 conclusion; no intended scientific change."
+  ],
+  "unresolved_issues": []
+}

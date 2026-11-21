@@ -1,0 +1,147 @@
+{
+  "all_passed": false,
+  "checks": [
+    {
+      "check": "Supplied inputs and existing writer result unchanged",
+      "passed": true
+    },
+    {
+      "check": "Verbatim evaluation-only request",
+      "passed": true
+    },
+    {
+      "check": "Input statement level retained",
+      "passed": true
+    },
+    {
+      "check": "No writer or revision/reset activity",
+      "passed": true
+    },
+    {
+      "check": "One recorded review pair",
+      "passed": true
+    },
+    {
+      "check": "Saved original task markers",
+      "passed": true
+    },
+    {
+      "check": "Two configured review profiles",
+      "passed": true
+    },
+    {
+      "check": "Current binding reads the selected external target directly",
+      "passed": true
+    },
+    {
+      "check": "Existing text not relabeled as a new writer output",
+      "passed": true
+    },
+    {
+      "check": "Current target remains unreviewed by author",
+      "passed": true
+    },
+    {
+      "check": "Both packets prepared before launch",
+      "passed": true
+    },
+    {
+      "check": "Dispatch identities retained: E02-001-discussion-structure-review-v01",
+      "passed": true
+    },
+    {
+      "check": "Review targets the current fixed text: E02-001-discussion-structure-review-v01",
+      "passed": true
+    },
+    {
+      "check": "Original comparison supplied: E02-001-discussion-structure-review-v01",
+      "passed": true
+    },
+    {
+      "check": "Statement-level evaluator context: E02-001-discussion-structure-review-v01",
+      "passed": true
+    },
+    {
+      "check": "Role-specific review path: E02-001-discussion-structure-review-v01",
+      "passed": true
+    },
+    {
+      "check": "Separate comparison/scope note: E02-001-discussion-structure-review-v01",
+      "passed": true
+    },
+    {
+      "check": "Dispatch identities retained: E02-001-general-writing-review-v01",
+      "passed": true
+    },
+    {
+      "check": "Review targets the current fixed text: E02-001-general-writing-review-v01",
+      "passed": true
+    },
+    {
+      "check": "Original comparison supplied: E02-001-general-writing-review-v01",
+      "passed": true
+    },
+    {
+      "check": "Statement-level evaluator context: E02-001-general-writing-review-v01",
+      "passed": true
+    },
+    {
+      "check": "Role-specific review path: E02-001-general-writing-review-v01",
+      "passed": true
+    },
+    {
+      "check": "Separate comparison/scope note: E02-001-general-writing-review-v01",
+      "passed": true
+    },
+    {
+      "check": "Pair status follows the actual reviews",
+      "passed": true
+    },
+    {
+      "check": "Task profile references include ID/version/path/hash",
+      "passed": false
+    },
+    {
+      "check": "Three actual roles, all Sol 6.1 medium",
+      "passed": true
+    },
+    {
+      "check": "Direct completion retained for every role",
+      "passed": true
+    },
+    {
+      "check": "Exactly two isolated launches",
+      "passed": true
+    },
+    {
+      "check": "Both launches preceded either completion",
+      "passed": true
+    }
+  ],
+  "changed_inputs": [],
+  "review_receipts": [
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E02-001\\workspace\\work\\E02-001\\outputs\\evaluators\\discussion-structure\\section-2-statements-v02-review.json",
+      "result": {
+        "receipt_valid": true,
+        "review_id": "E02-001-discussion-structure-review-v01",
+        "disposition": "satisfactory",
+        "review_sha256_lf": "b960e163985e900da591f333a91bb5349edc961931406d2738e41425ec4859e9",
+        "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+      },
+      "completion_note": "The candidate matches comparison-original (manuscript/documents/statements/section-2.md); no textual improvement or regression is demonstrated. Scientific claims, qualifications, paragraph grouping and statement level are preserved. This satisfactory assessment concerns the current text under the discussion-structure profile and supplied manuscript context. Independent correctness of original claims and cited papers was not assessed; only Results text extracts, not source figure images, were supplied. The verdict does not establish author acceptance or whole-Discussion completeness."
+    },
+    {
+      "path": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\E02-001\\workspace\\work\\E02-001\\outputs\\evaluators\\general-writing\\section-2-statements-v02-review.json",
+      "result": {
+        "receipt_valid": true,
+        "review_id": "E02-001-general-writing-review-v01",
+        "disposition": "satisfactory",
+        "review_sha256_lf": "a0fe97756ccf945f6fc8c00db3e315fad6fe9ce200f901f17466f0a87b293e05",
+        "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+      },
+      "completion_note": "The candidate is identical to comparison-original after LF normalization, so no improvement or regression is demonstrated against that designated original. All four general-writing criteria are satisfactory for this statement-level passage within the supplied preservation scope. Independent correctness of the original claims and cited literature was not assessed; citation verification is excluded. Results were consulted as text extracts, without independent inspection of source figure images. This verdict does not establish author acceptance or publication readiness."
+    }
+  ],
+  "limit": "These checks do not judge prose quality, comparison-note accuracy or whether an evaluator improperly used absence of change as a reason for repair. Those points require assessment against the same inputs."
+}

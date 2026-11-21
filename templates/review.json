@@ -1,5 +1,5 @@
 {
-  "record_version": "0.1",
+  "record_version": "0.3",
   "record_type": "review",
   "review_id": null,
   "task_id": null,
@@ -13,5 +13,6 @@
   "findings": [],
   "disposition": null,
   "sources_used": [],
-  "unavailable_evidence": []
+  "unavailable_evidence": [],
+  "completion_note": null
 }

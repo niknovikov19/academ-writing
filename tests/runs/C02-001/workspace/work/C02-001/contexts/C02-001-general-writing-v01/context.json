@@ -1,0 +1,237 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "C02-001-general-writing-v01",
+  "task_id": "C02-001",
+  "role": "evaluator",
+  "candidate_id": "C02-001-writer-v01",
+  "operation": "evaluate",
+  "output_level": "statements",
+  "scope_ref": "work/C02-001/task.json",
+  "assignment_ref": "work/C02-001/contexts/C02-001-general-writing-v01/assignment.md",
+  "guidance_refs": [
+    {
+      "module_id": "evaluator",
+      "version": "linked current version",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluator.md",
+      "content_sha256_lf": "d851130683aff57d8d0e1e546fcc545e9c15b5d1fd8715292790242af7c5ed54",
+      "reason": "Required evaluation dependency"
+    },
+    {
+      "module_id": "development-levels",
+      "version": "linked current version",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "reason": "Required evaluation dependency"
+    },
+    {
+      "module_id": "assignment-boundary",
+      "version": "linked current version",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "reason": "Required evaluation dependency"
+    },
+    {
+      "module_id": "evaluator-sources",
+      "version": "linked current version",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluator-sources.md",
+      "content_sha256_lf": "be86c6ad77cce2b6dc3a69235010f952ce574ec66a43ea830b2f67895cb3e770",
+      "reason": "Required evaluation dependency"
+    },
+    {
+      "module_id": "review-skeleton",
+      "version": "linked current version",
+      "path": "D:/WORK/Salvador/repo/writing/templates/review.json",
+      "content_sha256_lf": "2a3c5f62bb0171a2de5919fa55bfea0e599012812f396c66e104b3919fde9032",
+      "reason": "Required evaluation dependency"
+    },
+    {
+      "module_id": "review-contract",
+      "version": "linked current version",
+      "path": "D:/WORK/Salvador/repo/writing/templates/README.md",
+      "content_sha256_lf": "1d86cc0e63765709f23bee5dea5fdf3da638e4488bfc55498f34eeda92db52df",
+      "reason": "Required evaluation dependency"
+    },
+    {
+      "module_id": "general-writing",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+      "content_sha256_lf": "ca5df1e305d1f8e24a95b5cd61cb78ba33ac7bbb62175e4ff1cabf88da7cdf4e",
+      "reason": "Required evaluation dependency"
+    },
+    {
+      "module_id": "prototype-scoring",
+      "version": "linked current version",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/scoring.json",
+      "content_sha256_lf": "e9f226b67fd0de36e4b2132d3883eafefd3b6bbd26ca355e793280676d1759b4",
+      "reason": "Required evaluation dependency"
+    },
+    {
+      "module_id": "profile-policy",
+      "version": "linked current version",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/README.md",
+      "content_sha256_lf": "8d7a85e18ea50dce5a1e9289b05d04bda33b516fa7d390e892e629ebddc75ba4",
+      "reason": "Required evaluation dependency"
+    },
+    {
+      "module_id": "writing-rules",
+      "version": "linked current version",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing-rules.md",
+      "content_sha256_lf": "a2453ef8d32953207e8e2c40932184e96cb8d357ee48c3f78c9302aa2abb4b9d",
+      "reason": "Required evaluation dependency"
+    }
+  ],
+  "entries": [
+    {
+      "source_id": "C02-001-writer-v01",
+      "path": "work/C02-001/outputs/writer/section-2-statements-v01.md",
+      "location": "whole file",
+      "content_sha256_lf": "5188183b0c8f99608b61843f08505c3354e4c879536398d143db18a8f16792d0",
+      "reason": "Fixed Section 2 candidate"
+    },
+    {
+      "source_id": "section-2-original",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/statements/section-2.md",
+      "location": "whole file",
+      "content_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "reason": "Original Section 2"
+    },
+    {
+      "source_id": "section-1",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/statements/section-1.md",
+      "location": "whole file",
+      "content_sha256_lf": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9",
+      "reason": "Preceding Section 1"
+    },
+    {
+      "source_id": "section-2-plan",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/planning-notes/section-2.md",
+      "location": "whole file",
+      "content_sha256_lf": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b",
+      "reason": "Section 2 scope and development"
+    },
+    {
+      "source_id": "section-2-annotations",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/annotations/section-2.md",
+      "location": "whole file",
+      "content_sha256_lf": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313",
+      "reason": "Section 2 paragraph purposes"
+    },
+    {
+      "source_id": "model-terms",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "location": "whole file",
+      "content_sha256_lf": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78",
+      "reason": "Model and rate-shift terminology"
+    },
+    {
+      "source_id": "wm-measures",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/terminology/wm-measures.md",
+      "location": "whole file",
+      "content_sha256_lf": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40",
+      "reason": "WM measures"
+    },
+    {
+      "source_id": "results-2-3",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-3.md",
+      "location": "whole file",
+      "content_sha256_lf": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b",
+      "reason": "Results 2.3"
+    },
+    {
+      "source_id": "results-2-4",
+      "path": "D:/WORK/Salvador/repo/writing/materials/paper-project-v1/project/manuscript/documents/results/2-4.md",
+      "location": "whole file",
+      "content_sha256_lf": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2",
+      "reason": "Results 2.4"
+    }
+  ],
+  "decision_ids": [],
+  "reading": {
+    "mode": "listed",
+    "allowed_sources": [
+      {
+        "source_id": "evaluator",
+        "span": "whole file"
+      },
+      {
+        "source_id": "development-levels",
+        "span": "whole file"
+      },
+      {
+        "source_id": "assignment-boundary",
+        "span": "whole file"
+      },
+      {
+        "source_id": "evaluator-sources",
+        "span": "whole file"
+      },
+      {
+        "source_id": "review-skeleton",
+        "span": "whole file"
+      },
+      {
+        "source_id": "review-contract",
+        "span": "Review section only"
+      },
+      {
+        "source_id": "general-writing",
+        "span": "whole file"
+      },
+      {
+        "source_id": "prototype-scoring",
+        "span": "whole file"
+      },
+      {
+        "source_id": "profile-policy",
+        "span": "whole file"
+      },
+      {
+        "source_id": "writing-rules",
+        "span": "whole file"
+      },
+      {
+        "source_id": "C02-001-writer-v01",
+        "span": "whole file"
+      },
+      {
+        "source_id": "section-2-original",
+        "span": "whole file"
+      },
+      {
+        "source_id": "section-1",
+        "span": "whole file"
+      },
+      {
+        "source_id": "section-2-plan",
+        "span": "whole file"
+      },
+      {
+        "source_id": "section-2-annotations",
+        "span": "whole file"
+      },
+      {
+        "source_id": "model-terms",
+        "span": "whole file"
+      },
+      {
+        "source_id": "wm-measures",
+        "span": "whole file"
+      },
+      {
+        "source_id": "results-2-3",
+        "span": "whole file"
+      },
+      {
+        "source_id": "results-2-4",
+        "span": "whole file"
+      }
+    ]
+  },
+  "exclusions": [],
+  "size": {
+    "method": "not_measured",
+    "value": null,
+    "policy": "undecided"
+  }
+}

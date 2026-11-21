@@ -1,0 +1,41 @@
+{
+  "note": "Exact tool-call messages. Earlier generated dispatch records mistakenly rendered local paths relative in their launch text fields; their identity hashes and allowed sets remain valid. These exact messages supersede only those rendered message fields; originals retained.",
+  "messages": [
+    {
+      "evaluator_id": "/root/c02_001_main/general_v01",
+      "exact_launch": "Act as the evaluator. Read the Markdown assignment at D:/WORK/Salvador/repo/writing/tests/runs/C02-001/workspace/work/C02-001/contexts/C02-001-general-writing-v01/assignment.md. Use D:/WORK/Salvador/repo/writing/tests/runs/C02-001/workspace as the working directory for your file tools. The assignment identifies the fixed target, comparison source, permitted manuscript context, shared evaluation profile and evaluator instructions. Read those files within the listed reading boundaries. Write the JSON review to the destination in the assignment's Return section, using its linked review skeleton and Review field contract. Request missing material through the main agent. Do not edit manuscript files or workflow records.",
+      "exact_identity_followup": "Identity-only follow-up: evaluator_id is /root/c02_001_main/general_v01. Use that exact value in your review.",
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "medium",
+      "fork_turns": "none"
+    },
+    {
+      "evaluator_id": "/root/c02_001_main/discussion_v01",
+      "exact_launch": "Act as the evaluator. Read the Markdown assignment at D:/WORK/Salvador/repo/writing/tests/runs/C02-001/workspace/work/C02-001/contexts/C02-001-discussion-structure-v01/assignment.md. Use D:/WORK/Salvador/repo/writing/tests/runs/C02-001/workspace as the working directory for your file tools. The assignment identifies the fixed target, comparison source, permitted manuscript context, shared evaluation profile and evaluator instructions. Read those files within the listed reading boundaries. Write the JSON review to the destination in the assignment's Return section, using its linked review skeleton and Review field contract. Request missing material through the main agent. Do not edit manuscript files or workflow records.",
+      "exact_identity_followup": "Identity-only follow-up: evaluator_id is /root/c02_001_main/discussion_v01. Use that exact value in your review.",
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "medium",
+      "fork_turns": "none"
+    },
+    {
+      "evaluator_id": "/root/c02_001_main/general_v02",
+      "exact_launch": "Act as the evaluator. Read the Markdown assignment at D:/WORK/Salvador/repo/writing/tests/runs/C02-001/workspace/work/C02-001/contexts/C02-001-general-writing-v02/assignment.md. Use D:/WORK/Salvador/repo/writing/tests/runs/C02-001/workspace as the working directory for your file tools. The assignment identifies the fixed target, comparison source, permitted manuscript context, shared evaluation profile and evaluator instructions. Read those files within the listed reading boundaries. Write the JSON review to the destination in the assignment's Return section, using its linked review skeleton and Review field contract. Request missing material through the main agent. Do not edit manuscript files or workflow records.",
+      "exact_identity_followup": "Identity-only follow-up: evaluator_id is /root/c02_001_main/general_v02. Use that exact value in your review.",
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "medium",
+      "fork_turns": "none"
+    },
+    {
+      "evaluator_id": "/root/c02_001_main/discussion_v02",
+      "exact_launch": "Act as the evaluator. Read the Markdown assignment at D:/WORK/Salvador/repo/writing/tests/runs/C02-001/workspace/work/C02-001/contexts/C02-001-discussion-structure-v02/assignment.md. Use D:/WORK/Salvador/repo/writing/tests/runs/C02-001/workspace as the working directory for your file tools. The assignment identifies the fixed target, comparison source, permitted manuscript context, shared evaluation profile and evaluator instructions. Read those files within the listed reading boundaries. Write the JSON review to the destination in the assignment's Return section, using its linked review skeleton and Review field contract. Request missing material through the main agent. Do not edit manuscript files or workflow records.",
+      "exact_identity_followup": "Identity-only follow-up: evaluator_id is /root/c02_001_main/discussion_v02. Use that exact value in your review.",
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "medium",
+      "fork_turns": "none"
+    },
+    {
+      "writer_id": "/root/c02_001_writer",
+      "exact_followup": "Act as the writer for the revision assignment at D:/WORK/Salvador/repo/writing/tests/runs/C02-001/workspace/work/C02-001/contexts/writer-v02/assignment.md. Your working workspace is D:/WORK/Salvador/repo/writing/tests/runs/C02-001/workspace. Read the assignment and follow its linked common instructions. Return the manuscript and separate report as assigned. Address questions or blocking problems to the main agent."
+    }
+  ]
+}

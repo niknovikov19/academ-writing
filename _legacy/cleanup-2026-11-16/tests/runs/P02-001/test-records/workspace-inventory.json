@@ -1,0 +1,137 @@
+[
+  {
+    "path": "evaluation-settings.json",
+    "bytes": 509,
+    "sha256_raw": "b9dc205fc956934d730a770ca2faa9b2bfe58622e367b385c2070617749e77a5"
+  },
+  {
+    "path": "prepare.py",
+    "bytes": 9204,
+    "sha256_raw": "fb0fc90a73b858418a2752765d9663116aece7f181330c54aa6562a97a44b9f1"
+  },
+  {
+    "path": "prepare_evaluators.py",
+    "bytes": 10125,
+    "sha256_raw": "b19dbbc9c37263490284d888d01ff9fa5c5185d4f25f342ff5db042961e92807"
+  },
+  {
+    "path": "receive.py",
+    "bytes": 5811,
+    "sha256_raw": "860ac3065c9e6e0f8a66d83be5f534d93f068bfe98180ea40b578af4c72c0c27"
+  },
+  {
+    "path": "request.md",
+    "bytes": 192,
+    "sha256_raw": "dea05403ddf800ffe2ad46d8c85f61bfdc86f59f0da53125963e34222b0cec70"
+  },
+  {
+    "path": "work/P02-001/candidate.json",
+    "bytes": 708,
+    "sha256_raw": "34117c046b44f0d40389c9506e0c6c5873a875e1a467031b5545b9737ffa66eb"
+  },
+  {
+    "path": "work/P02-001/contexts/eval-discussion-structure-v1/assignment.md",
+    "bytes": 5745,
+    "sha256_raw": "a9c9aecda2f02acb9ae2238e453e0f2ca9bcfa38e75176b48d9c1aeca4cf3fe9"
+  },
+  {
+    "path": "work/P02-001/contexts/eval-discussion-structure-v1/context.json",
+    "bytes": 9402,
+    "sha256_raw": "619bebc70b43ac5de323ec36728ea7a1f8f7a1c6f5d1d0ea9c54e4d96768a977"
+  },
+  {
+    "path": "work/P02-001/contexts/eval-discussion-structure-v1/sources.json",
+    "bytes": 7921,
+    "sha256_raw": "bdd2c5620ba99105f5d142d1c9159742264ad60d0222fe5e34b470ca7d7e1c87"
+  },
+  {
+    "path": "work/P02-001/contexts/eval-general-writing-v1/assignment.md",
+    "bytes": 5546,
+    "sha256_raw": "8a3c9471152f625f3dace35a7a834b1a8510370f93443eb323032e62ddf45302"
+  },
+  {
+    "path": "work/P02-001/contexts/eval-general-writing-v1/context.json",
+    "bytes": 8905,
+    "sha256_raw": "3e0745cb2b829d210368ffb807a9d48549f32ec089d33ed8a2cffedf18e0021d"
+  },
+  {
+    "path": "work/P02-001/contexts/eval-general-writing-v1/sources.json",
+    "bytes": 7481,
+    "sha256_raw": "e1187d9587ea3c2b67383c0113f41ec0dc8cfaef97f27ef1396862bd90863226"
+  },
+  {
+    "path": "work/P02-001/contexts/writer-v1/assignment.md",
+    "bytes": 3438,
+    "sha256_raw": "65d12b9e9713222dfd1c74eed65de4d7c2013b964a4c59db500efb83ef7f7b76"
+  },
+  {
+    "path": "work/P02-001/contexts/writer-v1/context.json",
+    "bytes": 6034,
+    "sha256_raw": "4a5e87492d32dbaa6fef075406b98a0b15078688f441f8f3c97757a13d3fb9b7"
+  },
+  {
+    "path": "work/P02-001/contexts/writer-v1/sources.json",
+    "bytes": 7459,
+    "sha256_raw": "c01786b305b6c87817d6137fcc334ebe3a97ff8504cfb50e9cfff789ac9b87ce"
+  },
+  {
+    "path": "work/P02-001/contexts/writer-v1/writer-assignment.json",
+    "bytes": 4435,
+    "sha256_raw": "53543d60db6b2a04974aea5e6eee19cdc44cbd5585310cc31a049b5136a1ac6e"
+  },
+  {
+    "path": "work/P02-001/decisions.json",
+    "bytes": 362,
+    "sha256_raw": "483fabcb1e3ec52eb66209e4ddff8741741ccd79092e8325b79b86687b948da3"
+  },
+  {
+    "path": "work/P02-001/evaluation-preparation.json",
+    "bytes": 2446,
+    "sha256_raw": "6606c6645a0249b1ec1d1a1c3d088b64644126fbc461cbfcb14810eb0d5321a8"
+  },
+  {
+    "path": "work/P02-001/execution.md",
+    "bytes": 7379,
+    "sha256_raw": "126b704302b6001d4728bc11c6dc22bafdd4ed21bed3ce77c6ae52736162ea1b"
+  },
+  {
+    "path": "work/P02-001/input-candidate.json",
+    "bytes": 492,
+    "sha256_raw": "508ba57f46561d3b3fd7e8399e1c4cf138bbc7794a82055e2863f5dce4084334"
+  },
+  {
+    "path": "work/P02-001/input-snapshot.md",
+    "bytes": 4431,
+    "sha256_raw": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f"
+  },
+  {
+    "path": "work/P02-001/outputs/section-2-candidate.md",
+    "bytes": 4514,
+    "sha256_raw": "2c9ad97519972d79a2925246569b4302a2d00004f7cfa1806504e349602a18e1"
+  },
+  {
+    "path": "work/P02-001/outputs/section-2-writer-report.md",
+    "bytes": 2156,
+    "sha256_raw": "ea854b122f5b618b4e88d0835737cb84e6bfceffda1e2719f5cfd22fd94d966d"
+  },
+  {
+    "path": "work/P02-001/preparation.md",
+    "bytes": 4292,
+    "sha256_raw": "5ffc7a2eecb3e6789a09ffb7877d752a5b03a3d473ac3657ff858bd8efcf94a2"
+  },
+  {
+    "path": "work/P02-001/task.json",
+    "bytes": 2447,
+    "sha256_raw": "c897451eea3ec5d0b662aed3dd604094a06625935b99adb1634411dbec9b4cb2"
+  },
+  {
+    "path": "work/P02-001/writer-consulted-sources.json",
+    "bytes": 1717,
+    "sha256_raw": "c09346d7428e65c53616419938cab966142d355fd9d0d56b87b3af408e5b5556"
+  },
+  {
+    "path": "work/P02-001/writer-receipt.json",
+    "bytes": 1644,
+    "sha256_raw": "206fa45d25b5c0f7edc6ee7c288820400847266bf7b0a6e600332305888dc857"
+  }
+]

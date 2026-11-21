@@ -1,0 +1,125 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "E01-001-discussion-structure-review-v1",
+  "task_id": "E01-001",
+  "candidate_id": "E01-001-input-v1",
+  "candidate_sha256_lf": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+  "context_id": "E01-001-discussion-structure-context-v1",
+  "profile": {
+    "id": "discussion-structure",
+    "version": "0.1"
+  },
+  "evaluator_id": "/root/e01_001_main/discussion_structure",
+  "coverage": {
+    "assessed": [
+      "D1",
+      "D2",
+      "D3",
+      "D4"
+    ],
+    "inapplicable": [],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "D1",
+      "value": 2,
+      "rationale": "Each paragraph advances a coherent step at statement level. P1 establishes the adopted WM representation and why the gain/STP implementation supports bistability. P2 derives state dependence and develops its consequences for mean-state separation, proximity and coexistence before identifying WM relevance. P3 connects physiological motivation, band selection and parameter choice to the bounded common-model contribution. Setup, results and methodological statements serve these jobs rather than form detached inventories.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D2",
+      "value": 2,
+      "rationale": "The preceding Section 1 ends with background, unstable and active solutions in a common geometric representation; P1 supplies their WM meaning and implementation. P2 builds on those operating points to explain the geometry relevant to WM control. P3 then motivates the selected bands and distinguishes naturally arising rate shifts from deliberately selected physiological-band responses. P2.7 and P3.7 establish loading, persistence and E-rate separation as the consequences developed later under the supplied section contract. The brief return to harmonic balance in P2.6 applies the earlier method to the present question without rebuilding its construction.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D3",
+      "value": 2,
+      "rationale": "The passage performs Discussion work appropriate to this three-paragraph unit. The reported entrainment and state-position changes support an account of how periodic input changes the available WM configurations, while P1 supplies the interpretation of state occupancy as memory status. P3 explains why these effects were selected and what the common circuit contributes beyond a set of band associations. The mean-rate plane and coexistence claims match the supplied Results and terminology; detailed transient-loading and quantitative separation arguments appropriately remain for later units.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D4",
+      "value": 2,
+      "rationale": "Literature has explicit argumentative roles: attractor and gain/STP precedents in P1, prior state-dependent WM control in P2.3, and empirical band associations plus an attributed functional proposal in P3.2-4. The observational wording does not identify recorded power as the imposed drive or claim experimental causal validation. The passage states the sinusoidal-input modeling assumption, theta scope boundary and deliberate parameter selection, and distinguishes general rate-shift behavior from the selected WM response pattern. It avoids treating mean-state distance as a measured loading threshold or active-background separation as verified decoding or distractor resistance. Citation accuracy itself was not independently verified.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [],
+  "disposition": "satisfactory",
+  "sources_used": [
+    {
+      "source_id": "evaluator"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "prototype-scoring"
+    },
+    {
+      "source_id": "evaluation-policy"
+    },
+    {
+      "source_id": "discussion-structure"
+    },
+    {
+      "source_id": "paper-architecture"
+    },
+    {
+      "source_id": "paper-architecture-discussion"
+    },
+    {
+      "source_id": "E01-001-input-v1"
+    },
+    {
+      "source_id": "section-1-statements"
+    },
+    {
+      "source_id": "section-2-notes"
+    },
+    {
+      "source_id": "section-2-annotations"
+    },
+    {
+      "source_id": "terminology-model"
+    },
+    {
+      "source_id": "terminology-wm"
+    },
+    {
+      "source_id": "results-2-1"
+    },
+    {
+      "source_id": "results-2-3"
+    },
+    {
+      "source_id": "results-2-4"
+    },
+    {
+      "source_id": "results-2-5"
+    },
+    {
+      "source_id": "results-2-6"
+    },
+    {
+      "source_id": "results-2-7"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Complete for the assigned statement-level Discussion profile against supplied manuscript context. No revision-preservation comparison, independent citation verification or original-figure audit was performed; satisfaction does not establish publication readiness or author acceptance."
+}

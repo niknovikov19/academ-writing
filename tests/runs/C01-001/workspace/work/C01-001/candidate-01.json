@@ -1,0 +1,18 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "C01-001-candidate-01",
+  "task_id": "C01-001",
+  "origin": "writer_output",
+  "parent_candidate_id": "C01-001-input",
+  "source_id": "section-2-original",
+  "path": "work/C01-001/outputs/candidate-01.md",
+  "content_sha256_lf": "888382accb4602a4684e600eb53037e342774f4fda67da3d4c02a93e0d3de0b1",
+  "level": "statements",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [
+    "Wording and connections revised within the existing three statement paragraphs."
+  ],
+  "unresolved_issues": []
+}

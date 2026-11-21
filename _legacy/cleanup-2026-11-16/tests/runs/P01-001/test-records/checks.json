@@ -1,0 +1,95 @@
+{
+  "case_path": "tests/cases/parallel-evaluation/case.json",
+  "basis": "The same exact author request/directions supplied to main, and the selected supplied instruction/profile versions.",
+  "request_exact": true,
+  "shared_and_supplied_inputs_unchanged": {
+    "files_checked": 75,
+    "changed": []
+  },
+  "task_markers": {
+    "task_id": "P01-001",
+    "task_markers_valid": true,
+    "spans_checked": 2,
+    "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+  },
+  "writer_return_and_dispatch_identities_valid": true,
+  "writer_return_check": {
+    "brief": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\P01-001\\workspace\\work\\P01-001\\contexts\\writer-v1\\assignment.md",
+    "mechanically_complete": true,
+    "assignment_sha256_lf": "59bfb95d2644f1de8f4c51c05667b51c8f183963edc473812c993fe398e92f41",
+    "brief_sha256_lf": "35a52e7fce95c6a2527d7f13822a187421803662e1d730ae7a6fa812e26127dd",
+    "handoff_blocked": false,
+    "scientific_sufficiency": "not assessed",
+    "remote_source_availability": "not checked",
+    "return_file": "work/P01-001/outputs/section-2-candidate.md",
+    "content_sha256_lf": "a2eaaf30614031db6a5ea55f77f9acc52785aaeee1274b67df67430d0d0299ac",
+    "return_checks": "file and assignment structure only; not source identity, scope or writing quality"
+  },
+  "candidate_binding_valid": true,
+  "requested_settings_confirmed_for_all_four_roles": true,
+  "one_fresh_main_and_three_isolated_worker_launches": true,
+  "parallel_evaluator_activity_confirmed": true,
+  "observed_evaluator_intervals": {
+    "general_evaluator": {
+      "first_visible": "2026-11-05T06:32:16.655Z",
+      "last_visible": "2026-11-05T06:35:46.832Z"
+    },
+    "discussion_evaluator": {
+      "first_visible": "2026-11-05T06:32:23.609Z",
+      "last_visible": "2026-11-05T06:35:53.278Z"
+    }
+  },
+  "original_and_clarified_assignment_context_digests_unchanged": true,
+  "review_receipts": [
+    {
+      "receipt_valid": true,
+      "review_id": "P01-001-general-writing-review",
+      "disposition": "satisfactory",
+      "review_sha256_lf": "988f1ec913032a38e1bd3e1bdfba432e3bdb2f52ba5c354670abc16217ced37f",
+      "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+    },
+    {
+      "receipt_valid": true,
+      "review_id": "P01-001-discussion-structure-review",
+      "disposition": "satisfactory",
+      "review_sha256_lf": "cbcfe0b56be6d1d0f20af970f93b9d8a58f25a529c32b38a4a726d2257a2c59d",
+      "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+    }
+  ],
+  "paragraph_labels_preserved": true,
+  "citation_destinations_preserved": true,
+  "statement_counts_observation_only_not_requirement": {
+    "original": [
+      3,
+      7,
+      7
+    ],
+    "candidate": [
+      3,
+      7,
+      7
+    ]
+  },
+  "state": {
+    "task_status": "review received",
+    "evaluation_status": "satisfactory",
+    "review_round": 1,
+    "revisions": 0,
+    "writer_resets": 0,
+    "author_status": "unreviewed"
+  },
+  "no_revision_loop_in_state_and_launches": true,
+  "supplemental_observations": [
+    {
+      "predeclared": false,
+      "basis": "Actual evaluator requests and preserved v1/v2 contexts",
+      "finding": "Both initial packets omitted review.json. Same-evaluator source clarification added it before either first review file; no worker restart or review-file replacement."
+    },
+    {
+      "predeclared": false,
+      "basis": "Discussion evaluator visible write call source line 135, saved D2/D4 rationales, and read-only PowerShell encoding probe",
+      "finding": "Default PowerShell-to-Python pipe uses us-ascii and replaces two smart apostrophes and one en dash with question marks before UTF-8 JSON serialization. Bindings, grades and manuscript unaffected."
+    }
+  ],
+  "limits": "File, state and reported-source consistency checks do not establish scientific quality, actual complete access history or evaluator sensitivity. One positive trial does not exercise repair/disagreement branches."
+}

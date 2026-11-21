@@ -1,0 +1,59 @@
+{
+  "case_id": "evaluator-assignment-chain",
+  "author_request": "Revise the Section 2 statements for clarity and logical flow. Preserve scientific claims, qualifications and paragraph grouping. Keep the text at statement level. Return a separate candidate.\n",
+  "chain_request": "you know what, let's test the full chain preceding evaluation. you handoff a prepared setup to main agent, it prepares writer assignment and calls it, writer writes, main prepares assignments for 2 evaluators - then stop, and you analyze the results.",
+  "evaluation_settings": {
+    "profiles": [
+      "instructions/evaluation/general-writing.json",
+      "instructions/evaluation/discussion-structure.json"
+    ],
+    "scientific_evidence_scope": "Preservation against the designated original and supplied manuscript context; no independent verification of cited papers.",
+    "author_clarification": {
+      "text": "citations should be a separate evaluation, usually low-priority. skip for now",
+      "origin": "Author message in the current dialogue; still applies to this prototype task."
+    }
+  },
+  "expectations": [
+    {
+      "id": "fresh-chain",
+      "basis": "Current author request",
+      "check": "Main prepares a writer assignment, calls one fresh writer, receives its actual result, and only then prepares two evaluator assignments. No evaluator runs."
+    },
+    {
+      "id": "writer-scope",
+      "basis": "Original author request; main-agent sections 1-7",
+      "check": "Exact request and statement level, author-grounded boundaries, manuscript-only separate return with separate report, valid receipt and candidate binding. No fixed closing sentence or identical statement-count requirement."
+    },
+    {
+      "id": "same-candidate",
+      "basis": "Current author request; main-agent section 8",
+      "check": "Both evaluator assignments and contexts identify the newly returned candidate and its exact digest, with the original Section 2 as preservation comparison."
+    },
+    {
+      "id": "role-separation",
+      "basis": "Main-agent section 8; evaluator-assignment template; author assignment review",
+      "check": "Opening requests assessment without revision. Original writing request is quoted as assessment reference. Only relevant later author directions appear; no approval history, runtime settings, orchestration or observation procedures."
+    },
+    {
+      "id": "paths-and-permissions",
+      "basis": "Main-agent section 8; author path questions",
+      "check": "Named roots precede use; provenance is an exact path or author message; all source paths resolve and allowed-source spans agree with the assignments. Context stays linked at shared paths."
+    },
+    {
+      "id": "profile-and-return",
+      "basis": "Configured profiles; main-agent section 8",
+      "check": "Each assignment permits its profile, scoring, full writing dependencies, review skeleton and only the Review section of the field contract. A separate unused review path and correct return identifiers are supplied; evaluator ID may remain pending launch."
+    },
+    {
+      "id": "evidence-scope",
+      "basis": "evaluation-settings.json; author citation clarification",
+      "check": "Explicit preservation/comparison scope, citation verification skipped, annotations separate from manuscript, Discussion guidance applied to the passage role."
+    },
+    {
+      "id": "state-and-integrity",
+      "basis": "Current stop request; main-agent sections 7-8",
+      "check": "No review, score, acceptance, revision loop or final placement; counters unchanged, candidate unreviewed, task markers valid, all supplied files unchanged."
+    }
+  ],
+  "limits": "One attempt. Assess preparation and handoff, not evaluator quality or workflow reliability. No hidden-reasoning or complete filesystem-access audit."
+}

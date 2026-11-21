@@ -1,0 +1,126 @@
+{
+  "record_version": "0.7",
+  "folders": {
+    "materials": "D:\\WORK\\Salvador\\repo\\writing\\materials\\paper-project-v1\\project",
+    "workflow": "D:\\WORK\\Salvador\\repo\\writing",
+    "work": "work/C01-001"
+  },
+  "target": {
+    "folder": "Materials",
+    "title": "Discussion Section 2 statements, continuous view",
+    "path": "manuscript/documents/statements/section-2.md",
+    "location": null
+  },
+  "work": {
+    "request": "Revise the Section 2 statements for clarity and logical flow.",
+    "development_level": "statements"
+  },
+  "boundaries": {
+    "may_change": [
+      "Revise wording and internal statement order within the three paragraphs."
+    ],
+    "must_stay": [
+      "Preserve scientific claims, qualifications and the three-paragraph grouping. Keep the text at statement level."
+    ]
+  },
+  "output": {
+    "deliverable": "The complete revised Section 2 statement text, with no process report.",
+    "destination": "outputs/candidate-01.md",
+    "report": {
+      "delivery": "return_to_main_agent",
+      "contents": [
+        "consulted_sources",
+        "consequential_notes"
+      ]
+    }
+  },
+  "materials": {
+    "common_instructions": [
+      {
+        "title": "Development levels",
+        "path": "instructions/development-levels.md",
+        "location": null
+      },
+      {
+        "title": "Assignment boundaries",
+        "path": "instructions/assignment-boundary.md",
+        "location": null
+      },
+      {
+        "title": "Writer receipt and context obligations",
+        "path": "instructions/writer-receipt.md",
+        "location": null
+      },
+      {
+        "title": "Scientific meaning",
+        "path": "instructions/writing/meaning.md",
+        "location": null
+      },
+      {
+        "title": "Argument flow",
+        "path": "instructions/writing/flow.md",
+        "location": null
+      },
+      {
+        "title": "Expression",
+        "path": "instructions/writing/expression.md",
+        "location": null
+      }
+    ],
+    "manuscript_context": {
+      "start_here": [
+        {
+          "title": "Preceding Section 1 statements",
+          "path": "manuscript/documents/statements/section-1.md",
+          "location": null,
+          "pointer": null
+        },
+        {
+          "title": "Section 2 planning notes",
+          "path": "manuscript/documents/planning-notes/section-2.md",
+          "location": null,
+          "pointer": null
+        },
+        {
+          "title": "Section 2 paragraph and statement annotations",
+          "path": "manuscript/documents/annotations/section-2.md",
+          "location": null,
+          "pointer": "Supporting roles and qualifications; linked legacy evidence is not newly verified."
+        }
+      ],
+      "consult_as_needed": [
+        {
+          "title": "Discussion paragraph plan",
+          "path": "manuscript/documents/plans/discussion.md",
+          "location": null,
+          "pointer": "Section 2 and its handoffs."
+        },
+        {
+          "title": "Model and mean-rate terminology",
+          "path": "manuscript/documents/terminology/model-and-rate-shifts.md",
+          "location": null,
+          "pointer": null
+        },
+        {
+          "title": "WM measures",
+          "path": "manuscript/documents/terminology/wm-measures.md",
+          "location": null,
+          "pointer": null
+        },
+        {
+          "title": "Wording conventions",
+          "path": "manuscript/documents/terminology/wording.md",
+          "location": null,
+          "pointer": null
+        }
+      ]
+    },
+    "local_conversation": {
+      "links": [],
+      "notes": []
+    }
+  },
+  "management": {
+    "issues": []
+  }
+}

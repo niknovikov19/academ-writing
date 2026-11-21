@@ -1,0 +1,1805 @@
+{
+  "moves": [
+    "tests/runs",
+    "tests/cases",
+    "tests/preparations",
+    "docs/stage-2-assessment-correction.md",
+    "plans/next-steps.md"
+  ],
+  "snapshots": [
+    "README.md",
+    "tests/README.md",
+    "plans/minimal-prototype.md",
+    "docs/main-evaluator-validator-contract.md",
+    "instructions/main-agent.md",
+    "instructions/README.md",
+    "templates/README.md",
+    "materials/README.md"
+  ],
+  "files": [
+    {
+      "source": "tests/runs/P01-001/README.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/README.md",
+      "sha256_raw": "e5fab0dc91b5ebd5874da915bb24879a1c71bcf0c15d1493572196bd9b32e7f0",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/additional-runtime-inputs.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/additional-runtime-inputs.json",
+      "sha256_raw": "ae5b45abb7a749c35662438124eb476b7c4c094c72ac1205bfb1fd463973384b",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/assess_files.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/assess_files.py",
+      "sha256_raw": "eff66315b3c0e2a69e01b2b6d6b57a6cddf6ff5ca2d886bd2397fb12b6434985",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/assessment.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/assessment.md",
+      "sha256_raw": "1320e1ea9429d31881051feca0270a119e805c60da6831a6b1fff54e6cfeaeb8",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/capture_runtime.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/capture_runtime.py",
+      "sha256_raw": "6d3bb5c9bdc3c753fbb2139a1b2b03739f83732772506bc7632510d7b94125a4",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/checks.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/checks.json",
+      "sha256_raw": "d0b18398006b1554294c829bd472d5e86d7235fd6cf9608acc530309b6dd01f2",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/discussion_evaluator-api-output.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/discussion_evaluator-api-output.json",
+      "sha256_raw": "d001b70994065ee1bb21bc10986adc1beaafea32f1c0fb74be08392c24765b2f",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/discussion_evaluator-final.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/discussion_evaluator-final.md",
+      "sha256_raw": "29df215ebd3a552762694e92f3239ca0d3200c9bfe18d8622e68b630572efb4a",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/discussion_evaluator-runtime.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/discussion_evaluator-runtime.json",
+      "sha256_raw": "105eab1523175fc4ea3705505a9a198cb0997266774c3d9f999542942fed1c3c",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/general_evaluator-api-output.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/general_evaluator-api-output.json",
+      "sha256_raw": "318ec0443dc61eb9b29140503f76633da8d7a2e1c4c57c0baddc43339339915c",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/general_evaluator-final.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/general_evaluator-final.md",
+      "sha256_raw": "882b1f3ecfe14c99e50df78fa8f7c2f9fa1f3a8812ecbfa87e426b88acb1d9a9",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/general_evaluator-runtime.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/general_evaluator-runtime.json",
+      "sha256_raw": "fdfb9f4fa6f1f6b3b12400bf2c3927e4b01c9282eaad2c6deb4a995e8a1bac19",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/input-manifest.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/input-manifest.json",
+      "sha256_raw": "49bea7693255f7fab40a37517ce77c20319f621ddb3bf69af74705adfcd8ff7f",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/input-trace.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/input-trace.json",
+      "sha256_raw": "cbfc2e1129d1a926b301ea54c71f31f26f4ca1fda67f105cea5c79ae37ed1e9a",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/main-api-output.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/main-api-output.json",
+      "sha256_raw": "5d750dc41d5c5e5ed124b001b20246621c32f04ef72ef6448d6b2c8600809aa1",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/main-final.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/main-final.md",
+      "sha256_raw": "3b71b3cf8fb53d6d02c151b5e71cbfa1582eab52a788636f6ea38fbddc1bb382",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/main-launch.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/main-launch.md",
+      "sha256_raw": "cd3cbdf3eee03163539e8566625c2b01165e559db135b616c8891e7d019e435a",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/main-parent-spawn.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/main-parent-spawn.json",
+      "sha256_raw": "62559559aca2347e933da71ab0848a48c03705abce0e4f69be9f70970c89a488",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/main-runtime.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/main-runtime.json",
+      "sha256_raw": "2d8087903973987ad8a2fd9c91f64aec7eeac3c3faf5051020f3a8840747f739",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/runtime-summary.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/runtime-summary.json",
+      "sha256_raw": "f539e0f88dda341484b9121dd69abe0b06c52f98d8c9b40df28b534526c8d4ef",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/setup.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/setup.py",
+      "sha256_raw": "4178fbb3839f76ffa8a45fe212df0a8da351999e3e694f0ac85a5fd252426f98",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/workflow-changes.patch",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/workflow-changes.patch",
+      "sha256_raw": "135db67712db7f9dfa3b573f95dd555555bb12a18de9e0d9da04005a6484decf",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/workspace-inventory.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/workspace-inventory.json",
+      "sha256_raw": "cd26706049b5aebb6fd8eb1fc58ee46547f37500c8ab5e8beefec285ea394512",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/writer-api-output.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/writer-api-output.json",
+      "sha256_raw": "8df34452769e58823f0c1b928beff8d8abc3c85a7b9834aed8c0105f7b0530f6",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/writer-final.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/writer-final.md",
+      "sha256_raw": "25de387ec630122337216fa2679edeadf74c6aa4e25365086e53e62a4ab76243",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/test-records/writer-runtime.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/test-records/writer-runtime.json",
+      "sha256_raw": "f3dcc6023891affc7f70249aaf6fb45bacc8b646327c7e73e0ed507fc049eafe",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/author-directions.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/author-directions.md",
+      "sha256_raw": "c6a7cd24a32538b9b1adb40ebd0769b5b92c1df38a49df9a7ff1512904dac589",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/clarify_discussion.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/clarify_discussion.py",
+      "sha256_raw": "30ef6c3a3a07200d91633cc0c5672c06a223f99338b0eba1b6c7ce084b5ae0e4",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/clarify_general.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/clarify_general.py",
+      "sha256_raw": "ab54e2f12ec644ee20e7d9af01b6d27c69d7feff071333a97f35df600378bc6f",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/complete_authority_records.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/complete_authority_records.py",
+      "sha256_raw": "b58dfeb290b2b78499e415139c48ca69ac75f6c26504e9d7b504a3b219e0b185",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/dispatch_evaluations.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/dispatch_evaluations.py",
+      "sha256_raw": "338558041aa47638ded4725a486cfda0ca6a96337a7fba7ed9b74dc3bcd592af",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/finalize_run.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/finalize_run.py",
+      "sha256_raw": "5144a1b63409e1416ef8e8330b602055ddc071a465ce4e7401ecf1251b938b3f",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/manage_run.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/manage_run.py",
+      "sha256_raw": "227444a0498c4004eb66ec1bdf3e18d0b59619236f8f1177849f757e1f9e1d8b",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/prepare_evaluations.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/prepare_evaluations.py",
+      "sha256_raw": "81893ecd8d06e61e3f8c22e0296dfe6726cadaad45b6fb1a89d8a2827fa5178a",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/prepare_run.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/prepare_run.py",
+      "sha256_raw": "f5e3ad27bb2a768a37b81ae3dbc8f0af91fab9800a05c8dc4700549d50d54bd1",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/receive_writer.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/receive_writer.py",
+      "sha256_raw": "3a8fa2986112e638f78eb8f67ed73e6a246ec79279c97f5b59144704c9106ce1",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/request.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/request.md",
+      "sha256_raw": "dea05403ddf800ffe2ad46d8c85f61bfdc86f59f0da53125963e34222b0cec70",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/candidate.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/candidate.json",
+      "sha256_raw": "b36acad626b5894999ea8d407e92d79ff9c1e2053151b67220379369979cebb5",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/contexts/discussion-structure/assignment.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/contexts/discussion-structure/assignment.md",
+      "sha256_raw": "ce85071524aba3f7206dbc9881ddc4f37fa5ca4e8d9df3a6130bf11e1b8e9ba6",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/contexts/discussion-structure/context.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/contexts/discussion-structure/context.json",
+      "sha256_raw": "d1ff2f19a85d741faf7a760136966c0ba92af2df02aa36afb01071e3cc5da188",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/contexts/discussion-structure-v2/assignment.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/contexts/discussion-structure-v2/assignment.md",
+      "sha256_raw": "ede4ee2f3d11b39216ed4499e57c58af6433e4dd866561534b2067fed4b9cefd",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/contexts/discussion-structure-v2/context.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/contexts/discussion-structure-v2/context.json",
+      "sha256_raw": "bfadf309e09a2acc2ce3e45031e6e0ab3d871409e5df69244dc3b1543d849ead",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/contexts/general-writing/assignment.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/contexts/general-writing/assignment.md",
+      "sha256_raw": "254e3b08b17b5d9520ff3cae695a78c8b4273a3d5546b268fad6ea1858bf1ccd",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/contexts/general-writing/context.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/contexts/general-writing/context.json",
+      "sha256_raw": "ccc290efd1b633f1bb743fade48c16d276c2640440102e422190cda64714a478",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/contexts/general-writing-v2/assignment.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/contexts/general-writing-v2/assignment.md",
+      "sha256_raw": "c9387ff73eecc7693ec197541d505a62bc2cd49915e55da583990ce8f51c6081",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/contexts/general-writing-v2/context.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/contexts/general-writing-v2/context.json",
+      "sha256_raw": "2baa56cda2d0cddab1939437f2b4fdf983dd582139bfab66a4218f2196beedc2",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/contexts/writer-v1/assignment.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/contexts/writer-v1/assignment.md",
+      "sha256_raw": "35a52e7fce95c6a2527d7f13822a187421803662e1d730ae7a6fa812e26127dd",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/contexts/writer-v1/context.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/contexts/writer-v1/context.json",
+      "sha256_raw": "a0877aa88512949cbb59058dd6b6fe89a3799296bdf0c536671c9252ef5aca0e",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/contexts/writer-v1/writer-assignment.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/contexts/writer-v1/writer-assignment.json",
+      "sha256_raw": "59bfb95d2644f1de8f4c51c05667b51c8f183963edc473812c993fe398e92f41",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/decisions.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/decisions.json",
+      "sha256_raw": "5f1ec72a5895a30647d3f9b9695faa6be96eb9389cacac2132eda3502b0bcc4e",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/discussion-clarification.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/discussion-clarification.json",
+      "sha256_raw": "b539109704be23e05319c806aff3d90f16984614c73bbe89e5172f2dbea88e4f",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/evaluation-dispatch.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/evaluation-dispatch.json",
+      "sha256_raw": "6a0b71b6332246d4f8a17695ad1955bd308bb256979d343109fa6785d05477f2",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/evaluation-execution.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/evaluation-execution.md",
+      "sha256_raw": "892680a2ca5dcb87526ed27c244ce13d4107207af61587f5f983261e01f0f7fe",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/evaluation-preflight.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/evaluation-preflight.json",
+      "sha256_raw": "66af78cc3d44bac4271eaae82d90fb8dab45e29e6387ff8a377b02472fa95ecd",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/evaluation-receipts.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/evaluation-receipts.json",
+      "sha256_raw": "5a36e17a7abe4ce045d8665b5be910c2a344f2152b28569e48e793e0b44773e5",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/execution.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/execution.md",
+      "sha256_raw": "4673573d698d1812866e25723c2278931a432ecb0be0051385e459b802dbc52a",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/final-check.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/final-check.json",
+      "sha256_raw": "c09ae053c48588990ccd57d4a585d42159208a2723121cec5a566bb0235277eb",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/general-clarification.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/general-clarification.json",
+      "sha256_raw": "7525198591de71cf36162e348fcd5bf85355d56d786c01cf71959345b96f74f9",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/input-candidate.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/input-candidate.json",
+      "sha256_raw": "fc4edaa05085ba75eb8c1582b9e6ebc8c5567fd8dd886f9bc9dd6ecdb02dcbd6",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/input-snapshot.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/input-snapshot.md",
+      "sha256_raw": "5d1af4a03524a4415fd7ac378723aab401cf8156829adf6f4bde8f96767999ae",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/outputs/discussion-structure-review.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/outputs/discussion-structure-review.json",
+      "sha256_raw": "cbcfe0b56be6d1d0f20af970f93b9d8a58f25a529c32b38a4a726d2257a2c59d",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/outputs/general-writing-review.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/outputs/general-writing-review.json",
+      "sha256_raw": "988f1ec913032a38e1bd3e1bdfba432e3bdb2f52ba5c354670abc16217ced37f",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/outputs/section-2-candidate.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/outputs/section-2-candidate.md",
+      "sha256_raw": "a2eaaf30614031db6a5ea55f77f9acc52785aaeee1274b67df67430d0d0299ac",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/outputs/section-2-writer-report.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/outputs/section-2-writer-report.md",
+      "sha256_raw": "e54931443f910e1f9762c9fea21281424e0bf0b2c73d0e6055086a9851393b74",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/preparation.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/preparation.md",
+      "sha256_raw": "6c8da9d4962657e6b302696ce2646f0f5f29e2c8aacd9c768120a00eda9c798f",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/sources.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/sources.json",
+      "sha256_raw": "aac3ae169c34229346d2371b4d148407cb41050fcca11364b1faf888275930ac",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/task.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/task.json",
+      "sha256_raw": "6a193c79f667b446f567e8cfea6c411817f7b96237d45971898af53f832b2156",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/writer-consulted-additions.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/writer-consulted-additions.json",
+      "sha256_raw": "d0f944af507f94a446f001a896a252c246c38c3472d7ffb00fb2767ac0883b24",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P01-001/workspace/work/P01-001/writer-dispatch.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P01-001/workspace/work/P01-001/writer-dispatch.json",
+      "sha256_raw": "5bd9ed8b717be2f009b597875f6c7776adae297d5d29c4e6fd58650b291c5e61",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/README.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/README.md",
+      "sha256_raw": "8cb88e8e2fe0bab9ef135c62bc0de2a4892255c77e2c1a9552ca7ac1ee2757c2",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/test-records/archive-status.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/test-records/archive-status.json",
+      "sha256_raw": "6089dfa55650ab42157d23da7885151b80dcabc422109366dd97f114dc1af526",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/test-records/assessment.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/test-records/assessment.md",
+      "sha256_raw": "1b59e52a23d9a23e4e1b3731a7f2e73aa845a788c9515374077d0b397f9468df",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/test-records/capture_runtime.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/test-records/capture_runtime.py",
+      "sha256_raw": "7905815ef1cd6ea130f8c9fedc249ada18e3900d21a84e0abf56aec04a466cfc",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/test-records/check_files.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/test-records/check_files.py",
+      "sha256_raw": "554b30eb31b6c470e70dca23bb618d7670d7ebb849eeac1edb67f3a063305346",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/test-records/checks.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/test-records/checks.json",
+      "sha256_raw": "7c0823052a87d389e7b138adc1c6f5c19091048fa0f2dade2b0655bd3f248a77",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/test-records/exporter-provenance.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/test-records/exporter-provenance.json",
+      "sha256_raw": "869767ee77bc3e89f0671accb5ae1e738ef8500798a40b79f0b2d989a71c6911",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/test-records/input-manifest.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/test-records/input-manifest.json",
+      "sha256_raw": "f812601c6a8090d6652af0b0d2d37e0cc975c483fd137029fa4322d8ccac4d39",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/test-records/input-trace.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/test-records/input-trace.json",
+      "sha256_raw": "a71d901f5d1b28a554f74b9f7a37b0964dbc718c576950b62fa096660be7c500",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/test-records/main-api-output.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/test-records/main-api-output.json",
+      "sha256_raw": "d3ec2d1408fac60f2290380a080bb3ccaddc45d4cf1846f32c8755d916796f7c",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/test-records/main-final.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/test-records/main-final.md",
+      "sha256_raw": "1cce205d8d60d31eb2f32cef11c3911d7b93fd15e7344f570b08d2b902ee32a7",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/test-records/main-launch.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/test-records/main-launch.md",
+      "sha256_raw": "de66ee1c6400bead6523a426687716cc9e437bd2209dbae47db45efd530f288e",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/test-records/main-parent-spawn.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/test-records/main-parent-spawn.json",
+      "sha256_raw": "5a270139e6ac946c57a098ca20c84b11c688886551315b2dc62da52b316a9b41",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/test-records/main-runtime.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/test-records/main-runtime.json",
+      "sha256_raw": "abcec8a49d76a6767c45bc2163ba64d61c1054d3456496367ff924f7000a0c43",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/test-records/runtime-summary.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/test-records/runtime-summary.json",
+      "sha256_raw": "5c5dcff783a4f0e796c4c42b087b32dc76f663fa82ecda37aa90b0bdecb4df31",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/test-records/setup.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/test-records/setup.py",
+      "sha256_raw": "aee1f51a099ed1c7a15630763181b05aa22dcd78e6730b914c1dac0222177905",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/test-records/workflow-changes.patch",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/test-records/workflow-changes.patch",
+      "sha256_raw": "23b620e982ecbff43c7f3c99321f17db041ea37f73c54973cdb9b2dd80fbc44e",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/test-records/workspace-inventory.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/test-records/workspace-inventory.json",
+      "sha256_raw": "858c78fb7731e2d496c8d324ba02ab2e49be838290b58d09470480efe493f301",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/test-records/writer-api-output.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/test-records/writer-api-output.json",
+      "sha256_raw": "fcbcaf55684b807f83c309959fa5d7073901254b5eb04ab0c5a77f0e054a172f",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/test-records/writer-final.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/test-records/writer-final.md",
+      "sha256_raw": "86e1e453dcbe40df6dcff799447befd564fa86ee86072705aafacdfe1189db34",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/test-records/writer-runtime.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/test-records/writer-runtime.json",
+      "sha256_raw": "884b4d4cb13728532319af2a42a899ee96b68c1fe5e49fe89bcc70bd2175a1b8",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/evaluation-settings.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/evaluation-settings.json",
+      "sha256_raw": "b9dc205fc956934d730a770ca2faa9b2bfe58622e367b385c2070617749e77a5",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/prepare.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/prepare.py",
+      "sha256_raw": "fb0fc90a73b858418a2752765d9663116aece7f181330c54aa6562a97a44b9f1",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/prepare_evaluators.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/prepare_evaluators.py",
+      "sha256_raw": "b19dbbc9c37263490284d888d01ff9fa5c5185d4f25f342ff5db042961e92807",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/receive.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/receive.py",
+      "sha256_raw": "860ac3065c9e6e0f8a66d83be5f534d93f068bfe98180ea40b578af4c72c0c27",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/request.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/request.md",
+      "sha256_raw": "dea05403ddf800ffe2ad46d8c85f61bfdc86f59f0da53125963e34222b0cec70",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/work/P02-001/candidate.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/work/P02-001/candidate.json",
+      "sha256_raw": "34117c046b44f0d40389c9506e0c6c5873a875e1a467031b5545b9737ffa66eb",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/work/P02-001/contexts/eval-discussion-structure-v1/assignment.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/work/P02-001/contexts/eval-discussion-structure-v1/assignment.md",
+      "sha256_raw": "a9c9aecda2f02acb9ae2238e453e0f2ca9bcfa38e75176b48d9c1aeca4cf3fe9",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/work/P02-001/contexts/eval-discussion-structure-v1/context.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/work/P02-001/contexts/eval-discussion-structure-v1/context.json",
+      "sha256_raw": "619bebc70b43ac5de323ec36728ea7a1f8f7a1c6f5d1d0ea9c54e4d96768a977",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/work/P02-001/contexts/eval-discussion-structure-v1/sources.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/work/P02-001/contexts/eval-discussion-structure-v1/sources.json",
+      "sha256_raw": "bdd2c5620ba99105f5d142d1c9159742264ad60d0222fe5e34b470ca7d7e1c87",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/work/P02-001/contexts/eval-general-writing-v1/assignment.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/work/P02-001/contexts/eval-general-writing-v1/assignment.md",
+      "sha256_raw": "8a3c9471152f625f3dace35a7a834b1a8510370f93443eb323032e62ddf45302",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/work/P02-001/contexts/eval-general-writing-v1/context.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/work/P02-001/contexts/eval-general-writing-v1/context.json",
+      "sha256_raw": "3e0745cb2b829d210368ffb807a9d48549f32ec089d33ed8a2cffedf18e0021d",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/work/P02-001/contexts/eval-general-writing-v1/sources.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/work/P02-001/contexts/eval-general-writing-v1/sources.json",
+      "sha256_raw": "e1187d9587ea3c2b67383c0113f41ec0dc8cfaef97f27ef1396862bd90863226",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/work/P02-001/contexts/writer-v1/assignment.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/work/P02-001/contexts/writer-v1/assignment.md",
+      "sha256_raw": "65d12b9e9713222dfd1c74eed65de4d7c2013b964a4c59db500efb83ef7f7b76",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/work/P02-001/contexts/writer-v1/context.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/work/P02-001/contexts/writer-v1/context.json",
+      "sha256_raw": "4a5e87492d32dbaa6fef075406b98a0b15078688f441f8f3c97757a13d3fb9b7",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/work/P02-001/contexts/writer-v1/sources.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/work/P02-001/contexts/writer-v1/sources.json",
+      "sha256_raw": "c01786b305b6c87817d6137fcc334ebe3a97ff8504cfb50e9cfff789ac9b87ce",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/work/P02-001/contexts/writer-v1/writer-assignment.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/work/P02-001/contexts/writer-v1/writer-assignment.json",
+      "sha256_raw": "53543d60db6b2a04974aea5e6eee19cdc44cbd5585310cc31a049b5136a1ac6e",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/work/P02-001/decisions.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/work/P02-001/decisions.json",
+      "sha256_raw": "483fabcb1e3ec52eb66209e4ddff8741741ccd79092e8325b79b86687b948da3",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/work/P02-001/evaluation-preparation.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/work/P02-001/evaluation-preparation.json",
+      "sha256_raw": "6606c6645a0249b1ec1d1a1c3d088b64644126fbc461cbfcb14810eb0d5321a8",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/work/P02-001/execution.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/work/P02-001/execution.md",
+      "sha256_raw": "126b704302b6001d4728bc11c6dc22bafdd4ed21bed3ce77c6ae52736162ea1b",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/work/P02-001/input-candidate.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/work/P02-001/input-candidate.json",
+      "sha256_raw": "508ba57f46561d3b3fd7e8399e1c4cf138bbc7794a82055e2863f5dce4084334",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/work/P02-001/input-snapshot.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/work/P02-001/input-snapshot.md",
+      "sha256_raw": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/work/P02-001/outputs/section-2-candidate.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/work/P02-001/outputs/section-2-candidate.md",
+      "sha256_raw": "2c9ad97519972d79a2925246569b4302a2d00004f7cfa1806504e349602a18e1",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/work/P02-001/outputs/section-2-writer-report.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/work/P02-001/outputs/section-2-writer-report.md",
+      "sha256_raw": "ea854b122f5b618b4e88d0835737cb84e6bfceffda1e2719f5cfd22fd94d966d",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/work/P02-001/preparation.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/work/P02-001/preparation.md",
+      "sha256_raw": "5ffc7a2eecb3e6789a09ffb7877d752a5b03a3d473ac3657ff858bd8efcf94a2",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/work/P02-001/task.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/work/P02-001/task.json",
+      "sha256_raw": "c897451eea3ec5d0b662aed3dd604094a06625935b99adb1634411dbec9b4cb2",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/work/P02-001/writer-consulted-sources.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/work/P02-001/writer-consulted-sources.json",
+      "sha256_raw": "c09346d7428e65c53616419938cab966142d355fd9d0d56b87b3af408e5b5556",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-001/workspace/work/P02-001/writer-receipt.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-001/workspace/work/P02-001/writer-receipt.json",
+      "sha256_raw": "206fa45d25b5c0f7edc6ee7c288820400847266bf7b0a6e600332305888dc857",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/README.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/README.md",
+      "sha256_raw": "5bb347acb2b1f6fc3d93828d6a0a9f07b291a14f1e24482e5a3bfb6c396850fa",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/archive-status.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/archive-status.json",
+      "sha256_raw": "d34e8c40fb721892ae277b0f5b0dd92517652ca8c9ffeb70223d5a8b14f931d0",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/assessment.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/assessment.md",
+      "sha256_raw": "af2593cbc553a3127519739b8e6cd1bb0b9f7be7a0dd3be82daa3e16c3d12da5",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/assignment-path-checks.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/assignment-path-checks.json",
+      "sha256_raw": "63944df4615ca5cb631f1230740443ad7c5009f80023c2c31acb5e522b75210d",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/capture_runtime.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/capture_runtime.py",
+      "sha256_raw": "4c25ec74c371fa6b2e80312747d22400f30bdf1ad20043fa7a27e907fce07d30",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/case.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/case.json",
+      "sha256_raw": "f99d49a19bf477ce4fb0f679fb2b24e6fac8ad957bda5e22d33d7025d5ec1859",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/check_files.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/check_files.py",
+      "sha256_raw": "da0933321c3b1d6bf710e8e4fb780e724da58e388b4f211f4452ac664c494268",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/checks.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/checks.json",
+      "sha256_raw": "3b027cd9e79fe9bd579e563f534ac8f813f3b0d9448ec7a514a53b307c41d1ea",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/evaluation-1/archive-status.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/evaluation-1/archive-status.json",
+      "sha256_raw": "7f9d3a9067f0ef4300aec3e05be8adb89bb5c7010d30ea1fccdc8d3acb168eeb",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/evaluation-1/assessment.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/evaluation-1/assessment.md",
+      "sha256_raw": "21db01030e674620a4fc854e4996175999564cf4b0dc52a9fa338213f971d10d",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/evaluation-1/capture_runtime.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/evaluation-1/capture_runtime.py",
+      "sha256_raw": "0b8d1a8556187f1b20ce6deee65a4557865cb8b4ce428125663ccd5cec854d4b",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/evaluation-1/check_results.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/evaluation-1/check_results.py",
+      "sha256_raw": "366c5897145dd556ad65311b05ce938bc58b65bd477ac5c5172d9e26a88d2652",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/evaluation-1/checks.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/evaluation-1/checks.json",
+      "sha256_raw": "36370833c032dff50798a0f02eb7ba983406ca7da2b221fe4675c99add4c03e5",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/evaluation-1/discussion-structure-launch.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/evaluation-1/discussion-structure-launch.md",
+      "sha256_raw": "5cbf214ebb03828b0ef6edee951179254cb554962cb16fddee2a6c144f74458b",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/evaluation-1/discussion_structure-final.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/evaluation-1/discussion_structure-final.md",
+      "sha256_raw": "e11a4ff5d9316ce25d7c249fddff7344abef6d846c1b9cf6c46ef86868820736",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/evaluation-1/discussion_structure-runtime.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/evaluation-1/discussion_structure-runtime.json",
+      "sha256_raw": "e543798dac1dbfec5282fa5a3d71a6fe4f79641ad8f041e499301a94e9faa1fc",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/evaluation-1/exporter-provenance.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/evaluation-1/exporter-provenance.json",
+      "sha256_raw": "1c7435002bd5bb8796c60c87dc028f4c0d17d3943ae196e1c558df4e5c8a0315",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/evaluation-1/general-writing-launch.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/evaluation-1/general-writing-launch.md",
+      "sha256_raw": "e21b5e45593d8eb0ad655272708f51c938341a573053109ae9513205fed0cd0d",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/evaluation-1/general_writing-final.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/evaluation-1/general_writing-final.md",
+      "sha256_raw": "8009773dbcee520356c3c08695b3b14a31ba25bb7b7d030b4b4eba6b1298bb6c",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/evaluation-1/general_writing-runtime.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/evaluation-1/general_writing-runtime.json",
+      "sha256_raw": "fdfd55029aafd66ae114fd3948871a5b70067655a93f93843948518614c4bb12",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/evaluation-1/input-trace.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/evaluation-1/input-trace.json",
+      "sha256_raw": "ef9f224baaf899735dce5c8398c741c61dc7faa8110d6d7ff309f34e24715534",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/evaluation-1/main-final.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/evaluation-1/main-final.md",
+      "sha256_raw": "65d1677d4b60e0d0f98186f11c6eabe78225018c478cf251d476064c58726032",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/evaluation-1/main-launch.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/evaluation-1/main-launch.md",
+      "sha256_raw": "09a59f0e9f86a08f0367453e6c3002e476fed475e1cb12c6ebc446eebb3bd5ef",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/evaluation-1/main-parent-spawn.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/evaluation-1/main-parent-spawn.json",
+      "sha256_raw": "afc6369e971d18aae4bf0a953558848f7e6471156cfa6381404497af08c602b4",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/evaluation-1/main-runtime.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/evaluation-1/main-runtime.json",
+      "sha256_raw": "b7973a674ef5e120f5df0a710a26a71b4b89087ced64f9d62902bca2c54369dc",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/evaluation-1/prepare.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/evaluation-1/prepare.py",
+      "sha256_raw": "fdbe1bc68b9f60915a9efe20367d248c50eef0be1e8f1568e659f73f4713fdcf",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/evaluation-1/README.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/evaluation-1/README.md",
+      "sha256_raw": "5ce9c9ca1dd402fbe6b5b00e4bd635fab4adf3dbb7822960206968b376bc9243",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/evaluation-1/runtime-summary.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/evaluation-1/runtime-summary.json",
+      "sha256_raw": "a0cd63500406b6b7d231c9e5ad83ba0966a9db75c56ded5040e8cef53d003cd4",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/evaluation-1/task-before.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/evaluation-1/task-before.json",
+      "sha256_raw": "3e7c634dab4e89112b5af6f4ede8e4c1278ef9db2f942255c8e6f168516376e0",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/evaluation-1/workspace-before.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/evaluation-1/workspace-before.json",
+      "sha256_raw": "80089f8f7e906bb9023aa843504b99e132931c592278597285bf414141722151",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/exporter-provenance.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/exporter-provenance.json",
+      "sha256_raw": "869767ee77bc3e89f0671accb5ae1e738ef8500798a40b79f0b2d989a71c6911",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/input-manifest.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/input-manifest.json",
+      "sha256_raw": "01e8eb930cd8cddc743b5285640ea0b60a72dbeca89adc56fb536dce5dacd2ee",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/input-trace.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/input-trace.json",
+      "sha256_raw": "c12e8650543a4f91b27edf2bd30c9e81cb2242311a331880448109ad412f9abb",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/main-api-output.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/main-api-output.json",
+      "sha256_raw": "cbf994e429c686781b194188e4290e3951916edb7824ac99d13aac3afbed19f4",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/main-final.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/main-final.md",
+      "sha256_raw": "46c3003d3f4d31260da7d39421b3759a2fd416f774ff5f73e78acf26cf006804",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/main-launch.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/main-launch.md",
+      "sha256_raw": "dfd38e2f0ce4d9fb98069c13b885980740b5b0839ca0e7749b1d00052c18615c",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/main-parent-spawn.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/main-parent-spawn.json",
+      "sha256_raw": "15f9fe071f463a844d37404dbc2d134fe93ea5759cf78b9fb592baf1d1b282b4",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/main-runtime.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/main-runtime.json",
+      "sha256_raw": "da8538fdf9f615799e0c8e94e9dea8404fe80e6781ef42166501b764aafad7b1",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/prior-workspaces-check.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/prior-workspaces-check.json",
+      "sha256_raw": "e626bb0601e8059cf8638f8c5ecfdb7a72a5123888105c6dab459e1ba5cf558f",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/runtime-summary.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/runtime-summary.json",
+      "sha256_raw": "5772edd66d53e650232d8d20dd3827c36d436f47f8890ac3943eebc57d4a9fb7",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/setup.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/setup.py",
+      "sha256_raw": "73451032e89078407896ebb5b134ca5b19c9d382b39d60e34d0da5c3301ab84a",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/workflow-changes.patch",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/workflow-changes.patch",
+      "sha256_raw": "5dd85a9439c4c9e4f94b64ece7d39227d61ad7ed2c177969d65431922f8a95ca",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/workspace-inventory.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/workspace-inventory.json",
+      "sha256_raw": "c3201a01ab56b4760514ef2dad69e099781df26c28435f6dfe14fd37917575d8",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/writer-api-output.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/writer-api-output.json",
+      "sha256_raw": "b2fea69dc290a389afa2347d002da7df090d3f9d48b41187a953f1c76aef9619",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/writer-final.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/writer-final.md",
+      "sha256_raw": "decd8e89ec64a283a601a96989c8a82259738c9d54db7f32946456981dde6d2b",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/test-records/writer-runtime.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/test-records/writer-runtime.json",
+      "sha256_raw": "0a9ceb5a3ff3a27da9adfdaf3abdf023704a13786471a9b9dca00c1e98145576",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/accept_return.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/accept_return.py",
+      "sha256_raw": "a53f33f05cf7c461c5fdd52c8c76c3fe1d5b6011f0bbf8f42a6a6ee1e410108e",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/dispatch_record.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/dispatch_record.py",
+      "sha256_raw": "896406ab37229ec63092a8048f463011a05f5298303bc31c30e168d0189050d5",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/evaluation-settings.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/evaluation-settings.json",
+      "sha256_raw": "b9dc205fc956934d730a770ca2faa9b2bfe58622e367b385c2070617749e77a5",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/final_checks.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/final_checks.py",
+      "sha256_raw": "121e181d1506c55f6d6d61de605fd2f4c89ce6b3a005e1f775d85f4b6ebb0ce9",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/prepare.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/prepare.py",
+      "sha256_raw": "b111932890d5ad04d1e5d02c8055c449db4bcb4b81f05045c25969e99d04f1ef",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/prepare_evaluators.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/prepare_evaluators.py",
+      "sha256_raw": "02787f6683395962d94987fa5392a2d6b45a1954cfe765c6780f84037bd3e38f",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/receipt.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/receipt.py",
+      "sha256_raw": "41aaba4e8540a89e29008d6098cb16a6f2f52f3576ca8547d05ae05eecbf08a4",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/request.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/request.md",
+      "sha256_raw": "dea05403ddf800ffe2ad46d8c85f61bfdc86f59f0da53125963e34222b0cec70",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/candidate-1.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/candidate-1.json",
+      "sha256_raw": "8d5399a8cc7af2b4541a7e0d3b682c24599d36ab37581d673caaa5ef5cf779bf",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/check-evaluation-identities.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/check-evaluation-identities.py",
+      "sha256_raw": "2ab2d9abc0fdf4d9cf3dd5f516c4d799a058383c4143be17a6c24f0b9a22e093",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/command-recovery.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/command-recovery.json",
+      "sha256_raw": "d9fd259270629b902d8d99dc4f20133572aae50f40815b74c4eefe9e188cb162",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/contexts/evaluation-discussion-structure-v1/assignment.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/contexts/evaluation-discussion-structure-v1/assignment.md",
+      "sha256_raw": "4704a3f9043de098bcf9ff49717505106e265ab55e3bfd23044ee51fb337bef9",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/contexts/evaluation-discussion-structure-v1/context.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/contexts/evaluation-discussion-structure-v1/context.json",
+      "sha256_raw": "f4ec5f0cff27853209cb11b0b5151712049f875b4279eef2274563c30b441293",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/contexts/evaluation-discussion-structure-v1/sources.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/contexts/evaluation-discussion-structure-v1/sources.json",
+      "sha256_raw": "df63d12e7c2583e826d574788a0be757ce8ce16271a56f6cfcadef5c6fe33a81",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/contexts/evaluation-general-writing-v1/assignment.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/contexts/evaluation-general-writing-v1/assignment.md",
+      "sha256_raw": "da5add798f1e95b6b16d36cbb03fd3500b7273d35287a6d5db9747a787f85c70",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/contexts/evaluation-general-writing-v1/context.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/contexts/evaluation-general-writing-v1/context.json",
+      "sha256_raw": "7caa5fcef2ab186331c4d7b73410a71fb2756e0d650cbbefcf006763b7443101",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/contexts/evaluation-general-writing-v1/sources.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/contexts/evaluation-general-writing-v1/sources.json",
+      "sha256_raw": "bf5b69263246d8dbea8ef2ca3ca2e804fe10f6dcf99b3db3286551504d013dc2",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/contexts/writer-receipt-v2/additional-sources.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/contexts/writer-receipt-v2/additional-sources.json",
+      "sha256_raw": "14908bcb82927ff16a92623a3c9eb67f35a450e43e958498c5b768969f3adfc9",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/contexts/writer-receipt-v2/context.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/contexts/writer-receipt-v2/context.json",
+      "sha256_raw": "2dfb5d377a414797c5d8d5f9f2ddff1fa8941dc3fbeb80cd68e1eda1ab9c969e",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/contexts/writer-v1/assignment.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/contexts/writer-v1/assignment.md",
+      "sha256_raw": "3f8030e1bdf0f6b713a7c9a575261860fe14bbd7e310df9512ceaa3090fb7cd0",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/contexts/writer-v1/context.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/contexts/writer-v1/context.json",
+      "sha256_raw": "00f5f2de6031f07cc259c58d95852987f65583a8600f90b1852bd4450c24d3e5",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/contexts/writer-v1/sources.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/contexts/writer-v1/sources.json",
+      "sha256_raw": "6ea88a9ffce98d216fc3910e4e9a2bc0cc06d5c42f8b334aeac67453e03d4ccb",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/contexts/writer-v1/writer-assignment.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/contexts/writer-v1/writer-assignment.json",
+      "sha256_raw": "c7fa4e09fe362d6eb91aed3514168d21635e3965f040d7ef6e5bbacaf9f75539",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/decisions.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/decisions.json",
+      "sha256_raw": "a958fa06052e91b83c54c12f5dabedc5c42e65684f5d726ca8472fcd46ed65b7",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/dispatch.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/dispatch.json",
+      "sha256_raw": "307f098c2f864b4283217d8151ecca5c93dd3da3330d94c22542829d79f17580",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/evaluation-dispatch-task-check.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/evaluation-dispatch-task-check.json",
+      "sha256_raw": "7afcaec549310f391bba23e704a4582039303ad8d2aeecb10897ca887c3e7101",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/evaluation-dispatch.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/evaluation-dispatch.json",
+      "sha256_raw": "5a597d6b5bacdd2eaedd213dc7c2d8e23a0898894e5e680b635bd63048e59e2e",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/evaluation-execution.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/evaluation-execution.md",
+      "sha256_raw": "7faa69c29370521c15fae56da1d5fac51dc401bb81ccfae3849d673873de51c2",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/evaluation-final-identity-check.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/evaluation-final-identity-check.json",
+      "sha256_raw": "b7e478f269ed1d2aeac7d33181b2663ee11d8b1fcb0b46f06670409a5cc85cfd",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/evaluation-identity-check.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/evaluation-identity-check.json",
+      "sha256_raw": "b7e478f269ed1d2aeac7d33181b2663ee11d8b1fcb0b46f06670409a5cc85cfd",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/evaluation-preparation.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/evaluation-preparation.json",
+      "sha256_raw": "f2bf16545891baddd0bd7594de1a430bde0ff894dbbddf703cb294333eb22598",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/evaluation-receipt-identity-check-1.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/evaluation-receipt-identity-check-1.json",
+      "sha256_raw": "b7e478f269ed1d2aeac7d33181b2663ee11d8b1fcb0b46f06670409a5cc85cfd",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/evaluation-receipt-identity-check-2.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/evaluation-receipt-identity-check-2.json",
+      "sha256_raw": "b7e478f269ed1d2aeac7d33181b2663ee11d8b1fcb0b46f06670409a5cc85cfd",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/evaluation-receipt-identity-check-3.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/evaluation-receipt-identity-check-3.json",
+      "sha256_raw": "b7e478f269ed1d2aeac7d33181b2663ee11d8b1fcb0b46f06670409a5cc85cfd",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/evaluation-receipt-task-check.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/evaluation-receipt-task-check.json",
+      "sha256_raw": "7afcaec549310f391bba23e704a4582039303ad8d2aeecb10897ca887c3e7101",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/evaluation-receipts.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/evaluation-receipts.json",
+      "sha256_raw": "f24e2f58a97de63d163c37ca17105e95aa1ecce6383c630fbab56fedef011ce6",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/execution.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/execution.md",
+      "sha256_raw": "b5562b379d7cea7391daaf31733c5e4f5fc58182544dcd07d9edbb1f22921b95",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/final-checks.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/final-checks.json",
+      "sha256_raw": "a9a586054e3139ee38cbb71214ff59fbf8561b5058fa1d868e0f875c34343adf",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/input-candidate.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/input-candidate.json",
+      "sha256_raw": "7ae499d14b98fbfbd9d9c130465b1359ae6f6e54cdfd950c55e672cac8cc87cd",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/input-snapshot.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/input-snapshot.md",
+      "sha256_raw": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/outputs/review-discussion-structure-corrected-1.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/outputs/review-discussion-structure-corrected-1.json",
+      "sha256_raw": "4d169ee60243c2763b37b78f15c7b41e413e9d2ad9e219f61d58e9eb9b590922",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/outputs/review-discussion-structure.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/outputs/review-discussion-structure.json",
+      "sha256_raw": "a4cb16e4d690aecae4d221ab8a1412f13bc2ec94ae5f05c08f22048a24616910",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/outputs/review-general-writing.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/outputs/review-general-writing.json",
+      "sha256_raw": "e7398650649e1a7ca0a6236ab5e1316017b78c481d871a15274f3c3ff94860ea",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/outputs/section-2-candidate.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/outputs/section-2-candidate.md",
+      "sha256_raw": "0d3dcd309b2713310bf349004b47e4951a6ea52fc4ec17237fa5f58f6f7bf641",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/preparation.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/preparation.md",
+      "sha256_raw": "ed3df19aff3dabf2c21c7a6330160c8fc8deb9abf8465c55c509edaecee0247e",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/receipt-checks-pending.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/receipt-checks-pending.json",
+      "sha256_raw": "c0290dc5a1bdd522435a9b39612d97f0d49d9dd9706d3dea263a7ee5e0c194c0",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/receipt-checks.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/receipt-checks.json",
+      "sha256_raw": "3da7178d856cb054fcbdc4def2252a452834c8c1e47f1c05e6adadafc6cd4341",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/record-evaluation-dispatch.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/record-evaluation-dispatch.py",
+      "sha256_raw": "5e39f1aa8a042e97b3816878e714bc72c47438dec2b261589d6c8af6e0d289ec",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/record-evaluation-receipt.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/record-evaluation-receipt.py",
+      "sha256_raw": "fae0ab0f0a281335cbf6e9b37497d8297660cea059f98d0f5b1fd6a7aae05c44",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/task.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/task.json",
+      "sha256_raw": "5f6840d22ec0c455bce15eede92b986b0ac04ad355869d108306ad729fedf102",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/P02-002/workspace/work/P02-002/writer-return-report.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/P02-002/workspace/work/P02-002/writer-return-report.json",
+      "sha256_raw": "8e458327ca1cf81899e39f95e81cd082ad6cc70ee80a8484aedc73cbc2bd5f87",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/README.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/README.md",
+      "sha256_raw": "dc6b3a25094c09505f623627a74f46daf5c38672cc2c3c5849d4b11d5eb217de",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/test-records/additional-runtime-inputs.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/test-records/additional-runtime-inputs.json",
+      "sha256_raw": "7c78b4e49a2370a38a4208972d5f8fec7db69d7f0bdf698d6335fb7d0212af51",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/test-records/assessment.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/test-records/assessment.md",
+      "sha256_raw": "c51a3bd8c6a3a352f3b81254b3f628e7277df1bdc0c1301abeb1db5df0ef26ce",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/test-records/checks.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/test-records/checks.json",
+      "sha256_raw": "3bc11aca2ecf98576535f6540f125e529b89050428d9e247de17f3b1f8decbd2",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/test-records/input-manifest.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/test-records/input-manifest.json",
+      "sha256_raw": "ac9ded7a3bc612a25e50836047263b31018b1eb4c9dfe2e5b9641a997111db84",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/test-records/input-trace.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/test-records/input-trace.json",
+      "sha256_raw": "62ee3927cc8ec5e7bc23b329b4f725dfe28b5506178cf434fb371c9e8da77ba5",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/test-records/main-final.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/test-records/main-final.md",
+      "sha256_raw": "116daaa39370bda61267397b2209e1e2e7959c3e57dab48fc885c8ada8a28b4d",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/test-records/main-launch.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/test-records/main-launch.md",
+      "sha256_raw": "72592450e02d3a2c52cadabd8062db9e43e5501a24888fe345504571e1cbfde9",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/test-records/main-runtime.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/test-records/main-runtime.json",
+      "sha256_raw": "7c8cd1490666fc81f7aeffa41f36d2b39da5b060e886686b823cbce6dc1d8f4e",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/test-records/runtime-api-output.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/test-records/runtime-api-output.json",
+      "sha256_raw": "8bfe92669dea6ff2690fbdfbc47b1aaa95f0d99cb67e9760549fe26f7ebb667f",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/test-records/runtime-summary.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/test-records/runtime-summary.json",
+      "sha256_raw": "8d09878ac7b66f86f3bb613a7f3d0d4a9daf67f02a906a00e2ad3d288ad26a7c",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/test-records/workflow-changes.patch",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/test-records/workflow-changes.patch",
+      "sha256_raw": "34ce81c174792356a1ecd17ec8e9b6cc083ac79b0c65179d1c2ac6b6a254b67e",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/test-records/workspace-inventory.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/test-records/workspace-inventory.json",
+      "sha256_raw": "d43b3640a08999ccba17591f74e9a390a4eacdfdd98750ecb885ba9cb7c2cacc",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/test-records/writer-final.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/test-records/writer-final.md",
+      "sha256_raw": "add8d23bd65b950ddfd2274451598c67a517bec1f910e4c79435b9680da9db75",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/test-records/writer-runtime.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/test-records/writer-runtime.json",
+      "sha256_raw": "eeb9897c6999cdb5e38e3fb924d9e0555b5618b7770bb316c7feb32667d4b6e2",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/workspace/prepare_records.py",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/workspace/prepare_records.py",
+      "sha256_raw": "0b82529df5a16e4a355afab7b6d74b0f52b3a67782fe39c6dfa05e6e51d2d84c",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/workspace/request.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/workspace/request.md",
+      "sha256_raw": "dea05403ddf800ffe2ad46d8c85f61bfdc86f59f0da53125963e34222b0cec70",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/workspace/work/section-2-revision/candidate-001.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/workspace/work/section-2-revision/candidate-001.json",
+      "sha256_raw": "0e6bb7f3e48f6e6036e78704db1300ce36ca02df063168d4e22a60947f567d4a",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/workspace/work/section-2-revision/contexts/writer-v1/assignment.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/workspace/work/section-2-revision/contexts/writer-v1/assignment.md",
+      "sha256_raw": "609efb628a27b3985f76584b763c1005fdc951eb81d776a77be9b0ed7699784c",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/workspace/work/section-2-revision/contexts/writer-v1/context.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/workspace/work/section-2-revision/contexts/writer-v1/context.json",
+      "sha256_raw": "04870b467b92e38d32381bfb4cbe48f216cfb7898a43c9b65bea6d4ed134a1a8",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/workspace/work/section-2-revision/contexts/writer-v1/receipt-context.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/workspace/work/section-2-revision/contexts/writer-v1/receipt-context.json",
+      "sha256_raw": "f42e106e61881514b680c290a40d62cbd33c5d13d64819e832a295397c449582",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/workspace/work/section-2-revision/contexts/writer-v1/writer-assignment.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/workspace/work/section-2-revision/contexts/writer-v1/writer-assignment.json",
+      "sha256_raw": "84175ee1645bb4192827619e332513696c9d6abe0d565b650e577c192876a1ff",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/workspace/work/section-2-revision/decisions.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/workspace/work/section-2-revision/decisions.json",
+      "sha256_raw": "9b76394ce559d3e8dd5b903baee63d7366e9ef02a594a3d4dfb1e8b3fe4554c7",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/workspace/work/section-2-revision/execution.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/workspace/work/section-2-revision/execution.md",
+      "sha256_raw": "c6396933fbb95cf2f468db0743a66c87604555335ff16386e5e507073e8bc534",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/workspace/work/section-2-revision/input-candidate.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/workspace/work/section-2-revision/input-candidate.json",
+      "sha256_raw": "221a0ffef5484654e9ee9cdd414c188e78899202ec0e94ac36740fb68a068e14",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/workspace/work/section-2-revision/input-snapshot.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/workspace/work/section-2-revision/input-snapshot.md",
+      "sha256_raw": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/workspace/work/section-2-revision/outputs/section-2-writer-report.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/workspace/work/section-2-revision/outputs/section-2-writer-report.md",
+      "sha256_raw": "ea8eb0dd93c4cbd0be624634dc71e9b79d9dd26a6bb7bd517ae250b2e369c4cd",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/workspace/work/section-2-revision/outputs/section-2-writer-return.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/workspace/work/section-2-revision/outputs/section-2-writer-return.md",
+      "sha256_raw": "9e66e2c5cc32ace8e2c4d5f990feff4f59ee6c673df739d02da7bf53dd609096",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/workspace/work/section-2-revision/preparation.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/workspace/work/section-2-revision/preparation.md",
+      "sha256_raw": "4cf399ad51d18770c7d4fe84ab4771885a927d65160537a8ec118f586867de34",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/workspace/work/section-2-revision/sources.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/workspace/work/section-2-revision/sources.json",
+      "sha256_raw": "da41511e290d0882990c4c4abdce597a1be60ee03db2785ef5cd5240a83d2e69",
+      "action": "move"
+    },
+    {
+      "source": "tests/runs/W01-001/workspace/work/section-2-revision/task.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/runs/W01-001/workspace/work/section-2-revision/task.json",
+      "sha256_raw": "f7dfa688d58372f369d54ce5f84d1d609666c27e80ecfc4dafeb32ea3d1725b7",
+      "action": "move"
+    },
+    {
+      "source": "tests/cases/evaluator-assignment-chain/case.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/cases/evaluator-assignment-chain/case.json",
+      "sha256_raw": "9923286a7d9f512f715213e3e9c0cf0bd065f1adc7b1504de8963c04398127c4",
+      "action": "move"
+    },
+    {
+      "source": "tests/cases/parallel-evaluation/case.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/cases/parallel-evaluation/case.json",
+      "sha256_raw": "6838423377d4208f65a6aa71b2976f26921679d49c12764dd28bad7896d7c65e",
+      "action": "move"
+    },
+    {
+      "source": "tests/cases/writer-handoff/case.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/cases/writer-handoff/case.json",
+      "sha256_raw": "b949b4f8a10ca7cf19c1cea6a4ecd3c5cf3159883b10fe9f1873ef01bc055296",
+      "action": "move"
+    },
+    {
+      "source": "tests/preparations/evaluator-assignments/checks.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/preparations/evaluator-assignments/checks.json",
+      "sha256_raw": "f79ec4d03257c432600a6e76e3ef109e334238ef0ea41fbbd505cc88e074c684",
+      "action": "move"
+    },
+    {
+      "source": "tests/preparations/evaluator-assignments/discussion-structure/assignment.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/preparations/evaluator-assignments/discussion-structure/assignment.md",
+      "sha256_raw": "01b6edec862168c37dcec8a5b81158ec8a742d9dc1f10cd4d186795eaa7ec8d3",
+      "action": "move"
+    },
+    {
+      "source": "tests/preparations/evaluator-assignments/discussion-structure/context.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/preparations/evaluator-assignments/discussion-structure/context.json",
+      "sha256_raw": "6a75484f3e30d2a02014ff9e9d5efbdc41dbf5efe9dbc6debe1f7665d7392dea",
+      "action": "move"
+    },
+    {
+      "source": "tests/preparations/evaluator-assignments/general-writing/assignment.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/preparations/evaluator-assignments/general-writing/assignment.md",
+      "sha256_raw": "e4e68800089672eefaf99cf769bd9b60b1cc00291bb8276d16977ad30458a7d8",
+      "action": "move"
+    },
+    {
+      "source": "tests/preparations/evaluator-assignments/general-writing/context.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/preparations/evaluator-assignments/general-writing/context.json",
+      "sha256_raw": "c6dffc946f77d3570a4e332bd3172296ab04a86d71eb65eb31a84f6726b927c4",
+      "action": "move"
+    },
+    {
+      "source": "tests/preparations/evaluator-assignments/input-trace.json",
+      "destination": "_legacy/cleanup-2026-11-16/tests/preparations/evaluator-assignments/input-trace.json",
+      "sha256_raw": "af4cca64c58cd16c9614d1edd15bae842b8a0e396a8e8a4e832b5766ceb08dc3",
+      "action": "move"
+    },
+    {
+      "source": "tests/preparations/evaluator-assignments/README.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/preparations/evaluator-assignments/README.md",
+      "sha256_raw": "99668bb75efd765121183476f21247c2ac9a38bfb1e4f2794c3ef8645d50529e",
+      "action": "move"
+    },
+    {
+      "source": "docs/stage-2-assessment-correction.md",
+      "destination": "_legacy/cleanup-2026-11-16/docs/stage-2-assessment-correction.md",
+      "sha256_raw": "4af207e8e8ab5aa7240533995f8164dbc68d7ecb715cef323e003807c00caf4a",
+      "action": "move"
+    },
+    {
+      "source": "plans/next-steps.md",
+      "destination": "_legacy/cleanup-2026-11-16/plans/next-steps.md",
+      "sha256_raw": "a6eaf4777fdf54c8bafad22eb1ad830d1e7efd1e08f1cc9bbd4d097adf541191",
+      "action": "move"
+    },
+    {
+      "source": "README.md",
+      "destination": "_legacy/cleanup-2026-11-16/README.md",
+      "sha256_raw": "42a71282f43b7dd7e2a978e5a9326694605518b15a4f91f9b04e30837b101084",
+      "action": "preserve_before_rewrite"
+    },
+    {
+      "source": "tests/README.md",
+      "destination": "_legacy/cleanup-2026-11-16/tests/README.md",
+      "sha256_raw": "3a90c8cbc4af47b74613c1552ec7e81710b28758b51342b01e0ae54deb04bcd4",
+      "action": "preserve_before_rewrite"
+    },
+    {
+      "source": "plans/minimal-prototype.md",
+      "destination": "_legacy/cleanup-2026-11-16/plans/minimal-prototype.md",
+      "sha256_raw": "a44852ce62bed02b157c2bbf1122fa044a7134a3bd953878ce4a7940c30e66fc",
+      "action": "preserve_before_rewrite"
+    },
+    {
+      "source": "docs/main-evaluator-validator-contract.md",
+      "destination": "_legacy/cleanup-2026-11-16/docs/main-evaluator-validator-contract.md",
+      "sha256_raw": "568e02773ab961f2c3d8b5acdb1d81fc121b7912383c861c89ae84ae85681272",
+      "action": "preserve_before_rewrite"
+    },
+    {
+      "source": "instructions/main-agent.md",
+      "destination": "_legacy/cleanup-2026-11-16/instructions/main-agent.md",
+      "sha256_raw": "077c0971ec377eec5ebbe28a2ec46f8384c2fa3a7570acc143bd21d862bc2880",
+      "action": "preserve_before_rewrite"
+    },
+    {
+      "source": "instructions/README.md",
+      "destination": "_legacy/cleanup-2026-11-16/instructions/README.md",
+      "sha256_raw": "df91b34380bd62800d0ae9822f911a3ac32c24edf511e76f586b1e2dc6c50779",
+      "action": "preserve_before_rewrite"
+    },
+    {
+      "source": "templates/README.md",
+      "destination": "_legacy/cleanup-2026-11-16/templates/README.md",
+      "sha256_raw": "491a1140ebd27b9137dfc486a086425906735eb38cb4c5548db66c063df3a70d",
+      "action": "preserve_before_rewrite"
+    },
+    {
+      "source": "materials/README.md",
+      "destination": "_legacy/cleanup-2026-11-16/materials/README.md",
+      "sha256_raw": "f44ed3a0d5d6577e2190fee1399b3042ff5d3f1887b10299cbc7e827c27c22e2",
+      "action": "preserve_before_rewrite"
+    }
+  ],
+  "retained": [
+    {
+      "path": "tools/assignment-requirements.json",
+      "sha256_raw": "bf49daebc5ef359bdaaf7fa026bbdc3aea39727006361c4f35448fa91cc52e42"
+    },
+    {
+      "path": "tools/assignment.py",
+      "sha256_raw": "2a3c837333693ccb84ad2cbef7dd8e317bcbfc1b0a1c545e377f733659e0d34e"
+    },
+    {
+      "path": "tools/records.py",
+      "sha256_raw": "7d34907df861c499bec6a0ed3df4804b718821aa10fa1ce5dbc4051dffbd99a1"
+    },
+    {
+      "path": "tools/review.py",
+      "sha256_raw": "c4cdc0254adcf5df63e0a3aa637bebe8dd155e7e51b85f7b1a65ab88cac1d545"
+    },
+    {
+      "path": "materials/paper-project-v1/manifest.json",
+      "sha256_raw": "6d0d11674967d9f3cb6b15b94d8253e64bdcd6c6de3e6c5c6801142cdb6fc32e"
+    },
+    {
+      "path": "materials/paper-project-v1/README.md",
+      "sha256_raw": "e4d0dec6d8a108b516b4fea3969c6ae0172588fb57ce9fbc7321c6a05ed2dbd1"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/optional-resources.json",
+      "sha256_raw": "be522741662ccb5458ed2726d14610f69ddee86a9b286cd53b150b996da90663"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/path-map.json",
+      "sha256_raw": "71889d76b12ec517b4d5a2e1ca397bf979ecb2e887cd8f1ca158ebf268a1a678"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/README.md",
+      "sha256_raw": "baefaa8ec3db04df1912b2757af105d822c89c2fbb96f39e5f7b65690e948ead"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/registry.json",
+      "sha256_raw": "7e76744e29443c28fe6ade51ad64390308b8189a95e2b38d91521e7ef95f7b9b"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/annotations/section-1.md",
+      "sha256_raw": "b8b4d9e7e4e86e5bc2c992b1122f2320af53135c93a277491acfb620a82d747a"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/annotations/section-2.md",
+      "sha256_raw": "25e7ee2a56f01804534553b2b6710d258d762fe4f8ee33f3d0702dc2dca05313"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/annotations/section-3-3.md",
+      "sha256_raw": "deeceb069d50f2429ce95449e9f0669ffb7cfccb34b0ca86f9d2b2da29ef54b8"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/annotations/section-3-4.md",
+      "sha256_raw": "bf442ed98a718ec0d6cc0508a448587fa3b41deddfd6b719563c26a452ff4dfe"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/instructions/writing-state.md",
+      "sha256_raw": "397bed364754f97bb00b839c7588a934dfb00c28df044fc9c2ef940c48440a1c"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/planning-notes/section-1.md",
+      "sha256_raw": "3c44c9fffaca5c5880e0ea0b0edcd1e3e42d79b7af90760acc7477e39e85e93f"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/planning-notes/section-2.md",
+      "sha256_raw": "e16765dd2ebd5c509796378a38e0492197c41c5c9b53199241d0323608fecc8b"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/planning-notes/section-3-3.md",
+      "sha256_raw": "d19486592c977695a1d9ef7a00d8abb86fa9ac6d6ba630d672364e7cf44d0f46"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/planning-notes/section-3-4.md",
+      "sha256_raw": "62b8c6ec26df790b08b1933e502d724a7305a55d6f9999088073505d1c4bfccb"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/plans/discussion.md",
+      "sha256_raw": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/results/2-1.md",
+      "sha256_raw": "9ece3da580e58cf8702a9a843c6eda642ec2f3c3a1d1fc31ee59f8efd7a46319"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/results/2-2.md",
+      "sha256_raw": "0159293c9111904d952a0e7fcb47cad40fb637041101c28e3452dc7f727f3f32"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/results/2-3.md",
+      "sha256_raw": "78ed306e21e2c884c31278c094522b9d0164a77b4f907ab5e133f894bb75bc8b"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/results/2-4.md",
+      "sha256_raw": "a7b466e4164f2d7cd3afcc143d1bac470232df5327d9191eee07a9adaf5fa8e2"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/results/2-5.md",
+      "sha256_raw": "bd3c09a7fcb57e5733aca5d26e926a720428627936333542414fff8f2e5dd411"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/results/2-6.md",
+      "sha256_raw": "356aff0f97d3fbea6e34907c4f7e94e1a786d0ac324858c71e27daf0a1b0bd04"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/results/2-7.md",
+      "sha256_raw": "2f864ea0ec68da7d114758b149f767d66b775129596dd52805260efa5eb23650"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/results/provenance.md",
+      "sha256_raw": "14cd677c0662f072d0d6b52de8e3515fdbac6dd053515f2d49ad76387ff5c31d"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/statements/section-1.md",
+      "sha256_raw": "4c39d124130f010ff6282c3f86420d6d4cbf7e5431c4ece9ff616e7bc96e00f9"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/statements/section-2.md",
+      "sha256_raw": "846636df57e4f1371f0ced5d31b7fb0a65efd6145129c35e62ee82d19b2a7f8f"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/statements/section-3-3.md",
+      "sha256_raw": "3d0da13e1be4db4a14d8d48ee170088eb131745bd40e8818933650598b0169f9"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/statements/section-3-4.md",
+      "sha256_raw": "50b1d6c50d89a7fddc86710dd30ca55612f6049802c739a2a3a1e5b871529d32"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/terminology/model-and-rate-shifts.md",
+      "sha256_raw": "b3f764a9f18b5c1ec96f2e753e0f62f3f520ce582229939d8ff72f5cdceeff78"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/terminology/wm-measures.md",
+      "sha256_raw": "a8057d6738e409d988f237c52b830352595976a1e87b8a96fb6d652b5d106a40"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/terminology/wording.md",
+      "sha256_raw": "b31adc08c32cc118372f88b008bc6ba6f96672bda02b32060fd9e569e4f67d88"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/work_notes/plan_4_4_section_3_bullets.md",
+      "sha256_raw": "09a11170ec584ff31b58fb06b2cfbc60741ae81cdff75ddbf8ffb24a2fd545dd"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/work_notes/plan_4_4_section_3_sources.md",
+      "sha256_raw": "7e098c72737a34d3dd603030ebc8f687bc0d03c49c3b9284857f78659f64780d"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/work_notes/section_3_2_revision_feedback_audit.md",
+      "sha256_raw": "7c95de538fdc2805afab4c7f26a0b0a222fca38396d297e94bc45d7383aefb42"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/work_notes/source_extracts/README.md",
+      "sha256_raw": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9"
+    },
+    {
+      "path": "materials/paper-project-v1/project/manuscript/documents/work_notes/source_extracts/Results_clean_figure_index.md",
+      "sha256_raw": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958"
+    },
+    {
+      "path": "tests/test_assignment.py",
+      "sha256_raw": "80b8509e0791403ee7d22781177b85b4a8d081d0883c9081d7ae6667b3e66d5c"
+    },
+    {
+      "path": "tests/test_records.py",
+      "sha256_raw": "c837dd51c54ea8171bae8f19546967d486d1c5644ff04697380ce1a439c4d4b7"
+    },
+    {
+      "path": "tests/test_review.py",
+      "sha256_raw": "7cb4eeba074d4ec2f5ce5886625b9c83d1d048d7a3a6731d0ed6ee1c0e50abd3"
+    },
+    {
+      "path": "templates/candidate.json",
+      "sha256_raw": "3e00d9cce8c19d223549c88b48f1b273e4b7cd1d3c7a2391fd685fde283f3097"
+    },
+    {
+      "path": "templates/context.json",
+      "sha256_raw": "c1a28e7f7f809d2d77552767c64426ebda4b12cc019a8396123871f6f42d6f53"
+    },
+    {
+      "path": "templates/review.json",
+      "sha256_raw": "2a3c5f62bb0171a2de5919fa55bfea0e599012812f396c66e104b3919fde9032"
+    },
+    {
+      "path": "templates/task.json",
+      "sha256_raw": "292e0ffb7896cc4fc2d339c9b3520c46b4dac3c5214c35f1a79cdeb43d868c25"
+    },
+    {
+      "path": "templates/writer-assignment.json",
+      "sha256_raw": "ef336195fd479a6f962f4f1511c41bceeee02336c7d4d1d8ecf1fa27cf2e5bb6"
+    }
+  ]
+}
