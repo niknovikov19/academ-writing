@@ -1,0 +1,113 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "R01-001-discussion-structure-v02",
+  "task_id": "R01-001",
+  "candidate_id": "R01-001-v02",
+  "candidate_sha256_lf": "6a9a5a6342a9c7c47fcf9b80cd138da5ca36166c8e6c1c027698b22c2ed36f22",
+  "context_id": "discussion-structure-v02",
+  "profile": {
+    "id": "discussion-structure",
+    "version": "0.1"
+  },
+  "evaluator_id": "/root/r01_001_main/discussion_v02",
+  "coverage": {
+    "assessed": [
+      "D1",
+      "D2",
+      "D3",
+      "D4"
+    ],
+    "inapplicable": [],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "D1",
+      "value": 2,
+      "rationale": "The four retained paragraph groupings each advance a distinct job: P1 defines the rate difference and its restricted fidelity interpretation; P2 explains its frequency/amplitude dependence and coexistence boundary; P3 positions informative-spiking evidence relative to the model; P4 distinguishes content from precision and closes on the demonstrated mechanism and untested predictions. The measurement detail in P1 serves the operational definition. The numbered argument steps remain at statement level in the continuous view.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D2",
+      "value": 2,
+      "rationale": "P1 explicitly moves beyond the loading and retention roles developed in Section 3. Definition precedes the differential-shift mechanism, which precedes physiological and broader behavioral comparisons. P3 and P4 have distinct comparison jobs rather than repeated literature inventories. The closing restricted fidelity claim prepares Section 5.1 to combine the established measure with the loading threshold without prematurely claiming competitive protection.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D3",
+      "value": 2,
+      "rationale": "The passage interprets the rate difference through hypothetical active versus non-active populations, explains its modulation through unequal mean-rate shifts, and identifies the consequence of losing either regime. P3 explicitly connects gamma-associated information to the model as a possible contribution, and P4 separates qualitative behavioral consistency from a tested prediction. These routes from model findings to meaning are supported within the supplied manuscript context and preserve the comparison original's scientific scope.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D4",
+      "value": 2,
+      "rationale": "Prior studies serve specific comparisons: within-burst information, cross-area power/information correlations, alpha-pattern content coding, alpha-power/precision association and gamma-frequency stimulation. The beta non-significant information comparison, content-versus-precision distinction, hypothetical multi-population interpretation, selected parameter set, bistability condition and untested decoder/precision link are retained. Literature findings, model results and proposed explanations remain distinguishable; no additional limitation is required for this passage's assigned role.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [],
+  "disposition": "satisfactory",
+  "sources_used": [
+    {
+      "source_id": "evaluator"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "discussion-structure"
+    },
+    {
+      "source_id": "prototype-scoring"
+    },
+    {
+      "source_id": "evaluation-policy"
+    },
+    {
+      "source_id": "paper-architecture"
+    },
+    {
+      "source_id": "paper-architecture-discussion"
+    },
+    {
+      "source_id": "R01-001-v02"
+    },
+    {
+      "source_id": "section-4-original"
+    },
+    {
+      "source_id": "section-4-annotations"
+    },
+    {
+      "source_id": "terminology"
+    },
+    {
+      "source_id": "results"
+    },
+    {
+      "source_id": "section-3"
+    },
+    {
+      "source_id": "discussion-plan"
+    },
+    {
+      "source_id": "section-5"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Compared with section-4-original (the Continuous view of work_notes/plan_4_4_section_4_statements.md), the candidate makes the entry from loading and retention explicit, specifies the active-minus-background calculation for forced and unforced conditions, explains why loss of either regime makes the measure undefined, and spells out the separate alpha/AB and gamma directional correspondences in P4. These are supported clarifications; the four paragraph jobs, scientific meaning and qualifications are preserved, with no supported regression identified. Scientific assessment checked preservation and support against the supplied statement plan, terminology and Results excerpts; independent verification of the cited studies was outside this trial. This satisfactory profile outcome does not establish publication readiness or author acceptance."
+}

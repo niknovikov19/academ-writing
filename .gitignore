@@ -3,6 +3,9 @@
 # Full historical manuscript archive stays local; curated excerpts live in materials.
 /_legacy/_old/paper/
 /_legacy/_old/work_notes/
+/materials/wm-osc-paper/
+/_temp/plan_4_4_section_4_statements.md
+/_temp/discussion_section_4_prose.md
 /tests/.workspaces/
 /_legacy/tests/.workspaces/
 **/__pycache__/

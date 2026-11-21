@@ -1,0 +1,246 @@
+[
+  {
+    "path": "instructions/assignment-boundary.md",
+    "sha256_bytes": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217"
+  },
+  {
+    "path": "instructions/context-and-sources.md",
+    "sha256_bytes": "fd43becb8786bbc6b648bba1e97065e6baa73b52047a08fff91d9617f8f93b13"
+  },
+  {
+    "path": "instructions/development-levels.md",
+    "sha256_bytes": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014"
+  },
+  {
+    "path": "instructions/evaluation/discussion-structure.json",
+    "sha256_bytes": "e003d4ef245b506ba1f0e84f41c7bee24b6cd000de58492178684c73457e688e"
+  },
+  {
+    "path": "instructions/evaluation/general-writing.json",
+    "sha256_bytes": "ca5df1e305d1f8e24a95b5cd61cb78ba33ac7bbb62175e4ff1cabf88da7cdf4e"
+  },
+  {
+    "path": "instructions/evaluation/README.md",
+    "sha256_bytes": "9dfd81263d8250aa52e4d657b3fa5437f5f4b5c47a74480a817d42f05af506f4"
+  },
+  {
+    "path": "instructions/evaluation/scoring.json",
+    "sha256_bytes": "e9f226b67fd0de36e4b2132d3883eafefd3b6bbd26ca355e793280676d1759b4"
+  },
+  {
+    "path": "instructions/evaluator-sources.md",
+    "sha256_bytes": "be86c6ad77cce2b6dc3a69235010f952ce574ec66a43ea830b2f67895cb3e770"
+  },
+  {
+    "path": "instructions/evaluator.md",
+    "sha256_bytes": "8a4f83118e8819b9575eee51e60a611af8937500fd8a7272280ac3d05efa1810"
+  },
+  {
+    "path": "instructions/main-agent.md",
+    "sha256_bytes": "e472aee968dc386600c73f3a591dbcf870d353a7264440e3ace125ca4950c683"
+  },
+  {
+    "path": "instructions/paper-architecture-discussion.md",
+    "sha256_bytes": "327d8d2b525c208129b27bb66e4e2b25747294897728494d25cd3d1b19bc6606"
+  },
+  {
+    "path": "instructions/paper-architecture.md",
+    "sha256_bytes": "082a7d67b98c240ea07c8ae4279dec7a8046911076d1be18f6c2b6f1db0e1952"
+  },
+  {
+    "path": "instructions/README.md",
+    "sha256_bytes": "2e08d015a99699aca79d782aad5b42a5256d3550a3998538d753ea043fe87b9b"
+  },
+  {
+    "path": "instructions/writer-receipt.md",
+    "sha256_bytes": "60555dc9f45ea1485e98b85c1211a93badd67fb53332e00f9930aa5caa3a2303"
+  },
+  {
+    "path": "instructions/writing/expression.md",
+    "sha256_bytes": "b23c6d4c7b8b606bc6a18084989ce0fdb775436eb7ce4bc2987a9018010099fc"
+  },
+  {
+    "path": "instructions/writing/flow.md",
+    "sha256_bytes": "4aa4ddce88472c0ab718177cd1eb073a186a057d969b6e9885af2a90af9a8082"
+  },
+  {
+    "path": "instructions/writing/meaning.md",
+    "sha256_bytes": "068872c88b36681cc051fb47581bb5cb1684be73da48bd6af897dd6c966720c5"
+  },
+  {
+    "path": "instructions/writing-rules.md",
+    "sha256_bytes": "a2453ef8d32953207e8e2c40932184e96cb8d357ee48c3f78c9302aa2abb4b9d"
+  },
+  {
+    "path": "materials/wm-osc-paper/project/materials/lit_4.pptx",
+    "sha256_bytes": "97f0bbc6d5becd6c12867e92d02deee3d05718972dd8bf52b3d2a28f223142af"
+  },
+  {
+    "path": "materials/wm-osc-paper/project/paper/Intro_1.docx",
+    "sha256_bytes": "be54ea30bc971b860aa449129d59886e2bf381a94b48b6ae909101c184cc2bfb"
+  },
+  {
+    "path": "materials/wm-osc-paper/project/paper/Results_clean.pdf",
+    "sha256_bytes": "2ab007783c28c3a48faab1039c11aeef4d02bf84f45de91b6f017a75fce7079c"
+  },
+  {
+    "path": "materials/wm-osc-paper/project/project-info.md",
+    "sha256_bytes": "7200d301ccc5d5fb61778c4195ae5ab4e3f92a42b361b40576448c90baf4a4a3"
+  },
+  {
+    "path": "materials/wm-osc-paper/project/work_notes/discussion_section_5_prose.md",
+    "sha256_bytes": "7fe4625820f316d6501ea74dac140fb8302481291c2fc6d543a0b5b452f986b5"
+  },
+  {
+    "path": "materials/wm-osc-paper/project/work_notes/discussion_sections_1_2_prose.md",
+    "sha256_bytes": "b78834e75a4d18039f63fea9d356fa5b3cb9cb3cb7dab3ded063cf37f796816b"
+  },
+  {
+    "path": "materials/wm-osc-paper/project/work_notes/main_terminology.md",
+    "sha256_bytes": "196f2ac75a211f4cd1e8e105057911cbe487ea65601a139566550bdd3239668d"
+  },
+  {
+    "path": "materials/wm-osc-paper/project/work_notes/plan_4_2_large_scale.md",
+    "sha256_bytes": "b0ac48ed8f4b6172650a6f3656cad0574173570aa6d06657e410ae7bad18fde2"
+  },
+  {
+    "path": "materials/wm-osc-paper/project/work_notes/plan_4_4_enriched.md",
+    "sha256_bytes": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e"
+  },
+  {
+    "path": "materials/wm-osc-paper/project/work_notes/plan_4_4_reference_map.md",
+    "sha256_bytes": "b7f879f82a681cad03a7b8bc6e569ade843236b8f5f706cac465d9030f37d365"
+  },
+  {
+    "path": "materials/wm-osc-paper/project/work_notes/plan_4_4_section_1_statements.md",
+    "sha256_bytes": "1e9804e4a2c399086ede9f164b96cde111546b792739ea53954358c1eb95cd27"
+  },
+  {
+    "path": "materials/wm-osc-paper/project/work_notes/plan_4_4_section_2_revision_3.md",
+    "sha256_bytes": "d7d267a5ecba1eef394c9588a730aee9dcca47d5b69571c3fb511bd48022059d"
+  },
+  {
+    "path": "materials/wm-osc-paper/project/work_notes/plan_4_4_section_2_statements.md",
+    "sha256_bytes": "4c055dcff6583c406f4f725fd73cd1d6446b6940936642c6499712ad0c370880"
+  },
+  {
+    "path": "materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_bullets.md",
+    "sha256_bytes": "621462a00368071530719b176a56d47d99faba1cc3c16bce6906ad26a8989683"
+  },
+  {
+    "path": "materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_sources.md",
+    "sha256_bytes": "8f9de4cccb8f5e3acc692111126b55eb8ef843e98b3097882d1205386a08a57f"
+  },
+  {
+    "path": "materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+    "sha256_bytes": "5bab6ee4f69c30e96bdfc8f962ea153e18475944d5fc9f39734c99b1c6609327"
+  },
+  {
+    "path": "materials/wm-osc-paper/project/work_notes/plan_4_4_section_4_statements.md",
+    "sha256_bytes": "2ec450eadd6ec099ae57a118d09cf27a83e425d8b48f0061c9c5cae72cbbd47f"
+  },
+  {
+    "path": "materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+    "sha256_bytes": "e325b83adfe3abccc67ba697e2ef9aa359c74b17c907d25e483b5824af88cfd3"
+  },
+  {
+    "path": "materials/wm-osc-paper/project/work_notes/Plan_4_4_with_Discussion_sources_2.docx",
+    "sha256_bytes": "41b9c059bd3a6bea733e7a535f6b1655b752ab035f9f3f4e5c8c0ea03423914c"
+  },
+  {
+    "path": "materials/wm-osc-paper/project/work_notes/source_extracts/Discussion_upd_4_text.md",
+    "sha256_bytes": "0dd95c4d6223cc33dbcf0c92261287f69ad795e404586ec5ef2acd5690842ac1"
+  },
+  {
+    "path": "materials/wm-osc-paper/project/work_notes/source_extracts/README.md",
+    "sha256_bytes": "dc9d854804e918572e52ee5df9e376d1ae3e940f01129a299387ddf9c139cda9"
+  },
+  {
+    "path": "materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_figure_index.md",
+    "sha256_bytes": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958"
+  },
+  {
+    "path": "materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+    "sha256_bytes": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9"
+  },
+  {
+    "path": "templates/assignment.md",
+    "sha256_bytes": "4a838490765c6224edf6b3aad676e936f6a5f10894c5be4bead528b489a0a466"
+  },
+  {
+    "path": "templates/candidate.json",
+    "sha256_bytes": "3e00d9cce8c19d223549c88b48f1b273e4b7cd1d3c7a2391fd685fde283f3097"
+  },
+  {
+    "path": "templates/context-request.md",
+    "sha256_bytes": "34d356974b250cc5cf8b5278d1f6a5b1458d1d14ef0ac599faaf817c53bf2ec3"
+  },
+  {
+    "path": "templates/context.json",
+    "sha256_bytes": "c1a28e7f7f809d2d77552767c64426ebda4b12cc019a8396123871f6f42d6f53"
+  },
+  {
+    "path": "templates/evaluation-execution.md",
+    "sha256_bytes": "e462de106848161fa8ea776272f9407f3628525461801e678fd7fcc19e5a61f0"
+  },
+  {
+    "path": "templates/evaluator-assignment.md",
+    "sha256_bytes": "624494b02f458750837bd7a60e0da287ec05b078968f5cc97fdcc28ce89ea4ac"
+  },
+  {
+    "path": "templates/execution.md",
+    "sha256_bytes": "3931a7e5de6c44196d66e3681632d2e2b439fff738d263f6fc3ce91b12aba249"
+  },
+  {
+    "path": "templates/iteration-policy.json",
+    "sha256_bytes": "d7324b3a81f7749af1a22d4fa2748dd8806ca77e2be8097b8100ba8a6c0b3709"
+  },
+  {
+    "path": "templates/preparation.md",
+    "sha256_bytes": "2b5c739878febbf16acbf8a2a0a2146ea946dc26341c158ed2a4875c9431488a"
+  },
+  {
+    "path": "templates/README.md",
+    "sha256_bytes": "0ac64720788183589c60fca9c574bd49cd9b78b08735acb552b46e43c7cec082"
+  },
+  {
+    "path": "templates/review.json",
+    "sha256_bytes": "2a3c5f62bb0171a2de5919fa55bfea0e599012812f396c66e104b3919fde9032"
+  },
+  {
+    "path": "templates/task.json",
+    "sha256_bytes": "292e0ffb7896cc4fc2d339c9b3520c46b4dac3c5214c35f1a79cdeb43d868c25"
+  },
+  {
+    "path": "templates/writer-assignment.json",
+    "sha256_bytes": "690517331a60470d29231040f91715c8751d492dab52bac73d1061648dc3dbad"
+  },
+  {
+    "path": "tests/runs/R01-001/test-records/main-launch.md",
+    "sha256_bytes": "fd85b8bf3facb9d51389974332919f8d008315c4a822ae96b7b5ba19fec4225f"
+  },
+  {
+    "path": "tests/runs/R01-001/workspace/configuration.json",
+    "sha256_bytes": "5ea440982bc586d7116c93362092d52a39660611c71f84012cbb25dbcb4194f7"
+  },
+  {
+    "path": "tests/runs/R01-001/workspace/request.md",
+    "sha256_bytes": "6241af060a4ff73d20d2a2ae5692f93ba58230ff393418cea318277dba71f3f5"
+  },
+  {
+    "path": "tools/assignment-requirements.json",
+    "sha256_bytes": "bf49daebc5ef359bdaaf7fa026bbdc3aea39727006361c4f35448fa91cc52e42"
+  },
+  {
+    "path": "tools/assignment.py",
+    "sha256_bytes": "76511acdb4e15792f1dbf8d0e7dc503200cd010c94a438edc42afae51d407237"
+  },
+  {
+    "path": "tools/records.py",
+    "sha256_bytes": "7d34907df861c499bec6a0ed3df4804b718821aa10fa1ce5dbc4051dffbd99a1"
+  },
+  {
+    "path": "tools/review.py",
+    "sha256_bytes": "8775c069410f48b2a7cc5432ae61ff2ebbefca1a279a0a9139a16e0c3c0869c0"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "review": "work/R01-001/outputs/evaluators/discussion-structure/section-4-statements-v02-review.json",
+  "review_id": "R01-001-discussion-structure-v02",
+  "review_sha256_lf": "01539626321616a9d7b7420366c9e476b5f1c11a74596a58970cf0c59f105d72",
+  "disposition": "satisfactory",
+  "finding_ids": [],
+  "unavailable_evidence": [],
+  "validation": {
+    "receipt_valid": true,
+    "review_id": "R01-001-discussion-structure-v02",
+    "disposition": "satisfactory",
+    "review_sha256_lf": "01539626321616a9d7b7420366c9e476b5f1c11a74596a58970cf0c59f105d72",
+    "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+  }
+}

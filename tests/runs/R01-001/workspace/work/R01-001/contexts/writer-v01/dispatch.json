@@ -1,0 +1,14 @@
+{
+  "worker_id": "/root/r01_001_main/writer",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "medium",
+  "inherited_conversation": false,
+  "assignment": "work/R01-001/contexts/writer-v01/writer-assignment.json",
+  "assignment_sha256_lf": "36ea62f10ddbe85acce05376f5a36f91d33c32516323ecee31b6caf47ac4fead",
+  "brief_sha256_lf": "4a01511bcffb11b9471abad23ee9d0db3e9c5ce15e7192865252674f31e74693",
+  "context": "work/R01-001/contexts/writer-v01/context.json",
+  "context_sha256_lf": "e06c82df6e1b60818a918ebc46bea6ddb2d2c77c7703384a9d612af3308bef90",
+  "input_candidate_ref": "work/R01-001/input-candidate.json",
+  "input_candidate_sha256_lf": "d46106922a9d939cbc7258d8d895ab9e50324e24916b7a9c45ae563f68fba9c2",
+  "launch": "Act as the writer for the assignment at D:/WORK/Salvador/repo/writing/tests/runs/R01-001/workspace/work/R01-001/contexts/writer-v01/assignment.md. Your working workspace is D:/WORK/Salvador/repo/writing/tests/runs/R01-001/workspace. Read the assignment and follow its linked common instructions. Return the manuscript and separate report as assigned. Address questions or blocking problems to the main agent. Use only the named Workflow and Materials inputs for this run, and when consulting manuscript context skip the author-reserved Section 4 prose. Keep generated work in the working workspace."
+}

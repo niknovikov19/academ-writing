@@ -2,7 +2,7 @@
 
 This repository develops an AI workflow for academic manuscript revision. The main agent manages the author's request, delegates writing and evaluation, validates returns and reports results to the author.
 
-The [current evaluator retest](tests/runs/E02-002/README.md) passed the reading-boundary and completion-message checks and awaits author review. Earlier tests remain available for review: [E02-001](tests/runs/E02-001/README.md), [C02-002](tests/runs/C02-002/README.md), [C02-001](tests/runs/C02-001/README.md), [C01-001](tests/runs/C01-001/README.md).
+The [Section 4 revision trial](tests/runs/R01-001/README.md) used one repair round and awaits author review. The [evaluator retest](tests/runs/E02-002/README.md) and earlier tests remain available for review: [E02-001](tests/runs/E02-001/README.md), [C02-002](tests/runs/C02-002/README.md), [C02-001](tests/runs/C02-001/README.md), [C01-001](tests/runs/C01-001/README.md).
 
 Implemented: writer preparation/execution, two parallel evaluator profiles, scoring and review validation. New reviews use format 0.3 and report source IDs only; the main agent defines the corresponding files and reading boundaries. A bounded revision cycle is implemented: the same writer receives repairs, fresh evaluators review the revision, and the main agent returns the result for author review. The agreed prototype allows at most one revision. In-place manuscript placement remains unimplemented.
 

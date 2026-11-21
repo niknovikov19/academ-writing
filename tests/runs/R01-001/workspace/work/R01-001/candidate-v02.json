@@ -1,0 +1,18 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "R01-001-v02",
+  "task_id": "R01-001",
+  "origin": "writer_output",
+  "parent_candidate_id": "R01-001-v01",
+  "source_id": "section-4-original",
+  "path": "work/R01-001/outputs/writer/section-4-statements-v02.md",
+  "content_sha256_lf": "6a9a5a6342a9c7c47fcf9b80cd138da5ca36166c8e6c1c027698b22c2ed36f22",
+  "level": "statements",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [
+    "Distinguished the means under oscillatory input from the corresponding unforced steady-state rates in 4:P1 statement 2."
+  ],
+  "unresolved_issues": []
+}

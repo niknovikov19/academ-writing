@@ -1,0 +1,102 @@
+{
+  "record_version": "0.7",
+  "folders": {
+    "materials": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project",
+    "work": "work/R01-001",
+    "workflow": "D:/WORK/Salvador/repo/writing"
+  },
+  "target": {
+    "folder": "Work",
+    "title": "Discussion Section 4 continuous statements",
+    "path": "outputs/writer/section-4-statements-v01.md",
+    "location": "## Continuous view"
+  },
+  "work": {
+    "request": "Clarify the firing-rate difference in 4:P1 statement 2. The phrase about the unforced circuit can suggest that steady-state rates were used across conditions. Keep the active-minus-background subtraction and distinguish the mean excitatory rates under oscillatory input from the corresponding steady-state rates when input is unforced.",
+    "development_level": "statements"
+  },
+  "boundaries": {
+    "may_change": [
+      "Revise 4:P1 statement 2 in the continuous candidate."
+    ],
+    "must_stay": [
+      "Retain the other statements and headings, including the four paragraph groupings and statement format."
+    ]
+  },
+  "output": {
+    "deliverable": "The complete revised continuous view of Section 4 as Markdown, including its headings and ordered statements.",
+    "destination": "outputs/writer/section-4-statements-v02.md",
+    "report": {
+      "delivery": "return_to_main_agent",
+      "contents": [
+        "consulted_sources",
+        "consequential_notes"
+      ]
+    }
+  },
+  "materials": {
+    "common_instructions": [
+      {
+        "title": "Development levels",
+        "path": "instructions/development-levels.md",
+        "location": null
+      },
+      {
+        "title": "Assignment boundaries",
+        "path": "instructions/assignment-boundary.md",
+        "location": null
+      },
+      {
+        "title": "Writer receipt and context obligations",
+        "path": "instructions/writer-receipt.md",
+        "location": null
+      },
+      {
+        "title": "Scientific meaning",
+        "path": "instructions/writing/meaning.md",
+        "location": null
+      },
+      {
+        "title": "Argument flow",
+        "path": "instructions/writing/flow.md",
+        "location": null
+      },
+      {
+        "title": "Expression",
+        "path": "instructions/writing/expression.md",
+        "location": null
+      }
+    ],
+    "manuscript_context": {
+      "start_here": [
+        {
+          "title": "Discussion terminology",
+          "path": "work_notes/main_terminology.md",
+          "location": "## WM fidelity",
+          "pointer": "See the operational definition and its forced and unforced conditions."
+        },
+        {
+          "title": "Section 4 annotated view",
+          "path": "work_notes/plan_4_4_section_4_statements.md",
+          "location": "## Annotated view",
+          "pointer": "See the support and qualification for 4:P1 statement 2."
+        }
+      ],
+      "consult_as_needed": [
+        {
+          "title": "Results text",
+          "path": "work_notes/source_extracts/Results_clean_text.md",
+          "location": "#### 2.7 Tradeoff between retention fidelity and robustness to loading",
+          "pointer": "See §2.7 for the forced and unforced Fig. 9 comparisons. This is a text extract."
+        }
+      ]
+    },
+    "local_conversation": {
+      "links": [],
+      "notes": []
+    }
+  },
+  "management": {
+    "issues": []
+  }
+}

@@ -1,0 +1,11 @@
+# R01-001 assessment
+
+The run completed the revision loop on an ordinary statement-level request. The initial writer preserved the four paragraph groups and 19 statements. The candidate linked the section to loading and retention, specified the subtraction order for the fidelity measure and made the model comparisons in 4:P4 more explicit.
+
+The first general-writing review found that the new qualifier could imply the measure always used unforced steady-state rates. Discussion structure was satisfactory. The main agent accepted the supported finding and gave the same writer a focused repair assignment. The writer changed only 4:P1 statement 2, distinguishing the forced and unforced conditions. Both fresh evaluations scored all four of their criteria 2. The main agent returned the candidate after one revision and kept author status unreviewed.
+
+One scientific wording issue remains for author review. The final candidate refers to increasing **AB** amplitude and elimination of the active regime under strong **AB** input in 4:P2 statements 3 and 4. The supplied Results §2.7 describes the Fig. 9E amplitude sweep at alpha and gamma frequencies and identifies alpha for loss of the active regime. The original statements already use AB for these amplitude claims, and the initial candidate also ties the AB amplitude result explicitly to the comparison in 4:P4 statement 5. The broader AB terminology and the specific alpha sweep need to be distinguished or justified. Neither evaluator pair flagged this point. This observation is separate from the evaluators' recorded verdicts.
+
+The [24 record checks](checks.json) passed. All 61 recorded inputs kept their bytes. The original statement plan matches the recovery snapshot, four reviews passed receipt validation, and the runtime trace confirms two isolated parallel pairs and the configured model for each role. Scientific checks concerned the supplied text and sources. Independent citation verification was excluded.
+
+The main agent and writer both reported opening the installed academic-writing skill file outside the named inputs. The writer reported leaving the skill's references unread and using no scientific content from it. The author-reserved Section 4 prose and combined Discussion were absent from the assignments and supplied source collection.

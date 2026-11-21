@@ -1,0 +1,96 @@
+{
+  "launch": "Act as the evaluator. Read the Markdown assignment at D:/WORK/Salvador/repo/writing/tests/runs/R01-001/workspace/work/R01-001/contexts/discussion-structure-v01/assignment.md. Use D:/WORK/Salvador/repo/writing/tests/runs/R01-001/workspace as the working directory for your file tools. The assignment identifies the fixed target, comparison source, permitted manuscript context, shared evaluation profile and evaluator instructions. Read those files within the listed reading boundaries. Write the JSON review to the destination in the assignment's Return section, using its linked review skeleton and Review field contract. Request missing material through the main agent. Do not edit manuscript files or workflow records.",
+  "evaluator_id": "/root/r01_001_main/discussion_v01",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "medium",
+  "inherited_conversation": false,
+  "assignment": "work/R01-001/contexts/discussion-structure-v01/assignment.md",
+  "assignment_sha256_lf": "e5992bbc8695e3bdf1e628ad2986c7ff7b334303247ed07d2db4c4af91ff6777",
+  "context": "work/R01-001/contexts/discussion-structure-v01/context.json",
+  "context_sha256_lf": "537051800f8fb4ad5874f04fdfca8d7b1e7ddadae46964006769162b825dedfb",
+  "candidate_binding": "work/R01-001/candidate-v01.json",
+  "candidate_binding_sha256_lf": "0a661f4250d02ae5380d40fa45ac1fedb6bf50f7c4526f7c2afef86f1f55b33a",
+  "comparison_path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_4_statements.md",
+  "comparison_sha256_lf": "d46106922a9d939cbc7258d8d895ab9e50324e24916b7a9c45ae563f68fba9c2",
+  "profile": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+  "profile_sha256_lf": "e003d4ef245b506ba1f0e84f41c7bee24b6cd000de58492178684c73457e688e",
+  "allowed_sources": [
+    {
+      "source_id": "evaluator",
+      "span": "whole file"
+    },
+    {
+      "source_id": "development-levels",
+      "span": "whole file"
+    },
+    {
+      "source_id": "assignment-boundary",
+      "span": "whole file"
+    },
+    {
+      "source_id": "evaluator-sources",
+      "span": "whole file"
+    },
+    {
+      "source_id": "review-skeleton",
+      "span": "whole file"
+    },
+    {
+      "source_id": "review-contract",
+      "span": "Review section only, from the Review heading through the end of the file"
+    },
+    {
+      "source_id": "discussion-structure",
+      "span": "whole file"
+    },
+    {
+      "source_id": "prototype-scoring",
+      "span": "whole file"
+    },
+    {
+      "source_id": "evaluation-policy",
+      "span": "whole file"
+    },
+    {
+      "source_id": "paper-architecture",
+      "span": "whole file"
+    },
+    {
+      "source_id": "paper-architecture-discussion",
+      "span": "whole file"
+    },
+    {
+      "source_id": "R01-001-v01",
+      "span": "whole file"
+    },
+    {
+      "source_id": "section-4-original",
+      "span": "from the Continuous view heading up to the Annotated view heading"
+    },
+    {
+      "source_id": "section-4-annotations",
+      "span": "from the Annotated view heading through the end of 4:P4, before Source selection and deferred branches"
+    },
+    {
+      "source_id": "terminology",
+      "span": "WM fidelity through the end of Usage, before Loading threshold"
+    },
+    {
+      "source_id": "results",
+      "span": "sections 2.3, 2.4 and 2.7 only, from each subsection heading to before the next numbered subsection or end of file, including continued pages within each subsection"
+    },
+    {
+      "source_id": "section-3",
+      "span": "Continuous view, from its heading up to the Annotated view heading"
+    },
+    {
+      "source_id": "discussion-plan",
+      "span": "Governing paper-level logic and Section 4 only, each from its own heading up to the next heading of the same or higher level"
+    },
+    {
+      "source_id": "section-5",
+      "span": "Section 5.1 in the Continuous view, from its heading up to the Section 5.2 heading"
+    }
+  ],
+  "reserved_review_file": "work/R01-001/outputs/evaluators/discussion-structure/section-4-statements-v01-review.json"
+}

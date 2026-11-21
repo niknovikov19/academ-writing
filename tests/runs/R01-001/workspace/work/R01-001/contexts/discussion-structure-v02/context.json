@@ -1,0 +1,237 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "discussion-structure-v02",
+  "task_id": "R01-001",
+  "role": "evaluator",
+  "candidate_id": "R01-001-v02",
+  "operation": "evaluate",
+  "output_level": "statements",
+  "scope_ref": "work/R01-001/task.json",
+  "assignment_ref": "work/R01-001/contexts/discussion-structure-v02/assignment.md",
+  "guidance_refs": [
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluator.md",
+      "content_sha256_lf": "8a4f83118e8819b9575eee51e60a611af8937500fd8a7272280ac3d05efa1810",
+      "reason": "Shared role, output contract or selected profile dependency.",
+      "module_id": "evaluator",
+      "version": "0.6"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/development-levels.md",
+      "content_sha256_lf": "9f69652b08a1b63db3be296de9227b4dccaf7c31d0cc1441f4828fa43c7ab014",
+      "reason": "Shared role, output contract or selected profile dependency.",
+      "module_id": "development-levels",
+      "version": "0.1"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "reason": "Shared role, output contract or selected profile dependency.",
+      "module_id": "assignment-boundary",
+      "version": "0.2"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluator-sources.md",
+      "content_sha256_lf": "be86c6ad77cce2b6dc3a69235010f952ce574ec66a43ea830b2f67895cb3e770",
+      "reason": "Shared role, output contract or selected profile dependency.",
+      "module_id": "evaluator-sources",
+      "version": "0.3"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/templates/review.json",
+      "content_sha256_lf": "2a3c5f62bb0171a2de5919fa55bfea0e599012812f396c66e104b3919fde9032",
+      "reason": "Shared role, output contract or selected profile dependency.",
+      "module_id": "review-skeleton",
+      "version": "0.3"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/templates/README.md",
+      "content_sha256_lf": "e3e343308b9eb91a4874757eb33cd67a2c31eedca946677d7dfc792e69d7a6d5",
+      "reason": "Shared role, output contract or selected profile dependency.",
+      "module_id": "review-contract",
+      "version": null
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+      "content_sha256_lf": "e003d4ef245b506ba1f0e84f41c7bee24b6cd000de58492178684c73457e688e",
+      "reason": "Shared role, output contract or selected profile dependency.",
+      "module_id": "discussion-structure",
+      "version": "0.1"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/scoring.json",
+      "content_sha256_lf": "e9f226b67fd0de36e4b2132d3883eafefd3b6bbd26ca355e793280676d1759b4",
+      "reason": "Shared role, output contract or selected profile dependency.",
+      "module_id": "prototype-scoring",
+      "version": "0.1"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/README.md",
+      "content_sha256_lf": "8d7a85e18ea50dce5a1e9289b05d04bda33b516fa7d390e892e629ebddc75ba4",
+      "reason": "Shared role, output contract or selected profile dependency.",
+      "module_id": "evaluation-policy",
+      "version": null
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/paper-architecture.md",
+      "content_sha256_lf": "082a7d67b98c240ea07c8ae4279dec7a8046911076d1be18f6c2b6f1db0e1952",
+      "reason": "Shared role, output contract or selected profile dependency.",
+      "module_id": "paper-architecture",
+      "version": "0.1"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/paper-architecture-discussion.md",
+      "content_sha256_lf": "327d8d2b525c208129b27bb66e4e2b25747294897728494d25cd3d1b19bc6606",
+      "reason": "Shared role, output contract or selected profile dependency.",
+      "module_id": "paper-architecture-discussion",
+      "version": "0.1"
+    }
+  ],
+  "entries": [
+    {
+      "path": "work/R01-001/outputs/writer/section-4-statements-v02.md",
+      "content_sha256_lf": "6a9a5a6342a9c7c47fcf9b80cd138da5ca36166c8e6c1c027698b22c2ed36f22",
+      "reason": "Fixed assessment target.",
+      "source_id": "R01-001-v02",
+      "location": "whole file"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_4_statements.md",
+      "content_sha256_lf": "d46106922a9d939cbc7258d8d895ab9e50324e24916b7a9c45ae563f68fba9c2",
+      "reason": "Check preservation and attribute changes.",
+      "source_id": "section-4-original",
+      "location": "from the Continuous view heading up to the Annotated view heading"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_4_statements.md",
+      "content_sha256_lf": "d46106922a9d939cbc7258d8d895ab9e50324e24916b7a9c45ae563f68fba9c2",
+      "reason": "Paragraph roles and supplied evidence for claims and qualifications.",
+      "source_id": "section-4-annotations",
+      "location": "from the Annotated view heading through the end of 4:P4, before Source selection and deferred branches"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/main_terminology.md",
+      "content_sha256_lf": "58fb54773d60089256fe6e22d11b4b90a160d9329ba2bb99dfbd41eaccc2a6ae",
+      "reason": "Operational definition and usage.",
+      "source_id": "terminology",
+      "location": "WM fidelity through the end of Usage, before Loading threshold"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "content_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "reason": "Model evidence and Fig. 9 caption.",
+      "source_id": "results",
+      "location": "sections 2.3, 2.4 and 2.7 only, from each subsection heading to before the next numbered subsection or end of file, including continued pages within each subsection"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "content_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+      "reason": "Preceding argument.",
+      "source_id": "section-3",
+      "location": "Continuous view, from its heading up to the Annotated view heading"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_enriched.md",
+      "content_sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "reason": "Wider argument and paragraph jobs.",
+      "source_id": "discussion-plan",
+      "location": "Governing paper-level logic and Section 4 only, each from its own heading up to the next heading of the same or higher level"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "content_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+      "reason": "Next argument and handoff.",
+      "source_id": "section-5",
+      "location": "Section 5.1 in the Continuous view, from its heading up to the Section 5.2 heading"
+    }
+  ],
+  "decision_ids": [],
+  "reading": {
+    "mode": "listed",
+    "allowed_sources": [
+      {
+        "source_id": "evaluator",
+        "span": "whole file"
+      },
+      {
+        "source_id": "development-levels",
+        "span": "whole file"
+      },
+      {
+        "source_id": "assignment-boundary",
+        "span": "whole file"
+      },
+      {
+        "source_id": "evaluator-sources",
+        "span": "whole file"
+      },
+      {
+        "source_id": "review-skeleton",
+        "span": "whole file"
+      },
+      {
+        "source_id": "review-contract",
+        "span": "Review section only, from the Review heading through the end of the file"
+      },
+      {
+        "source_id": "discussion-structure",
+        "span": "whole file"
+      },
+      {
+        "source_id": "prototype-scoring",
+        "span": "whole file"
+      },
+      {
+        "source_id": "evaluation-policy",
+        "span": "whole file"
+      },
+      {
+        "source_id": "paper-architecture",
+        "span": "whole file"
+      },
+      {
+        "source_id": "paper-architecture-discussion",
+        "span": "whole file"
+      },
+      {
+        "source_id": "R01-001-v02",
+        "span": "whole file"
+      },
+      {
+        "source_id": "section-4-original",
+        "span": "from the Continuous view heading up to the Annotated view heading"
+      },
+      {
+        "source_id": "section-4-annotations",
+        "span": "from the Annotated view heading through the end of 4:P4, before Source selection and deferred branches"
+      },
+      {
+        "source_id": "terminology",
+        "span": "WM fidelity through the end of Usage, before Loading threshold"
+      },
+      {
+        "source_id": "results",
+        "span": "sections 2.3, 2.4 and 2.7 only, from each subsection heading to before the next numbered subsection or end of file, including continued pages within each subsection"
+      },
+      {
+        "source_id": "section-3",
+        "span": "Continuous view, from its heading up to the Annotated view heading"
+      },
+      {
+        "source_id": "discussion-plan",
+        "span": "Governing paper-level logic and Section 4 only, each from its own heading up to the next heading of the same or higher level"
+      },
+      {
+        "source_id": "section-5",
+        "span": "Section 5.1 in the Continuous view, from its heading up to the Section 5.2 heading"
+      }
+    ]
+  },
+  "exclusions": [],
+  "size": {
+    "method": "not_measured",
+    "value": null,
+    "policy": "undecided"
+  }
+}

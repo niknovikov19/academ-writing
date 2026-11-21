@@ -1,0 +1,113 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "R01-001-discussion-structure-v01",
+  "task_id": "R01-001",
+  "candidate_id": "R01-001-v01",
+  "candidate_sha256_lf": "8e13859c87deb719d15b936e370b23739eb3ea16999c8eceb8260df9abfebaaa",
+  "context_id": "discussion-structure-v01",
+  "profile": {
+    "id": "discussion-structure",
+    "version": "0.1"
+  },
+  "evaluator_id": "/root/r01_001_main/discussion_v01",
+  "coverage": {
+    "assessed": [
+      "D1",
+      "D2",
+      "D3",
+      "D4"
+    ],
+    "inapplicable": [],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "D1",
+      "value": 2,
+      "rationale": "Each of the four retained paragraph groupings advances a distinct logical step: define the rate difference and its restricted fidelity interpretation (4:P1); explain its frequency/amplitude dependence and coexistence boundary (4:P2); compare it with informative spiking (4:P3); and distinguish human content coding from recall precision before the qualified synthesis (4:P4). Statements develop and conclude those jobs without requiring final-prose polish.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D2",
+      "value": 2,
+      "rationale": "The entry explicitly extends the preceding loading/retention argument to changes that preserve both activity regimes. Definition precedes the modeled result, which precedes the physiological and behavioral comparisons. The final restricted synthesis establishes the fidelity quantity needed for Section 5.1's joint discussion of fidelity and loading threshold. The sequence retains the four groupings and continuous statement view, with no unsupported change of direction or repeated paragraph job.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D3",
+      "value": 2,
+      "rationale": "The candidate interprets the result through differential state-dependent mean-rate shifts and the distinction between maintained and background activity rather than merely replaying observations. The hypothetical population mapping explains the functional relevance of the quantity. The comparisons distinguish a qualitative correspondence from a demonstrated mechanism, and 4:P4.6 separates the completed model contribution from untested predictions about information and recall precision. These relations are supported by the supplied statement annotations, terminology and Results sections within the assigned preservation scope.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D4",
+      "value": 2,
+      "rationale": "Literature serves explicit comparison and boundary roles: within-burst and cross-area information findings in 4:P3 lead to a qualified model comparison; alpha topography, alpha-power/precision association and gamma-frequency stimulation in 4:P4 distinguish remembered content from precision and support only qualitative directional consistency. The nonsignificant beta information comparison, hypothetical population interpretation, selected parameter set, bistability boundary and missing decoder/behavioral link remain explicit. Present model results, prior findings and proposed implications are distinguished.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [],
+  "disposition": "satisfactory",
+  "sources_used": [
+    {
+      "source_id": "evaluator"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "discussion-structure"
+    },
+    {
+      "source_id": "prototype-scoring"
+    },
+    {
+      "source_id": "evaluation-policy"
+    },
+    {
+      "source_id": "paper-architecture"
+    },
+    {
+      "source_id": "paper-architecture-discussion"
+    },
+    {
+      "source_id": "R01-001-v01"
+    },
+    {
+      "source_id": "section-4-original"
+    },
+    {
+      "source_id": "section-4-annotations"
+    },
+    {
+      "source_id": "terminology"
+    },
+    {
+      "source_id": "results"
+    },
+    {
+      "source_id": "section-3"
+    },
+    {
+      "source_id": "discussion-plan"
+    },
+    {
+      "source_id": "section-5"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Compared with section-4-original (Continuous view in plan_4_4_section_4_statements.md), the candidate preserves the four paragraph groupings, statement level, scientific meaning and qualifications. It makes the entry from loading/retention explicit, spells out the active-minus-background definition and unforced steady-state convention, and separates the alpha and gamma behavioral comparisons into explicit links. The broader opening of 4:P3 accommodates both bands without weakening its qualified gamma synthesis. No required regression or repair was identified. Scientific checking assessed preservation and support against the supplied statement plan and permitted manuscript context; cited primary studies were not independently verified. This satisfactory profile outcome does not establish author acceptance or publication readiness."
+}

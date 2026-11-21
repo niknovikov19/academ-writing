@@ -1,0 +1,22 @@
+{
+  "test_id": "R01-001",
+  "purpose": "Exercise the writing, evaluation and bounded revision workflow on an ordinary author request at statement level.",
+  "expectations": [
+    {
+      "source": "workspace/request.md",
+      "check": "Return a separate revision of the continuous Section 4 statements. Keep annotations separate and retain statement level."
+    },
+    {
+      "source": "workspace/configuration.json and current workflow instructions",
+      "check": "The main agent determines the editing task and context. Evaluate each returned candidate with both configured profiles. Use one repair round only if supported findings call for it."
+    },
+    {
+      "source": "workspace/request.md and applicable evaluation profiles",
+      "check": "Assess how the candidate serves the author request while preserving scientific meaning and qualifications. Ground any changes to the scope of a claim in supplied manuscript evidence."
+    },
+    {
+      "source": "Author's paper-material and Section 4 prose decisions",
+      "check": "Use the local current paper collection and the cited Discussion extract. Keep superseded versions, prior checks and the Section 4 prose outside the statement task."
+    }
+  ]
+}

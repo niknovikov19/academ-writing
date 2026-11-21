@@ -1,0 +1,17 @@
+{
+  "review": "work/R01-001/outputs/evaluators/general-writing/section-4-statements-v01-review.json",
+  "review_id": "R01-001-general-writing-v01",
+  "review_sha256_lf": "3f002baf3ca70d584661b09ffb90867c856ddde2c641629caedd74a4f876a84a",
+  "disposition": "repair_needed",
+  "finding_ids": [
+    "G-F1"
+  ],
+  "unavailable_evidence": [],
+  "validation": {
+    "receipt_valid": true,
+    "review_id": "R01-001-general-writing-v01",
+    "disposition": "repair_needed",
+    "review_sha256_lf": "3f002baf3ca70d584661b09ffb90867c856ddde2c641629caedd74a4f876a84a",
+    "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+  }
+}

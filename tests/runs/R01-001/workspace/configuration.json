@@ -1,0 +1,20 @@
+{
+  "record_version": "0.1",
+  "max_revisions": 1,
+  "evaluation_profiles": [
+    "general-writing",
+    "discussion-structure"
+  ],
+  "scientific_evidence_scope": "Check preservation and support against the supplied statement plan and relevant manuscript sources. Independent citation verification is outside this trial.",
+  "materials_root": "materials/wm-osc-paper/project",
+  "target_path": "work_notes/plan_4_4_section_4_statements.md",
+  "target_location": "Continuous view of Discussion Section 4, from the Continuous view heading up to the Annotated view heading.",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "medium",
+  "paper_materials": {
+    "manuscript_files": "paper/",
+    "plans_and_manuscript_notes": "work_notes/",
+    "other_paper_materials": "materials/",
+    "paper_overview": "project-info.md"
+  }
+}

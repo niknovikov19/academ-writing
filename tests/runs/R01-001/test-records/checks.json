@@ -1,0 +1,103 @@
+{
+  "checks": [
+    {
+      "check": "All 61 recorded inputs kept their original bytes",
+      "passed": true
+    },
+    {
+      "check": "Saved task markers and input snapshot binding",
+      "passed": true
+    },
+    {
+      "check": "Original target matches its recovery snapshot",
+      "passed": true
+    },
+    {
+      "check": "Author request kept at statement level",
+      "passed": true
+    },
+    {
+      "check": "Candidate v01 identity and scope",
+      "passed": true
+    },
+    {
+      "check": "Candidate v02 identity and scope",
+      "passed": true
+    },
+    {
+      "check": "Revision changes only P1 statement 2",
+      "passed": true
+    },
+    {
+      "check": "Candidate chain and bounded, unreviewed final state",
+      "passed": true
+    },
+    {
+      "check": "Both writing iterations used the same writer",
+      "passed": true
+    },
+    {
+      "check": "general-writing v01 review receipt and retained digest",
+      "passed": true
+    },
+    {
+      "check": "general-writing v01 completion matches captured reply",
+      "passed": true
+    },
+    {
+      "check": "discussion-structure v01 review receipt and retained digest",
+      "passed": true
+    },
+    {
+      "check": "discussion-structure v01 completion matches captured reply",
+      "passed": true
+    },
+    {
+      "check": "general-writing v02 review receipt and retained digest",
+      "passed": true
+    },
+    {
+      "check": "general-writing v02 completion matches captured reply",
+      "passed": true
+    },
+    {
+      "check": "discussion-structure v02 review receipt and retained digest",
+      "passed": true
+    },
+    {
+      "check": "discussion-structure v02 completion matches captured reply",
+      "passed": true
+    },
+    {
+      "check": "Final task verdict follows final pair",
+      "passed": true
+    },
+    {
+      "check": "Task records complete profile IDs, versions and hashes",
+      "passed": true
+    },
+    {
+      "check": "Configured models and reasoning levels in all six sessions",
+      "passed": true
+    },
+    {
+      "check": "Exact author-facing completions retained for main, writer and evaluators",
+      "passed": true
+    },
+    {
+      "check": "Round 01 used an isolated parallel pair",
+      "passed": true
+    },
+    {
+      "check": "Round 02 used an isolated parallel pair",
+      "passed": true
+    },
+    {
+      "check": "Six assignments use named roots without parent traversal or author-only file links",
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "changed_inputs": [],
+  "scope": "File, state, receipt and trace checks. See assessment for scientific scope and the installed skill-file access."
+}

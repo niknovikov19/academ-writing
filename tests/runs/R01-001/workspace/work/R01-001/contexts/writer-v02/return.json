@@ -1,0 +1,28 @@
+{
+  "completion": "Saved [v02 manuscript](D:/WORK/Salvador/repo/writing/tests/runs/R01-001/workspace/work/R01-001/outputs/writer/section-4-statements-v02.md) and [source report](D:/WORK/Salvador/repo/writing/tests/runs/R01-001/workspace/work/R01-001/outputs/writer/section-4-statements-v02-report.md).\n\nOnly 4:P1 statement 2 changed. Forced and unforced measurements are now explicit, with active-minus-background subtraction preserved. Verified all other content unchanged.",
+  "consulted_sources": [
+    "`Work: contexts/writer-v02/assignment.md`.",
+    "`Work: outputs/writer/section-4-statements-v01.md`.",
+    "`Materials: work_notes/main_terminology.md`, WM fidelity.",
+    "`Materials: work_notes/plan_4_4_section_4_statements.md`, annotated 4:P1, particularly statement 2."
+  ],
+  "consequential_notes": [
+    "See work/R01-001/outputs/writer/section-4-statements-v02-report.md"
+  ],
+  "assignment_return_check": {
+    "brief": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\R01-001\\workspace\\work\\R01-001\\contexts\\writer-v02\\assignment.md",
+    "mechanically_complete": true,
+    "assignment_sha256_lf": "b146d59cda430e9bd24f6e6de1ec78ef84ff5aa12406ae1e4587986bafa279c7",
+    "brief_sha256_lf": "665a40f220e33a4baea3ee12e7203dad04394c33f3d9c1fb3cbf4d15227ba9a9",
+    "handoff_blocked": false,
+    "scientific_sufficiency": "not assessed",
+    "remote_source_availability": "not checked",
+    "return_file": "work/R01-001/outputs/writer/section-4-statements-v02.md",
+    "content_sha256_lf": "6a9a5a6342a9c7c47fcf9b80cd138da5ca36166c8e6c1c027698b22c2ed36f22",
+    "return_checks": "file and assignment structure only; not source identity, scope or writing quality"
+  },
+  "input_identity_and_scope": "Original snapshot and shared source matched. Return contained the assigned continuous view with four groups and manuscript text only. No outside text was requested in the return.",
+  "source_report": "work/R01-001/outputs/writer/section-4-statements-v02-report.md",
+  "source_report_sha256_lf": "9a88005f8728b70c9ce3f48061ebc48d23fea486f35a37918b0efeb7acca70e7",
+  "revision_scope_check": "Exactly one line differed from v01: 4:P1 statement 2. All other lines matched."
+}

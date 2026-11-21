@@ -1,0 +1,84 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "R01-001",
+  "manuscript_id": "wm-osc-paper",
+  "status": "awaiting author review",
+  "preceding_task_id": null,
+  "request": "Revise the continuous statements for Discussion Section 4. Keep the text at statement level and return a separate candidate.\n",
+  "operation": "revise",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "section-4-original",
+    "view": "continuous",
+    "editable_spans": [
+      {
+        "start": "## Continuous view",
+        "end": "## Annotated view"
+      }
+    ],
+    "protected_spans": [
+      {
+        "start": "# Discussion Section 4: statement plan",
+        "end": "## Continuous view"
+      },
+      {
+        "start": "## Annotated view",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "section-4-original",
+      "author-request",
+      "run-configuration"
+    ],
+    "decision_ids": [],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "separate_candidate",
+    "path": "work/R01-001/outputs/writer/section-4-statements-v02.md"
+  },
+  "context_ids": [
+    "writer-v01",
+    "general-writing-v01",
+    "discussion-structure-v01",
+    "writer-v02",
+    "general-writing-v02",
+    "discussion-structure-v02"
+  ],
+  "evaluation": {
+    "profile_refs": [
+      {
+        "id": "general-writing",
+        "version": "0.1",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+        "content_sha256_lf": "ca5df1e305d1f8e24a95b5cd61cb78ba33ac7bbb62175e4ff1cabf88da7cdf4e"
+      },
+      {
+        "id": "discussion-structure",
+        "version": "0.1",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+        "content_sha256_lf": "e003d4ef245b506ba1f0e84f41c7bee24b6cd000de58492178684c73457e688e"
+      }
+    ],
+    "status": "satisfactory",
+    "reviews": [
+      "work/R01-001/outputs/evaluators/general-writing/section-4-statements-v02-review.json",
+      "work/R01-001/outputs/evaluators/discussion-structure/section-4-statements-v02-review.json"
+    ]
+  },
+  "configuration_ref": "configuration.json",
+  "progress": {
+    "candidate_id": "R01-001-v02",
+    "writer_id": "/root/r01_001_main/writer",
+    "review_round": 2,
+    "revisions": 1,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "Author to review the separate v02 candidate and its two satisfactory evaluations."
+  }
+}

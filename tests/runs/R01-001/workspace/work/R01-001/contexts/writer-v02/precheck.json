@@ -1,0 +1,17 @@
+{
+  "worker_id": "/root/r01_001_main/writer",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "medium",
+  "same_writer": true,
+  "assignment": "work/R01-001/contexts/writer-v02/writer-assignment.json",
+  "assignment_sha256_lf": "b146d59cda430e9bd24f6e6de1ec78ef84ff5aa12406ae1e4587986bafa279c7",
+  "brief_sha256_lf": "665a40f220e33a4baea3ee12e7203dad04394c33f3d9c1fb3cbf4d15227ba9a9",
+  "context": "work/R01-001/contexts/writer-v02/context.json",
+  "context_sha256_lf": "b96c2c12f6b1aa60b272a33b338fc3b68f685cdedf47fa50f882f62981ae8168",
+  "input_candidate_ref": "work/R01-001/input-candidate.json",
+  "input_candidate_sha256_lf": "d46106922a9d939cbc7258d8d895ab9e50324e24916b7a9c45ae563f68fba9c2",
+  "current_candidate_ref": "work/R01-001/candidate-v01.json",
+  "current_candidate_sha256_lf": "8e13859c87deb719d15b936e370b23739eb3ea16999c8eceb8260df9abfebaaa",
+  "repair_decision": "work/R01-001/round-1-decision.md",
+  "launch": "Resume as the writer for the assignment at D:/WORK/Salvador/repo/writing/tests/runs/R01-001/workspace/work/R01-001/contexts/writer-v02/assignment.md. Your working workspace is D:/WORK/Salvador/repo/writing/tests/runs/R01-001/workspace. Read this assignment and follow its linked common instructions. Return the revised manuscript and a separate source report as assigned. Address questions or blocking problems to the main agent. Use only the named Workflow and Materials inputs and the assigned Work candidate, and skip the author-reserved Section 4 prose."
+}

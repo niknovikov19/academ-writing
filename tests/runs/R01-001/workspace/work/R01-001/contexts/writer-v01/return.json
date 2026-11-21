@@ -1,0 +1,36 @@
+{
+  "completion": "Completed:\n\n- [Revised manuscript](D:/WORK/Salvador/repo/writing/tests/runs/R01-001/workspace/work/R01-001/outputs/writer/section-4-statements-v01.md)\n- [Separate source report](D:/WORK/Salvador/repo/writing/tests/runs/R01-001/workspace/work/R01-001/outputs/writer/section-4-statements-v01-report.md)\n\nRetained four paragraph groups and 19 ordered statements. Clarified the fidelity definition and alpha comparison. No unresolved scientific conflicts; author-reserved prose was not consulted. The report discloses the additional skill-file consultation.",
+  "consulted_sources": [
+    "`Work: contexts/writer-v01/assignment.md`.",
+    "`Workflow: instructions/development-levels.md`.",
+    "`Workflow: instructions/assignment-boundary.md`.",
+    "`Workflow: instructions/writer-receipt.md`.",
+    "`Workflow: instructions/writing/meaning.md`.",
+    "`Workflow: instructions/writing/flow.md`.",
+    "`Workflow: instructions/writing/expression.md`.",
+    "`Materials: work_notes/plan_4_4_section_4_statements.md`, continuous and annotated views.",
+    "`Materials: work_notes/plan_4_4_section_3_statements_4.md`, including the continuous view.",
+    "`Materials: work_notes/plan_4_4_enriched.md`, especially Section 4.",
+    "`Materials: work_notes/main_terminology.md`, especially WM fidelity.",
+    "`Materials: work_notes/source_extracts/Results_clean_text.md`, §§2.3–2.4 and 2.7."
+  ],
+  "consequential_notes": [
+    "See work/R01-001/outputs/writer/section-4-statements-v01-report.md",
+    "Supplementary skill-file opening disclosed. No independent paper consultation or reported scientific conflict."
+  ],
+  "assignment_return_check": {
+    "brief": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\R01-001\\workspace\\work\\R01-001\\contexts\\writer-v01\\assignment.md",
+    "mechanically_complete": true,
+    "assignment_sha256_lf": "36ea62f10ddbe85acce05376f5a36f91d33c32516323ecee31b6caf47ac4fead",
+    "brief_sha256_lf": "4a01511bcffb11b9471abad23ee9d0db3e9c5ce15e7192865252674f31e74693",
+    "handoff_blocked": false,
+    "scientific_sufficiency": "not assessed",
+    "remote_source_availability": "not checked",
+    "return_file": "work/R01-001/outputs/writer/section-4-statements-v01.md",
+    "content_sha256_lf": "8e13859c87deb719d15b936e370b23739eb3ea16999c8eceb8260df9abfebaaa",
+    "return_checks": "file and assignment structure only; not source identity, scope or writing quality"
+  },
+  "input_identity_and_scope": "Original snapshot and shared source matched. Return contained the assigned continuous view with four groups and manuscript text only. No outside text was requested in the return.",
+  "source_report": "work/R01-001/outputs/writer/section-4-statements-v01-report.md",
+  "source_report_sha256_lf": "1615a69b1f0c059b0687d65bf585efc32628441cf0b5c077116c9170a0916d88"
+}

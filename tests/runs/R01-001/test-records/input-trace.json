@@ -1,0 +1,42 @@
+{
+  "operator_request": "prepare the test. interview me about main choice",
+  "current_request_path": "tests/runs/R01-001/workspace/request.md",
+  "configuration_path": "tests/runs/R01-001/workspace/configuration.json",
+  "main_launch_path": "tests/runs/R01-001/test-records/main-launch.md",
+  "main_settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "medium",
+    "fork_turns": "none"
+  },
+  "workflow_root": ".",
+  "materials_root": "materials/wm-osc-paper/project",
+  "working_workspace": "tests/runs/R01-001/workspace",
+  "task_specific_inputs": [
+    {
+      "path": "materials/wm-osc-paper/project/work_notes/plan_4_4_section_4_statements.md",
+      "same_bytes_as": "_temp/plan_4_4_section_4_statements.md",
+      "sha256_bytes": "2ec450eadd6ec099ae57a118d09cf27a83e425d8b48f0061c9c5cae72cbbd47f",
+      "use": "Revise the continuous view of the supplied statement plan."
+    }
+  ],
+  "source_scope_update": "Current paper materials within the repository. Keep the cited Discussion extract, omit superseded versions and prior checks, and reserve Section 4 prose for author review.",
+  "paper_materials": {
+    "manuscript_files": "paper/",
+    "plans_and_manuscript_notes": "work_notes/",
+    "other_paper_materials": "materials/",
+    "paper_overview": "project-info.md"
+  },
+  "input_manifest_path": "tests/runs/R01-001/test-records/input-manifest.json",
+  "path_base": "Repository root. The target and paper paths inside configuration.json are relative to Materials.",
+  "held_for_author_review": [
+    "_temp/discussion_section_4_prose.md",
+    "materials/wm-osc-paper/author-review/Discussion_combined.docx"
+  ],
+  "main_dispatch": {
+    "agent_id": "/root/r01_001_main",
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "medium",
+    "fork_turns": "none",
+    "prompt": "Execute the user's authorized live revision test R01-001 in the writing repository. Use the complete launch prompt at tests/runs/R01-001/test-records/main-launch.md, resolved from the repository root. That prompt, workspace/request.md and workspace/configuration.json under the run, the active Workflow files and the configured Materials folder are the supplied inputs. You are authorized to delegate to a writer and two parallel evaluators using the configured Sol 6.1 medium settings. Apply the configured limit of one supported revision after the initial candidate. Use only the current repo and named Materials for all work; do not read _temp, author-review, prior runs or observer records beyond the launch prompt. Retain exact assignments, worker completions, receipts, decisions and saved task checks in the run workspace. Send progress at writer dispatch and return, each evaluation round, and any author blocker. Leave the worker sessions for observer cleanup."
+  }
+}

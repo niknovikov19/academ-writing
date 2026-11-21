@@ -1,0 +1,16 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "R01-001-input",
+  "task_id": "R01-001",
+  "origin": "input_snapshot",
+  "parent_candidate_id": null,
+  "source_id": "section-4-original",
+  "path": "work/R01-001/inputs/section-4-statement-plan.md",
+  "content_sha256_lf": "d46106922a9d939cbc7258d8d895ab9e50324e24916b7a9c45ae563f68fba9c2",
+  "level": "statements",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [],
+  "unresolved_issues": []
+}

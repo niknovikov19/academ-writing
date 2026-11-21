@@ -1,0 +1,8 @@
+{
+  "assignment_sha256_lf": "48ccb6fc2d435505e1264b29403d4a582a8d7dc55c684c31fcf2488f076d8114",
+  "context_sha256_lf": "4e2cc746dba9ceb7c49d83e8041321bbc5ac9491fe8fcc0851c1fc2f4f7456b7",
+  "candidate_binding_sha256_lf": "0a661f4250d02ae5380d40fa45ac1fedb6bf50f7c4526f7c2afef86f1f55b33a",
+  "review_path_unused": true,
+  "all_bound_sources_checked": true,
+  "launch": "Act as the evaluator. Read the Markdown assignment at D:/WORK/Salvador/repo/writing/tests/runs/R01-001/workspace/work/R01-001/contexts/general-writing-v01/assignment.md. Use D:/WORK/Salvador/repo/writing/tests/runs/R01-001/workspace as the working directory for your file tools. The assignment identifies the fixed target, comparison source, permitted manuscript context, shared evaluation profile and evaluator instructions. Read those files within the listed reading boundaries. Write the JSON review to the destination in the assignment's Return section, using its linked review skeleton and Review field contract. Request missing material through the main agent. Do not edit manuscript files or workflow records."
+}

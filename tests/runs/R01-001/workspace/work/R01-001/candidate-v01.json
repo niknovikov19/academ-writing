@@ -1,0 +1,20 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "R01-001-v01",
+  "task_id": "R01-001",
+  "origin": "writer_output",
+  "parent_candidate_id": "R01-001-input",
+  "source_id": "section-4-original",
+  "path": "work/R01-001/outputs/writer/section-4-statements-v01.md",
+  "content_sha256_lf": "8e13859c87deb719d15b936e370b23739eb3ea16999c8eceb8260df9abfebaaa",
+  "level": "statements",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [
+    "Linked the section opening to loading and retention.",
+    "Specified the subtraction order and unforced baseline for the fidelity measure.",
+    "Clarified the direction of the alpha/precision comparison and presented gamma separately."
+  ],
+  "unresolved_issues": []
+}

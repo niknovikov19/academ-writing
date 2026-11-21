@@ -1,0 +1,80 @@
+{
+  "launch": "Act as the evaluator. Read the Markdown assignment at D:/WORK/Salvador/repo/writing/tests/runs/R01-001/workspace/work/R01-001/contexts/general-writing-v01/assignment.md. Use D:/WORK/Salvador/repo/writing/tests/runs/R01-001/workspace as the working directory for your file tools. The assignment identifies the fixed target, comparison source, permitted manuscript context, shared evaluation profile and evaluator instructions. Read those files within the listed reading boundaries. Write the JSON review to the destination in the assignment's Return section, using its linked review skeleton and Review field contract. Request missing material through the main agent. Do not edit manuscript files or workflow records.",
+  "evaluator_id": "/root/r01_001_main/general_v01",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "medium",
+  "inherited_conversation": false,
+  "assignment": "work/R01-001/contexts/general-writing-v01/assignment.md",
+  "assignment_sha256_lf": "48ccb6fc2d435505e1264b29403d4a582a8d7dc55c684c31fcf2488f076d8114",
+  "context": "work/R01-001/contexts/general-writing-v01/context.json",
+  "context_sha256_lf": "4e2cc746dba9ceb7c49d83e8041321bbc5ac9491fe8fcc0851c1fc2f4f7456b7",
+  "candidate_binding": "work/R01-001/candidate-v01.json",
+  "candidate_binding_sha256_lf": "0a661f4250d02ae5380d40fa45ac1fedb6bf50f7c4526f7c2afef86f1f55b33a",
+  "comparison_path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_4_statements.md",
+  "comparison_sha256_lf": "d46106922a9d939cbc7258d8d895ab9e50324e24916b7a9c45ae563f68fba9c2",
+  "profile": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+  "profile_sha256_lf": "ca5df1e305d1f8e24a95b5cd61cb78ba33ac7bbb62175e4ff1cabf88da7cdf4e",
+  "allowed_sources": [
+    {
+      "source_id": "evaluator",
+      "span": "whole file"
+    },
+    {
+      "source_id": "development-levels",
+      "span": "whole file"
+    },
+    {
+      "source_id": "assignment-boundary",
+      "span": "whole file"
+    },
+    {
+      "source_id": "evaluator-sources",
+      "span": "whole file"
+    },
+    {
+      "source_id": "review-skeleton",
+      "span": "whole file"
+    },
+    {
+      "source_id": "review-contract",
+      "span": "Review section only, from the Review heading through the end of the file"
+    },
+    {
+      "source_id": "general-writing",
+      "span": "whole file"
+    },
+    {
+      "source_id": "prototype-scoring",
+      "span": "whole file"
+    },
+    {
+      "source_id": "evaluation-policy",
+      "span": "whole file"
+    },
+    {
+      "source_id": "writing-rules",
+      "span": "whole file"
+    },
+    {
+      "source_id": "R01-001-v01",
+      "span": "whole file"
+    },
+    {
+      "source_id": "section-4-original",
+      "span": "from the Continuous view heading up to the Annotated view heading"
+    },
+    {
+      "source_id": "section-4-annotations",
+      "span": "from the Annotated view heading through the end of 4:P4, before Source selection and deferred branches"
+    },
+    {
+      "source_id": "terminology",
+      "span": "WM fidelity through the end of Usage, before Loading threshold"
+    },
+    {
+      "source_id": "results",
+      "span": "sections 2.3, 2.4 and 2.7 only, from each subsection heading to before the next numbered subsection or end of file, including continued pages within each subsection"
+    }
+  ],
+  "reserved_review_file": "work/R01-001/outputs/evaluators/general-writing/section-4-statements-v01-review.json"
+}

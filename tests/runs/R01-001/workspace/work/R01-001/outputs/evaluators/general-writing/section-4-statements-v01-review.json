@@ -1,0 +1,58 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "R01-001-general-writing-v01",
+  "task_id": "R01-001",
+  "candidate_id": "R01-001-v01",
+  "candidate_sha256_lf": "8e13859c87deb719d15b936e370b23739eb3ea16999c8eceb8260df9abfebaaa",
+  "context_id": "general-writing-v01",
+  "profile": {"id": "general-writing", "version": "0.1"},
+  "evaluator_id": "/root/r01_001_main/general_v01",
+  "coverage": {"assessed": ["G1", "G2", "G3", "G4"], "inapplicable": [], "not_assessed": []},
+  "scores": [
+    {"criterion_id": "G1", "value": 1, "rationale": "The selected-model scope, hypothetical population interpretation, physiological comparison limits and restricted fidelity definition are preserved. One added measurement qualifier fails to distinguish rates under oscillatory forcing from the unforced baseline and needs local clarification.", "finding_ids": ["G-F1"]},
+    {"criterion_id": "G2", "value": 1, "rationale": "The numbered statements retain deliberate grammar, clear actors and manageable conceptual load. The unqualified participial phrase in 4:P1 statement 2 gives the unforced rates an ambiguous scope in the measurement definition.", "finding_ids": ["G-F1"]},
+    {"criterion_id": "G3", "value": 2, "rationale": "The measure precedes its interpretation and frequency-dependent results. State-dependent shifts support the bistability synthesis; the physiological and behavioral comparisons retain explicit limits. Referents and local logical connections are recoverable, and the four paragraph groupings remain intact.", "finding_ids": []},
+    {"criterion_id": "G4", "value": 2, "rationale": "Firing-rate difference, active/background regimes and the restricted WM fidelity term are stable and specific. Repetition connects the modeled quantity to successive comparisons. The wording remains concise enough for continuous statements without demanding final-prose rhythm.", "finding_ids": []}
+  ],
+  "findings": [
+    {
+      "id": "G-F1",
+      "criterion_ids": ["G1", "G2"],
+      "location": "4:P1, statement 2, final phrase: 'using the corresponding steady-state rates in the unforced circuit'",
+      "issue": "The added qualifier can make unforced steady-state rates the basis of the entire firing-rate-difference measurement.",
+      "explanation": "As attached to 'We measured this difference', the phrase does not explicitly limit use of steady-state rates to the condition without oscillatory input. The modeled quantity also compares mean rates under forcing, which is essential to the changes discussed in P2. The intended conditional distinction is recoverable from context but is not expressed unambiguously in the definition.",
+      "repair_size": "local",
+      "origin": "introduced",
+      "evidence": [
+        {"source_id": "R01-001-v01", "location": "4:P1 statement 2 and 4:P2 statements 1–3", "support": "The definition adds an unqualified use of unforced steady-state rates, whereas the subsequent results concern differences under AB and gamma input."},
+        {"source_id": "section-4-original", "location": "Continuous view, 4:P1 statement 2", "support": "The original names the mean excitatory rates of the active and background regimes without the added unforced-circuit restriction."},
+        {"source_id": "terminology", "location": "WM fidelity, Operational definition", "support": "The quantity uses mean excitatory rates under oscillatory input, or corresponding steady-state rates without oscillatory input."},
+        {"source_id": "results", "location": "2.3, discussion of Fig. 3 C/F and inter-state arrows; 2.7, discussion of Fig. 9 D/E", "support": "Forced mean-rate differences and the unforced difference are distinct conditions compared in the analysis."},
+        {"source_id": "writing-rules", "location": "2.2 and 3.1–3.2", "support": "Measurement conditions must remain recoverable and defining qualifiers must have unambiguous scope."}
+      ],
+      "repair": "Make explicit that oscillatory conditions use the regimes' mean excitatory rates and that corresponding steady-state rates apply to the unforced condition, while retaining the active-minus-background definition.",
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {"source_id": "evaluator"},
+    {"source_id": "development-levels"},
+    {"source_id": "assignment-boundary"},
+    {"source_id": "evaluator-sources"},
+    {"source_id": "review-skeleton"},
+    {"source_id": "review-contract"},
+    {"source_id": "general-writing"},
+    {"source_id": "prototype-scoring"},
+    {"source_id": "evaluation-policy"},
+    {"source_id": "writing-rules"},
+    {"source_id": "R01-001-v01"},
+    {"source_id": "section-4-original"},
+    {"source_id": "section-4-annotations"},
+    {"source_id": "terminology"},
+    {"source_id": "results"}
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Compared with section-4-original (the Continuous view in work_notes/plan_4_4_section_4_statements.md), the candidate preserves the four paragraph groupings and statement level, makes the subtraction direction explicit, separates several qualifications into clearer sentences, and spells out the two behavioral/model correspondences rather than compressing them into 'respectively'. The added unforced-rate qualifier introduces one local ambiguity requiring repair. Scientific assessment checked preservation and support against the supplied statement plan, terminology and Results excerpts; cited external studies were not independently verified."
+}
