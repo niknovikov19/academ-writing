@@ -6,11 +6,32 @@ This directory holds historical logs, previous test runs, superseded reports and
 
 Original file contents are preserved. The six corrected run verdicts have separate correction records; the [archived assessment summary](cleanup-2026-11-16/docs/stage-2-assessment-correction.md) identifies them. Recorded paths, timestamps and embedded links retain the layout in which the records were produced. Some historical links no longer resolve from the archived location. Use the table below to locate a record; do not rewrite old agent outputs to match the new layout.
 
+## Workflow and evaluation runs
+
+- Writer and evaluator handoffs and revision tests. [C01-001](tests/runs/C01-001/README.md) · [C02-001](tests/runs/C02-001/README.md) · [C02-002](tests/runs/C02-002/README.md)
+- Evaluator scoring, reading boundaries, and completion messages. [E02-001](tests/runs/E02-001/README.md) · [E02-002](tests/runs/E02-002/README.md)
+- Scientific-meaning scoring examples. [G01-001](tests/runs/G01-001/README.md)
+- Discussion Section 4 revision trial. [R01-001](tests/runs/R01-001/README.md)
+
 ## Live evaluation contract trial
 
 [live-contract-03/E01-001/](live-contract-03/E01-001/README.md) retains the completed format-0.3 evaluation-only trial, its exact inputs and follow-ups, original submissions/returns, visible runtime and assessment. It is historical evidence; do not use it as current task context or a supported runner.
 
 [E01-002](live-contract-03/E01-002/README.md) retains the completed direct shared-target validation rerun and its checks, without a snapshot-delivery exception.
+
+## Writing guide consolidation
+
+[The previous writing guides](writing-guides-before-consolidation/) preserve the fuller rule file, the three short writer guides, and the coverage audit of that arrangement.
+
+The [completed prototype plan](minimal-prototype.md) records the scope and settings used in the initial workflow trials.
+
+## Evaluation profiles before shortening
+
+[The original JSON files](evaluation-profiles-before-shortening/) preserve general-writing v0.6, Discussion-structure v0.3, and their scoring scale as they were before the questions were shortened.
+
+## Superseded templates
+
+The [old writer-brief explainer](templates/assignment.md) describes generation from assignment format 0.4.
 
 ## 2026-11-16 cleanup
 

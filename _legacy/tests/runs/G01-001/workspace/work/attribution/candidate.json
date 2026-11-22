@@ -1,0 +1,16 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "G01-001-attribution-v01",
+  "task_id": "G01-001-attribution",
+  "origin": "input_snapshot",
+  "parent_candidate_id": null,
+  "source_id": "G01-001-attribution-v01",
+  "path": "materials/attribution/filter-statements-v01.md",
+  "content_sha256_lf": "568cccd24ca574e0c12e6da8321dd9f331d46fce130c53abe4952804af706d1f",
+  "level": "statements",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [],
+  "unresolved_issues": []
+}

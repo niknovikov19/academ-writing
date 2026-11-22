@@ -46,7 +46,7 @@ def check_review(review_path, candidate_path, profile_path, context_path, worksp
     scoring = read_json(scoring_path)
     require(set(scoring["scores"]) == {"0", "1", "2"} and scoring["satisfactory_score"] == 2
             and scoring["aggregation"] == "all_applicable_criteria_must_be_satisfactory",
-            "Receipt checker supports the agreed prototype scale only")
+            "Receipt checker requires the shared 0–2 scale")
     for sid, expected_path in ((profile["id"], Path(profile_path).resolve()), (scoring["id"], scoring_path)):
         require(sources.get(sid) == expected_path, "Profile/scoring must be pinned in evaluator context: " + sid)
     permitted = set()

@@ -1,47 +1,121 @@
 {
   "id": "discussion-structure",
-  "version": "0.1",
+  "version": "0.4",
   "title": "Structure and Discussion function",
   "scoring_ref": "scoring.json",
   "instruction_refs": [
-    {"id": "paper-architecture", "path": "instructions/paper-architecture.md", "version": "0.1"},
-    {"id": "paper-architecture-discussion", "path": "instructions/paper-architecture-discussion.md", "version": "0.1"}
+    {
+      "id": "writing-priorities",
+      "path": "instructions/writing/priorities.md",
+      "version": "0.1"
+    },
+    {
+      "id": "writing-meaning",
+      "path": "instructions/writing/meaning.md",
+      "version": "0.3"
+    },
+    {
+      "id": "paper-architecture",
+      "path": "instructions/writing/paper-architecture.md",
+      "version": "0.2"
+    },
+    {
+      "id": "paper-architecture-discussion",
+      "path": "instructions/writing/paper-architecture-discussion.md",
+      "version": "0.2"
+    }
   ],
   "criteria": [
     {
       "id": "D1",
-      "title": "Paragraph purpose",
-      "rule_sections": ["paper-architecture: 3–5"],
+      "title": "Paragraph purpose and development",
+      "rule_sections": [
+        "paper-architecture#paragraph",
+        "paper-architecture#statement",
+        "paper-architecture#4-multiscale-c-c-c",
+        "paper-architecture-discussion#development-questions",
+        "paper-architecture-discussion#paragraph-conclusions"
+      ],
       "questions": [
-        "Does each paragraph advance one coherent logical step, with its statements serving that job?",
-        "Does the paragraph establish what the reader needs, develop its point and reach a supported conclusion without ceremonial context–content–conclusion elements?"
+        "Does each paragraph or paragraph plan advance one coherent step in the argument?",
+        "Does it supply the setup, development, and conclusion the reader needs?",
+        "Does any needed conclusion advance the Discussion or prepare the next unit?"
       ]
     },
     {
       "id": "D2",
       "title": "Argument progression",
-      "rule_sections": ["paper-architecture: 2–5"],
+      "rule_sections": [
+        "paper-architecture#1-how-to-use-this-reference",
+        "paper-architecture#2-the-document-level-contract",
+        "paper-architecture#3-contracts-at-each-unit",
+        "paper-architecture#4-multiscale-c-c-c",
+        "paper-architecture#5-architectural-evaluation",
+        "paper-architecture#6-high-leverage-components",
+        "paper-architecture-discussion#function"
+      ],
       "questions": [
-        "Do paragraphs build on the preceding argument and contribute to the assigned section's purpose and the paper's contribution?",
-        "Are the entry context, progression and handoff clear, without repeated jobs, digressions or unexplained changes of direction?"
+        "Does each unit do a distinct job in the larger argument?",
+        "Do adjacent units build on each other and carry the argument forward?",
+        "Do subsection headings and conclusions serve the section, and do assigned sections serve the paper?",
+        "When in scope, does the main conclusion orient the reader and guide the Discussion's order?",
+        "Do figures and tables support the argument, and are the displays clear when assigned?",
+        "When assigned, is the central contribution well defined and supported?",
+        "For a whole-paper review, do the major components align with the central contribution?"
       ]
     },
     {
       "id": "D3",
       "title": "Interpretation and contribution",
-      "rule_sections": ["paper-architecture-discussion: Function, Development questions, Paragraph conclusions"],
+      "rule_sections": [
+        "paper-architecture-discussion#function",
+        "paper-architecture-discussion#development-questions",
+        "paper-architecture-discussion#claim-ownership-and-strength",
+        "writing-meaning#evidence-modality-and-attribution"
+      ],
       "questions": [
-        "Does this passage explain the meaning and contribution of the results appropriate to its role, rather than merely repeat observations or describe a method?",
-        "Is the route from finding or premise to interpretation and its significance explicit and supported?"
+        "When interpretation is needed, can the reader follow it from the results?",
+        "Is the contribution to the paper's question clear, including its relation to prior work where relevant?",
+        "Are actions, results, and interpretations attributed to the right actors?",
+        "Does the evidence support the premises and claim strength, including any claim of proof?"
       ]
     },
     {
       "id": "D4",
-      "title": "Use of literature and limitations",
-      "rule_sections": ["paper-architecture-discussion: Function, Development questions, Claim ownership and strength"],
+      "title": "Use of prior work",
+      "rule_sections": [
+        "paper-architecture-discussion#function",
+        "paper-architecture-discussion#development-questions",
+        "paper-architecture#5-architectural-evaluation",
+        "writing-meaning#literature-comparisons"
+      ],
       "questions": [
-        "Does prior work serve the interpretation through a clear similarity, difference, precedent or boundary condition rather than a detached inventory?",
-        "Are relevant limitations, alternatives and speculative implications placed and qualified appropriately for this passage's role, with present findings and attributed interpretations distinguished?"
+        "Where prior work is needed or used, does each comparison serve the interpretation?",
+        "Do the placement and explanation of prior work advance the argument?"
+      ]
+    },
+    {
+      "id": "D5",
+      "title": "Limits and alternatives",
+      "rule_sections": [
+        "paper-architecture-discussion#function",
+        "paper-architecture-discussion#development-questions"
+      ],
+      "questions": [
+        "Where they affect the conclusion, are evidential and methodological strengths and limits distinguished from alternatives?",
+        "Are credible alternatives and criticisms addressed where they matter and in proportion to their relevance?"
+      ]
+    },
+    {
+      "id": "D6",
+      "title": "Implications and speculation",
+      "rule_sections": [
+        "paper-architecture-discussion#function",
+        "paper-architecture-discussion#development-questions"
+      ],
+      "questions": [
+        "Are the implications warranted at the stated scope, and is speculation identified?",
+        "When the whole Discussion's ending is assigned, does it reach a defensible broader conclusion or next question?"
       ]
     }
   ]

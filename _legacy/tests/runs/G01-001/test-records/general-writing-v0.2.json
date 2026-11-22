@@ -1,0 +1,62 @@
+{
+  "id": "general-writing",
+  "version": "0.2",
+  "title": "General academic writing",
+  "scoring_ref": "scoring.json",
+  "instruction_refs": [
+    {"id": "writing-rules", "path": "instructions/writing-rules.md", "version": "0.1"}
+  ],
+  "criteria": [
+    {
+      "id": "G1a",
+      "title": "Clarity of scientific claims",
+      "rule_sections": ["writing-rules: 2.1–2.3"],
+      "questions": [
+        "From the candidate and its relevant surroundings, can the reader tell what each claim covers, whose claim it is, and whether it is a result, an interpretation, or a possibility?"
+      ]
+    },
+    {
+      "id": "G1b",
+      "title": "Preservation of scientific claims",
+      "rule_sections": ["writing-rules: 2.1–2.3"],
+      "questions": [
+        "Where the author requires preservation, does the candidate retain the original claims, conditions, qualifications, comparison baselines, attribution and strength? Compare with the designated original."
+      ]
+    },
+    {
+      "id": "G1c",
+      "title": "Support in supplied manuscript evidence",
+      "rule_sections": ["writing-rules: 2.1–2.3"],
+      "questions": [
+        "When evidence support is assigned, do the supplied manuscript sources support each claim within the assigned scope, including claims carried over unchanged?"
+      ]
+    },
+    {
+      "id": "G2",
+      "title": "Statement and sentence construction",
+      "rule_sections": ["writing-rules: 3.1–3.3"],
+      "questions": [
+        "Do subjects, main verbs and qualifiers express the intended actors, relations, scope and emphasis unambiguously?",
+        "Do clause structure, parallelism and statement load make the scientific hierarchy clear at the requested development level?"
+      ]
+    },
+    {
+      "id": "G3",
+      "title": "Local information flow",
+      "rule_sections": ["writing-rules: 4.1–4.3"],
+      "questions": [
+        "Is information introduced before the reader must rely on it, with clear referents and enough preceding context?",
+        "Do neighboring statements and connectors express the actual logical relations without missing premises or ambiguous negation?"
+      ]
+    },
+    {
+      "id": "G4",
+      "title": "Terminology and concision",
+      "rule_sections": ["writing-rules: 5.1–5.3"],
+      "questions": [
+        "Are technical terms stable and specific, with repetition retained when it serves meaning or connection?",
+        "Does wording avoid empty framing, unnecessary complexity and repetition while preserving premises and qualifications? Assess rhythm only as appropriate to the requested level."
+      ]
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-# Development levels, version 0.1
+# Development levels, version 0.2
 
 | Level | Working representation |
 | --- | --- |
@@ -13,4 +13,4 @@ Operations in task records are `revise`, `modify`, `expand`, `evaluate`, `outlin
 
 Only the author initiates progression. Readiness does not authorize the next level. If a return to an earlier level is necessary, explain why and wait for author instructions; do not silently repair that earlier representation. Outline construction from Results is within scope when requested. Open-ended development of scientific ideas is outside this workflow's scope.
 
-Reading a plan, neighboring unit, or source passage provides context; it does not authorize changing it. Preserve the requested view and grouping unless their modification is part of the author's request. Historical requirements for parallel annotated/continuous copies are not automatically active.
+Reading a plan, neighboring unit, or source passage provides context; it does not authorize changing it. Preserve the requested view and grouping unless their modification is part of the author's request.

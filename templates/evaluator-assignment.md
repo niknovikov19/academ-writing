@@ -20,7 +20,7 @@ Development level: <level and view>.
 
 Origin: <exact file path or identified author message; provenance only, not an additional reading assignment>.
 
-<Include a later author direction only if it changes this assessment. Quote it separately and identify its origin. Omit approval history, model settings, orchestration and trial limits. Do not paste an entire directions file.>
+<Include a later author direction only if it changes this assessment. Quote it separately and identify its origin. Keep approval history, model settings, and dispatch details in management records.>
 
 ## Evaluation
 
@@ -30,9 +30,11 @@ Comparison source: <designated file and location; state whether it is used to ch
 
 <State the applicable checks and task-specific scope, grounded in the author request. For example: "Check preservation of scientific claims, qualifications, paragraph grouping and development level against the comparison source and supplied context." Describe permitted writer changes as permissions, not evaluator editing actions.>
 
+<For a Discussion review, point to the stated purpose of the assigned unit if the author or current plan supplies one. List any relevant surrounding text or plan passages as context below.>
+
 Score the current text under the selected profile. Describe supported improvements or regressions separately from criterion scores in `completion_note`, naming the comparison source. A difference from the comparison is not required for a satisfactory score.
 
-Scientific evidence scope: <preservation against the designated original and supplied context; verification against named primary-source passages; or both. State what this review can and cannot establish. Do not infer a full scientific audit from a preservation task.>
+Scientific evidence scope: <state whether preservation against the designated original is required and whether support against supplied manuscript evidence is required. Identify the claims and evidence in scope.>
 
 ## Return
 
@@ -48,7 +50,7 @@ Use review format 0.3 in the linked review skeleton and Review field contract. E
 
 Read the listed shared instructions in full, except the Review field contract. Read only its Review section, from the heading through the end of the file.
 
-<Link the evaluator procedure, development levels, assignment boundaries, evaluator source policy, review skeleton (templates/review.json), Review field contract (templates/README.md#review), selected profile, shared scoring scale and evaluation-profile README. List every linked writing unit required by that profile. Use clear titles alongside source IDs. If another file has a narrower reading boundary, name it as an exception too and specify the permitted span.>
+<Link the evaluator procedure, development levels, assignment boundaries, evaluator source policy, review skeleton (templates/review.json), Review field contract (templates/README.md#review), selected profile, and shared scoring scale. List each shared guide named by the profile. Use clear titles alongside source IDs. If another file has a narrower reading boundary, name it as an exception too and specify the permitted span.>
 
 ### Manuscript and local context
 

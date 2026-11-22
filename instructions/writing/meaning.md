@@ -1,9 +1,24 @@
-# Scientific meaning, version 0.2
+# Scientific meaning, version 0.3
 
-Preserve scientific accuracy, evidence, and intended argument before improving expression. Keep conditions, comparison baselines, attribution, negation, and claim strength attached to the claims they qualify.
+## Evidence, modality, and attribution
 
-Distinguish the present results, prior findings, interpretations, hypotheses, and possibilities. Match causal language to evidence; do not turn association into causation, an illustrative model into a general result, or an absence of evidence into evidence of absence. Avoid adding hedges to a well-supported claim merely to sound cautious.
+Distinguish demonstrated results, interpretations, hypotheses, possibilities, capabilities, and proof. Make clear whether a claim concerns the present work, prior work, or the authors' interpretation whenever context does not already establish this.
 
-Make the relevant system, quantity, condition, and comparison recoverable. Preserve distinctions between a model quantity and its functional interpretation, and between a selected example and a supported generalization. Use established technical terms consistently; stylistic synonyms can change meaning.
+- State established results directly.
+- Use `suggests`, `is consistent with`, or equivalent language for supported but non-unique inferences.
+- Use `may` or `could` for possibilities and `can` for adequately established capability or general possibility; choose by meaning.
+- Resolve ambiguous negatives such as `may not` when they could mean possible failure, impossibility, or lack of permission.
 
-Retain the qualifications and methodological context needed to understand a literature comparison. A citation alone does not supply that context. Do not invent evidence or imply that a source was verified when it was not. If an unresolved consequential scientific conflict emerges, report it to the main agent and wait.
+Match causal strength to the evidence. Do not promote association or a contributing factor to a demonstrated mechanism or sole cause, absence of evidence to proof of absence, or difference to superiority. Avoid reflexive hedging: prefer a confident claim at the supported scope to several hedges around an unsupported generalization.
+
+## Scope and comparisons
+
+Make the relevant system, condition, quantity, and comparison recoverable. Distinguish a model quantity from its functional interpretation, and a result for an example, model, or implementation from a claim about a class of methods or systems. Keep conditional limitations and supported timing explicit.
+
+Specify the baseline and dimension for comparisons such as `higher`, `closer`, `different`, or `same` when more than one reading is plausible. Compare appropriate entities and quantities, and name the exact relation: support, difference, extension, or another justified relation. State direction and magnitude when supported and relevant.
+
+## Literature comparisons
+
+Identify the exact commonality and difference between the present and prior work. Distinguish what a study demonstrated, how the present work relates to it, and what inference follows. Do not exaggerate novelty, similarity, or superiority.
+
+Integrate references into the claims they support. Give the methodological context needed to understand each comparison and explain what the earlier finding contributes to the argument. Represent the extent of verification accurately.

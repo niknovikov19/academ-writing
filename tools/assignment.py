@@ -207,8 +207,8 @@ def validate(record, root, returned=False):
     return record
 
 
-def render(record, root, brief):
-    root, brief = Path(root).resolve(), Path(brief).resolve()
+def render(record, root):
+    root = Path(root).resolve()
     materials, work_root = roots(record, root)
     workflow = workflow_root(record, root)
     def link(item, base="Materials"):
@@ -279,7 +279,7 @@ def process(command, record_path, root):
         for origin, i in material_links(record)]
     require(all(local(base, p) != brief for base, p in refs if not p.startswith("https://")), "Brief path collides with a source")
     require(local(work_root, record["output"]["destination"]) not in (brief, record_path), "Output collides with assignment files")
-    expected = render(record, root, brief)
+    expected = render(record, root)
     if command == "build":
         brief.write_bytes(expected.encode("utf-8"))
     else:

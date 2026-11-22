@@ -1,46 +1,157 @@
 {
   "id": "general-writing",
-  "version": "0.1",
+  "version": "0.7",
   "title": "General academic writing",
   "scoring_ref": "scoring.json",
   "instruction_refs": [
-    {"id": "writing-rules", "path": "instructions/writing-rules.md", "version": "0.1"}
+    {
+      "id": "writing-priorities",
+      "path": "instructions/writing/priorities.md",
+      "version": "0.1"
+    },
+    {
+      "id": "writing-meaning",
+      "path": "instructions/writing/meaning.md",
+      "version": "0.3"
+    },
+    {
+      "id": "writing-flow",
+      "path": "instructions/writing/flow.md",
+      "version": "0.3"
+    },
+    {
+      "id": "writing-expression",
+      "path": "instructions/writing/expression.md",
+      "version": "0.3"
+    }
   ],
   "criteria": [
     {
-      "id": "G1",
-      "title": "Scientific meaning",
-      "rule_sections": ["writing-rules: 2.1–2.3"],
+      "id": "G1a",
+      "title": "Clarity of scientific claims",
+      "rule_sections": [
+        "writing-priorities",
+        "writing-meaning#evidence-modality-and-attribution",
+        "writing-meaning#scope-and-comparisons",
+        "writing-meaning#literature-comparisons"
+      ],
       "questions": [
-        "Are claims, conditions, qualifications, comparison baselines, attribution and claim strength preserved where the author requires preservation?",
-        "Does the wording distinguish results, interpretations and possibilities, with scientific relations supported within the explicitly assigned evidence scope?"
+        "Can the reader identify each claim's source and status?",
+        "Is each claim's scope clear, including any interpretation of a model quantity?",
+        "Can the reader reconstruct each comparison?",
+        "Can the reader tell what each cited study found and which claim it supports?",
+        "Are claims clear in headings, labels, captions, and outline summaries in scope?"
       ]
     },
     {
-      "id": "G2",
-      "title": "Statement and sentence construction",
-      "rule_sections": ["writing-rules: 3.1–3.3"],
+      "id": "G1b",
+      "title": "Preservation of scientific claims",
+      "rule_sections": [
+        "writing-meaning#evidence-modality-and-attribution",
+        "writing-meaning#scope-and-comparisons",
+        "writing-meaning#literature-comparisons",
+        "writing-flow#express-the-actual-logical-relation",
+        "writing-flow#resolve-references-and-negation"
+      ],
       "questions": [
-        "Do subjects, main verbs and qualifiers express the intended actors, relations, scope and emphasis unambiguously?",
-        "Do clause structure, parallelism and statement load make the scientific hierarchy clear at the requested development level?"
+        "When preservation is required, does the candidate retain the designated original's claims and qualifications?",
+        "When argument preservation is required, are its necessary premises and scientific relationships intact?"
       ]
     },
     {
-      "id": "G3",
-      "title": "Local information flow",
-      "rule_sections": ["writing-rules: 4.1–4.3"],
+      "id": "G1c",
+      "title": "Support in supplied manuscript evidence",
+      "rule_sections": [
+        "writing-meaning#evidence-modality-and-attribution",
+        "writing-meaning#scope-and-comparisons",
+        "writing-meaning#literature-comparisons"
+      ],
       "questions": [
-        "Is information introduced before the reader must rely on it, with clear referents and enough preceding context?",
-        "Do neighboring statements and connectors express the actual logical relations without missing premises or ambiguous negation?"
+        "When evidence support is assigned, do the named sources support every claim in scope, including unchanged claims?",
+        "Does claim strength match the evidence?",
+        "Does the evidence warrant the causal claims, comparisons, and any claim of proof?",
+        "Do the supplied sources support literature comparisons and the stated extent of verification?"
+      ]
+    },
+    {
+      "id": "G2a",
+      "title": "Grammar and attachment",
+      "rule_sections": [
+        "writing-priorities",
+        "writing-expression#choose-the-subjectverbqualifier-structure",
+        "writing-expression#preserve-emphasis-and-grammatical-relations"
+      ],
+      "questions": [
+        "Do subjects, verbs, and voice express the intended relationships? Use G1c for evidence support of verb strength when assigned.",
+        "Does each condition or modifier plainly qualify the right entity, action, or claim?",
+        "Is each heading's grammar clear on its own?"
+      ]
+    },
+    {
+      "id": "G2b",
+      "title": "Emphasis and sentence boundaries",
+      "rule_sections": [
+        "writing-expression#preserve-emphasis-and-grammatical-relations",
+        "writing-expression#parallelism-and-sentence-load"
+      ],
+      "questions": [
+        "Does the grammar give the principal claim its intended emphasis?",
+        "Do sentence boundaries preserve meaning and hierarchy?"
+      ]
+    },
+    {
+      "id": "G2c",
+      "title": "Parallel syntax",
+      "rule_sections": [
+        "writing-expression#parallelism-and-sentence-load"
+      ],
+      "questions": [
+        "Is syntax parallel for equivalent functions within sentences and across statements?",
+        "Are coordinated definitions kept distinct?"
+      ]
+    },
+    {
+      "id": "G3a",
+      "title": "Reader preparation and references",
+      "rule_sections": [
+        "writing-flow#establish-what-the-reader-needs",
+        "writing-flow#resolve-references-and-negation"
+      ],
+      "questions": [
+        "Does new information build on what the reader knows?",
+        "Can the reader interpret each claim and label when it appears?",
+        "Can the reader resolve each reference?"
+      ]
+    },
+    {
+      "id": "G3b",
+      "title": "Logical connections",
+      "rule_sections": [
+        "writing-flow#express-the-actual-logical-relation",
+        "writing-flow#resolve-references-and-negation"
+      ],
+      "questions": [
+        "Can the reader recover the reasoning from the content and order?",
+        "Do connectors express supported relations with clear scope?",
+        "Does coordination signal a relation that the passage supports?",
+        "Are negation and modal scope clear and justified?"
       ]
     },
     {
       "id": "G4",
-      "title": "Terminology and concision",
-      "rule_sections": ["writing-rules: 5.1–5.3"],
+      "title": "Terminology, concision and rhythm",
+      "rule_sections": [
+        "writing-priorities",
+        "writing-expression#stable-terms-and-useful-repetition",
+        "writing-expression#directness-and-concision",
+        "writing-expression#rhythm"
+      ],
       "questions": [
-        "Are technical terms stable and specific, with repetition retained when it serves meaning or connection?",
-        "Does wording avoid empty framing, unnecessary complexity and repetition while preserving premises and qualifications? Assess rhythm only as appropriate to the requested level."
+        "Are technical terms and labels precise and consistent?",
+        "Does repetition serve a purpose?",
+        "Does the wording express relationships directly?",
+        "Is the wording concise while preserving the argument?",
+        "When appropriate to the development level, does rhythm support clear reading?"
       ]
     }
   ]

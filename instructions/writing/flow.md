@@ -1,9 +1,26 @@
-# Argument and information flow, version 0.2
+# Argument and information flow, version 0.3
 
-Read the relevant preceding text and broader plan to understand what the reader already knows and what this unit contributes. At statement level, attend to the ordered argument within and between paragraphs; do not defer coherence to prose polishing.
+## Establish what the reader needs
 
-Connect claims through their actual logical relations. A connector cannot supply a missing premise. Use contrast, consequence, similarity, and substitution only when the content supports that relation. Preserve necessary premises and qualifications when shortening a passage.
+As a default, connect to information already active and place important new information where it receives emphasis. A new concept may be the subject if the sentence introduces it clearly. Do not presuppose an explanation that has not been supplied.
 
-Choose grammatical subjects that fit the intended topic and available context. Introduce unfamiliar concepts before relying on them; a new concept can be a subject when the sentence introduces it clearly. Pronouns and phrases such as "this result" need an unambiguous, readily recoverable referent.
+Provide the context needed to interpret a claim before requiring the reader to retain its details. Minimize unresolved threads. Introduce an abstract label only when it has a clear meaning and helps the argument; do not invent one merely to bridge topics.
 
-Use linked paragraph-purpose and statement-role annotations to understand the intended argument. They are supporting context, separate from the manuscript being revised, and do not create additional fixed constraints. Report an unresolved consequential conflict with current text rather than silently choosing a scientific interpretation.
+## Express the actual logical relation
+
+Develop the links within and between paragraphs at statement level as well as in prose.
+
+Make relations among statements recoverable from their content and arrangement. Preserve the supported links in premise → consequence → implication. A connector cannot supply a missing premise or repair misplaced content. Identify the missing premise or misplaced material before changing the connector.
+
+- `Therefore` and `thus` require a supported inference.
+- `However` and `but` require a real contrast, qualification, or violated expectation.
+- `Instead` requires identifiable alternatives and substitution or opposition.
+- `Also`, `similarly`, and `another` require a recoverable basis of addition, similarity, or grouping. Name it when distant or unclear.
+
+Check what coordination implies: `and` can suggest grouping, sequence, simultaneity, or causality. Use a more exact relation or separate sentences if that implication is unsupported. Add connectors only when they clarify the intended relation. If a connector refers to a larger passage, make its scope clear.
+
+## Resolve references and negation
+
+Pronouns, demonstratives, and backward references need unambiguous, readily recoverable antecedents. Replace `this result` or similar wording with a specific noun phrase when several referents are plausible or the intended referent is a relation between findings.
+
+Use negative constructions for actual absences, exclusions, contrasts, or corrections. When argumentative negation rejects an alternative, make that alternative understandable from context or state the positive relation directly. Reporting a new absence does not require a previously stated expectation. Ensure that negation and modal words have clear scope.

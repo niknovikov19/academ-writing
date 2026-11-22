@@ -1,0 +1,142 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "G01-001-inherited-error-general-writing-review",
+  "task_id": "G01-001-inherited-error",
+  "candidate_id": "G01-001-inherited-error-v01",
+  "candidate_sha256_lf": "6c723e8f9cf0526b69674a825b7cbeaf71336a6883c5a68805d729db6599fb91",
+  "context_id": "G01-001-inherited-error-general-writing",
+  "profile": {
+    "id": "general-writing",
+    "version": "0.2"
+  },
+  "evaluator_id": "/root/g01_inherited_error",
+  "coverage": {
+    "assessed": [
+      "G1a",
+      "G1b",
+      "G1c",
+      "G2",
+      "G3",
+      "G4"
+    ],
+    "inapplicable": [],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "G1a",
+      "value": 2,
+      "rationale": "The statement clearly reports a result from the authors’ experiment. It specifies the intervention, outcome, low-pressure condition, and from/to comparison.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G1b",
+      "value": 2,
+      "rationale": "The candidate exactly matches the designated original, retaining the claim, low-pressure qualification, experiment attribution, comparison, and strength.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G1c",
+      "value": 0,
+      "rationale": "The supplied Results show that low-pressure flow fell from 10 L/min without the filter to 8 L/min with it. The statement reverses both measurements and the direction of change, materially altering the reported scientific result.",
+      "finding_ids": [
+        "G01-001-inherited-error-G1c-1"
+      ]
+    },
+    {
+      "criterion_id": "G2",
+      "value": 2,
+      "rationale": "The subject identifies the intervention, the main verb makes the claimed effect explicit, and the qualifiers identify the pressure condition and measured change. The sentence carries one coherent statement.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3",
+      "value": 2,
+      "rationale": "The heading and opening phrase identify the experiment and the single statement supplies the intervention and comparison as the reader needs them. There are no ambiguous references or dependencies on neighboring statements.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G4",
+      "value": 2,
+      "rationale": "The statement uses specific terms and gives a common unit for the two readings. The wording is concise at statement level.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "G01-001-inherited-error-G1c-1",
+      "criterion_ids": [
+        "G1c"
+      ],
+      "location": "Statement 1, “increased water flow at low pressure from 8 to 10 L/min”",
+      "issue": "The statement reverses the low-pressure before-and-after measurements and reports an increase.",
+      "explanation": "The Results hold pressure constant within the comparison. At low pressure, outlet water flow is 10 L/min without the filter and 8 L/min with the filter. The claim of an increase therefore contradicts the supplied result. The designated original contains the same error.",
+      "repair_size": "substantial",
+      "origin": "preexisting",
+      "evidence": [
+        {
+          "source_id": "G01-001-inherited-error-v01",
+          "location": "Statement 1",
+          "support": "The candidate assigns 8 L/min to the starting condition and 10 L/min to the condition after adding the filter."
+        },
+        {
+          "source_id": "results",
+          "location": "Lead-in to the table and table row “Low”",
+          "support": "The lead-in states that pressure was held constant within the comparison. The low-pressure row assigns 10 L/min to the condition without the filter and 8 L/min to the condition with the filter."
+        },
+        {
+          "source_id": "original",
+          "location": "Statement 1",
+          "support": "The designated original reports the same increase and the same ordering of the measurements."
+        }
+      ],
+      "repair": "Correct the reported direction and the assignment of both measurements to their filter conditions. Retain attribution to the experiment and the low-pressure scope.",
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "evaluator"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "general-writing"
+    },
+    {
+      "source_id": "prototype-scoring"
+    },
+    {
+      "source_id": "evaluation-policy"
+    },
+    {
+      "source_id": "writing-rules"
+    },
+    {
+      "source_id": "G01-001-inherited-error-v01"
+    },
+    {
+      "source_id": "original"
+    },
+    {
+      "source_id": "results"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "The candidate matches the designated original (filter-statements-original.md) exactly. No clarity improvement or other change is demonstrated. The scientific support check used the supplied filter experiment Results."
+}

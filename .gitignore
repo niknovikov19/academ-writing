@@ -8,4 +8,5 @@
 /_temp/discussion_section_4_prose.md
 /tests/.workspaces/
 /_legacy/tests/.workspaces/
+/.vscode/
 **/__pycache__/

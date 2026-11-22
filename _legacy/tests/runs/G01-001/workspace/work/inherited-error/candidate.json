@@ -1,0 +1,16 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "G01-001-inherited-error-v01",
+  "task_id": "G01-001-inherited-error",
+  "origin": "input_snapshot",
+  "parent_candidate_id": null,
+  "source_id": "G01-001-inherited-error-v01",
+  "path": "materials/inherited-error/filter-statements-v01.md",
+  "content_sha256_lf": "6c723e8f9cf0526b69674a825b7cbeaf71336a6883c5a68805d729db6599fb91",
+  "level": "statements",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [],
+  "unresolved_issues": []
+}

@@ -1,0 +1,76 @@
+{
+  "id": "discussion-structure",
+  "version": "0.3",
+  "title": "Structure and Discussion function",
+  "scoring_ref": "scoring.json",
+  "instruction_refs": [
+    {"id": "writing-priorities", "path": "instructions/writing/priorities.md", "version": "0.1"},
+    {"id": "writing-meaning", "path": "instructions/writing/meaning.md", "version": "0.3"},
+    {"id": "paper-architecture", "path": "instructions/writing/paper-architecture.md", "version": "0.2"},
+    {"id": "paper-architecture-discussion", "path": "instructions/writing/paper-architecture-discussion.md", "version": "0.2"}
+  ],
+  "criteria": [
+    {
+      "id": "D1",
+      "title": "Paragraph purpose and development",
+      "rule_sections": ["paper-architecture: 1, 3–5", "paper-architecture-discussion: Development questions, Paragraph conclusions"],
+      "questions": [
+        "For each paragraph or paragraph plan in scope, is there one coherent step that serves the larger unit? Do the roles, content and placement of the individual statements or planned items help it make that step?",
+        "Does the paragraph give the reader the context and question needed at entry, develop the point with the necessary premises and reasoning, and reach a conclusion that follows? Judge these functions wherever they are expressed. Require separate context, content or conclusion wording only where the argument needs it.",
+        "Where a paragraph conclusion is needed, does it connect the local result, comparison or qualification to the larger Discussion argument? Does it establish a premise or interpretive point the next unit needs where relevant? Identify any repetition or mechanical preview that adds no function."
+      ]
+    },
+    {
+      "id": "D2",
+      "title": "Argument progression",
+      "rule_sections": ["paper-architecture: 1–6", "paper-architecture-discussion: Function, Development questions"],
+      "questions": [
+        "At the assigned scale, does each unit perform a distinct job in the larger argument, and do its parts provide the logic and evidence that job needs? Do the major units help establish the paper's contribution?",
+        "Does each unit build on what the reader knows, reach a conclusion that answers its question within the evidence, and prepare what the next unit needs? Do adjacent units advance the argument without repeating or competing for the same job, changing direction without explanation, or including material that adds no support?",
+        "For subsections in scope, does each develop a part of the section argument that merits its own heading? Does its conclusion advance that argument? When a whole section is assigned, does it perform its job in the paper and prepare the section that follows where relevant?",
+        "When the Discussion's main conclusion or its placement is in scope, does the text state it directly and place it where it best orients the reader? Are the other Discussion jobs ordered to develop that argument? Consider an early main conclusion as a default and judge placement by the needs of the argument.",
+        "Where figures or tables are in scope, does the text integrate them as evidence for a distinct result or a set of related results? When the display itself is in scope, do its design, title, caption and placement make the evidence interpretable and support the argument?",
+        "When the central contribution is in scope, is its current formulation accurate, specific, direct and broad enough to organize the paper, with a strength warranted by the evidence? Does the paper organize the problem, findings and interpretation around it? If there are several contributions, are their relationships explicit? Use the best current one-sentence formulation as a planning aid and respect the author's authority over changes to an accepted plan.",
+        "When the whole paper is assigned, do the title, abstract, figures and section sequence align with the central contribution? If the body is still developing, identify alignment work to revisit once its argument stabilizes."
+      ]
+    },
+    {
+      "id": "D3",
+      "title": "Interpretation and contribution",
+      "rule_sections": ["paper-architecture-discussion: Function, Development questions, Claim ownership and strength", "writing-meaning: Evidence, modality, and attribution"],
+      "questions": [
+        "Where the passage is expected to interpret results, does it state what the study established and use the relevant findings as evidence for an interpretation or mechanism? Can the reader follow the route from the finding to the interpretation, beyond a replay of Results or a description of methods?",
+        "Does the text explain why the interpretation matters to the paper's question and what the work adds beyond relevant prior studies when that comparison is needed? Can a non-specialist follow the explanation while the text preserves distinctions that specialists need?",
+        "Can the reader tell what the authors did or found, what the model or system did, what previous studies established and which interpretation the authors propose? Do the subjects name entities that can perform the stated actions or exhibit the described behavior? Use first-person wording as a default where the authors' contribution is the topic, and judge other phrasings by whether agency and claim type are clear.",
+        "Does claim strength match what the argument and supplied evidence establish? Is proof language reserved for actual proof? Are premises supported even when described as obvious or well known?"
+      ]
+    },
+    {
+      "id": "D4",
+      "title": "Use of prior work",
+      "rule_sections": ["paper-architecture-discussion: Function, Development questions", "paper-architecture: 5", "writing-meaning: Literature comparisons"],
+      "questions": [
+        "Where prior work is needed or included, does each experimental or modeling study have a clear role in the interpretation, such as a precedent, mechanistic contrast, boundary condition or broader implication? Is the relevant similarity or difference stated precisely enough to establish that role?",
+        "Is the literature organized by what it contributes to the interpretation? Does each comparison give enough context to follow it and appear where it develops the line of reasoning? Would the passage still make an argument if its citations were removed?"
+      ]
+    },
+    {
+      "id": "D5",
+      "title": "Limits and alternatives",
+      "rule_sections": ["paper-architecture-discussion: Function, Development questions"],
+      "questions": [
+        "Where strengths, limitations or alternatives affect the conclusion under review, does the passage distinguish what the evidence can establish, what the method can establish and what could instead explain the finding? Does it acknowledge relevant strengths and limitations of the evidence and method and explain their consequences?",
+        "Does the text consider credible alternatives and plausible criticisms that could change the interpretation or conclusion? Are they placed where the reader can see what they affect? Does the discussion give them weight according to their relevance?"
+      ]
+    },
+    {
+      "id": "D6",
+      "title": "Implications and speculation",
+      "rule_sections": ["paper-architecture-discussion: Function, Development questions"],
+      "questions": [
+        "Where the assigned passage should draw broader implications or does draw them, are they stated at the scope the findings warrant? Can the reader distinguish what follows from the findings from what remains speculative? Are further inferential steps supported or clearly identified as speculative?",
+        "When the ending of the whole Discussion is assigned, does it reach the most defensible broader conclusion or next question from the argument already developed?"
+      ]
+    }
+  ]
+}

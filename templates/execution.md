@@ -6,7 +6,7 @@ Use one compact record for the actual dispatch, consequential exchanges and retu
 
 Record the task, context, input-candidate and prepared assignment references; working workspace; pre-launch saved-task, identity and assignment checks, including the assignment and brief digests reported by the checker; exact launch message; observed writer identifier; available model/reasoning settings (or unknown); task status and next action.
 
-For a revision, retain the mapping from each assigned repair to the source review/finding and affected passage here or in a linked management note. The writer-facing task states the problems and intended repairs plainly; review/finding IDs stay in management unless a particular report's reasoning or evidence is needed. Follow [main-agent section 11](../instructions/main-agent.md#11-revise-within-the-agreed-limit-and-return-to-the-author).
+For a revision, retain the mapping from each assigned repair to the source review/finding and affected passage here or in a linked management note. The writer-facing task states the problems and intended repairs plainly; review/finding IDs stay in management unless a particular report's reasoning or evidence is needed. Follow [main-agent section 11](../instructions/workflow/main-agent.md#11-revise-within-the-agreed-limit-and-return-to-the-author).
 
 ## Questions or interruptions
 
@@ -18,4 +18,4 @@ Preserve the actual completion response, including the separate consulted-source
 
 ## Candidate and next action
 
-After receipt passes, link the new immutable writer-output candidate and its parent. Record the unchanged source/input snapshot, task status `awaiting evaluation`, and the next action. Mechanical receipt is not a quality assessment or author acceptance. For authorized revision, retain a separate dispatch/receipt entry with the reviewed parent candidate, review/finding references, exact same-writer follow-up and new return destination. Increment revisions only after a changed revision passes receipt; use fresh evaluators for its new evaluation pair.
+After receipt passes, link the new immutable writer-output candidate and its parent. Record the source and input snapshot, task status `awaiting evaluation`, and the next action. For an authorized revision, retain a separate dispatch and receipt entry with the reviewed parent candidate, review and finding references, exact follow-up to the same writer, and new return destination. Increment revisions after a changed revision passes receipt. Use fresh evaluators for its new evaluation round.

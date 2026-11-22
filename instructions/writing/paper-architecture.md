@@ -1,4 +1,4 @@
-# Paper architecture — core, version 0.1
+# Paper architecture, version 0.2
 
 ## 1. How to use this reference
 
@@ -25,7 +25,7 @@ The central statement should be:
 - direct enough to be remembered;
 - and no stronger than the evidence permits.
 
-Treat it as provisional while the argument is developing. Lower-level work may reveal a need to revise it; follow the workflow's scope and authority rules before changing an accepted plan. A paper may contain several linked contributions, but their relation must be explicit; do not force unrelated results under a falsely singular slogan.
+Treat it as provisional while the argument is developing. Work on an individual section or paragraph may reveal a need to reconsider the central statement. When a paper makes several contributions, explain how they relate.
 
 Every major unit should help establish the central contribution. Material can be scientifically correct and still be structurally unnecessary.
 
@@ -45,7 +45,7 @@ Develops one coherent part of the section argument. Its scope should justify a d
 
 ### Paragraph
 
-Advances one logical step. Its sentences may perform different functions, but those functions must converge on one paragraph job. Grouping, splitting or combining paragraphs requires authority in the assigned task. If a necessary change exceeds that scope, explain the problem to the main agent and wait.
+Advances one logical step. Its sentences may perform different functions, but those functions must converge on one paragraph job.
 
 ### Statement
 
@@ -60,8 +60,6 @@ Expresses one or more statements in a form that preserves their meaning and hier
 Makes the evidence for one communicative result or a tightly related result set interpretable. Its design, title, caption, and position must support the narrative rather than merely store data.
 
 ## 4. Multiscale C-C-C
-
-Assess these functions through the assigned evaluation profile. Do not add ceremonial progress messages or grade the presence of structural labels.
 
 Context → content → conclusion is a useful default at paper, section, paragraph, and some sentence-sequence levels:
 
@@ -90,18 +88,12 @@ For any plan or draft, ask the questions relevant to its scope and working form:
 - Are figures and tables integrated into the same argumentative sequence?
 - Could any material be removed without weakening the argument? If so, why is it present?
 
-Content bullets need enough substance to support the intended argument, not final narrative order. Statements and prose must express that argument in sequence. If a draft's structure is unclear, identify the affected unit's purpose and missing logical relations before polishing sentences. Follow [development levels](development-levels.md) and [assignment boundaries](assignment-boundary.md).
+Content bullets need enough substance to support the intended argument. Statements and prose must express that argument in sequence. If a draft's structure is unclear, identify the affected unit's purpose and missing logical relations before polishing sentences.
 
 ## 6. High-leverage components
 
 For a full paper, prioritize the central contribution, title, abstract, figures, and section sequence. These components shape the reader's first and often strongest model of the work. Revisit them after the body stabilizes so that they describe the same argument at different resolutions.
 
-## 7. Section-specific modules
+## Sources
 
-The prototype uses [Discussion](paper-architecture-discussion.md) in addition to this core. Other section modules remain deferred under `_postpone/writing-guides/instructions/`; they are not required reading for this profile. A task that evaluates only general organization may require the core file alone. Evaluators read only modules explicitly permitted by their assignment.
-
-## 8. Conceptual basis
-
-This architecture synthesizes the supplied writing guides on getting started, displaying data, explaining rationale, putting results in context, summarizing, organization within sections, and sentence clarity, together with Mensh and Kording's multiscale account of scientific-paper structure. The procedures here adapt those recommendations to a bidirectional workflow rather than treating them as fixed templates.
-
-Restored from the earlier reusable guidance for the prototype. Obsolete workflow commands and references to unimplemented procedures have been removed; substantive architectural guidance is retained.
+This guide draws on the supplied academic writing guides and Mensh and Kording's multiscale account of scientific-paper structure.

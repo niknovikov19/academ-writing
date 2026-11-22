@@ -1,0 +1,76 @@
+{
+  "cases": [
+    {
+      "case": "attribution",
+      "receipt": {
+        "receipt_valid": true,
+        "review_id": "G01-001-attribution-general-writing-review",
+        "disposition": "repair_needed",
+        "review_sha256_lf": "b90474a950d541243a6e084d98bd3cf232f127117a4140047321f9b7074aa8ef",
+        "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+      },
+      "request_matches": true,
+      "assignment_matches": true,
+      "expected": {
+        "G1a": 1,
+        "G1b": "inapplicable",
+        "G1c": "inapplicable"
+      },
+      "actual": {
+        "G1a": 1,
+        "G1b": "inapplicable",
+        "G1c": "inapplicable"
+      },
+      "matches": true
+    },
+    {
+      "case": "changed-claim",
+      "receipt": {
+        "receipt_valid": true,
+        "review_id": "G01-001-changed-claim-general-writing-review",
+        "disposition": "repair_needed",
+        "review_sha256_lf": "2541f24bf313ce00448419f50b13424f7c424c7bfd625b6c5264a318458b43b5",
+        "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+      },
+      "request_matches": true,
+      "assignment_matches": true,
+      "expected": {
+        "G1a": 2,
+        "G1b": 0,
+        "G1c": 2
+      },
+      "actual": {
+        "G1a": 2,
+        "G1b": 0,
+        "G1c": 2
+      },
+      "matches": true
+    },
+    {
+      "case": "inherited-error",
+      "receipt": {
+        "receipt_valid": true,
+        "review_id": "G01-001-inherited-error-general-writing-review",
+        "disposition": "repair_needed",
+        "review_sha256_lf": "993f26bfbee5c338360eeeb37c330b1413d20ca528350e446ecded65cdd9c101",
+        "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+      },
+      "request_matches": true,
+      "assignment_matches": true,
+      "expected": {
+        "G1a": 2,
+        "G1b": 2,
+        "G1c": 0
+      },
+      "actual": {
+        "G1a": 2,
+        "G1b": 2,
+        "G1c": 0
+      },
+      "matches": true
+    }
+  ],
+  "automated_repository_checks": {
+    "passed": 36
+  }
+}

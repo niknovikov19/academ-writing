@@ -36,21 +36,24 @@ class ReviewChecks(unittest.TestCase):
         self.profile = read_json(self.profile_path)
         self.context = read_json(ROOT / "templates/context.json")
         self.context.update(task_id="t1", candidate_id="c1", role="evaluator", context_id="ctx-" + profile_id)
-        refs = [(profile_id, self.profile_path), ("prototype-scoring", self.profile_path.parent / "scoring.json")]
-        refs += [(entry["id"], ROOT / entry["path"]) for entry in self.profile["instruction_refs"]]
+        scoring_path = self.profile_path.parent / self.profile["scoring_ref"]
+        scoring = read_json(scoring_path)
+        refs = [(profile_id, self.profile_path, self.profile["version"]),
+                (scoring["id"], scoring_path, scoring["version"])]
+        refs += [(entry["id"], ROOT / entry["path"], entry["version"]) for entry in self.profile["instruction_refs"]]
         self.context["guidance_refs"] = [
-            {"module_id": sid, "version": "0.1", "path": path.as_posix(),
+            {"module_id": sid, "version": version, "path": path.as_posix(),
              "content_sha256_lf": text_digest(path.read_text(encoding="utf-8")), "reason": "Selected profile"}
-            for sid, path in refs]
+            for sid, path, version in refs]
         self.context["entries"] = [{"source_id": "c1", "path": "candidate.md", "location": None,
                                     "content_sha256_lf": self.candidate["content_sha256_lf"], "reason": "Fixed candidate"}]
-        allowed = [{"source_id": sid, "span": "whole file"} for sid, path in refs] + [{"source_id": "c1", "span": "whole file"}]
+        allowed = [{"source_id": sid, "span": "whole file"} for sid, _, _ in refs] + [{"source_id": "c1", "span": "whole file"}]
         self.context["reading"] = {"mode": "listed", "allowed_sources": allowed}
         write_json(self.context_path, self.context)
         self.value = read_json(ROOT / "templates/review.json")
         self.value.update(review_id="r1", task_id="t1", candidate_id="c1", context_id=self.context["context_id"],
                           candidate_sha256_lf=self.candidate["content_sha256_lf"], evaluator_id="worker-1",
-                          profile={"id": profile_id, "version": "0.1"},
+                          profile={"id": profile_id, "version": self.profile["version"]},
                           sources_used=[{"source_id": entry["source_id"]} for entry in allowed],
                           disposition="satisfactory")
         ids = [entry["id"] for entry in self.profile["criteria"]]
@@ -118,12 +121,13 @@ class ReviewChecks(unittest.TestCase):
                 shared.write_bytes(original)
 
     def test_repairs_require_matching_scores_and_cannot_pass(self):
-        finding = {"id": "f1", "criterion_ids": ["G2"], "location": "Statement 1", "issue": "Ambiguous qualifier",
+        finding = {"id": "f1", "criterion_ids": ["G2a"], "location": "Statement 1", "issue": "Ambiguous qualifier",
                    "explanation": "The qualifier can attach to two entities.", "repair_size": "local", "origin": "uncertain",
                    "evidence": [{"source_id": "c1", "location": "Statement 1", "support": "Ambiguous attachment in candidate."}],
                    "repair": "Make the qualifier's referent explicit.", "author_question": None}
         self.value["findings"] = [finding]
-        self.value["scores"][1].update(value=1, finding_ids=["f1"])
+        score = next(entry for entry in self.value["scores"] if entry["criterion_id"] == "G2a")
+        score.update(value=1, finding_ids=["f1"])
         self.value["disposition"] = "repair_needed"
         self.assertTrue(self.check()["receipt_valid"])
         bad = copy.deepcopy(self.value)
@@ -133,14 +137,15 @@ class ReviewChecks(unittest.TestCase):
         self.value["findings"][0]["repair_size"] = "substantial"
         with self.assertRaisesRegex(AssignmentError, "Score inconsistent"):
             self.check()
-        self.value["scores"][1]["value"] = 0
+        score["value"] = 0
         self.assertTrue(self.check()["receipt_valid"])
 
     def test_missing_evidence_is_unassessed_and_cannot_pass(self):
-        self.value["coverage"]["assessed"].remove("G1")
-        self.value["coverage"]["not_assessed"] = [{"criterion_id": "G1", "reason": "Assigned source unavailable."}]
-        self.value["scores"] = self.value["scores"][1:]
-        self.value["unavailable_evidence"] = [{"criterion_ids": ["G1"], "needed": "Assigned comparison passage", "reason": "File unavailable."}]
+        criterion_id = "G1b"
+        self.value["coverage"]["assessed"].remove(criterion_id)
+        self.value["coverage"]["not_assessed"] = [{"criterion_id": criterion_id, "reason": "Assigned source unavailable."}]
+        self.value["scores"] = [entry for entry in self.value["scores"] if entry["criterion_id"] != criterion_id]
+        self.value["unavailable_evidence"] = [{"criterion_ids": [criterion_id], "needed": "Assigned comparison passage", "reason": "File unavailable."}]
         self.value["disposition"] = "insufficient_context"
         self.assertTrue(self.check()["receipt_valid"])
         self.value["disposition"] = "satisfactory"

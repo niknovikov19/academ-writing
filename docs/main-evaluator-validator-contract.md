@@ -1,10 +1,10 @@
 # Main agent, evaluator and validation script
 
-Documentation of the current contract, not additional agent instructions. The operative rules are in the [main-agent procedure](../instructions/main-agent.md), [evaluator instructions](../instructions/evaluator.md) and [Review field contract](../templates/README.md#review).
+Documentation of the current contract, not additional agent instructions. The operative rules are in the [main-agent procedure](../instructions/workflow/main-agent.md), [evaluator instructions](../instructions/workflow/evaluator.md) and [Review field contract](../templates/README.md#review).
 
 ## Files and responsibilities
 
-An **evaluation profile** is a reusable set of criteria in a shared file, such as [general-writing.json](../instructions/evaluation/general-writing.json) or [discussion-structure.json](../instructions/evaluation/discussion-structure.json). It contains an ID/version, criterion names and IDs, evaluation questions, writing-rule references and a scoring-rule reference. The author chose both profiles for the prototype. Main uses that task configuration; it does not invent criteria. A profile remains fixed during a review and can be revised separately for later assignments.
+An **evaluation profile** is a reusable set of criteria in a shared file, such as [general-writing.json](../instructions/evaluation/general-writing.json) or [discussion-structure.json](../instructions/evaluation/discussion-structure.json). It contains an ID/version, criterion names and IDs, evaluation questions, writing-rule references and a scoring-rule reference. The main agent uses the profiles configured for the task. A profile remains fixed during a review and can be revised separately for later assignments.
 
 The main agent writes a task-specific **assignment**, named `assignment.md`, containing:
 
@@ -13,7 +13,7 @@ The main agent writes a task-specific **assignment**, named `assignment.md`, con
 | Task | Evaluation purpose, development level, evidence scope and the original author request quoted as assessment reference. |
 | Target | Fixed manuscript text: a writer return or existing input for an evaluation-only request, identified by file, passage, candidate ID and content hash. |
 | Comparison source | Original manuscript file and passage, when preservation must be assessed. |
-| Manuscript context | Other necessary manuscript and evidence files; annotations identified separately. |
+| Manuscript context | Relevant text, plans and evidence, with annotations identified separately. For Discussion, main points to the passage's purpose when the author or current plan states it. |
 | Evaluation profile | ID, version and path to the configured shared criteria file. |
 | Shared instructions | Links to evaluator instructions, reading boundaries, writing rules, scoring rules, review skeleton and Review field contract. |
 | Return | Exact JSON review destination and identifiers required in the review. |
@@ -35,6 +35,8 @@ Information passes through the launch message, the Markdown assignment and linke
 
 ## Review and validation
 
+The evaluator applies the profile to the assigned unit and development level. In a Discussion review it infers an unstated purpose from the supplied context and asks main when uncertainty would change the judgment. The evaluator marks a criterion inapplicable if none of its questions applies. If required context remains unavailable, it marks the affected criterion unassessed.
+
 Criterion scores describe repairs still needed in the current text. Main names each comparison source and its purpose. The evaluator records supported improvements or regressions separately in `completion_note`; an actionable regression also receives a repair finding. Unchanged text can be satisfactory, and improved text can still need repair. Neither the score scale nor review format changes for these comparison observations.
 
 The evaluator writes only its review file: criterion coverage, scores with reasons, located findings with evidence and repair purposes, missing evidence, disposition and consulted source IDs. Review format 0.3 reports IDs without repeating permission descriptions:
@@ -49,6 +51,6 @@ Main runs the validation script with the review, candidate record, evaluation pr
 
 Main handles missing information and validation failures. It may request clarification or evidence-based reconsideration, but cannot demand a predetermined verdict or invent criteria. Corrected returns use new files; original reviews remain preserved. Main alone updates task status, candidate records and counters.
 
-An evaluator reports a consequential scientific conflict and waits. Main presents unresolved consequential scientific disagreements to the author. Receipt is not author acceptance and does not itself authorize revision. When the author authorizes a bounded writing/evaluation cycle, main-agent section 11 governs repairs sent to the same writer and a new independent evaluation pair. Fresh evaluators assess only the revised candidate, original comparison and relevant context; they do not receive earlier reviews or scores.
+An evaluator reports a consequential scientific conflict and waits. Main presents unresolved consequential scientific disagreements to the author. Receipt is not author acceptance and does not itself authorize revision. When the author authorizes a bounded writing/evaluation cycle, main-agent section 11 governs repairs sent to the same writer and a new independent evaluation round. Fresh evaluators assess only the revised candidate, original comparison and relevant context; they do not receive earlier reviews or scores.
 
 For revision, main reads the reviews, groups duplicate findings and formulates a self-contained writer task within the author's request. Main retains the mapping to review/finding IDs in management records. The writer receives the affected passages, problems and intended repairs; a report link is supplementary when its reasoning or evidence is needed. Main does not send scores as writing goals or ask the writer to decide between unresolved scientific positions.

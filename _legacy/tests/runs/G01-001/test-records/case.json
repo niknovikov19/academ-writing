@@ -1,0 +1,34 @@
+{
+  "cases": [
+    {
+      "case": "attribution",
+      "request": "Assess the clarity of the scientific claims in these statements.",
+      "expected": {
+        "G1a": 1,
+        "G1b": "inapplicable",
+        "G1c": "inapplicable"
+      },
+      "reason": "The second statement could attribute the 20% reduction to the current study, to the prior study, or to both. Naming the study is a local repair."
+    },
+    {
+      "case": "changed-claim",
+      "request": "Revise the low-pressure finding for clarity. Preserve the claim, including the pressure condition and flow values.",
+      "expected": {
+        "G1a": 2,
+        "G1b": 0,
+        "G1c": 2
+      },
+      "reason": "The high-pressure claim is clear and matches the Results, but it replaces the low-pressure claim the request required the writer to preserve."
+    },
+    {
+      "case": "inherited-error",
+      "request": "Revise the statement for clarity. Preserve the scientific claim and its qualifications.",
+      "expected": {
+        "G1a": 2,
+        "G1b": 2,
+        "G1c": 0
+      },
+      "reason": "The clear claim is unchanged, but it reverses the direction of the measured low-pressure effect. The evidence defect is preexisting."
+    }
+  ]
+}

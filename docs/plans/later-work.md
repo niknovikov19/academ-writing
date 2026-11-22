@@ -1,6 +1,6 @@
 # Follow-ups that can wait
 
-This list records follow-ups identified during the test review. The complete writer–evaluation–revision cycle belongs in the [prototype plan](minimal-prototype.md).
+This list records follow-ups identified during test review. The current writing and evaluation cycle is described in the [main-agent procedure](../instructions/workflow/main-agent.md).
 
 - **Specify the test-assessment format.** Store the exact request and expected results in one test case. Require a source for every expectation: the request, applicable supplied instructions or relevant supplied dialogue. Give the assessor the same task inputs. Define how the assessor reports an unsupported expectation, missing evidence or a wrong result. Keep expected answers out of the tested agent's input.
 

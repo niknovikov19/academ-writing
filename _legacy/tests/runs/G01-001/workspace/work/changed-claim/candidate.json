@@ -1,0 +1,16 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "G01-001-changed-claim-v01",
+  "task_id": "G01-001-changed-claim",
+  "origin": "input_snapshot",
+  "parent_candidate_id": null,
+  "source_id": "G01-001-changed-claim-v01",
+  "path": "materials/changed-claim/filter-statements-v01.md",
+  "content_sha256_lf": "a399b502bb27bf94d8f85b5fca770604fee560c0f65f6637b09813bfb17bed82",
+  "level": "statements",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [],
+  "unresolved_issues": []
+}

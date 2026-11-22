@@ -8,7 +8,7 @@ Record the exact launch and actual evaluator identifier/settings. Link the task,
 
 For new evaluations, record review format 0.3. Define the source-ID-to-file-and-reading-boundary mapping in the assignment/context; evaluators return IDs only. Keep this management record and `context.json` outside evaluator reading.
 
-Keep separate dispatch/receipt entries for general writing and Discussion structure. Prepare both before parallel launch; neither worker receives the other worker's assignment or results. Only the main agent updates shared management records. One pair of reviews is one evaluation round.
+Keep separate dispatch and receipt entries for each configured profile. Prepare all assignments before launch. Use parallel dispatch for multiple profiles and keep their assignments and results independent. The main agent updates the shared management records. The configured reviews together form one evaluation round.
 
 ## Questions and interruptions
 
@@ -20,7 +20,7 @@ Preserve the actual completion message and review path. Record identity, coverag
 
 Clarification or reconsideration requests identify the relevant passage, assigned rule or inconsistency. They must not demand a predetermined score/verdict, invent a criterion or editing restriction, or direct resolution of a scientific question that requires the author. Preserve original reviews and record any correction in a separate return file.
 
-Record the `review.py` receipt command/result for each return. Independently check scientific relevance of findings and the authority of requested repairs without replacing the evaluator's judgment. Cross-reference duplicate problems after both returns; retain both original reviews. Present consequential disagreements to the author. Do not combine scores into a numerical total.
+Record the `review.py` receipt command and result for each return. Check the relevance of findings and the authority for repairs. Cross-reference duplicate problems after receiving all reviews and retain the original returns. Present consequential disagreements to the author.
 
 ## Recorded result
 

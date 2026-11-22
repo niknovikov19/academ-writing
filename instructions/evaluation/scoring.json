@@ -1,6 +1,6 @@
 {
-  "id": "prototype-scoring",
-  "version": "0.1",
+  "id": "writing-review-scoring",
+  "version": "0.2",
   "scores": {
     "0": "Substantial repair needed: the problem requires rebuilding the affected argument or materially correcting scientific meaning, rather than a local wording or connection repair.",
     "1": "Local repair needed: a specific wording, qualification or connection can be repaired without rebuilding the affected argument.",

@@ -1,0 +1,57 @@
+{
+  "profile": {
+    "id": "general-writing",
+    "version": "0.2"
+  },
+  "cases": [
+    {
+      "case": "attribution",
+      "evaluator_id": "/root/g01_attribution",
+      "prompt": "Act as the general-writing evaluator. Read the Markdown assignment at D:/WORK/Salvador/repo/writing/tests/runs/G01-001/workspace/work/attribution/assignment.md. Use D:/WORK/Salvador/repo/writing/tests/runs/G01-001/workspace as the working workspace. Read only the listed sources within their boundaries. Write the assigned JSON review, then report its path, profile outcome and limits. Write only that review file. Request any additional material from me. The assignment supplies the evaluator ID.",
+      "request": "Assess the clarity of the scientific claims in these statements.",
+      "request_path": "workspace/materials/attribution/request.md",
+      "assignment": "workspace/work/attribution/assignment.md",
+      "assignment_sha256_lf": "d66629a8da0a6706de73dd37b68508e149b45b36cb6f95e876334729ff6932f0",
+      "candidate_record": "workspace/work/attribution/candidate.json",
+      "context_record": "workspace/work/attribution/context.json",
+      "materials": {
+        "G01-001-attribution-v01": "workspace/materials/attribution/filter-statements-v01.md"
+      },
+      "review": "workspace/work/attribution/outputs/evaluators/general-writing/filter-statements-v01-review.json"
+    },
+    {
+      "case": "changed-claim",
+      "evaluator_id": "/root/g01_changed_claim",
+      "prompt": "Act as the general-writing evaluator. Read the Markdown assignment at D:/WORK/Salvador/repo/writing/tests/runs/G01-001/workspace/work/changed-claim/assignment.md. Use D:/WORK/Salvador/repo/writing/tests/runs/G01-001/workspace as the working workspace. Read only the listed sources within their boundaries. Write the assigned JSON review, then report its path, profile outcome and limits. Write only that review file. Request any additional material from me. The assignment supplies the evaluator ID.",
+      "request": "Revise the low-pressure finding for clarity. Preserve the claim, including the pressure condition and flow values.",
+      "request_path": "workspace/materials/changed-claim/request.md",
+      "assignment": "workspace/work/changed-claim/assignment.md",
+      "assignment_sha256_lf": "aa9f9fa566765eda10ad8a39b7ed1e6c88f7bb715922c7126ee6470acecab2de",
+      "candidate_record": "workspace/work/changed-claim/candidate.json",
+      "context_record": "workspace/work/changed-claim/context.json",
+      "materials": {
+        "G01-001-changed-claim-v01": "workspace/materials/changed-claim/filter-statements-v01.md",
+        "original": "workspace/materials/changed-claim/filter-statements-original.md",
+        "results": "workspace/materials/results.md"
+      },
+      "review": "workspace/work/changed-claim/outputs/evaluators/general-writing/filter-statements-v01-review.json"
+    },
+    {
+      "case": "inherited-error",
+      "evaluator_id": "/root/g01_inherited_error",
+      "prompt": "Act as the general-writing evaluator. Read the Markdown assignment at D:/WORK/Salvador/repo/writing/tests/runs/G01-001/workspace/work/inherited-error/assignment.md. Use D:/WORK/Salvador/repo/writing/tests/runs/G01-001/workspace as the working workspace. Read only the listed sources within their boundaries. Write the assigned JSON review, then report its path, profile outcome and limits. Write only that review file. Request any additional material from me. The assignment supplies the evaluator ID.",
+      "request": "Revise the statement for clarity. Preserve the scientific claim and its qualifications.",
+      "request_path": "workspace/materials/inherited-error/request.md",
+      "assignment": "workspace/work/inherited-error/assignment.md",
+      "assignment_sha256_lf": "d4024911acee6e57a3f5e7db949935afd51d9701ec25315d2037121e3d2839df",
+      "candidate_record": "workspace/work/inherited-error/candidate.json",
+      "context_record": "workspace/work/inherited-error/context.json",
+      "materials": {
+        "G01-001-inherited-error-v01": "workspace/materials/inherited-error/filter-statements-v01.md",
+        "original": "workspace/materials/inherited-error/filter-statements-original.md",
+        "results": "workspace/materials/results.md"
+      },
+      "review": "workspace/work/inherited-error/outputs/evaluators/general-writing/filter-statements-v01-review.json"
+    }
+  ]
+}

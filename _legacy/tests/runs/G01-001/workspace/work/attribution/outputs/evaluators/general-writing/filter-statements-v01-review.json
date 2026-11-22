@@ -1,0 +1,160 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "G01-001-attribution-general-writing-review",
+  "task_id": "G01-001-attribution",
+  "candidate_id": "G01-001-attribution-v01",
+  "candidate_sha256_lf": "568cccd24ca574e0c12e6da8321dd9f331d46fce130c53abe4952804af706d1f",
+  "context_id": "G01-001-attribution-general-writing",
+  "profile": {
+    "id": "general-writing",
+    "version": "0.2"
+  },
+  "evaluator_id": "/root/g01_attribution",
+  "coverage": {
+    "assessed": [
+      "G1a",
+      "G2",
+      "G3",
+      "G4"
+    ],
+    "inapplicable": [
+      {
+        "criterion_id": "G1b",
+        "reason": "This standalone passage review has no designated original or preservation requirement."
+      },
+      {
+        "criterion_id": "G1c",
+        "reason": "The assigned scientific scope is claim clarity from the passage itself. Assessing evidence support is outside that scope."
+      }
+    ],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "G1a",
+      "value": 1,
+      "rationale": "The first statement identifies a shared experimental setup, and the second presents a quantitative result at low pressure. The result needs explicit study attribution and a defined reference condition.",
+      "finding_ids": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "criterion_id": "G2",
+      "value": 1,
+      "rationale": "The sentences place the shared setup and the reduction in main clauses. The second sentence needs wording that identifies the study context and completes the comparative relation expressed by “reduced.”",
+      "finding_ids": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "criterion_id": "G3",
+      "value": 1,
+      "rationale": "“The filter” refers clearly to the device introduced in the first statement. The move from the shared setup to the result leaves unclear whose result follows.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "G4",
+      "value": 2,
+      "rationale": "The recurring terms “filter” and “low pressure” maintain continuity between the statements. The wording is direct and economical at statement level.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": [
+        "G1a",
+        "G2",
+        "G3"
+      ],
+      "location": "Statement 2, “The filter reduced water flow by 20% at low pressure,” following statement 1",
+      "issue": "The 20% reduction has ambiguous study attribution.",
+      "explanation": "Statement 1 puts the present and previous studies in scope under the same setup. The subject “The filter” identifies the device in statement 2 and leaves open whether the percentage is a result from the present study, the previous study, or both.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "G01-001-attribution-v01",
+          "location": "Statements 1–2",
+          "support": "The first statement names both studies. The second names the shared filter and operating condition without identifying which study reported the result."
+        },
+        {
+          "source_id": "writing-rules",
+          "location": "§§ 2.1, 3.1, 4.2",
+          "support": "A result needs recoverable attribution and a sentence structure that identifies its scope. The transition from a joint setup to a result needs to establish which study or studies the result concerns."
+        }
+      ],
+      "repair": "Identify the study or studies that measured the reported reduction and attach that attribution directly to the result.",
+      "author_question": null
+    },
+    {
+      "id": "F2",
+      "criterion_ids": [
+        "G1a",
+        "G2"
+      ],
+      "location": "Statement 2, “reduced water flow by 20% at low pressure”",
+      "issue": "The 20% reduction has an unspecified comparison baseline.",
+      "explanation": "“At low pressure” specifies where the reduction was reported. The reader needs the reference flow or experimental condition to interpret what the percentage measures.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "G01-001-attribution-v01",
+          "location": "Statements 1–2",
+          "support": "Both statements mention low pressure, and neither identifies the reference condition used to calculate the percentage reduction."
+        },
+        {
+          "source_id": "writing-rules",
+          "location": "§§ 2.2, 3.1",
+          "support": "A comparison needs a recoverable baseline, and qualifiers need to express the scope and conditions of the relation."
+        }
+      ],
+      "repair": "Name the reference flow or condition used to calculate the 20% reduction.",
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "evaluator"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "general-writing"
+    },
+    {
+      "source_id": "prototype-scoring"
+    },
+    {
+      "source_id": "evaluation-policy"
+    },
+    {
+      "source_id": "writing-rules"
+    },
+    {
+      "source_id": "G01-001-attribution-v01"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "The supplied passage is the sole basis for assessing the clarity of its claims at statement level. This standalone assessment has no separate comparison text. Scientific accuracy and evidence support fall outside the assigned clarity check."
+}

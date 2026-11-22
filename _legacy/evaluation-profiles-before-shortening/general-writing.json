@@ -1,0 +1,107 @@
+{
+  "id": "general-writing",
+  "version": "0.6",
+  "title": "General academic writing",
+  "scoring_ref": "scoring.json",
+  "instruction_refs": [
+    {"id": "writing-priorities", "path": "instructions/writing/priorities.md", "version": "0.1"},
+    {"id": "writing-meaning", "path": "instructions/writing/meaning.md", "version": "0.3"},
+    {"id": "writing-flow", "path": "instructions/writing/flow.md", "version": "0.3"},
+    {"id": "writing-expression", "path": "instructions/writing/expression.md", "version": "0.3"}
+  ],
+  "criteria": [
+    {
+      "id": "G1a",
+      "title": "Clarity of scientific claims",
+      "rule_sections": ["writing-priorities", "writing-meaning"],
+      "questions": [
+        "Can the reader tell whose claim it is and distinguish current results, prior findings and the authors' interpretations? Does the wording distinguish demonstrated findings, hypotheses, possibilities, established capabilities and proof?",
+        "Are the system, quantity, conditions, timing and scope of each claim clear? Does the wording distinguish a model quantity from its functional interpretation and a result for the current model or example from a general claim?",
+        "Where relevant, can the reader identify the entities and quantities compared, the baseline and dimension of comparison, the exact relation, and the direction and magnitude of the difference?",
+        "Does each comparison with prior work state the exact similarity or difference, distinguish what the earlier work showed from the present inference, and give the methodological context needed to understand the comparison? Is it clear which claim each reference is used to support?",
+        "Are the scientific claims in headings, labels, captions and outline summaries clear wherever those units are in scope?"
+      ]
+    },
+    {
+      "id": "G1b",
+      "title": "Preservation of scientific claims",
+      "rule_sections": ["writing-priorities", "writing-meaning"],
+      "questions": [
+        "Where the author requires preservation, compare the candidate with the designated original. Does the candidate retain the claims, attribution, claim strength, and distinctions between quantities and interpretations? Does it retain the conditions, timing, negation and other qualifications that govern each claim, and the entities, dimension, baseline, direction and magnitude of each comparison?",
+        "Where the author requires preservation of the argument, does the revision retain its necessary premises and scientific relationships, including the qualifications and methodological context that make any literature comparison intelligible?"
+      ]
+    },
+    {
+      "id": "G1c",
+      "title": "Support in supplied manuscript evidence",
+      "rule_sections": ["writing-meaning"],
+      "questions": [
+        "When evidence support is assigned, do the supplied manuscript sources support each claim in scope, including unchanged claims? Check the system, quantities, conditions, limitations, timing or sequence, and the entities, baseline, dimension, direction and magnitude of any comparison. Do the sources support any functional interpretation or generalization beyond the specific model or example?",
+        "Does the wording state established results directly, mark supported but non-unique inferences as interpretations, and distinguish possibilities from established capability? Does the degree of certainty match the evidence without needless hedging?",
+        "Does the evidence justify the stated causal or comparative strength? Distinguish association from causation, a contributing factor from a demonstrated mechanism or sole cause, absence of evidence from evidence of absence, and difference from superiority. Reserve claims of proof for actual proof.",
+        "For literature comparisons within the assigned evidence scope, do the supplied sources support the stated similarity, difference, novelty or superiority? Does the text represent the extent of verification accurately where it makes or implies such a claim?"
+      ]
+    },
+    {
+      "id": "G2a",
+      "title": "Grammar and attachment",
+      "rule_sections": ["writing-expression: Choose the subject–verb–qualifier structure, Preserve emphasis and grammatical relations"],
+      "questions": [
+        "Does the subject identify the intended topic and stay reasonably close to the verb? Does the main verb express the principal action or relation with the intended strength? Does the choice of voice and verb preserve the intended topic and information structure? When evidence support is assigned, use G1c to check whether the evidence warrants that strength.",
+        "Does the grammar assign each action and property to the right entity? Are conditions, scope, timing and limits explicit where needed? Are defining qualifiers close to what they qualify, with clear attachment for all modifiers and clear relationships within relative clauses and noun phrases?",
+        "Can the reader interpret each heading without relying on later text to resolve a grammatical ambiguity?"
+      ]
+    },
+    {
+      "id": "G2b",
+      "title": "Emphasis and sentence boundaries",
+      "rule_sections": ["writing-expression: Preserve emphasis and grammatical relations, Parallelism and sentence load"],
+      "questions": [
+        "Does the grammar give the intended point the emphasis its role in the argument requires? Does the main clause carry the principal claim, with background, conditions, qualifications and other secondary material subordinated accordingly?",
+        "Are independent claims, contrasts or qualifications separated when they compete for emphasis? Are short sentences combined where separating them obscures the relationship? Where several related statements share a sentence, is their relative importance clear? Judge sentence boundaries by their effect on meaning and emphasis."
+      ]
+    },
+    {
+      "id": "G2c",
+      "title": "Parallel syntax",
+      "rule_sections": ["writing-expression: Parallelism and sentence load"],
+      "questions": [
+        "Do items that perform the same conceptual function use parallel syntax, within a sentence or across statements?",
+        "Do coordinated definitions repeat enough structure to keep each definition distinct, using separate sentences where needed?"
+      ]
+    },
+    {
+      "id": "G3a",
+      "title": "Reader preparation and references",
+      "rule_sections": ["writing-flow: Establish what the reader needs, Resolve references and negation"],
+      "questions": [
+        "Does the passage normally build on information already active and place important new information where it receives emphasis? If a new concept is the subject, does the sentence introduce it clearly?",
+        "Does the reader have the context needed to interpret a claim before having to retain its details? Does the text keep unresolved threads to a minimum? Does each abstract label have a clear meaning and help the argument beyond bridging topics?",
+        "Are pronouns, demonstratives and backward references easy to resolve? Where several referents are plausible or the intended referent is a relation between findings, does the wording name it specifically?"
+      ]
+    },
+    {
+      "id": "G3b",
+      "title": "Logical connections",
+      "rule_sections": ["writing-flow: Express the actual logical relation, Resolve references and negation"],
+      "questions": [
+        "Does the content and order of neighboring statements make the links from premise to consequence to implication recoverable? Identify any missing premise or misplaced content before recommending a change to a connector.",
+        "Does each connector clarify a real inference, contrast, qualification, violated expectation, substitution, opposition, addition, similarity or grouping? Where the basis of addition, similarity or grouping is distant or unclear, does the text name it? Is the scope of each connector clear?",
+        "Does coordination signal only the grouping, sequence, simultaneity or causality that the passage supports? Would a more exact link or separate sentences make the relation clearer?",
+        "Does each negation express a real absence, exclusion, contrast or correction? If it rejects an alternative, can the reader recover that alternative, or would stating the positive relation directly be clearer? Is the scope of the negation and any modal word clear? A newly reported absence may be stated directly."
+      ]
+    },
+    {
+      "id": "G4",
+      "title": "Terminology, concision and rhythm",
+      "rule_sections": ["writing-priorities", "writing-expression: Stable terms and useful repetition, Directness and concision, Rhythm"],
+      "questions": [
+        "Are established technical terms used consistently and precisely? When a term changes, is the change conceptually justified and is the relation between the terms clear? Does each new label have clear boundaries and a purpose?",
+        "Does the text retain repetition that preserves technical identity, connects ideas, supports parallel syntax, or lets a conclusion answer the question set up by the opening? Can empty repetition, repeated sentence frames or distracting echoes be removed by deletion or restructuring while keeping established terms?",
+        "Do concrete verbs make actions explicit where nominalizations would obscure them? Does the wording retain useful technical nouns and abstractions? Are noun stacks and strings of prepositional phrases unpacked where they obscure relationships or qualifier scope?",
+        "Does the wording remove empty framing, generic claims of importance, redundant qualifiers and details already established? Does it retain the premises, contrasts, qualifications and causal links needed to understand the claim? When recommending shorter wording, protect scientific meaning and evidence, rhetorical function and logic, and unambiguous grammar and established terminology.",
+        "When the development level calls for rhythm, assess it after meaning and logic are sound. Do abrupt fragments, monotonous syntax, awkward echoes, crowded auxiliary verbs or shifts of grammatical focus disrupt the reading? Would a rhythm repair preserve exact terms, claim strength and intended emphasis?"
+      ]
+    }
+  ]
+}

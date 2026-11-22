@@ -38,6 +38,9 @@ class AssignmentChecks(unittest.TestCase):
                        "management": {"issues": []}}
         self.path = self.root / "task/context/writer-assignment.json"
         self.path.parent.mkdir(parents=True)
+        self.record["materials"]["common_instructions"].append({
+            "title": "Scientific meaning", "path": "instructions/writing/meaning.md", "location": None,
+        })
 
     def save(self):
         self.path.write_text(json.dumps(self.record), encoding="utf-8")
@@ -147,9 +150,20 @@ class AssignmentChecks(unittest.TestCase):
                 assignment.validate(broken, self.root)
 
     def test_missing_core_cannot_be_self_approved(self):
-        self.record["materials"]["common_instructions"].pop()
+        self.record["materials"]["common_instructions"].pop(0)
         with self.assertRaisesRegex(assignment.AssignmentError, "mandatory instruction"):
             assignment.validate(self.record, self.root)
+
+    def test_topic_guides_can_vary_with_the_assignment(self):
+        self.record["materials"]["common_instructions"][-1] = {
+            "title": "Argument flow", "path": "instructions/writing/flow.md",
+            "location": None,
+        }
+        self.save()
+        assignment.process("build", self.path, self.root)
+        brief = self.path.with_name("assignment.md").read_text(encoding="utf-8")
+        self.assertIn("instructions/writing/flow.md", brief)
+        self.assertNotIn("instructions/writing/meaning.md", brief)
 
     def test_missing_file_or_location_blocks(self):
         (self.root / "instructions/writing/meaning.md").unlink()
