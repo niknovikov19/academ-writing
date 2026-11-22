@@ -1,0 +1,1 @@
+Evaluate the paragraph “Scope of the simulation result” with the Discussion-structure profile at prose level. Use the supplied Results to assess what the paragraph concludes about the scope of the result and its broader implications. Assess this paragraph only. Do not revise the text.

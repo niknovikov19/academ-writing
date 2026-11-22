@@ -1,0 +1,196 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "gd01-001-d-prior-work-discussion-structure-v01",
+  "task_id": "d-prior-work",
+  "role": "evaluator",
+  "candidate_id": "gd01-001-d-prior-work-v01",
+  "operation": "evaluate",
+  "output_level": "prose",
+  "scope_ref": "work/d-prior-work/task.json#target",
+  "assignment_ref": "work/d-prior-work/contexts/discussion-structure/assignment.md",
+  "guidance_refs": [
+    {
+      "module_id": "evaluator-procedure",
+      "version": "0.9",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/evaluator.md",
+      "content_sha256_lf": "44aad6e388fe2fde9b0fdc731a606d58039cb544b07bd8cc6779d3b3f7cc70ad",
+      "reason": "Evaluator procedure"
+    },
+    {
+      "module_id": "development-levels",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/development-levels.md",
+      "content_sha256_lf": "da6616d7cb74e3832c7729b1d6d2d14ab46e27f7b455c83253ea348880db3cde",
+      "reason": "Development levels"
+    },
+    {
+      "module_id": "assignment-boundary",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "reason": "Assignment boundaries"
+    },
+    {
+      "module_id": "evaluator-source-boundaries",
+      "version": "0.3",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/evaluator-sources.md",
+      "content_sha256_lf": "be86c6ad77cce2b6dc3a69235010f952ce574ec66a43ea830b2f67895cb3e770",
+      "reason": "Evaluator source boundaries"
+    },
+    {
+      "module_id": "review-skeleton",
+      "version": "0.3",
+      "path": "D:/WORK/Salvador/repo/writing/templates/review.json",
+      "content_sha256_lf": "2a3c5f62bb0171a2de5919fa55bfea0e599012812f396c66e104b3919fde9032",
+      "reason": "Review skeleton"
+    },
+    {
+      "module_id": "review-contract",
+      "version": null,
+      "path": "D:/WORK/Salvador/repo/writing/templates/README.md",
+      "content_sha256_lf": "8aa2d0ebef741f618fc001555e7ad547a3854403bef05a16c95e06c2c1ea19e5",
+      "reason": "Review field contract"
+    },
+    {
+      "module_id": "discussion-structure",
+      "version": "0.4",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+      "content_sha256_lf": "cca90029b5ffb6a0cd94d387f1346eebba9805885e8a9e6a9920db2e8e6235ef",
+      "reason": "Structure and Discussion function profile"
+    },
+    {
+      "module_id": "writing-review-scoring",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/scoring.json",
+      "content_sha256_lf": "e5a3d47fc05458065839997921914ba0d6a6ef1bdd50441d87ab085211635c70",
+      "reason": "Shared scoring scale"
+    },
+    {
+      "module_id": "writing-priorities",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/priorities.md",
+      "content_sha256_lf": "24dbe6103617e0a05522ae61f52ac9647beb12f7e0a4ba8e25c351bc439649eb",
+      "reason": "Academic writing priorities"
+    },
+    {
+      "module_id": "writing-meaning",
+      "version": "0.3",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/meaning.md",
+      "content_sha256_lf": "2530c9a66c95fe502974b7084e2a9786222e449cd59c50ac86991467cdd8897c",
+      "reason": "Scientific meaning"
+    },
+    {
+      "module_id": "paper-architecture",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/paper-architecture.md",
+      "content_sha256_lf": "64ca42249cb863b7b3db6a171fa9f44e2f0a6ca50afb550daaa6f9028598fb15",
+      "reason": "Paper architecture"
+    },
+    {
+      "module_id": "paper-architecture-discussion",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/paper-architecture-discussion.md",
+      "content_sha256_lf": "3c2d6ad08b15b8fd78bdf604cc8c6ac95ee5479c00b17041983599dfafef047b",
+      "reason": "Discussion"
+    }
+  ],
+  "entries": [
+    {
+      "source_id": "gd01-001-d-prior-work-v01",
+      "path": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/materials/d-prior-work/feedback-across-input-levels-prose-v01.md",
+      "location": "One Discussion paragraph",
+      "content_sha256_lf": "58120280d4d1ae12f14fdfad7dd85997d34d0d41ad7fedc3a51b10668ab8cf84",
+      "reason": "Fixed target"
+    },
+    {
+      "source_id": "results",
+      "path": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/materials/d-prior-work/results.md",
+      "location": null,
+      "content_sha256_lf": "9f094482d74f76fc9e049ca64f0f75329f1000608f0ab3f9a4d6058c6f82c731",
+      "reason": "Evidence for the current finding"
+    },
+    {
+      "source_id": "prior-work-summary",
+      "path": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/materials/d-prior-work/prior-work-summary.md",
+      "location": null,
+      "content_sha256_lf": "c9d719af23d24e12e1fd823c826619221ed04fa6d005afce10d375314cb6ee3b",
+      "reason": "Evidence for the comparison to prior work"
+    }
+  ],
+  "decision_ids": [],
+  "reading": {
+    "mode": "listed",
+    "allowed_sources": [
+      {
+        "source_id": "evaluator-procedure",
+        "span": "whole file"
+      },
+      {
+        "source_id": "development-levels",
+        "span": "whole file"
+      },
+      {
+        "source_id": "assignment-boundary",
+        "span": "whole file"
+      },
+      {
+        "source_id": "evaluator-source-boundaries",
+        "span": "whole file"
+      },
+      {
+        "source_id": "review-skeleton",
+        "span": "whole file"
+      },
+      {
+        "source_id": "review-contract",
+        "span": "Review section, from ## Review through the end of the file"
+      },
+      {
+        "source_id": "discussion-structure",
+        "span": "whole file"
+      },
+      {
+        "source_id": "writing-review-scoring",
+        "span": "whole file"
+      },
+      {
+        "source_id": "writing-priorities",
+        "span": "whole file"
+      },
+      {
+        "source_id": "writing-meaning",
+        "span": "whole file"
+      },
+      {
+        "source_id": "paper-architecture",
+        "span": "whole file"
+      },
+      {
+        "source_id": "paper-architecture-discussion",
+        "span": "whole file"
+      },
+      {
+        "source_id": "gd01-001-d-prior-work-v01",
+        "span": "whole file"
+      },
+      {
+        "source_id": "results",
+        "span": "whole file"
+      },
+      {
+        "source_id": "prior-work-summary",
+        "span": "whole file"
+      }
+    ]
+  },
+  "exclusions": [
+    "Only the candidate and listed context are part of the review.",
+    "The supplied request is quoted in the assignment. Its provenance file is management-only."
+  ],
+  "size": {
+    "method": "not_measured",
+    "value": null,
+    "policy": "undecided"
+  }
+}

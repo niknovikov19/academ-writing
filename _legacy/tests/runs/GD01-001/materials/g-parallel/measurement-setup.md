@@ -1,0 +1,1 @@
+The measurement yields two quantities, noise and signal amplitude. Each quantity has a dedicated recording. The first recording isolates noise, and the second isolates the signal. The following statement pair describes the two estimation steps in recording order.

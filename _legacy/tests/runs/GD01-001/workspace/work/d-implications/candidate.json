@@ -1,0 +1,16 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "gd01-001-d-implications-v01",
+  "task_id": "d-implications",
+  "origin": "input_snapshot",
+  "parent_candidate_id": "gd01-001-d-implications-input",
+  "source_id": "gd01-001-d-implications-passage",
+  "path": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/materials/d-implications/scope-of-simulation-result-prose-v01.md",
+  "content_sha256_lf": "88ac8a805b0f55e7ffd95db0eecfe9497b08cfcd12fc9a619681babf443eb27f",
+  "level": "prose",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [],
+  "unresolved_issues": []
+}

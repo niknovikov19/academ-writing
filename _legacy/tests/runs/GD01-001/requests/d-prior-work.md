@@ -1,0 +1,1 @@
+Evaluate the paragraph “Feedback across input levels” with the Discussion-structure profile at prose level. Use the Results and the supplied summary of the earlier study to assess the paragraph’s interpretation and contribution. Assess this paragraph only. Do not revise the text or verify the cited paper independently.

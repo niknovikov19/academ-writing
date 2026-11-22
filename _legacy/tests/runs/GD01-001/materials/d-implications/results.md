@@ -1,0 +1,1 @@
+We simulated one circuit architecture with feedback on and off. All other settings were held constant. Turning feedback on reduced the late response in this model. The study included no other architectures and no recordings from biological circuits.

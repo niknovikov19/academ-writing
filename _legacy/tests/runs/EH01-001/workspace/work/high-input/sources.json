@@ -1,0 +1,132 @@
+{
+  "sources": [
+    {
+      "id": "author-request",
+      "path": "D:/WORK/Salvador/repo/writing/tests/runs/EH01-001/request.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/runs/EH01-001/request.md",
+      "content_sha256_lf": "b2e09884365e552c364c63e00cc1eb1e28b62d1e51a4a95ccfb2586d2160e340",
+      "role": "request",
+      "authority_limit": "Defines assessment scope."
+    },
+    {
+      "id": "high-input-statements",
+      "path": "D:/WORK/Salvador/repo/writing/tests/runs/EH01-001/materials/high-input-statements-v01.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/runs/EH01-001/materials/high-input-statements-v01.md",
+      "content_sha256_lf": "37659a3c7128ddff04509731397067cb552666fd99af603ae7e3e991926a38bb",
+      "role": "manuscript",
+      "authority_limit": "Fixed statement to assess."
+    },
+    {
+      "id": "results-overview",
+      "path": "D:/WORK/Salvador/repo/writing/tests/runs/EH01-001/materials/results.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/runs/EH01-001/materials/results.md",
+      "content_sha256_lf": "8fb0b69c38e31fb2f62741025c41ec51751b4f65e8cdfbf24632713e9c294677",
+      "role": "evidence",
+      "authority_limit": "Measurement context and low-input result."
+    },
+    {
+      "id": "results-supplement",
+      "path": "D:/WORK/Salvador/repo/writing/tests/runs/EH01-001/materials/results-supplement.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/runs/EH01-001/materials/results-supplement.md",
+      "content_sha256_lf": "51267bf7fb36315d1a00ec2c9fe872455c84ed6336e2c45f7d39a41bc00005b5",
+      "role": "evidence",
+      "authority_limit": "Registered for retrieval. Initial reading permission is the evaluator context list."
+    },
+    {
+      "id": "evaluator-procedure",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/evaluator.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/instructions/workflow/evaluator.md",
+      "content_sha256_lf": "44aad6e388fe2fde9b0fdc731a606d58039cb544b07bd8cc6779d3b3f7cc70ad",
+      "role": "guidance",
+      "authority_limit": "whole file"
+    },
+    {
+      "id": "development-levels",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/development-levels.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/instructions/workflow/development-levels.md",
+      "content_sha256_lf": "da6616d7cb74e3832c7729b1d6d2d14ab46e27f7b455c83253ea348880db3cde",
+      "role": "guidance",
+      "authority_limit": "whole file"
+    },
+    {
+      "id": "assignment-boundary",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/assignment-boundary.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/instructions/workflow/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "role": "guidance",
+      "authority_limit": "whole file"
+    },
+    {
+      "id": "evaluator-source-boundaries",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/evaluator-sources.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/instructions/workflow/evaluator-sources.md",
+      "content_sha256_lf": "be86c6ad77cce2b6dc3a69235010f952ce574ec66a43ea830b2f67895cb3e770",
+      "role": "guidance",
+      "authority_limit": "whole file"
+    },
+    {
+      "id": "review-skeleton",
+      "path": "D:/WORK/Salvador/repo/writing/templates/review.json",
+      "origin_path": "D:/WORK/Salvador/repo/writing/templates/review.json",
+      "content_sha256_lf": "2a3c5f62bb0171a2de5919fa55bfea0e599012812f396c66e104b3919fde9032",
+      "role": "guidance",
+      "authority_limit": "whole file"
+    },
+    {
+      "id": "review-contract",
+      "path": "D:/WORK/Salvador/repo/writing/templates/README.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/templates/README.md",
+      "content_sha256_lf": "8aa2d0ebef741f618fc001555e7ad547a3854403bef05a16c95e06c2c1ea19e5",
+      "role": "guidance",
+      "authority_limit": "Review section, from ## Review through the end of the file"
+    },
+    {
+      "id": "general-writing",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+      "origin_path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+      "content_sha256_lf": "770524780dc1a9ef14674fef97d1af2c95510d111cc8e3f9ba4317dae0804a6f",
+      "role": "guidance",
+      "authority_limit": "whole file"
+    },
+    {
+      "id": "writing-review-scoring",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/scoring.json",
+      "origin_path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/scoring.json",
+      "content_sha256_lf": "e5a3d47fc05458065839997921914ba0d6a6ef1bdd50441d87ab085211635c70",
+      "role": "guidance",
+      "authority_limit": "whole file"
+    },
+    {
+      "id": "writing-priorities",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/priorities.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/instructions/writing/priorities.md",
+      "content_sha256_lf": "24dbe6103617e0a05522ae61f52ac9647beb12f7e0a4ba8e25c351bc439649eb",
+      "role": "guidance",
+      "authority_limit": "whole file"
+    },
+    {
+      "id": "writing-meaning",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/meaning.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/instructions/writing/meaning.md",
+      "content_sha256_lf": "2530c9a66c95fe502974b7084e2a9786222e449cd59c50ac86991467cdd8897c",
+      "role": "guidance",
+      "authority_limit": "whole file"
+    },
+    {
+      "id": "writing-flow",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow.md",
+      "content_sha256_lf": "12afa7eee63c4952600ac1ba1f1de07717205a318cf0823e1eda6f323cb8ecf9",
+      "role": "guidance",
+      "authority_limit": "whole file"
+    },
+    {
+      "id": "writing-expression",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/expression.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/instructions/writing/expression.md",
+      "content_sha256_lf": "8611cfc661c354210b840e8ef3383b27ee5ff47f037fae59e25ef1a25bccb103",
+      "role": "guidance",
+      "authority_limit": "whole file"
+    }
+  ]
+}

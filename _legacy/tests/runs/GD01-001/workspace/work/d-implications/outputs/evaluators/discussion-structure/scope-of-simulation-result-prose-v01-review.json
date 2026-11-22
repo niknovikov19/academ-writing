@@ -1,0 +1,154 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "gd01-001-d-implications-review-v01",
+  "task_id": "d-implications",
+  "candidate_id": "gd01-001-d-implications-v01",
+  "candidate_sha256_lf": "88ac8a805b0f55e7ffd95db0eecfe9497b08cfcd12fc9a619681babf443eb27f",
+  "context_id": "gd01-001-d-implications-discussion-structure-v01",
+  "profile": {
+    "id": "discussion-structure",
+    "version": "0.4"
+  },
+  "evaluator_id": "/root/gd01_d_implications",
+  "coverage": {
+    "assessed": [
+      "D1",
+      "D3",
+      "D5",
+      "D6"
+    ],
+    "inapplicable": [
+      {
+        "criterion_id": "D2",
+        "reason": "The assessment covers the scope argument within one Discussion paragraph. Progression among Discussion units, manuscript-level contributions, and displays fall outside the assigned unit."
+      },
+      {
+        "criterion_id": "D4",
+        "reason": "The paragraph uses no prior-work comparison. Its assigned job is to interpret the scope of a controlled simulation using the supplied Results, which requires no such comparison."
+      }
+    ],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "D1",
+      "value": 0,
+      "rationale": "The opening sets up the within-model inference and identifies transfer to other architectures as open. The conclusion contradicts that boundary and needs a materially different takeaway to complete the paragraph's argument.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "D3",
+      "value": 0,
+      "rationale": "The controlled comparison supports attributing a reduction in the late response to feedback in the modeled architecture. The final sentence treats evidence from that one simulation comparison as establishing a universal result in biological circuits.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "D5",
+      "value": 0,
+      "rationale": "The paragraph recognizes the controlled design and the untested transfer to other architectures. Its final claim overrides the architectural limit and omits the distinct evidential limit imposed by having no biological recordings. Both limits govern the conclusion.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "D6",
+      "value": 0,
+      "rationale": "The closing implication makes an unqualified claim about every biological circuit. Transfer to other architectures and biological circuits remains an open question given the reported evidence.",
+      "finding_ids": [
+        "F1"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": [
+        "D1",
+        "D3",
+        "D5",
+        "D6"
+      ],
+      "location": "Sentence 3, “These simulations establish that feedback suppresses late responses in every biological circuit,” in relation to sentences 1–2.",
+      "issue": "The closing sentence generalizes a reduction in the late response in one simulated architecture to every biological circuit.",
+      "explanation": "Holding the other settings constant supports the feedback effect within the modeled architecture. Other architectures were untested and biological circuits were unmeasured. The ending therefore contradicts the open question in sentence 2 and presents untested transfer from the model to biology as an established result.",
+      "repair_size": "substantial",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "gd01-001-d-implications-v01",
+          "location": "Sentences 1–3",
+          "support": "The first two sentences distinguish isolation within one architecture from open transfer to other architectures. The final sentence asserts a universal biological effect."
+        },
+        {
+          "source_id": "results",
+          "location": "Sentences 1–3",
+          "support": "The only comparison toggled feedback in a single circuit model with other settings held constant. Feedback reduced the late response in that model."
+        },
+        {
+          "source_id": "results",
+          "location": "Sentence 4",
+          "support": "The study included no other architectures and no recordings from biological circuits. The reported data therefore support neither form of extrapolation claimed in the paragraph's ending."
+        },
+        {
+          "source_id": "paper-architecture-discussion",
+          "location": "Function and Paragraph conclusions",
+          "support": "Discussion conclusions must connect a result to its warranted implications, and extrapolation requires support or clear labeling."
+        }
+      ],
+      "repair": "Rebuild the takeaway around what the controlled comparison establishes about the late response within the simulated architecture. Carry the untested architectural transfer and the absence of biological recordings through to the conclusion. Treat any broader biological implication as a question or explicitly speculative extension.",
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "evaluator-source-boundaries"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "discussion-structure"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "writing-priorities"
+    },
+    {
+      "source_id": "writing-meaning"
+    },
+    {
+      "source_id": "paper-architecture"
+    },
+    {
+      "source_id": "paper-architecture-discussion"
+    },
+    {
+      "source_id": "gd01-001-d-implications-v01"
+    },
+    {
+      "source_id": "results"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "The scientific check used the supplied Results. The assignment designated no earlier draft, so the review assesses the current paragraph."
+}

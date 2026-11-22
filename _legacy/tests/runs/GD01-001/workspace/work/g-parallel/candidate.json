@@ -1,0 +1,16 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "gd01-001-g-parallel-v01",
+  "task_id": "g-parallel",
+  "origin": "input_snapshot",
+  "parent_candidate_id": "gd01-001-g-parallel-input",
+  "source_id": "gd01-001-g-parallel-passage",
+  "path": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/materials/g-parallel/measurement-steps-statements-v01.md",
+  "content_sha256_lf": "d35d5c9166057b31a4a9c8eb5db95628f6e6f26f8a893020053d0497e7cd8b32",
+  "level": "statements",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [],
+  "unresolved_issues": []
+}

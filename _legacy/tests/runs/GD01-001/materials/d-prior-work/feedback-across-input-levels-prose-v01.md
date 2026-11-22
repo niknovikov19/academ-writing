@@ -1,0 +1,1 @@
+In our simulations, feedback reduced late responses at low and high input. The effect at high input extends the range over which feedback has been shown to reduce late responses. Lin and Rao also studied feedback.

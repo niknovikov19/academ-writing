@@ -11,6 +11,7 @@ Original file contents are preserved. The six corrected run verdicts have separa
 - Writer and evaluator handoffs and revision tests. [C01-001](tests/runs/C01-001/README.md) · [C02-001](tests/runs/C02-001/README.md) · [C02-002](tests/runs/C02-002/README.md)
 - Evaluator scoring, reading boundaries, and completion messages. [E02-001](tests/runs/E02-001/README.md) · [E02-002](tests/runs/E02-002/README.md)
 - Scientific-meaning scoring examples. [G01-001](tests/runs/G01-001/README.md)
+- Focused General Writing and Discussion scoring and a missing-evidence handoff. [GD01-001](tests/runs/GD01-001/README.md) · [EH01-001](tests/runs/EH01-001/README.md)
 - Discussion Section 4 revision trial. [R01-001](tests/runs/R01-001/README.md)
 
 ## Live evaluation contract trial

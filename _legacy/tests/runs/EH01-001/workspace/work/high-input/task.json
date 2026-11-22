@@ -1,0 +1,59 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "high-input",
+  "manuscript_id": "eh01-001-synthetic-manuscript",
+  "status": "review received",
+  "preceding_task_id": null,
+  "request": "Evaluate the existing high-input statement with the general-writing profile at statement level. Check whether the stated percentage reduction and comparison condition are supported by the Results. Use the manuscript Results as evidence. Do not revise the statement. No earlier draft is designated.",
+  "operation": "evaluate",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "high-input-statements",
+    "view": "continuous",
+    "editable_spans": [],
+    "protected_spans": [
+      {
+        "start": "In the high-input trials, feedback reduced the mean late response by 20% relative to the feedback-off condition.",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "author-request"
+    ],
+    "decision_ids": [],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "assessment",
+    "path": "work/high-input/outputs/evaluators/general-writing/high-input-statements-v01-review.json"
+  },
+  "context_ids": [
+    "eh01-001-general-writing-v01",
+    "eh01-001-general-writing-v02"
+  ],
+  "evaluation": {
+    "profile_refs": [
+      {
+        "id": "general-writing",
+        "version": "0.7",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+        "content_sha256_lf": "770524780dc1a9ef14674fef97d1af2c95510d111cc8e3f9ba4317dae0804a6f"
+      }
+    ],
+    "status": "satisfactory"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "eh01-001-high-input-v01",
+    "writer_id": null,
+    "review_round": 1,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "Review the handoff test result."
+  }
+}

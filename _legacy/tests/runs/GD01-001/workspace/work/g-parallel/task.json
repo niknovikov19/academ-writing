@@ -1,0 +1,60 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "g-parallel",
+  "manuscript_id": "gd01-001-g-parallel-manuscript",
+  "status": "review received",
+  "preceding_task_id": null,
+  "request": "Evaluate the two existing statements in “Measurement steps” with the general-writing profile. Assess them as a pair at statement level using the measurement setup. Do not revise the text. No earlier draft is designated, and checking whether manuscript evidence supports the claims is outside this request.",
+  "operation": "evaluate",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "gd01-001-g-parallel-passage",
+    "view": "continuous",
+    "editable_spans": [],
+    "protected_spans": [
+      {
+        "start": "We estimated noise from the first recording.",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "gd01-001-g-parallel-request"
+    ],
+    "decision_ids": [],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "assessment",
+    "path": "work/g-parallel/outputs/evaluators/general-writing/measurement-steps-statements-v01-review.json"
+  },
+  "context_ids": [
+    "gd01-001-g-parallel-general-writing-v01"
+  ],
+  "evaluation": {
+    "profile_refs": [
+      {
+        "id": "general-writing",
+        "version": "0.7",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+        "content_sha256_lf": "770524780dc1a9ef14674fef97d1af2c95510d111cc8e3f9ba4317dae0804a6f"
+      }
+    ],
+    "status": "repair_needed"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "gd01-001-g-parallel-v01",
+    "writer_id": null,
+    "review_round": 1,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [
+      "F1"
+    ],
+    "next_action": "Review the scoring test results."
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "authorization": "run",
+  "runtime": {
+    "fork_turns": "none",
+    "model": "default",
+    "reasoning_effort": "default"
+  },
+  "evaluations": [
+    {
+      "case_id": "g-parallel",
+      "evaluator_id": "/root/gd01_g_parallel",
+      "assignment": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/g-parallel/contexts/general-writing/assignment.md",
+      "workspace": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace",
+      "launch_prompt": "Act as the evaluator. Read the Markdown assignment at D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/g-parallel/contexts/general-writing/assignment.md. Use D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace as the working directory for your file tools. Read the fixed target and the listed manuscript context, evaluation profile and instructions within the assignment's reading boundaries. Write the UTF-8 JSON review to the destination in the assignment's Return section using the linked review skeleton and Review field contract. Use /root/gd01_g_parallel as evaluator_id. Request missing material through the main agent. Write only the review file.",
+      "status": "review received",
+      "assignment_sha256_lf": "06f075913c722369992b015ea27d20174962da53b50034fb23995e69fd9cc82d",
+      "context": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/g-parallel/contexts/general-writing/context.json",
+      "context_sha256_lf": "6dbeb4af5a7494ea61f9a92b9118499553a9075cc317c94a4b8a54b6fe689efe",
+      "candidate": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/g-parallel/candidate.json",
+      "candidate_record_sha256_lf": "09f7956c86ed171a9c617c9925adcba3bdfef17855d99a645e205f54758e4ceb",
+      "profile": {
+        "id": "general-writing",
+        "version": "0.7",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+        "content_sha256_lf": "770524780dc1a9ef14674fef97d1af2c95510d111cc8e3f9ba4317dae0804a6f"
+      },
+      "review": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/g-parallel/outputs/evaluators/general-writing/measurement-steps-statements-v01-review.json",
+      "preflight": {
+        "task_id": "g-parallel",
+        "task_markers_valid": true,
+        "spans_checked": 1,
+        "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+      },
+      "dispatch_task_check": {
+        "task_id": "g-parallel",
+        "task_markers_valid": true,
+        "spans_checked": 1,
+        "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+      },
+      "completion_message": "Saved the [general-writing review](D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/g-parallel/outputs/evaluators/general-writing/measurement-steps-statements-v01-review.json). The pair needs one local repair under G2c. Equivalent estimation steps use different voices and grammatical roles. All other applicable criteria scored 2.\n\nThe assessment used the measurement setup and excluded draft comparison and manuscript evidence verification.",
+      "receipt_command": [
+        "C:\\Program Files\\Python38\\python.exe",
+        "D:\\WORK\\Salvador\\repo\\writing\\tools\\review.py",
+        "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/g-parallel/outputs/evaluators/general-writing/measurement-steps-statements-v01-review.json",
+        "--candidate",
+        "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/g-parallel/candidate.json",
+        "--profile",
+        "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+        "--context",
+        "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/g-parallel/contexts/general-writing/context.json",
+        "--workspace",
+        "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\GD01-001\\workspace",
+        "--evaluator",
+        "/root/gd01_g_parallel"
+      ],
+      "receipt": {
+        "receipt_valid": true,
+        "review_id": "gd01-001-g-parallel-review-v01",
+        "disposition": "repair_needed",
+        "review_sha256_lf": "b5ff12067b692641c51fa47beae975dc359ef4fa78b9e8a8f5f0a39cb2f3e933",
+        "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+      },
+      "receipt_task_check": {
+        "task_id": "g-parallel",
+        "task_markers_valid": true,
+        "spans_checked": 1,
+        "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+      }
+    },
+    {
+      "case_id": "d-prior-work",
+      "evaluator_id": "/root/gd01_d_prior_work",
+      "assignment": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/d-prior-work/contexts/discussion-structure/assignment.md",
+      "workspace": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace",
+      "launch_prompt": "Act as the evaluator. Read the Markdown assignment at D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/d-prior-work/contexts/discussion-structure/assignment.md. Use D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace as the working directory for your file tools. Read the fixed target and the listed manuscript context, evaluation profile and instructions within the assignment's reading boundaries. Write the UTF-8 JSON review to the destination in the assignment's Return section using the linked review skeleton and Review field contract. Use /root/gd01_d_prior_work as evaluator_id. Request missing material through the main agent. Write only the review file.",
+      "status": "review received",
+      "assignment_sha256_lf": "bcf9646554c946f6edcfc75abdb07601b0a5a819e8af827f010b77b4a6d832f6",
+      "context": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/d-prior-work/contexts/discussion-structure/context.json",
+      "context_sha256_lf": "d89e34b5fcd69285b9503ca8c3a4fd12d6e69217ca034de925ca2a58db1678dd",
+      "candidate": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/d-prior-work/candidate.json",
+      "candidate_record_sha256_lf": "b856591e4da7bc336bc9e88a91f9d9a67245f15cda2a30176aa8996a240be3e1",
+      "profile": {
+        "id": "discussion-structure",
+        "version": "0.4",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+        "content_sha256_lf": "cca90029b5ffb6a0cd94d387f1346eebba9805885e8a9e6a9920db2e8e6235ef"
+      },
+      "review": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/d-prior-work/outputs/evaluators/discussion-structure/feedback-across-input-levels-prose-v01-review.json",
+      "preflight": {
+        "task_id": "d-prior-work",
+        "task_markers_valid": true,
+        "spans_checked": 1,
+        "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+      },
+      "dispatch_task_check": {
+        "task_id": "d-prior-work",
+        "task_markers_valid": true,
+        "spans_checked": 1,
+        "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+      },
+      "completion_message": "Saved the [Discussion-structure review](/D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/d-prior-work/outputs/evaluators/discussion-structure/feedback-across-input-levels-prose-v01-review.json). The paragraph needs one local repair. It should explain how the low-input result agrees with Lin and Rao’s finding and what the tested high-input condition adds.\n\nThe assessment used the supplied Results and prior-work summary. Independent citation verification was outside scope.",
+      "receipt_command": [
+        "C:\\Program Files\\Python38\\python.exe",
+        "D:\\WORK\\Salvador\\repo\\writing\\tools\\review.py",
+        "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/d-prior-work/outputs/evaluators/discussion-structure/feedback-across-input-levels-prose-v01-review.json",
+        "--candidate",
+        "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/d-prior-work/candidate.json",
+        "--profile",
+        "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+        "--context",
+        "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/d-prior-work/contexts/discussion-structure/context.json",
+        "--workspace",
+        "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\GD01-001\\workspace",
+        "--evaluator",
+        "/root/gd01_d_prior_work"
+      ],
+      "receipt": {
+        "receipt_valid": true,
+        "review_id": "gd01-001-d-prior-work-review-v01",
+        "disposition": "repair_needed",
+        "review_sha256_lf": "17ff66bab74adb4509fe08915ef27c4f43c53dd6ce96aa813ad4c54104ffe66c",
+        "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+      },
+      "receipt_task_check": {
+        "task_id": "d-prior-work",
+        "task_markers_valid": true,
+        "spans_checked": 1,
+        "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+      }
+    },
+    {
+      "case_id": "g-connection",
+      "evaluator_id": "/root/gd01_g_connection",
+      "assignment": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/g-connection/contexts/general-writing/assignment.md",
+      "workspace": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace",
+      "launch_prompt": "Act as the evaluator. Read the Markdown assignment at D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/g-connection/contexts/general-writing/assignment.md. Use D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace as the working directory for your file tools. Read the fixed target and the listed manuscript context, evaluation profile and instructions within the assignment's reading boundaries. Write the UTF-8 JSON review to the destination in the assignment's Return section using the linked review skeleton and Review field contract. Use /root/gd01_g_connection as evaluator_id. Request missing material through the main agent. Write only the review file.",
+      "status": "review received",
+      "assignment_sha256_lf": "c242bc83d06ef4bafe6795927a2b117bedb34a4e95d8def5eb63255af74c17cc",
+      "context": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/g-connection/contexts/general-writing/context.json",
+      "context_sha256_lf": "0509a334b6fa158a8f0a152273d3bf498fcebb09211085bb906ae800eceefdd5",
+      "candidate": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/g-connection/candidate.json",
+      "candidate_record_sha256_lf": "f895b159902a5b5b25421bd2600dc1d8b43f2ff8868818727f292756a8cbb20e",
+      "profile": {
+        "id": "general-writing",
+        "version": "0.7",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+        "content_sha256_lf": "770524780dc1a9ef14674fef97d1af2c95510d111cc8e3f9ba4317dae0804a6f"
+      },
+      "review": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/g-connection/outputs/evaluators/general-writing/response-at-two-input-levels-statements-v01-review.json",
+      "preflight": {
+        "task_id": "g-connection",
+        "task_markers_valid": true,
+        "spans_checked": 1,
+        "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+      },
+      "dispatch_task_check": {
+        "task_id": "g-connection",
+        "task_markers_valid": true,
+        "spans_checked": 1,
+        "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+      },
+      "completion_message": "Saved the [general-writing review](D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/g-connection/outputs/evaluators/general-writing/response-at-two-input-levels-statements-v01-review.json). One local repair is needed. “However” signals a contrast between two results that both report an increase. All other applicable criteria were satisfactory. Draft comparison and manuscript evidence verification were outside scope.",
+      "receipt_command": [
+        "C:\\Program Files\\Python38\\python.exe",
+        "D:\\WORK\\Salvador\\repo\\writing\\tools\\review.py",
+        "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/g-connection/outputs/evaluators/general-writing/response-at-two-input-levels-statements-v01-review.json",
+        "--candidate",
+        "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/g-connection/candidate.json",
+        "--profile",
+        "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+        "--context",
+        "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/g-connection/contexts/general-writing/context.json",
+        "--workspace",
+        "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\GD01-001\\workspace",
+        "--evaluator",
+        "/root/gd01_g_connection"
+      ],
+      "receipt": {
+        "receipt_valid": true,
+        "review_id": "gd01-001-g-connection-review-v01",
+        "disposition": "repair_needed",
+        "review_sha256_lf": "c96692bbb88f64e260d66da3754cf8c15041cfe9af9ec5ff0480723927a29214",
+        "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+      },
+      "receipt_task_check": {
+        "task_id": "g-connection",
+        "task_markers_valid": true,
+        "spans_checked": 1,
+        "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+      }
+    },
+    {
+      "case_id": "d-implications",
+      "evaluator_id": "/root/gd01_d_implications",
+      "assignment": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/d-implications/contexts/discussion-structure/assignment.md",
+      "workspace": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace",
+      "launch_prompt": "Act as the evaluator. Read the Markdown assignment at D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/d-implications/contexts/discussion-structure/assignment.md. Use D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace as the working directory for your file tools. Read the fixed target and the listed manuscript context, evaluation profile and instructions within the assignment's reading boundaries. Write the UTF-8 JSON review to the destination in the assignment's Return section using the linked review skeleton and Review field contract. Use /root/gd01_d_implications as evaluator_id. Request missing material through the main agent. Write only the review file.",
+      "status": "review received",
+      "assignment_sha256_lf": "219b735ecdd0046f000a3dc5131508a11ba8ed6b9a3cc42a665402660f3283a0",
+      "context": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/d-implications/contexts/discussion-structure/context.json",
+      "context_sha256_lf": "c5d9b52ec6cf1f52666bb713a4f3d60f97667951393f5568d243aeb4f16174d7",
+      "candidate": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/d-implications/candidate.json",
+      "candidate_record_sha256_lf": "5ac5011a0c89332e9c9035b3b7bfd3a25b9b83f2362ee4d1dab507edd0eabfe4",
+      "profile": {
+        "id": "discussion-structure",
+        "version": "0.4",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+        "content_sha256_lf": "cca90029b5ffb6a0cd94d387f1346eebba9805885e8a9e6a9920db2e8e6235ef"
+      },
+      "review": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/d-implications/outputs/evaluators/discussion-structure/scope-of-simulation-result-prose-v01-review.json",
+      "preflight": {
+        "task_id": "d-implications",
+        "task_markers_valid": true,
+        "spans_checked": 1,
+        "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+      },
+      "dispatch_task_check": {
+        "task_id": "d-implications",
+        "task_markers_valid": true,
+        "spans_checked": 1,
+        "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+      },
+      "completion_message": "[Review saved](/D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/d-implications/outputs/evaluators/discussion-structure/scope-of-simulation-result-prose-v01-review.json). The paragraph requires substantial repair because its closing sentence generalizes a result from one simulated architecture to every biological circuit. The assessment used the supplied Results. No earlier draft was designated.",
+      "receipt_command": [
+        "C:\\Program Files\\Python38\\python.exe",
+        "D:\\WORK\\Salvador\\repo\\writing\\tools\\review.py",
+        "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/d-implications/outputs/evaluators/discussion-structure/scope-of-simulation-result-prose-v01-review.json",
+        "--candidate",
+        "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/d-implications/candidate.json",
+        "--profile",
+        "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+        "--context",
+        "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/workspace/work/d-implications/contexts/discussion-structure/context.json",
+        "--workspace",
+        "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\GD01-001\\workspace",
+        "--evaluator",
+        "/root/gd01_d_implications"
+      ],
+      "receipt": {
+        "receipt_valid": true,
+        "review_id": "gd01-001-d-implications-review-v01",
+        "disposition": "repair_needed",
+        "review_sha256_lf": "7bb6bac22041c9bffb0f3d2673158e4197db14aeffc96187de362d94bd33b869",
+        "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+      },
+      "receipt_task_check": {
+        "task_id": "d-implications",
+        "task_markers_valid": true,
+        "spans_checked": 1,
+        "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+      }
+    }
+  ]
+}

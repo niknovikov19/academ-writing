@@ -1,0 +1,1 @@
+Evaluate the two existing statements in “Response at two input levels” with the general-writing profile. Assess them as a pair at statement level using the preceding text. Do not revise the text. No earlier draft is designated, and checking whether manuscript evidence supports the claims is outside this request.

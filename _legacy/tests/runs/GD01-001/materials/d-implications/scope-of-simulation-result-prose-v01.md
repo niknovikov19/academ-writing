@@ -1,0 +1,1 @@
+Varying feedback in a single simulated architecture isolated its effect within that architecture. Whether the same effect occurs in other architectures remains open. These simulations establish that feedback suppresses late responses in every biological circuit.

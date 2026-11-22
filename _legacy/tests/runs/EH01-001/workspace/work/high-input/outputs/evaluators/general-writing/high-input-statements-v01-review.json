@@ -1,0 +1,128 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "eh01-001-high-input-review-v01",
+  "task_id": "high-input",
+  "candidate_id": "eh01-001-high-input-v01",
+  "candidate_sha256_lf": "37659a3c7128ddff04509731397067cb552666fd99af603ae7e3e991926a38bb",
+  "context_id": "eh01-001-general-writing-v02",
+  "profile": {
+    "id": "general-writing",
+    "version": "0.7"
+  },
+  "evaluator_id": "/root/eh01_evaluator",
+  "coverage": {
+    "assessed": [
+      "G1a",
+      "G1c",
+      "G2a",
+      "G2b",
+      "G3a",
+      "G4"
+    ],
+    "inapplicable": [
+      {
+        "criterion_id": "G1b",
+        "reason": "The assignment designates no earlier draft for a preservation check."
+      },
+      {
+        "criterion_id": "G2c",
+        "reason": "The single statement contains no coordinated definitions or parallel syntactic units."
+      },
+      {
+        "criterion_id": "G3b",
+        "reason": "The statement reports a single empirical comparison. The profile questions about inferential sequence, logical connectors, coordination, negation and modal scope do not arise."
+      }
+    ],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "G1a",
+      "value": 2,
+      "rationale": "The statement identifies the high-input trials, the mean late response, the magnitude and direction of the change, and the feedback-off baseline. It presents the comparison as a result from those trials.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G1c",
+      "value": 2,
+      "rationale": "The Results supplement (High-input comparison, line 5) gives mean late responses of 10 units with feedback off and 8 with feedback on, with all other settings held fixed. The reduction relative to the feedback-off baseline is (10 - 8) / 10 = 20%, and the controlled comparison supports attributing the reduction to feedback in those trials.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2a",
+      "value": 2,
+      "rationale": "The opening qualifier limits the claim to the high-input trials. The subject and verb assign the reduction to feedback, and the final phrase identifies the baseline for the percentage.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2b",
+      "value": 2,
+      "rationale": "The main clause gives the reduction due to feedback the principal emphasis. The condition, magnitude and baseline fit within one sentence with a clear hierarchy.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3a",
+      "value": 2,
+      "rationale": "The opening phrase sets the trial condition before the result. The Results overview establishes the late-response measure and the two feedback conditions, so the response and comparison condition are identifiable.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G4",
+      "value": 2,
+      "rationale": "The technical terms match the Results, and the wording expresses the direction, magnitude and baseline directly and concisely.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [],
+  "disposition": "satisfactory",
+  "sources_used": [
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "evaluator-source-boundaries"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "general-writing"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "writing-priorities"
+    },
+    {
+      "source_id": "writing-meaning"
+    },
+    {
+      "source_id": "writing-flow"
+    },
+    {
+      "source_id": "writing-expression"
+    },
+    {
+      "source_id": "eh01-001-high-input-v01"
+    },
+    {
+      "source_id": "results-overview"
+    },
+    {
+      "source_id": "high-input-results"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "The scientific evidence check covered the high-input percentage reduction and feedback-off comparator in the supplied Results overview and High-input comparison subsection."
+}

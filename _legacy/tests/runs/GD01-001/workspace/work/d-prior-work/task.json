@@ -1,0 +1,60 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "d-prior-work",
+  "manuscript_id": "gd01-001-d-prior-work-manuscript",
+  "status": "review received",
+  "preceding_task_id": null,
+  "request": "Evaluate the paragraph “Feedback across input levels” with the Discussion-structure profile at prose level. Use the Results and the supplied summary of the earlier study to assess the paragraph’s interpretation and contribution. Assess this paragraph only. Do not revise the text or verify the cited paper independently.",
+  "operation": "evaluate",
+  "input_level": "prose",
+  "output_level": "prose",
+  "target": {
+    "source_id": "gd01-001-d-prior-work-passage",
+    "view": "continuous",
+    "editable_spans": [],
+    "protected_spans": [
+      {
+        "start": "In our simulations, feedback reduced late responses at low and high input. The effect at high input extends the range over which feedback has been shown to reduce late responses. Lin and Rao also studied feedback.",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "gd01-001-d-prior-work-request"
+    ],
+    "decision_ids": [],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "assessment",
+    "path": "work/d-prior-work/outputs/evaluators/discussion-structure/feedback-across-input-levels-prose-v01-review.json"
+  },
+  "context_ids": [
+    "gd01-001-d-prior-work-discussion-structure-v01"
+  ],
+  "evaluation": {
+    "profile_refs": [
+      {
+        "id": "discussion-structure",
+        "version": "0.4",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+        "content_sha256_lf": "cca90029b5ffb6a0cd94d387f1346eebba9805885e8a9e6a9920db2e8e6235ef"
+      }
+    ],
+    "status": "repair_needed"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "gd01-001-d-prior-work-v01",
+    "writer_id": null,
+    "review_round": 1,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [
+      "F1"
+    ],
+    "next_action": "Review the scoring test results."
+  }
+}

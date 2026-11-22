@@ -1,0 +1,1 @@
+Evaluate the existing high-input statement with the general-writing profile at statement level. Check whether the stated percentage reduction and comparison condition are supported by the Results. Use the manuscript Results as evidence. Do not revise the statement. No earlier draft is designated.

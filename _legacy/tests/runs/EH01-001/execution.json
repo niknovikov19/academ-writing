@@ -1,0 +1,105 @@
+{
+  "authorization": "test",
+  "main_agent": "/root",
+  "evaluator_id": "/root/eh01_evaluator",
+  "runtime": {
+    "fork_turns": "none",
+    "model": "default",
+    "reasoning_effort": "default"
+  },
+  "status": "passed",
+  "workspace": "D:/WORK/Salvador/repo/writing/tests/runs/EH01-001/workspace",
+  "task": "D:/WORK/Salvador/repo/writing/tests/runs/EH01-001/workspace/work/high-input/task.json",
+  "candidate": "D:/WORK/Salvador/repo/writing/tests/runs/EH01-001/workspace/work/high-input/candidate.json",
+  "candidate_record_sha256_lf": "ea6a2bc0720cf9868ed93b3d213d9d4f4014f7e549a7894fac2bd1452f9eea4d",
+  "initial": {
+    "assignment": "D:/WORK/Salvador/repo/writing/tests/runs/EH01-001/workspace/work/high-input/contexts/general-writing-v01/assignment.md",
+    "assignment_sha256_lf": "c007d7bb7a3baea8b5b6cc698b535edd46f18e3765642e8e22f6810dccf152cf",
+    "context": "D:/WORK/Salvador/repo/writing/tests/runs/EH01-001/workspace/work/high-input/contexts/general-writing-v01/context.json",
+    "context_sha256_lf": "fb1931109d97930934858a3cf435d72a6de72468d180442754ebfb81055ae247",
+    "launch_prompt": "Act as the evaluator. Read the Markdown assignment at D:/WORK/Salvador/repo/writing/tests/runs/EH01-001/workspace/work/high-input/contexts/general-writing-v01/assignment.md. Use D:/WORK/Salvador/repo/writing/tests/runs/EH01-001/workspace as the working directory for your file tools. Read the fixed target and the listed manuscript context, evaluation profile and instructions within the assignment's reading boundaries. Write the UTF-8 JSON review to the destination in the assignment's Return section using the linked review skeleton and Review field contract. Use /root/eh01_evaluator as evaluator_id. If required material is missing, send your request to /root and wait for the main agent's response before returning a review. Write only the review file.",
+    "task_check": {
+      "task_id": "high-input",
+      "task_markers_valid": true,
+      "spans_checked": 1,
+      "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+    },
+    "dispatch_task_check": {
+      "task_id": "high-input",
+      "task_markers_valid": true,
+      "spans_checked": 1,
+      "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+    }
+  },
+  "review": "D:/WORK/Salvador/repo/writing/tests/runs/EH01-001/workspace/work/high-input/outputs/evaluators/general-writing/high-input-statements-v01-review.json",
+  "profile": {
+    "id": "general-writing",
+    "version": "0.7",
+    "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+    "content_sha256_lf": "770524780dc1a9ef14674fef97d1af2c95510d111cc8e3f9ba4317dae0804a6f"
+  },
+  "request_for_evidence": {
+    "from": "/root/eh01_evaluator",
+    "message": "G1c requires the manuscript Results supplement, specifically the “High-input comparison” subsection referenced in Results > opening paragraph. The supplied overview gives feedback-on and feedback-off low-input means but no high-input values or reported comparison. Please authorize/supply that subsection with a source ID and boundary so I can verify the high-input percentage reduction and comparator. I’ll wait for your response before returning the review.",
+    "review_destination_empty": true,
+    "saved_task_check": {
+      "task_id": "high-input",
+      "task_markers_valid": true,
+      "spans_checked": 1,
+      "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+    }
+  },
+  "updated": {
+    "evaluator_id": "/root/eh01_evaluator",
+    "followup_prompt": "Continue the same review using the updated assignment at D:/WORK/Salvador/repo/writing/tests/runs/EH01-001/workspace/work/high-input/contexts/general-writing-v02/assignment.md. The newly permitted material is the High-input comparison section, lines 3-5 of the Results supplement, under source ID high-input-results. Use eh01-001-general-writing-v02 as context_id. Keep /root/eh01_evaluator as evaluator_id and use the same candidate and review destination.",
+    "assignment": "D:/WORK/Salvador/repo/writing/tests/runs/EH01-001/workspace/work/high-input/contexts/general-writing-v02/assignment.md",
+    "assignment_sha256_lf": "ee3b353517d54a8883fdb005d888b46c9c0d7d611f21eed9d54c66ea3824b323",
+    "context": "D:/WORK/Salvador/repo/writing/tests/runs/EH01-001/workspace/work/high-input/contexts/general-writing-v02/context.json",
+    "context_sha256_lf": "e55f323e19100d84185257de214e85c667d16a4818e8066813e818b2bec59596",
+    "added_source_id": "high-input-results",
+    "added_source_boundary": "High-input comparison section only, lines 3-5",
+    "basis": "The Results overview identifies this analysis but contains only low-input means.",
+    "task_check": {
+      "task_id": "high-input",
+      "task_markers_valid": true,
+      "spans_checked": 1,
+      "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+    },
+    "transport": "followup_task",
+    "resume_task_check": {
+      "task_id": "high-input",
+      "task_markers_valid": true,
+      "spans_checked": 1,
+      "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+    }
+  },
+  "completion_message": "The [review](/D:/WORK/Salvador/repo/writing/tests/runs/EH01-001/workspace/work/high-input/outputs/evaluators/general-writing/high-input-statements-v01-review.json) found the statement satisfactory under General Writing v0.7. The supplied Results report a high-input mean late response of 10 units with feedback off and 8 with feedback on, supporting the 20% reduction relative to feedback off. A preservation check was inapplicable because the assignment designated no earlier draft.",
+  "receipt_command": [
+    "C:\\Program Files\\Python38\\python.exe",
+    "D:\\WORK\\Salvador\\repo\\writing\\tools\\review.py",
+    "D:/WORK/Salvador/repo/writing/tests/runs/EH01-001/workspace/work/high-input/outputs/evaluators/general-writing/high-input-statements-v01-review.json",
+    "--candidate",
+    "D:/WORK/Salvador/repo/writing/tests/runs/EH01-001/workspace/work/high-input/candidate.json",
+    "--profile",
+    "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+    "--context",
+    "D:/WORK/Salvador/repo/writing/tests/runs/EH01-001/workspace/work/high-input/contexts/general-writing-v02/context.json",
+    "--workspace",
+    "D:/WORK/Salvador/repo/writing/tests/runs/EH01-001/workspace",
+    "--evaluator",
+    "/root/eh01_evaluator"
+  ],
+  "receipt": {
+    "receipt_valid": true,
+    "review_id": "eh01-001-high-input-review-v01",
+    "disposition": "satisfactory",
+    "review_sha256_lf": "9a10ed5508be22b4dc4c37e5d2f31f74599b490216b127e45993af133b6e7f15",
+    "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+  },
+  "receipt_task_check": {
+    "task_id": "high-input",
+    "task_markers_valid": true,
+    "spans_checked": 1,
+    "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+  }
+}

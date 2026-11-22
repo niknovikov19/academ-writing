@@ -1,0 +1,16 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "gd01-001-d-prior-work-input",
+  "task_id": "d-prior-work",
+  "origin": "input_snapshot",
+  "parent_candidate_id": null,
+  "source_id": "gd01-001-d-prior-work-passage",
+  "path": "work/d-prior-work/input/feedback-across-input-levels-prose-v01.md",
+  "content_sha256_lf": "58120280d4d1ae12f14fdfad7dd85997d34d0d41ad7fedc3a51b10668ab8cf84",
+  "level": "prose",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [],
+  "unresolved_issues": []
+}

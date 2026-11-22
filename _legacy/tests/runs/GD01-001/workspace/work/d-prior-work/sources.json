@@ -1,0 +1,132 @@
+{
+  "sources": [
+    {
+      "id": "gd01-001-d-prior-work-request",
+      "path": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/requests/d-prior-work.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/requests/d-prior-work.md",
+      "content_sha256_lf": "768694e3d5fff539cfdf51802d15cf81b6de7ba1dbb2781f1390b8b5bf731e2e",
+      "role": "request",
+      "authority_limit": "Defines assessment scope and authorizes no edits."
+    },
+    {
+      "id": "gd01-001-d-prior-work-passage",
+      "path": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/materials/d-prior-work/feedback-across-input-levels-prose-v01.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/materials/d-prior-work/feedback-across-input-levels-prose-v01.md",
+      "content_sha256_lf": "58120280d4d1ae12f14fdfad7dd85997d34d0d41ad7fedc3a51b10668ab8cf84",
+      "role": "manuscript",
+      "authority_limit": "Fixed passage to assess."
+    },
+    {
+      "id": "results",
+      "path": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/materials/d-prior-work/results.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/materials/d-prior-work/results.md",
+      "content_sha256_lf": "9f094482d74f76fc9e049ca64f0f75329f1000608f0ab3f9a4d6058c6f82c731",
+      "role": "manuscript_context",
+      "authority_limit": "Evidence for the current finding"
+    },
+    {
+      "id": "prior-work-summary",
+      "path": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/materials/d-prior-work/prior-work-summary.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/materials/d-prior-work/prior-work-summary.md",
+      "content_sha256_lf": "c9d719af23d24e12e1fd823c826619221ed04fa6d005afce10d375314cb6ee3b",
+      "role": "manuscript_context",
+      "authority_limit": "Evidence for the comparison to prior work"
+    },
+    {
+      "id": "evaluator-procedure",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/evaluator.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/instructions/workflow/evaluator.md",
+      "content_sha256_lf": "44aad6e388fe2fde9b0fdc731a606d58039cb544b07bd8cc6779d3b3f7cc70ad",
+      "role": "guidance",
+      "authority_limit": "whole file"
+    },
+    {
+      "id": "development-levels",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/development-levels.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/instructions/workflow/development-levels.md",
+      "content_sha256_lf": "da6616d7cb74e3832c7729b1d6d2d14ab46e27f7b455c83253ea348880db3cde",
+      "role": "guidance",
+      "authority_limit": "whole file"
+    },
+    {
+      "id": "assignment-boundary",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/assignment-boundary.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/instructions/workflow/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "role": "guidance",
+      "authority_limit": "whole file"
+    },
+    {
+      "id": "evaluator-source-boundaries",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/evaluator-sources.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/instructions/workflow/evaluator-sources.md",
+      "content_sha256_lf": "be86c6ad77cce2b6dc3a69235010f952ce574ec66a43ea830b2f67895cb3e770",
+      "role": "guidance",
+      "authority_limit": "whole file"
+    },
+    {
+      "id": "review-skeleton",
+      "path": "D:/WORK/Salvador/repo/writing/templates/review.json",
+      "origin_path": "D:/WORK/Salvador/repo/writing/templates/review.json",
+      "content_sha256_lf": "2a3c5f62bb0171a2de5919fa55bfea0e599012812f396c66e104b3919fde9032",
+      "role": "guidance",
+      "authority_limit": "whole file"
+    },
+    {
+      "id": "review-contract",
+      "path": "D:/WORK/Salvador/repo/writing/templates/README.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/templates/README.md",
+      "content_sha256_lf": "8aa2d0ebef741f618fc001555e7ad547a3854403bef05a16c95e06c2c1ea19e5",
+      "role": "guidance",
+      "authority_limit": "Review section, from ## Review through the end of the file"
+    },
+    {
+      "id": "discussion-structure",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+      "origin_path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+      "content_sha256_lf": "cca90029b5ffb6a0cd94d387f1346eebba9805885e8a9e6a9920db2e8e6235ef",
+      "role": "guidance",
+      "authority_limit": "whole file"
+    },
+    {
+      "id": "writing-review-scoring",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/scoring.json",
+      "origin_path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/scoring.json",
+      "content_sha256_lf": "e5a3d47fc05458065839997921914ba0d6a6ef1bdd50441d87ab085211635c70",
+      "role": "guidance",
+      "authority_limit": "whole file"
+    },
+    {
+      "id": "writing-priorities",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/priorities.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/instructions/writing/priorities.md",
+      "content_sha256_lf": "24dbe6103617e0a05522ae61f52ac9647beb12f7e0a4ba8e25c351bc439649eb",
+      "role": "guidance",
+      "authority_limit": "whole file"
+    },
+    {
+      "id": "writing-meaning",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/meaning.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/instructions/writing/meaning.md",
+      "content_sha256_lf": "2530c9a66c95fe502974b7084e2a9786222e449cd59c50ac86991467cdd8897c",
+      "role": "guidance",
+      "authority_limit": "whole file"
+    },
+    {
+      "id": "paper-architecture",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/paper-architecture.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/instructions/writing/paper-architecture.md",
+      "content_sha256_lf": "64ca42249cb863b7b3db6a171fa9f44e2f0a6ca50afb550daaa6f9028598fb15",
+      "role": "guidance",
+      "authority_limit": "whole file"
+    },
+    {
+      "id": "paper-architecture-discussion",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/paper-architecture-discussion.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/instructions/writing/paper-architecture-discussion.md",
+      "content_sha256_lf": "3c2d6ad08b15b8fd78bdf604cc8c6ac95ee5479c00b17041983599dfafef047b",
+      "role": "guidance",
+      "authority_limit": "whole file"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "gd01-001-g-connection-v01",
+  "task_id": "g-connection",
+  "origin": "input_snapshot",
+  "parent_candidate_id": "gd01-001-g-connection-input",
+  "source_id": "gd01-001-g-connection-passage",
+  "path": "D:/WORK/Salvador/repo/writing/tests/runs/GD01-001/materials/g-connection/response-at-two-input-levels-statements-v01.md",
+  "content_sha256_lf": "68b7589115b50b4e3344e6667d89d47a95c1400becb03655c76940f9b9d9ada4",
+  "level": "statements",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [],
+  "unresolved_issues": []
+}

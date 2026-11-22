@@ -1,0 +1,60 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "d-implications",
+  "manuscript_id": "gd01-001-d-implications-manuscript",
+  "status": "review received",
+  "preceding_task_id": null,
+  "request": "Evaluate the paragraph “Scope of the simulation result” with the Discussion-structure profile at prose level. Use the supplied Results to assess what the paragraph concludes about the scope of the result and its broader implications. Assess this paragraph only. Do not revise the text.",
+  "operation": "evaluate",
+  "input_level": "prose",
+  "output_level": "prose",
+  "target": {
+    "source_id": "gd01-001-d-implications-passage",
+    "view": "continuous",
+    "editable_spans": [],
+    "protected_spans": [
+      {
+        "start": "Varying feedback in a single simulated architecture isolated its effect within that architecture. Whether the same effect occurs in other architectures remains open. These simulations establish that feedback suppresses late responses in every biological circuit.",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "gd01-001-d-implications-request"
+    ],
+    "decision_ids": [],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "assessment",
+    "path": "work/d-implications/outputs/evaluators/discussion-structure/scope-of-simulation-result-prose-v01-review.json"
+  },
+  "context_ids": [
+    "gd01-001-d-implications-discussion-structure-v01"
+  ],
+  "evaluation": {
+    "profile_refs": [
+      {
+        "id": "discussion-structure",
+        "version": "0.4",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+        "content_sha256_lf": "cca90029b5ffb6a0cd94d387f1346eebba9805885e8a9e6a9920db2e8e6235ef"
+      }
+    ],
+    "status": "repair_needed"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "gd01-001-d-implications-v01",
+    "writer_id": null,
+    "review_round": 1,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [
+      "F1"
+    ],
+    "next_action": "Review the scoring test results."
+  }
+}

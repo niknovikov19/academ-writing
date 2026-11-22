@@ -1,0 +1,16 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "eh01-001-high-input-input",
+  "task_id": "high-input",
+  "origin": "input_snapshot",
+  "parent_candidate_id": null,
+  "source_id": "high-input-statements",
+  "path": "work/high-input/input/high-input-statements-v01.md",
+  "content_sha256_lf": "37659a3c7128ddff04509731397067cb552666fd99af603ae7e3e991926a38bb",
+  "level": "statements",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [],
+  "unresolved_issues": []
+}

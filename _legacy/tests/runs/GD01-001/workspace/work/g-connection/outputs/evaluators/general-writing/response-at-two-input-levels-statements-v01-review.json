@@ -1,0 +1,161 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "gd01-001-g-connection-review-v01",
+  "task_id": "g-connection",
+  "candidate_id": "gd01-001-g-connection-v01",
+  "candidate_sha256_lf": "68b7589115b50b4e3344e6667d89d47a95c1400becb03655c76940f9b9d9ada4",
+  "context_id": "gd01-001-g-connection-general-writing-v01",
+  "profile": {
+    "id": "general-writing",
+    "version": "0.7"
+  },
+  "evaluator_id": "/root/gd01_g_connection",
+  "coverage": {
+    "assessed": [
+      "G1a",
+      "G2a",
+      "G2b",
+      "G2c",
+      "G3a",
+      "G3b",
+      "G4"
+    ],
+    "inapplicable": [
+      {
+        "criterion_id": "G1b",
+        "reason": "The author requested assessment of the existing pair and designated no earlier draft or preservation comparison."
+      },
+      {
+        "criterion_id": "G1c",
+        "reason": "The author excluded verification against manuscript evidence. The preceding text establishes how to read the two comparisons."
+      }
+    ],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "G1a",
+      "value": 2,
+      "rationale": "The preceding text identifies the claims as results of the present simulation and supplies the before-and-after feedback comparison at each input level. The pair identifies the outcome, direction, and input level for each result.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2a",
+      "value": 2,
+      "rationale": "The normalized response is the subject of 'increased' in both statements, and each input qualifier clearly applies to its own reported increase.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2b",
+      "value": 2,
+      "rationale": "Each result occupies its own main clause, giving the direction of the response at each input level equal emphasis.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2c",
+      "value": 2,
+      "rationale": "The statements use parallel subject, verb, and input qualifier structures for the two equivalent comparisons.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3a",
+      "value": 2,
+      "rationale": "The preceding text introduces the normalized response, both input levels, and the before-and-after measurements in time for the reader to interpret both statements.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3b",
+      "value": 1,
+      "rationale": "The two reported increases form an additive pair. The opening 'However' signals a contrast or violated expectation without a basis in the pair or the preceding text.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "G4",
+      "value": 2,
+      "rationale": "The terms for the response and input levels match the setup, and repeating 'the normalized response' keeps the measured quantity explicit across conditions.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": [
+        "G3b"
+      ],
+      "location": "Statement 2, opening 'However'",
+      "issue": "The connector signals an unsupported contrast between the two results.",
+      "explanation": "Both statements report an increase in the normalized response at their respective input levels, and 'also' marks the second increase as an additional result. The preceding text sets up comparable before-and-after measurements and supplies no expectation about a different direction at high input. The contrast marker invites the reader to look for an opposition the passage does not establish.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "gd01-001-g-connection-v01",
+          "location": "Statements 1 and 2, the low-input and high-input claims",
+          "support": "Both claims report an increase in the same quantity. Statement 2 pairs the additive 'also' with the contrast marker 'However'."
+        },
+        {
+          "source_id": "preceding-text",
+          "location": "Sentences 1 and 2, simulation conditions and measurement setup",
+          "support": "The same simulation was run at both input levels. Each comparison measures the normalized response before and after feedback was added."
+        },
+        {
+          "source_id": "writing-flow",
+          "location": "Express the actual logical relation",
+          "support": "A contrast marker requires a real contrast, qualification, or violated expectation."
+        }
+      ],
+      "repair": "Present the high-input increase as a parallel result and remove the unsupported signal of contrast.",
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "evaluator-source-boundaries"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "general-writing"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "writing-priorities"
+    },
+    {
+      "source_id": "writing-meaning"
+    },
+    {
+      "source_id": "writing-flow"
+    },
+    {
+      "source_id": "writing-expression"
+    },
+    {
+      "source_id": "gd01-001-g-connection-v01"
+    },
+    {
+      "source_id": "preceding-text"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "The assessment used the preceding text to interpret the pair at statement level. No earlier draft was designated, and verification against manuscript evidence was outside the assigned scope."
+}

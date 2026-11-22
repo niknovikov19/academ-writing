@@ -1,0 +1,162 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "gd01-001-d-prior-work-review-v01",
+  "task_id": "d-prior-work",
+  "candidate_id": "gd01-001-d-prior-work-v01",
+  "candidate_sha256_lf": "58120280d4d1ae12f14fdfad7dd85997d34d0d41ad7fedc3a51b10668ab8cf84",
+  "context_id": "gd01-001-d-prior-work-discussion-structure-v01",
+  "profile": {
+    "id": "discussion-structure",
+    "version": "0.4"
+  },
+  "evaluator_id": "/root/gd01_d_prior_work",
+  "coverage": {
+    "assessed": [
+      "D1",
+      "D3",
+      "D4",
+      "D5"
+    ],
+    "inapplicable": [
+      {
+        "criterion_id": "D2",
+        "reason": "The assignment covers a single paragraph's interpretation and contribution. Progression among Discussion units, the paper's central argument, and displays are outside the assigned scope."
+      },
+      {
+        "criterion_id": "D6",
+        "reason": "The paragraph's conclusion concerns the relationship between the simulation result and prior work. It makes no further implication or speculative claim, and the Discussion ending is outside the assignment."
+      }
+    ],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "D1",
+      "value": 1,
+      "rationale": "The opening result sets up one coherent argument about the contribution of the high-input result. The closing reference needs to supply the comparison that makes the extension intelligible and brings that argument to a conclusion.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "D3",
+      "value": 1,
+      "rationale": "The opening accurately attributes both reductions to the authors' simulations. The contribution claim needs to identify the prior baseline and specify what additional condition the present model comparison supports.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "D4",
+      "value": 1,
+      "rationale": "Lin and Rao are relevant because their feedback-on versus feedback-off comparison found the same direction of effect at low input and covered only that level. The paragraph gives the reader only a shared topic, so the citation does not yet justify the claimed extension.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "D5",
+      "value": 1,
+      "rationale": "The reach of the finding matters to the extension claim. The current study compared two input levels, and the earlier study covered low input. The term 'range' leaves unclear that the additional evidence concerns one tested high-input condition.",
+      "finding_ids": [
+        "F1"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": [
+        "D1",
+        "D3",
+        "D4",
+        "D5"
+      ],
+      "location": "Sentences 2–3, from 'extends the range' through 'Lin and Rao also studied feedback.'",
+      "issue": "The claimed extension leaves its baseline and evidential scope implicit.",
+      "explanation": "The prior-work sentence establishes only that both studies concern feedback. The reader cannot recover either the shared low-input reduction in late response or the absence of a high-input test in Lin and Rao. Without those facts, the closing does not explain what the present study adds. The term 'range' can also suggest coverage beyond the two levels tested in the present model.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "gd01-001-d-prior-work-v01",
+          "location": "Sentences 1–3",
+          "support": "The paragraph reports a decrease at both input levels and claims an extension, then identifies prior work by topic alone."
+        },
+        {
+          "source_id": "results",
+          "location": "Only paragraph, both sentences",
+          "support": "The authors compared feedback on and off within the same model at two input levels. Feedback reduced the late response at each level."
+        },
+        {
+          "source_id": "prior-work-summary",
+          "location": "Only paragraph, all three sentences",
+          "support": "Lin and Rao reported a smaller late response with feedback on at low input. They did not test the high input level."
+        },
+        {
+          "source_id": "paper-architecture-discussion",
+          "location": "Function, Development questions, and Paragraph conclusions",
+          "support": "The local conclusion should connect the finding to its interpretation and explain how the relevant prior work supports that step in the Discussion."
+        },
+        {
+          "source_id": "writing-meaning",
+          "location": "Evidence, modality, and attribution, and Literature comparisons",
+          "support": "A literature comparison should identify the specific commonality and difference and match the strength of the inference to the evidence."
+        }
+      ],
+      "repair": "Tie Lin and Rao's low-input finding to the corresponding present result, then identify the tested high-input condition as the specific addition relative to that study. Bound the extension to the evidence from the present simulations.",
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "evaluator-source-boundaries"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "discussion-structure"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "writing-priorities"
+    },
+    {
+      "source_id": "writing-meaning"
+    },
+    {
+      "source_id": "paper-architecture"
+    },
+    {
+      "source_id": "paper-architecture-discussion"
+    },
+    {
+      "source_id": "gd01-001-d-prior-work-v01"
+    },
+    {
+      "source_id": "results"
+    },
+    {
+      "source_id": "prior-work-summary"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "The scientific check used the supplied Results and prior-work summary. Independent citation verification was outside scope. No earlier draft was designated."
+}

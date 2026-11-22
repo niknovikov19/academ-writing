@@ -59,8 +59,8 @@ For a Discussion passage, the main agent names the text to assess and lists the 
 
 ## Focused test
 
-Three short invented cases matched the expected scores and statuses for G1a–G1c. The test distinguished unclear claim attribution, a change to the original claim, and a preexisting error that the evidence contradicts. [Archived G01-001 results](../_legacy/tests/runs/G01-001/README.md)
+Three short invented cases matched the expected scores and statuses for G1a–G1c. The test distinguished unclear claim attribution, a change to the original claim, and a preexisting error that the evidence contradicts. [Archived G01-001 results](../../_legacy/tests/runs/G01-001/README.md)
 
-Next, run one focused scoring batch for both profiles. After those scoring tests, run one separate handoff case where an evaluator requests a missing passage, the main agent supplies it, and the evaluator completes the review.
+The focused scoring batch and the missing-passage handoff test are complete. [Scoring batch](../../_legacy/tests/runs/GD01-001/README.md) · [Missing-passage handoff](../../_legacy/tests/runs/EH01-001/README.md)
 
 The [evaluator procedure](../instructions/workflow/evaluator.md#evaluate) applies the profiles at the assigned development level. The postponed guides have material for additional manuscript sections and examples of common writing problems. [Postponed guides](../_postpone/README.md) · [Writing edge cases](../_postpone/writing-guides/instructions/writing-edge-cases.md)

@@ -1,0 +1,161 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "gd01-001-g-parallel-review-v01",
+  "task_id": "g-parallel",
+  "candidate_id": "gd01-001-g-parallel-v01",
+  "candidate_sha256_lf": "d35d5c9166057b31a4a9c8eb5db95628f6e6f26f8a893020053d0497e7cd8b32",
+  "context_id": "gd01-001-g-parallel-general-writing-v01",
+  "profile": {
+    "id": "general-writing",
+    "version": "0.7"
+  },
+  "evaluator_id": "/root/gd01_g_parallel",
+  "coverage": {
+    "assessed": [
+      "G1a",
+      "G2a",
+      "G2b",
+      "G2c",
+      "G3a",
+      "G3b",
+      "G4"
+    ],
+    "inapplicable": [
+      {
+        "criterion_id": "G1b",
+        "reason": "The request designates no earlier draft or preservation comparison."
+      },
+      {
+        "criterion_id": "G1c",
+        "reason": "The request places verification of manuscript evidence outside the assessment scope."
+      }
+    ],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "G1a",
+      "value": 2,
+      "rationale": "The pair reports two estimates from the present measurement procedure. Each statement identifies the estimated quantity and its source recording, and the measurement setup establishes their scope.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2a",
+      "value": 2,
+      "rationale": "Both clauses clearly express estimation. Each phrase beginning with \u201cfrom\u201d identifies the recording used for that estimate, and the passive clause leaves the estimator implicit without obscuring the method.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2b",
+      "value": 2,
+      "rationale": "Both estimation steps appear in main clauses. The statement boundary keeps each quantity and its recording together and preserves the equal status of the two steps.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2c",
+      "value": 1,
+      "rationale": "The setup establishes two equivalent estimation steps. The first uses an active clause with the authors as subject, while the second uses a passive clause with the quantity as subject.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "G3a",
+      "value": 2,
+      "rationale": "The setup introduces both quantities and identifies the dedicated recordings in order, so the reader can resolve each recording reference when it appears.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3b",
+      "value": 2,
+      "rationale": "The two corresponding estimation steps follow the recording order established in the setup, making their relationship recoverable from the content and sequence.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G4",
+      "value": 2,
+      "rationale": "The pair uses the setup\u2019s terms consistently and states each estimation directly. Repeating the estimation verb and recording label makes the corresponding steps easier to identify.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": [
+        "G2c"
+      ],
+      "location": "Measurement paragraph, first and second statements, especially \u201cWe estimated noise\u201d and \u201cSignal amplitude was estimated\u201d",
+      "issue": "Equivalent estimation steps use different grammatical structures.",
+      "explanation": "The first statement makes the authors the subject and the estimated quantity the object. The second makes the estimated quantity the subject of a passive clause. This shift makes the correspondence between the two steps less apparent.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "gd01-001-g-parallel-v01",
+          "location": "First and second statements",
+          "support": "The active first clause and passive second clause assign the quantities different grammatical roles."
+        },
+        {
+          "source_id": "measurement-setup",
+          "location": "Opening paragraph, especially the second and fourth sentences",
+          "support": "Each quantity has a dedicated recording, and the statements present the two estimation steps in recording order."
+        },
+        {
+          "source_id": "writing-expression",
+          "location": "Parallelism and sentence load",
+          "support": "Equivalent conceptual functions call for parallel syntax."
+        }
+      ],
+      "repair": "Align voice and grammatical roles across the two steps while preserving each quantity\u2019s recording and the order of the statements.",
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "evaluator-source-boundaries"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "general-writing"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "writing-priorities"
+    },
+    {
+      "source_id": "writing-meaning"
+    },
+    {
+      "source_id": "writing-flow"
+    },
+    {
+      "source_id": "writing-expression"
+    },
+    {
+      "source_id": "gd01-001-g-parallel-v01"
+    },
+    {
+      "source_id": "measurement-setup"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "The measurement setup was used to interpret the pair. The review covers the assigned statement-level writing checks. Draft comparison and manuscript evidence verification were outside scope."
+}
