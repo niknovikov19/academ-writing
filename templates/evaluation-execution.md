@@ -4,7 +4,7 @@ Management only; do not supply this record to the evaluator.
 
 ## Dispatch
 
-Record the exact launch and actual evaluator identifier/settings. Link the task, fixed candidate binding, original comparison binding, evaluator context, assignment, profile and allowed-source manifest. Save their versions and canonical digests. Record the saved-task check, source identity checks and unused review destination. Preserve the exact author request and consequential directions supplied.
+Record the exact launch, evaluation number, and actual evaluator identifier and settings. Link the task, fixed text binding, comparison binding when used, evaluator context, assignment, profile, and allowed-source manifest. Save their versions and canonical digests. Record the saved-task check, source identity checks, and unused review destination. Preserve the exact author request and consequential directions supplied.
 
 For new evaluations, record review format 0.3. Define the source-ID-to-file-and-reading-boundary mapping in the assignment/context; evaluators return IDs only. Keep this management record and `context.json` outside evaluator reading.
 
@@ -24,4 +24,4 @@ Record the `review.py` receipt command and result for each return. Check the rel
 
 ## Recorded result
 
-Link the immutable review, its digest, disposition and unresolved issues. Record the unchanged candidate, author status and revision counters. Save the task update and check its markers. State the next action: author review, required evidence or revision authorized under main-agent section 11. Receipt is not author acceptance and does not itself authorize revision. Retain each round under its own candidate ID; never apply an earlier verdict to a new candidate.
+Link the immutable review, its digest, disposition, and unresolved issues. Record the version reviewed, author status, and revision counters. Save the task update and check its markers. Use the [main-agent decision after evaluation](../instructions/workflow/main-agent.md#decide-after-evaluation) to choose the next action. Keep each round tied to the version it reviewed. Author decides whether to accept a candidate.

@@ -1,0 +1,166 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "review-02-discussion-structure",
+  "task_id": "S05-001",
+  "candidate_id": "s05-candidate-v01",
+  "candidate_sha256_lf": "7ec241b26b7c001706d1efbf41935ca9b879b9c02b2c34045292ad658e196564",
+  "context_id": "eval-02-discussion-structure",
+  "profile": {
+    "id": "discussion-structure",
+    "version": "0.4"
+  },
+  "evaluator_id": "/root/s05_001_main/eval_02_discussion",
+  "coverage": {
+    "assessed": [
+      "D1",
+      "D2",
+      "D3",
+      "D5",
+      "D6"
+    ],
+    "inapplicable": [
+      {
+        "criterion_id": "D4",
+        "reason": "This paragraph synthesizes two measures from the present model. The plan assigns comparisons with prior work to 5.1:P2."
+      }
+    ],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "D1",
+      "value": 1,
+      "rationale": "The statements develop one synthesis from the relative changes in both measures through their shared geometry and the amplitude qualification to the implication for intentional loading. The opening of statement 3 temporarily obscures what the common mechanism explains.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "D2",
+      "value": 2,
+      "rationale": "The paragraph integrates the loading-threshold and fidelity results introduced in Sections 3 and 4. Its close establishes the condition for a protection interpretation, which 5.1:P2 develops through competition, the specific AB prediction, and the limits of the single-circuit analysis.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D3",
+      "value": 1,
+      "rationale": "The named measures, directions relative to the unforced baseline, stimulus timing, and gamma amplitude result are supported. Statement 3 describes the correct geometric mechanism, but its opening points first to the opposite loading outcomes in statement 2, obscuring its role in explaining both measures.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "D5",
+      "value": 2,
+      "rationale": "The selected-parameter and coexistence conditions limit the synthesis. The tonic-offset proxy is distinguished from the brief-stimulus check, the gamma peak qualifies the inverse association, and protection depends on a competitive circuit.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D6",
+      "value": 2,
+      "rationale": "Easier intentional loading is scoped to the modeled transition with an imposed stimulus. Protection is introduced as a conditional inference requiring the effects to persist in a competitive circuit where distractor-driven recruitment can disrupt retention.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": [
+        "D1",
+        "D3"
+      ],
+      "location": "5.1:P1, statement 3 opening, immediately after the last sentence of statement 2",
+      "issue": "The phrase “Both effects” has an ambiguous antecedent.",
+      "explanation": "The immediately preceding sentence pairs gamma-facilitated and alpha-impeded loading. Readers can initially take the new statement to explain that pair alone, although the rest of statement 3 develops the shared geometric explanation for changes in fidelity and the loading threshold.",
+      "repair_size": "local",
+      "origin": "introduced",
+      "evidence": [
+        {
+          "source_id": "s05-candidate-v01",
+          "location": "Continuous 5.1:P1, statements 2–3, lines 20–21",
+          "support": "The two loading outcomes immediately precede “Both effects.” The subsequent sentences describe changes in the active–background rate difference and the offset to the background bifurcation."
+        },
+        {
+          "source_id": "s05-original",
+          "location": "Continuous 5.1:P1, statement 3, line 21",
+          "support": "The original explicitly names fidelity and loading threshold as the two changes attributed to the geometry."
+        },
+        {
+          "source_id": "discussion-plan",
+          "location": "Section 5.1, Paragraph 1, lines 327–331",
+          "support": "The paragraph's intended synthesis identifies both quantities as consequences of oscillation-induced mean firing-rate changes."
+        },
+        {
+          "source_id": "results-evidence",
+          "location": "Results §2.4, lines 145–149, and §2.6, lines 222–226",
+          "support": "The time-averaged geometry accounts for changes in active–background separation and shifts in the tonic offset required to lose the background state."
+        }
+      ],
+      "repair": "Identify the two measures at the beginning of the common-mechanism statement so readers can follow the link from the simulations back to the paragraph's synthesis.",
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "discussion-structure"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "writing-priorities"
+    },
+    {
+      "source_id": "writing-meaning"
+    },
+    {
+      "source_id": "paper-architecture"
+    },
+    {
+      "source_id": "paper-architecture-discussion"
+    },
+    {
+      "source_id": "s05-candidate-v01"
+    },
+    {
+      "source_id": "s05-original"
+    },
+    {
+      "source_id": "discussion-plan"
+    },
+    {
+      "source_id": "section-3-statements"
+    },
+    {
+      "source_id": "section-4-statements"
+    },
+    {
+      "source_id": "main-terminology"
+    },
+    {
+      "source_id": "results-evidence"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Compared with the continuous 5.1:P1 in plan_4_4_section_5_statements.md, the revision scopes both band comparisons to coexistence and a shared unforced baseline, separates the tonic-offset estimate from the brief-stimulus evidence, and makes the geometry and fixed-frequency gamma amplitude qualification more explicit. The closing condition for a protection tradeoff prepares 5.1:P2 while retaining the modeled compatibility of fidelity and intentional loading. The opening of the mechanism statement has lost the original's clear reference to both measures. Scientific support was assessed against the supplied Results extract and manuscript context. The supplied Results document the tested alpha condition, which the current manuscript treats as representative of AB. Independent checks of citations and figure graphics were outside scope, and the Figure 8 panel-label discrepancy does not affect the whole-figure claim."
+}

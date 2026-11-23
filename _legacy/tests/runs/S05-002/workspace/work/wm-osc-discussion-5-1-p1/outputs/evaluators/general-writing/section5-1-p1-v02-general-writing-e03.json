@@ -1,0 +1,209 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "section5-1-p1-v02-general-writing-e03",
+  "task_id": "wm-osc-discussion-5-1-p1",
+  "candidate_id": "section5-v02",
+  "candidate_sha256_lf": "f592dbf60bc47061c9035df8236e909752b5f0378e35cac291fd4217e487a77c",
+  "context_id": "evaluation-03-general-writing",
+  "profile": {
+    "id": "general-writing",
+    "version": "0.7"
+  },
+  "evaluator_id": "/root/s05_002_main/e03_general",
+  "coverage": {
+    "assessed": [
+      "G1a",
+      "G1b",
+      "G1c",
+      "G2a",
+      "G2b",
+      "G2c",
+      "G3a",
+      "G3b",
+      "G4"
+    ],
+    "inapplicable": [],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "G1a",
+      "value": 1,
+      "rationale": "The paragraph identifies the selected model, unforced baseline, coexistence condition and tonic-offset proxy. The low-frequency comparison changes from AB to alpha without identifying how the terms delimit the evidence.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "G1b",
+      "value": 2,
+      "rationale": "The revision preserves the joint band comparison, the analytical proxy and transient check, their supporting mean-rate account, the within-gamma amplitude limit and the interpretation for intentional loading. Naming alpha for the tested transient case retains the supported loading direction with more specific attribution.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G1c",
+      "value": 1,
+      "rationale": "Results §§2.4 and 2.6–2.7 support the modeled directions, shifts in rate separation and distance to background loss, and the within-coexistence gamma amplitude trends. The brief-stimulus tests support loading directions during stimulus presentation, and the closing statement interprets the two favorable changes for intended inputs. The reported alpha evidence does not establish the implied wider AB coverage.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "G2a",
+      "value": 2,
+      "rationale": "The effects are assigned to the inputs or to the relevant model quantities, and the coexistence, timing and amplitude qualifications attach clearly. The heading has a clear grammatical relation between its coordinated noun phrases.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2b",
+      "value": 2,
+      "rationale": "The statements give the joint result first, keep the proxy and transient corroboration distinct, then give the geometry, amplitude limit and functional implication their own steps.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2c",
+      "value": 2,
+      "rationale": "The gamma and AB directions are presented as corresponding effects on the same pair of quantities. The two mechanistic consequences and the two amplitude trends remain syntactically distinct.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3a",
+      "value": 1,
+      "rationale": "Earlier sections establish the operational measures and the interpretation of the model regimes. The opening and closing comparisons recover the unforced reference, but the transition from AB in the proxy analysis to alpha in the simulations leaves the meaning and scope of the switch implicit.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "G3b",
+      "value": 1,
+      "rationale": "The joint result, shared mean-rate basis, amplitude limit and conditional functional interpretation follow in an intelligible order. The simulation corroboration needs an explicit scope link to the low-frequency side of the proxy comparison.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "G4",
+      "value": 1,
+      "rationale": "The paragraph uses established terms for the regimes, firing rates and loading threshold. Maintaining AB as a broader manuscript label while switching to alpha for the simulation requires an explicit relationship or consistent wording at the tested scope.",
+      "finding_ids": [
+        "F1"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": [
+        "G1a",
+        "G1c",
+        "G3a",
+        "G3b",
+        "G4"
+      ],
+      "location": "5.1:P1, statements 1–2, from “the gamma and AB conditions evaluated in Fig. 9A,B,D,E” to “gamma facilitated loading and alpha impeded it ... supporting the directions inferred from the proxy”; the AB geometry statement in statement 3 inherits this scope.",
+      "issue": "The transition from AB in the analytical comparison to alpha in the transient check leaves the low-frequency scope of the evidence implicit.",
+      "explanation": "Earlier statements use AB for the low-frequency result, while the Results identify alpha for the brief-stimulus simulation and the specific low-frequency amplitude sweep. With no relationship stated between the two labels, the reader must infer whether alpha is a tested case within the broader AB discussion or whether both analyses sampled the same frequency conditions. The direction may then be read as supported over a wider range than the named Results establish.",
+      "repair_size": "local",
+      "origin": "preexisting",
+      "evidence": [
+        {
+          "source_id": "section5-v02",
+          "location": "5.1:P1, statements 1–3",
+          "support": "AB frames the Fig. 9 comparison and geometry, while alpha identifies the inhibitory input in the Fig. 8 simulation and the corroboration refers back to the proxy directions."
+        },
+        {
+          "source_id": "section5-original",
+          "location": "Continuous 5.1:P1, statements 1–2",
+          "support": "The original already used AB for the Fig. 9 comparison and the Fig. 8 effect, leaving the distinction between the manuscript label and the tested alpha example implicit."
+        },
+        {
+          "source_id": "section3-loading-context",
+          "location": "Continuous 3.1:P1, statements 2–5",
+          "support": "The earlier argument uses AB for the low-frequency geometry and brief-stimulus loading effect."
+        },
+        {
+          "source_id": "section4-fidelity-context",
+          "location": "Continuous 4:P2, statements 1–3",
+          "support": "The previous fidelity discussion uses AB for the low-frequency side of the Fig. 9 comparison."
+        },
+        {
+          "source_id": "results-loading-and-fidelity",
+          "location": "Results §2.6, brief-stimulus simulations, and §2.7, description of Fig. 9 A, B, D and E",
+          "support": "The transient examples are alpha and gamma. Fig. 9 A and D are frequency sweeps, while B and E sweep amplitude at selected alpha and gamma frequencies."
+        }
+      ],
+      "repair": "Identify the tested alpha conditions when stating what the figures establish and, if retaining AB for continuity with the Discussion, make its relationship to those tested conditions clear. Keep the transient support scoped to the reported inputs, timing and loading directions.",
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "evaluator-source-boundaries"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "general-writing"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "writing-priorities"
+    },
+    {
+      "source_id": "writing-meaning"
+    },
+    {
+      "source_id": "writing-flow"
+    },
+    {
+      "source_id": "writing-expression"
+    },
+    {
+      "source_id": "section5-v02"
+    },
+    {
+      "source_id": "section5-continuous-v02"
+    },
+    {
+      "source_id": "section5-original"
+    },
+    {
+      "source_id": "section5-p1-purpose"
+    },
+    {
+      "source_id": "section3-loading-context"
+    },
+    {
+      "source_id": "section4-fidelity-context"
+    },
+    {
+      "source_id": "discussion-terminology"
+    },
+    {
+      "source_id": "results-model-mechanism"
+    },
+    {
+      "source_id": "results-loading-and-fidelity"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Compared with section5-original (Continuous 5.1:P1), v02 makes the unforced and coexistence scopes clearer, distinguishes the analytical threshold proxy from the transient simulations, adds the supported timing condition, unpacks the common mean-rate basis, and states the post-peak gamma trends and the baseline for the intentional-loading implication. Naming alpha for Fig. 8 improves attribution. The low-frequency evidence scope already needed clarification and the adjacent AB/alpha wording makes the distinction more visible. The numbered statements retain their development level. Scientific support was assessed from the named manuscript text. The Results prose and Fig. 8 caption give different panel letters for the same directional effects, and the candidate cites only the figure. Figure panels and cited literature were outside the assigned checks."
+}

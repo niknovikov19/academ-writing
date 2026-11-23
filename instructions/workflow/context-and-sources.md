@@ -18,7 +18,7 @@ Prepare a short task description, concrete target, plain editing boundaries, and
 
 Link the shared writer procedures and writing priorities listed in the [instruction index](../README.md). Use the [writing guide index](../writing/README.md) to select further guides by the task's operation, development level, text unit, and manuscript section. Link the whole applicable guides at their shared paths. Link existing manuscript notes and highlight relevant headings without rewriting their conventions. Pass genuinely local conversation directions separately, with provenance and scope.
 
-Use clear titles without descriptions for common instruction references. For manuscript references use clear titles and short pointers to relevant passages, not content summaries or synthesized scientific directions. Place each manuscript reference in "Start here" or "Consult as needed" according to the current request. Explain choices in management records. Neither group is an access restriction or a requirement to read every linked file in full. Do not use a fixed reading list across tasks: detailed evidence may be central to one request and optional clarification for another.
+Use titles for common instructions. For each manuscript source, give a title and the location to read. Add a pointer only when it helps locate material or gives a relevant source limitation. A named paragraph and view usually suffice. Place each reference in "Start here" or "Consult as needed" by relevance to the request. Record the reasons for source choices in management records. Both groups guide attention. Writer may consult other sources for a concrete need.
 
 Give a reading route sufficient for the work: the target; existing same-level sections, especially preceding ones; outline and/or bullets for the broader argument; relevant annotations, terminology, and evidence. At statement level, detailed surroundings matter for narrative flow and established terms. Identify missing surrounding material rather than claiming a target excerpt is self-sufficient by default. Do not require reading every section.
 
@@ -33,6 +33,8 @@ Link supporting paragraph-purpose/statement-role annotations separately from the
 ## Prepare evaluator context separately
 
 Evaluators retain explicit source boundaries: supplied excerpts and individually listed additional sources only, with further retrieval through the main agent. Link [evaluator source boundaries](evaluator-sources.md). Supply only the applicable profile and its dependencies, not unrelated profiles or old verdicts. Missing profiles or required evidence are gaps, never passes.
+
+Give evaluators exact reading boundaries. Use visible paragraph labels, headings, and view names when these uniquely identify the span. Add a start or stop line only when needed to distinguish the permitted passage. Main selects the evidence. Evaluator decides what it supports under the assigned profile.
 
 Evidence excerpts may be materialized when needed to preserve a restricted evaluator view. Preserve exact wording, conditions, comparison baselines, and provenance. Common instructions remain linked shared units. An executable evaluator packet needs an actual fixed candidate, not an unwritten future result.
 

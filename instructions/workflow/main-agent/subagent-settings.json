@@ -1,0 +1,10 @@
+{
+  "writer": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "medium"
+  },
+  "evaluator": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "medium"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "evaluation_number": 1,
+  "profile": {
+    "id": "general-writing",
+    "version": "0.7",
+    "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+    "content_sha256_lf": "770524780dc1a9ef14674fef97d1af2c95510d111cc8e3f9ba4317dae0804a6f"
+  },
+  "candidate_ref": {
+    "path": "work/S05-001/candidate.json",
+    "content_sha256_lf": "bab3fe53dac8b8702910f7aa7b7f2945862c1dd8fe3478b786db94140d5d5136"
+  },
+  "comparison_ref": null,
+  "context": {
+    "path": "work/S05-001/contexts/eval-01-general-writing/context.json",
+    "content_sha256_lf": "a3bc3d6d2b95bd6907f568ef7216dd928bb048110f40fa7db97cc52d4564547a"
+  },
+  "assignment": {
+    "path": "work/S05-001/contexts/eval-01-general-writing/assignment.md",
+    "content_sha256_lf": "31f0e6b821d9fd821d9e669ed3ca40d0d625c94e6a7525b3472a5a79aa80ec3f"
+  },
+  "iteration_policy": {
+    "path": "work/S05-001/iteration-policy.json",
+    "content_sha256_lf": "8e2e3ad74d5d170e01dd3f2f23e58f7513de20e9f9c6e763f86695670df6b26b"
+  },
+  "candidate_id": "s05-original",
+  "review_id": "review-01-general-writing",
+  "review_path": "work/S05-001/outputs/evaluators/general-writing/section-5.1-p1-statements-v00.json",
+  "exact_launch": "Act as evaluator. Read D:/WORK/Salvador/repo/writing/tests/runs/S05-001/workspace/work/S05-001/contexts/eval-01-general-writing/assignment.md and use D:/WORK/Salvador/repo/writing/tests/runs/S05-001/workspace for file operations. Assess the assigned text under the selected profile. Read only the permitted sources and passages. Write the review to the assigned file. Request more context through main agent.",
+  "runtime": {
+    "fork_turns": "none",
+    "model": "inherited (exact model unknown)",
+    "reasoning_effort": "inherited (exact setting unknown)",
+    "evaluator_id": "/root/s05_001_main/eval_01_general"
+  },
+  "identity_followup": "Actual evaluator_id for the assigned review: /root/s05_001_main/eval_01_general"
+}

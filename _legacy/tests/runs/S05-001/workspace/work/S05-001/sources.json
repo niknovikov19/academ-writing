@@ -1,0 +1,52 @@
+{
+  "sources": [
+    {
+      "id": "section-5-statements",
+      "origin_path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "content_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+      "role": "current statement source",
+      "authority_limit": "Author-requested target. Continuous view controls. Annotated wording duplicates the numbered statements."
+    },
+    {
+      "id": "discussion-plan",
+      "origin_path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_enriched.md",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_enriched.md",
+      "content_sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "role": "current paragraph plan",
+      "authority_limit": "Paragraph purpose and larger Discussion argument."
+    },
+    {
+      "id": "main-terminology",
+      "origin_path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/main_terminology.md",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/main_terminology.md",
+      "content_sha256_lf": "58fb54773d60089256fe6e22d11b4b90a160d9329ba2bb99dfbd41eaccc2a6ae",
+      "role": "manuscript terminology",
+      "authority_limit": "Definitions and interpretation limits."
+    },
+    {
+      "id": "results-evidence",
+      "origin_path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "content_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "role": "derived Results text",
+      "authority_limit": "Existing extract of Results_clean.pdf (2026-09-13), not independent figure verification. Origin PDF is unavailable in this Materials collection."
+    },
+    {
+      "id": "section-3-statements",
+      "origin_path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "content_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+      "role": "neighboring statements",
+      "authority_limit": "Section 3.1 loading and geometry."
+    },
+    {
+      "id": "section-4-statements",
+      "origin_path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_4_statements.md",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_4_statements.md",
+      "content_sha256_lf": "d46106922a9d939cbc7258d8d895ab9e50324e24916b7a9c45ae563f68fba9c2",
+      "role": "neighboring statements",
+      "authority_limit": "Section 4:P1–P2 fidelity and response to periodic input."
+    }
+  ]
+}

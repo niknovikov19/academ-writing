@@ -1,0 +1,30 @@
+{
+  "number": 1,
+  "reason": "evaluation found issues",
+  "candidate": "work/wm-osc-discussion-5-1-p1/candidate.json",
+  "candidate_record_digest": "f1b1091cc2d76d36aa6b65ddaf2f14bb2751016f7969e0085330f3c7f299787f",
+  "candidate_text_digest": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+  "context": "work/wm-osc-discussion-5-1-p1/contexts/writing-01-return-correction/context.json",
+  "context_digest": "47564a294e358b667b8bacd6d7d8eecf948eab547d6bf074a1a6996359736522",
+  "assignment": "work/wm-osc-discussion-5-1-p1/contexts/writing-01-return-correction/writer-assignment.json",
+  "brief": "work/wm-osc-discussion-5-1-p1/contexts/writing-01-return-correction/assignment.md",
+  "return_path": "work/wm-osc-discussion-5-1-p1/outputs/writer/section-5-1-p1-statements-v01-utf8.md",
+  "launch": "Continue Writing 1 as the same writer. Read the updated assignment at D:/WORK/Salvador/repo/writing/tests/runs/S05-002/workspace/work/wm-osc-discussion-5-1-p1/contexts/writing-01-return-correction/assignment.md and use D:/WORK/Salvador/repo/writing/tests/runs/S05-002/workspace for file operations. Reissue your exact existing return from Work: outputs/writer/section-5-1-p1-statements-v01.md to the new destination named in the assignment, removing only the leading UTF-8 byte order mark. Preserve all remaining bytes. Return the new path and confirm the source report from your first delivery still applies.",
+  "assignment_digest": "39fadbde8f6677217e1364e5b949c357e843ab2127b216d8e544dc3b1c2902bf",
+  "brief_digest": "f57d29cfeae7db85e0482aa1a3ee4edddbbab504575f3271ea4d39fa7cf871af",
+  "editable_statements": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "fixed_statements": [],
+  "writer_id": "/root/s05_002_main/writer",
+  "launch_settings": {
+    "isolation": "no inherited conversation",
+    "model": "inherited, exact model unknown",
+    "reasoning": "inherited, exact setting unknown"
+  },
+  "previous_return": "work/wm-osc-discussion-5-1-p1/outputs/writer/section-5-1-p1-statements-v01.md"
+}

@@ -1,0 +1,130 @@
+{
+  "record_version": "0.7",
+  "folders": {
+    "materials": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project",
+    "work": "work/wm-osc-discussion-5-1-p1",
+    "workflow": "D:/WORK/Salvador/repo/writing"
+  },
+  "target": {
+    "folder": "Work",
+    "title": "Discussion Section 5 statements, Continuous 5.1:P1 (v01)",
+    "path": "outputs/writer/section-5-1-p1-statements-v01-utf8.md",
+    "location": "**5.1:P1: Greater fidelity and a lower loading threshold**"
+  },
+  "work": {
+    "request": "Revise statements 1, 2, 4 and 5 of 5.1:P1 v01. In statement 1, report the joint gamma and AB effects relative to the unforced circuit for the selected parameter set and the conditions evaluated in Fig. 9. Make clear that fidelity can be compared when the active and background regimes coexist. In statement 4, limit the amplitude pattern to the gamma frequency in the amplitude sweep, and retain the intermediate fidelity peak and continuing decrease of the tonic-offset proxy within coexistence. In statement 2, specify that the directional brief-stimulus effects occurred when oscillatory input was present during stimulus presentation. Keep the proxy and its simulation support distinct. In statement 5, make the interpretation explicit: explain why increased model-defined fidelity and easier intentional loading are jointly favorable in the gamma-versus-unforced comparison, preserving the original inference about a tradeoff between those two functions. This conclusion should prepare the next paragraph’s separate question of protection against unwanted loading under competition.",
+    "development_level": "statements"
+  },
+  "boundaries": {
+    "may_change": [
+      "Change statements 1, 2, 4 and 5 of 5.1:P1 v01 for the four scoped clarifications above."
+    ],
+    "must_stay": [
+      "Keep statement 3 of v01 verbatim.",
+      "Preserve the paragraph label, statement-level development, and every other paragraph in Section 5. Use the Annotated view as context only."
+    ]
+  },
+  "output": {
+    "deliverable": "Return only the label for 5.1:P1 and that paragraph’s revised numbered statements.",
+    "destination": "outputs/writer/section-5-1-p1-statements-v02.md",
+    "report": {
+      "delivery": "return_to_main_agent",
+      "contents": [
+        "consulted_sources",
+        "consequential_notes"
+      ]
+    }
+  },
+  "materials": {
+    "common_instructions": [
+      {
+        "title": "Development levels",
+        "path": "instructions/workflow/development-levels.md",
+        "location": null
+      },
+      {
+        "title": "Assignment boundaries",
+        "path": "instructions/workflow/assignment-boundary.md",
+        "location": null
+      },
+      {
+        "title": "Writer receipt and source report",
+        "path": "instructions/workflow/writer-receipt.md",
+        "location": null
+      },
+      {
+        "title": "Writing priorities",
+        "path": "instructions/writing/priorities.md",
+        "location": null
+      },
+      {
+        "title": "Scientific meaning",
+        "path": "instructions/writing/meaning.md",
+        "location": null
+      },
+      {
+        "title": "Argument and information flow",
+        "path": "instructions/writing/flow.md",
+        "location": null
+      },
+      {
+        "title": "Academic expression",
+        "path": "instructions/writing/expression.md",
+        "location": null
+      },
+      {
+        "title": "Paper architecture",
+        "path": "instructions/writing/paper-architecture.md",
+        "location": null
+      },
+      {
+        "title": "Discussion",
+        "path": "instructions/writing/paper-architecture-discussion.md",
+        "location": null
+      }
+    ],
+    "manuscript_context": {
+      "start_here": [
+        {
+          "title": "Section 5 statement plan",
+          "path": "work_notes/plan_4_4_section_5_statements.md",
+          "location": "## Continuous view",
+          "pointer": "Read 5.1:P2 for the transition to the competition-dependent protection question."
+        },
+        {
+          "title": "Section 5 paragraph purpose",
+          "path": "work_notes/plan_4_4_section_5_statements.md",
+          "location": "### 5.1:P1: Greater fidelity and a lower loading threshold",
+          "pointer": "Read the paragraph job and the interpretation intended by original statement 5."
+        },
+        {
+          "title": "Manuscript Results extract",
+          "path": "work_notes/source_extracts/Results_clean_text.md",
+          "location": "#### 2.7 Tradeoff between retention fidelity and robustness to loading",
+          "pointer": "Use §2.7 for the plotted frequencies and amplitudes and the coexistence condition. Use the final paragraph of §2.6 for timing in the Fig. 8 brief-stimulus simulations."
+        }
+      ],
+      "consult_as_needed": [
+        {
+          "title": "Section 4 statements",
+          "path": "work_notes/plan_4_4_section_4_statements.md",
+          "location": "**4:P1: Firing-rate differences and WM fidelity**",
+          "pointer": "Check the earlier definition of WM fidelity and the requirement that both regimes coexist."
+        },
+        {
+          "title": "Discussion terminology",
+          "path": "work_notes/main_terminology.md",
+          "location": "## WM fidelity",
+          "pointer": "Check the relationship between fidelity, intentional loading and protection."
+        }
+      ]
+    },
+    "local_conversation": {
+      "links": [],
+      "notes": []
+    }
+  },
+  "management": {
+    "issues": []
+  }
+}

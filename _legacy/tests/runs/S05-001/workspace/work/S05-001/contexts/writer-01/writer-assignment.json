@@ -1,0 +1,142 @@
+{
+  "record_version": "0.7",
+  "folders": {
+    "materials": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project",
+    "workflow": "D:/WORK/Salvador/repo/writing",
+    "work": "work/S05-001"
+  },
+  "target": {
+    "folder": "Materials",
+    "title": "Discussion Section 5 statements",
+    "path": "work_notes/plan_4_4_section_5_statements.md",
+    "location": "**5.1:P1: Greater fidelity and a lower loading threshold**"
+  },
+  "work": {
+    "request": "Clarify the model comparison and the role of each statement in 5.1:P1. Scope both oscillatory comparisons with the unforced circuit to the selected parameter set and coexistence of the background and active regimes. State the direction of each modeled effect clearly. Identify the tonic offset as the loading-threshold estimate and make clear that the brief-stimulus simulations separately supported the predicted loading directions when forcing was present during the stimulus. Keep the established AB label for the modeled low-frequency condition and identify the specific alpha input tested in those simulations if needed for precision. Explain how the common shift in the time-averaged E/I geometry changes the mean excitatory firing-rate difference and the added input needed to eliminate the background regime. Distinguish the band comparison from the within-gamma amplitude sweep and state the fidelity peak and continuing decrease in the threshold estimate within their common measurement range. Close with the model-based interpretation for intentional loading and name the condition that makes protection from unwanted loading a separate tradeoff to consider in the next paragraph.",
+    "development_level": "statements"
+  },
+  "boundaries": {
+    "may_change": [
+      "Revise the numbered statements under 5.1:P1 in the continuous view. Mirror the final wording in the corresponding numbered lines under 5.1:P1 in the annotated view."
+    ],
+    "must_stay": [
+      "Keep the rest of Section 5 and the containing file, including the paragraph labels and annotation notes, verbatim.",
+      "Preserve the model claims, comparisons, analytical versus simulation evidence, and conditions, including the gamma amplitude qualification and the boundary on competition."
+    ]
+  },
+  "output": {
+    "deliverable": "A complete separate copy of the Section 5 statement file with the assigned paragraph revised. Keep the paragraph in its numbered-statement format and retain both views.",
+    "destination": "outputs/writer/section-5.1-p1-statements-v01.md",
+    "report": {
+      "delivery": "return_to_main_agent",
+      "contents": [
+        "consulted_sources",
+        "consequential_notes"
+      ]
+    }
+  },
+  "materials": {
+    "common_instructions": [
+      {
+        "title": "Development levels",
+        "path": "instructions/workflow/development-levels.md",
+        "location": null
+      },
+      {
+        "title": "Assignment boundaries",
+        "path": "instructions/workflow/assignment-boundary.md",
+        "location": null
+      },
+      {
+        "title": "Writer assignment checks and source report",
+        "path": "instructions/workflow/writer-receipt.md",
+        "location": null
+      },
+      {
+        "title": "Writing priorities",
+        "path": "instructions/writing/priorities.md",
+        "location": null
+      },
+      {
+        "title": "Scientific meaning",
+        "path": "instructions/writing/meaning.md",
+        "location": null
+      },
+      {
+        "title": "Argument and information flow",
+        "path": "instructions/writing/flow.md",
+        "location": null
+      },
+      {
+        "title": "Academic expression",
+        "path": "instructions/writing/expression.md",
+        "location": null
+      },
+      {
+        "title": "Paper architecture",
+        "path": "instructions/writing/paper-architecture.md",
+        "location": null
+      },
+      {
+        "title": "Discussion",
+        "path": "instructions/writing/paper-architecture-discussion.md",
+        "location": null
+      }
+    ],
+    "manuscript_context": {
+      "start_here": [
+        {
+          "title": "Section 5 paragraph context",
+          "path": "work_notes/plan_4_4_section_5_statements.md",
+          "location": "**5.1:P2: A conditional tradeoff between fidelity and protection**",
+          "pointer": "Read the following paragraph in the continuous view for the handoff."
+        },
+        {
+          "title": "Section 5.1:P1 annotations",
+          "path": "work_notes/plan_4_4_section_5_statements.md",
+          "location": "### 5.1:P1: Greater fidelity and a lower loading threshold",
+          "pointer": "Use the paragraph job and Role / Status / Support notes. The annotated numbered lines repeat the continuous target."
+        },
+        {
+          "title": "Section 3 statements",
+          "path": "work_notes/plan_4_4_section_3_statements_4.md",
+          "location": "### 3.1. Frequency-dependent modulation of the WM loading threshold",
+          "pointer": "Read the continuous Section 3.1 statements."
+        },
+        {
+          "title": "Section 4 statements",
+          "path": "work_notes/plan_4_4_section_4_statements.md",
+          "location": "**4:P1: Firing-rate differences and WM fidelity**",
+          "pointer": "Read the first two continuous paragraph plans."
+        },
+        {
+          "title": "Main terminology",
+          "path": "work_notes/main_terminology.md",
+          "location": "## WM fidelity",
+          "pointer": "Read the WM fidelity, loading threshold and relationship entries."
+        },
+        {
+          "title": "Results extract",
+          "path": "work_notes/source_extracts/Results_clean_text.md",
+          "location": "#### 2.6 Effects of alpha and gamma oscillations on loading of information into WM",
+          "pointer": "Read §§2.6–2.7 and consult §2.4 for mean-rate geometry as needed. This is an extract; the original PDF and figure graphics are unavailable in the collection."
+        }
+      ],
+      "consult_as_needed": [
+        {
+          "title": "Discussion paragraph plan",
+          "path": "work_notes/plan_4_4_enriched.md",
+          "location": "#### Paragraph 1 — Greater WM fidelity accompanies a lower loading threshold",
+          "pointer": "See both paragraph jobs under 5.1."
+        }
+      ]
+    },
+    "local_conversation": {
+      "links": [],
+      "notes": []
+    }
+  },
+  "management": {
+    "issues": []
+  }
+}

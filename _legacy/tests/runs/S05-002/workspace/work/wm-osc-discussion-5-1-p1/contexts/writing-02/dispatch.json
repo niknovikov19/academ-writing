@@ -1,0 +1,30 @@
+{
+  "number": 2,
+  "reason": "evaluation found issues",
+  "candidate": "work/wm-osc-discussion-5-1-p1/candidate-v01.json",
+  "candidate_record_digest": "5a854228f2d702dc95eea76edf22973b2e9ff3e894d1053015b785607faa89ff",
+  "candidate_text_digest": "f2c304606140a9d66fd9beea17ab7c7abf32382bfcfb88e211989ba9ef531a10",
+  "context": "work/wm-osc-discussion-5-1-p1/contexts/writing-02/context.json",
+  "context_digest": "088c19be9fd44af28d6130470e70b70ec012376928943581aa68bb2ce14720c5",
+  "assignment": "work/wm-osc-discussion-5-1-p1/contexts/writing-02/writer-assignment.json",
+  "brief": "work/wm-osc-discussion-5-1-p1/contexts/writing-02/assignment.md",
+  "return_path": "work/wm-osc-discussion-5-1-p1/outputs/writer/section-5-1-p1-statements-v02.md",
+  "launch": "Continue as the same writer for Writing 2. Read the assignment at D:/WORK/Salvador/repo/writing/tests/runs/S05-002/workspace/work/wm-osc-discussion-5-1-p1/contexts/writing-02/assignment.md and use D:/WORK/Salvador/repo/writing/tests/runs/S05-002/workspace for file operations. Follow the linked instructions. Return manuscript text and a separate report as assigned. Address questions and blocking problems to main agent. Save the manuscript text as UTF-8 without a byte order mark.",
+  "assignment_digest": "d4af8a2b921c2093e5081785745c9f7f7b4b5f4b09aabba59aa3b1c7c9a52506",
+  "brief_digest": "3d848801b21d86355a7b6147b78b64a5a4e9a5f85341c4a74666050113fc7332",
+  "editable_statements": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "fixed_statements": [
+    3
+  ],
+  "writer_id": "/root/s05_002_main/writer",
+  "launch_settings": {
+    "isolation": "same writer session as Writing 1",
+    "model": "inherited, exact model unknown",
+    "reasoning": "inherited, exact setting unknown"
+  }
+}

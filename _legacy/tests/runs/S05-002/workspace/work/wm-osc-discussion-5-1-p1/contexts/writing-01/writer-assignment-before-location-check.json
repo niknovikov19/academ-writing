@@ -1,0 +1,141 @@
+{
+  "record_version": "0.7",
+  "folders": {
+    "materials": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project",
+    "work": "work/wm-osc-discussion-5-1-p1",
+    "workflow": "D:/WORK/Salvador/repo/writing"
+  },
+  "target": {
+    "folder": "Materials",
+    "title": "Discussion Section 5 statements, 5.1:P1 (original)",
+    "path": "work_notes/plan_4_4_section_5_statements.md",
+    "location": "Continuous view, 5.1:P1"
+  },
+  "work": {
+    "request": "Revise the five numbered statements in the original 5.1:P1 so the sequence runs from the joint result through its evidence, common mechanism, amplitude limit and functional interpretation. In statement 1, attach coexistence of the active and background regimes to both band comparisons against the unforced circuit and identify the Fig. 9 loading quantity as the tonic-offset proxy. In statement 2, define or connect that proxy to the loss of the background regime and distinguish the brief-stimulus simulations as separate directional support in the tested conditions. In statement 3, explain how oscillation-induced shifts in the time-averaged E/I geometry affect both quantities: unequal shifts in the mean excitatory rates change their separation, and movement toward or away from loss of the background regime changes the required tonic offset. In statement 4, carry the coexistence bound into the gamma comparison and make clear that the loading proxy continues to fall beyond the intermediate fidelity peak within that range. In statement 5, return to gamma versus the unforced circuit and express the compatibility of greater model-defined fidelity and easier intentional loading. The next paragraph develops the separate competition-dependent protection hypothesis.",
+    "development_level": "statements"
+  },
+  "boundaries": {
+    "may_change": [
+      "Revise statements 1–5 of Continuous 5.1:P1 for the specific comparison, evidence, mechanism, amplitude and conclusion repairs described above."
+    ],
+    "must_stay": [
+      "Preserve the paragraph label, statement-level development, and every other paragraph in Section 5. Use the Annotated view as context only."
+    ]
+  },
+  "output": {
+    "deliverable": "Return only the label for 5.1:P1 and that paragraph’s revised numbered statements.",
+    "destination": "outputs/writer/section-5-1-p1-statements-v01.md",
+    "report": {
+      "delivery": "return_to_main_agent",
+      "contents": [
+        "consulted_sources",
+        "consequential_notes"
+      ]
+    }
+  },
+  "materials": {
+    "common_instructions": [
+      {
+        "title": "Development levels",
+        "path": "instructions/workflow/development-levels.md",
+        "location": null
+      },
+      {
+        "title": "Assignment boundaries",
+        "path": "instructions/workflow/assignment-boundary.md",
+        "location": null
+      },
+      {
+        "title": "Writer receipt and source report",
+        "path": "instructions/workflow/writer-receipt.md",
+        "location": null
+      },
+      {
+        "title": "Writing priorities",
+        "path": "instructions/writing/priorities.md",
+        "location": null
+      },
+      {
+        "title": "Scientific meaning",
+        "path": "instructions/writing/meaning.md",
+        "location": null
+      },
+      {
+        "title": "Argument and information flow",
+        "path": "instructions/writing/flow.md",
+        "location": null
+      },
+      {
+        "title": "Academic expression",
+        "path": "instructions/writing/expression.md",
+        "location": null
+      },
+      {
+        "title": "Paper architecture",
+        "path": "instructions/writing/paper-architecture.md",
+        "location": null
+      },
+      {
+        "title": "Discussion",
+        "path": "instructions/writing/paper-architecture-discussion.md",
+        "location": null
+      }
+    ],
+    "manuscript_context": {
+      "start_here": [
+        {
+          "title": "Section 5 statement plan",
+          "path": "work_notes/plan_4_4_section_5_statements.md",
+          "location": "Continuous view — Section 5",
+          "pointer": "Read 5.1:P1 in sequence with 5.1:P2 for the handoff from intentional loading to unwanted loading."
+        },
+        {
+          "title": "Section 5 paragraph purpose",
+          "path": "work_notes/plan_4_4_section_5_statements.md",
+          "location": "Annotated view — 5.1:P1",
+          "pointer": "Use the paragraph job and support pointers for the two comparisons and the conclusion."
+        },
+        {
+          "title": "Section 4 statements",
+          "path": "work_notes/plan_4_4_section_4_statements.md",
+          "location": "Continuous view — 4:P1 and 4:P2",
+          "pointer": "Use the established fidelity measure, rate shifts and coexistence range."
+        },
+        {
+          "title": "Section 3 statements",
+          "path": "work_notes/plan_4_4_section_3_statements_4.md",
+          "location": "Continuous view — 3.1:P1",
+          "pointer": "Locate the geometric loading account, tonic-offset proxy and separate pulse simulations."
+        },
+        {
+          "title": "Plan 4.4",
+          "path": "work_notes/plan_4_4_enriched.md",
+          "location": "Section 5.1 — functional interpretation",
+          "pointer": "Use the joint result and functional interpretation called for in Paragraph 1."
+        }
+      ],
+      "consult_as_needed": [
+        {
+          "title": "Discussion terminology",
+          "path": "work_notes/main_terminology.md",
+          "location": "WM fidelity, Loading threshold, Relationship between fidelity and loading threshold",
+          "pointer": "Check the operational quantities and distinction between intentional loading and protection."
+        },
+        {
+          "title": "Manuscript Results extract",
+          "path": "work_notes/source_extracts/Results_clean_text.md",
+          "location": "Sections 2.4 and 2.6–2.7",
+          "pointer": "Check the direction of effects, the proxy calculation and the gamma amplitude curves in the derived text. The text supplies qualitative brief-stimulus results, with conflicting Fig. 8 panel letters in the body and caption."
+        }
+      ]
+    },
+    "local_conversation": {
+      "links": [],
+      "notes": []
+    }
+  },
+  "management": {
+    "issues": []
+  }
+}

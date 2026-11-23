@@ -1,0 +1,16 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "section5-original",
+  "task_id": "wm-osc-discussion-5-1-p1",
+  "origin": "input_snapshot",
+  "parent_candidate_id": "section5-input-snapshot",
+  "source_id": "wm-osc-discussion-section-5-statements",
+  "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+  "content_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+  "level": "statements",
+  "view": "Continuous view",
+  "author_status": "unreviewed",
+  "substantive_changes": [],
+  "unresolved_issues": []
+}

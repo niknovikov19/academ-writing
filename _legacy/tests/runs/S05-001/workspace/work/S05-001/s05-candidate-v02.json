@@ -1,0 +1,18 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "s05-candidate-v02",
+  "task_id": "S05-001",
+  "origin": "writer_output",
+  "parent_candidate_id": "s05-candidate-v01",
+  "source_id": "section-5-statements",
+  "path": "work/S05-001/outputs/writer/section-5.1-p1-statements-v02.md",
+  "content_sha256_lf": "13766bf05b297c79725fe9e77ee5d4457593a5bcf5d0d63a5b539a327a270140",
+  "level": "statements",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [
+    "Names WM fidelity and the threshold estimate before explaining their common geometry, and distinguishes compatible gains for intended loading from a conditional fidelity–protection tradeoff."
+  ],
+  "unresolved_issues": []
+}

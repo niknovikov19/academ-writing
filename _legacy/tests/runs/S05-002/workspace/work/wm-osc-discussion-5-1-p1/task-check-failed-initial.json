@@ -1,0 +1,76 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "wm-osc-discussion-5-1-p1",
+  "manuscript_id": "wm-osc-paper",
+  "status": "preparing",
+  "preceding_task_id": null,
+  "request": "Please revise paragraph 5.1:P1 of my Discussion Section 5 statements for clarity and flow. Keep it at statement level and leave the rest of the section alone. Check both general writing and Discussion structure. Allow up to two repair rounds.",
+  "operation": "revise",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "wm-osc-discussion-section-5-statements",
+    "view": "Continuous view",
+    "editable_spans": [
+      {
+        "start": "1. For the selected parameter set, gamma input increased WM fidelity and lowered the loading threshold relative to the unforced circuit, whereas AB input produced the opposite combination while both activity regimes coexisted (Fig. 9A,B,D,E).",
+        "end": "**5.1:P2: A conditional tradeoff between fidelity and protection**"
+      }
+    ],
+    "protected_spans": [
+      {
+        "start": "# Discussion Section 5: statement plan",
+        "end": "1. For the selected parameter set, gamma input increased WM fidelity and lowered the loading threshold relative to the unforced circuit, whereas AB input produced the opposite combination while both activity regimes coexisted (Fig. 9A,B,D,E)."
+      },
+      {
+        "start": "**5.1:P2: A conditional tradeoff between fidelity and protection**",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "wm-osc-discussion-section-5-statements",
+      "discussion-plan-4-4",
+      "discussion-section-4-statements",
+      "discussion-section-3-statements",
+      "discussion-terminology",
+      "results-extract"
+    ],
+    "decision_ids": [],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "separate_candidate",
+    "path": "work/wm-osc-discussion-5-1-p1/outputs/writer/section-5-1-p1-statements-v01.md"
+  },
+  "context_ids": [],
+  "evaluation": {
+    "profile_refs": [
+      {
+        "id": "general-writing",
+        "version": "0.7",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+        "content_sha256_lf": "770524780dc1a9ef14674fef97d1af2c95510d111cc8e3f9ba4317dae0804a6f"
+      },
+      {
+        "id": "discussion-structure",
+        "version": "0.4",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+        "content_sha256_lf": "cca90029b5ffb6a0cd94d387f1346eebba9805885e8a9e6a9920db2e8e6235ef"
+      }
+    ],
+    "status": "pending"
+  },
+  "configuration_ref": "work/wm-osc-discussion-5-1-p1/iteration-policy.json",
+  "progress": {
+    "candidate_id": "section5-original",
+    "writer_id": null,
+    "review_round": 0,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "Prepare the two initial evaluation assignments for the shared original."
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "reviewed_candidate": "section5-original",
+  "evaluation_number": 1,
+  "writing_number": 1,
+  "reason": "evaluation found issues",
+  "editable_statements": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "mapping": [
+    {
+      "statements": [
+        1,
+        4
+      ],
+      "object": "Apply coexistence to both bands and the within-gamma amplitude comparison.",
+      "findings": [
+        {
+          "review_id": "section5-1-p1-original-general-writing-e01",
+          "finding_id": "F1",
+          "review_path": "work/wm-osc-discussion-5-1-p1/outputs/evaluators/general-writing/section5-1-p1-original-general-writing-e01.json"
+        },
+        {
+          "review_id": "section5-1-p1-original-discussion-structure-e01",
+          "finding_id": "F2",
+          "review_path": "work/wm-osc-discussion-5-1-p1/outputs/evaluators/discussion-structure/section5-1-p1-original-discussion-structure-e01.json"
+        }
+      ]
+    },
+    {
+      "statements": [
+        1,
+        2,
+        3
+      ],
+      "object": "Identify the tonic-offset proxy at the first comparison and distinguish it from separate pulse simulations.",
+      "findings": [
+        {
+          "review_id": "section5-1-p1-original-general-writing-e01",
+          "finding_id": "F2",
+          "review_path": "work/wm-osc-discussion-5-1-p1/outputs/evaluators/general-writing/section5-1-p1-original-general-writing-e01.json"
+        },
+        {
+          "review_id": "section5-1-p1-original-discussion-structure-e01",
+          "finding_id": "F1",
+          "review_path": "work/wm-osc-discussion-5-1-p1/outputs/evaluators/discussion-structure/section5-1-p1-original-discussion-structure-e01.json"
+        }
+      ]
+    },
+    {
+      "statements": [
+        3
+      ],
+      "object": "Explain the two consequences of changes in mean-rate geometry.",
+      "findings": [
+        {
+          "review_id": "section5-1-p1-original-general-writing-e01",
+          "finding_id": "F3",
+          "review_path": "work/wm-osc-discussion-5-1-p1/outputs/evaluators/general-writing/section5-1-p1-original-general-writing-e01.json"
+        }
+      ]
+    },
+    {
+      "statements": [
+        5
+      ],
+      "object": "Return to the unforced baseline and scope the conclusion to fidelity and intentional loading.",
+      "findings": [
+        {
+          "review_id": "section5-1-p1-original-general-writing-e01",
+          "finding_id": "F4",
+          "review_path": "work/wm-osc-discussion-5-1-p1/outputs/evaluators/general-writing/section5-1-p1-original-general-writing-e01.json"
+        },
+        {
+          "review_id": "section5-1-p1-original-discussion-structure-e01",
+          "finding_id": "F3",
+          "review_path": "work/wm-osc-discussion-5-1-p1/outputs/evaluators/discussion-structure/section5-1-p1-original-discussion-structure-e01.json"
+        }
+      ]
+    }
+  ],
+  "direction": "Revise the five numbered statements in the original 5.1:P1 so the sequence runs from the joint result through its evidence, common mechanism, amplitude limit and functional interpretation. In statement 1, attach coexistence of the active and background regimes to both band comparisons against the unforced circuit and identify the Fig. 9 loading quantity as the tonic-offset proxy. In statement 2, define or connect that proxy to the loss of the background regime and distinguish the brief-stimulus simulations as separate directional support in the tested conditions. In statement 3, explain how oscillation-induced shifts in the time-averaged E/I geometry affect both quantities: unequal shifts in the mean excitatory rates change their separation, and movement toward or away from loss of the background regime changes the required tonic offset. In statement 4, carry the coexistence bound into the gamma comparison and make clear that the loading proxy continues to fall beyond the intermediate fidelity peak within that range. In statement 5, return to gamma versus the unforced circuit and express the compatibility of greater model-defined fidelity and easier intentional loading. The next paragraph develops the separate competition-dependent protection hypothesis.",
+  "reviewed_text_record": "work/wm-osc-discussion-5-1-p1/candidate.json",
+  "reviewed_text_digest": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+  "repair_allowance_before": 2
+}

@@ -1,0 +1,239 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "eval-03-general-writing",
+  "task_id": "S05-001",
+  "role": "evaluator",
+  "candidate_id": "s05-candidate-v02",
+  "operation": "revise",
+  "output_level": "statements",
+  "scope_ref": "work/S05-001/task.json#target",
+  "assignment_ref": "work/S05-001/contexts/eval-03-general-writing/assignment.md",
+  "guidance_refs": [
+    {
+      "module_id": "evaluator-procedure",
+      "version": "0.9",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/evaluator.md",
+      "content_sha256_lf": "44aad6e388fe2fde9b0fdc731a606d58039cb544b07bd8cc6779d3b3f7cc70ad",
+      "reason": "Evaluator procedure"
+    },
+    {
+      "module_id": "evaluator-sources",
+      "version": "0.3",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/evaluator-sources.md",
+      "content_sha256_lf": "be86c6ad77cce2b6dc3a69235010f952ce574ec66a43ea830b2f67895cb3e770",
+      "reason": "Evaluator source boundaries"
+    },
+    {
+      "module_id": "development-levels",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/development-levels.md",
+      "content_sha256_lf": "da6616d7cb74e3832c7729b1d6d2d14ab46e27f7b455c83253ea348880db3cde",
+      "reason": "Development levels"
+    },
+    {
+      "module_id": "assignment-boundary",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "reason": "Assignment boundaries"
+    },
+    {
+      "module_id": "review-skeleton",
+      "version": "0.3",
+      "path": "D:/WORK/Salvador/repo/writing/templates/review.json",
+      "content_sha256_lf": "2a3c5f62bb0171a2de5919fa55bfea0e599012812f396c66e104b3919fde9032",
+      "reason": "Review skeleton"
+    },
+    {
+      "module_id": "review-contract",
+      "version": null,
+      "path": "D:/WORK/Salvador/repo/writing/templates/README.md",
+      "content_sha256_lf": "7756b0cc5b11370b3735fa4ac9365b1befb1540cc4c52b6d7f3db42d9e42ec04",
+      "reason": "Review field contract"
+    },
+    {
+      "module_id": "general-writing",
+      "version": "0.7",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+      "content_sha256_lf": "770524780dc1a9ef14674fef97d1af2c95510d111cc8e3f9ba4317dae0804a6f",
+      "reason": "General academic writing"
+    },
+    {
+      "module_id": "writing-review-scoring",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/scoring.json",
+      "content_sha256_lf": "e5a3d47fc05458065839997921914ba0d6a6ef1bdd50441d87ab085211635c70",
+      "reason": "Shared scoring scale"
+    },
+    {
+      "module_id": "writing-priorities",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/priorities.md",
+      "content_sha256_lf": "24dbe6103617e0a05522ae61f52ac9647beb12f7e0a4ba8e25c351bc439649eb",
+      "reason": "Writing Priorities"
+    },
+    {
+      "module_id": "writing-meaning",
+      "version": "0.3",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/meaning.md",
+      "content_sha256_lf": "2530c9a66c95fe502974b7084e2a9786222e449cd59c50ac86991467cdd8897c",
+      "reason": "Writing Meaning"
+    },
+    {
+      "module_id": "writing-flow",
+      "version": "0.3",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow.md",
+      "content_sha256_lf": "12afa7eee63c4952600ac1ba1f1de07717205a318cf0823e1eda6f323cb8ecf9",
+      "reason": "Writing Flow"
+    },
+    {
+      "module_id": "writing-expression",
+      "version": "0.3",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/expression.md",
+      "content_sha256_lf": "8611cfc661c354210b840e8ef3383b27ee5ff47f037fae59e25ef1a25bccb103",
+      "reason": "Writing Expression"
+    }
+  ],
+  "entries": [
+    {
+      "source_id": "s05-candidate-v02",
+      "path": "work/S05-001/outputs/writer/section-5.1-p1-statements-v02.md",
+      "content_sha256_lf": "13766bf05b297c79725fe9e77ee5d4457593a5bcf5d0d63a5b539a327a270140",
+      "location": "Continuous view, Discussion 5.1:P1, from its bold paragraph label through statement 5",
+      "reason": "Fixed version under review."
+    },
+    {
+      "source_id": "s05-original",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "content_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+      "location": "Continuous view, Discussion 5.1:P1, from its bold paragraph label through statement 5; Continuous view, Discussion 5.1:P2, from its bold paragraph label through statement 6, before heading 5.2; Annotated view, 5.1:P1 paragraph job and register only, before annotated statement 1",
+      "reason": "Preservation comparison; neighboring transition and paragraph purpose."
+    },
+    {
+      "source_id": "discussion-plan",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_enriched.md",
+      "content_sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "location": "Section 5.1, Paragraphs 1 and 2 only (lines 325–353)",
+      "reason": "Purpose, interpretation limits and transition."
+    },
+    {
+      "source_id": "section-3-statements",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "content_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+      "location": "Continuous view, Section 3.1 only (lines 17–34)",
+      "reason": "Prior presentation of loading threshold and state geometry."
+    },
+    {
+      "source_id": "section-4-statements",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_4_statements.md",
+      "content_sha256_lf": "d46106922a9d939cbc7258d8d895ab9e50324e24916b7a9c45ae563f68fba9c2",
+      "location": "Continuous view, 4:P1 and 4:P2 only (lines 15–29)",
+      "reason": "Prior definition of fidelity and contrasting AB/gamma effects."
+    },
+    {
+      "source_id": "main-terminology",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/main_terminology.md",
+      "content_sha256_lf": "58fb54773d60089256fe6e22d11b4b90a160d9329ba2bb99dfbd41eaccc2a6ae",
+      "location": "From the heading `## WM fidelity` through the end of `## Relationship between fidelity and loading threshold`, before `## Robustness` (lines 47–110)",
+      "reason": "Operational meanings and scope of interpretation."
+    },
+    {
+      "source_id": "results-evidence",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "content_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "location": "Results §2.4 (lines 137–174) and §§2.6–2.7 (lines 197–261), including the page-anchored captions within these spans",
+      "reason": "Text for evidence support. The original Results PDF and figure graphics are unavailable. Figure 8 caption and body disagree on panel labels, which the target does not cite."
+    }
+  ],
+  "decision_ids": [],
+  "reading": {
+    "mode": "listed",
+    "allowed_sources": [
+      {
+        "source_id": "evaluator-procedure",
+        "span": "whole file"
+      },
+      {
+        "source_id": "evaluator-sources",
+        "span": "whole file"
+      },
+      {
+        "source_id": "development-levels",
+        "span": "whole file"
+      },
+      {
+        "source_id": "assignment-boundary",
+        "span": "whole file"
+      },
+      {
+        "source_id": "review-skeleton",
+        "span": "whole file"
+      },
+      {
+        "source_id": "review-contract",
+        "span": "Review section only, from the heading `## Review` through end of file"
+      },
+      {
+        "source_id": "general-writing",
+        "span": "whole file"
+      },
+      {
+        "source_id": "writing-review-scoring",
+        "span": "whole file"
+      },
+      {
+        "source_id": "writing-priorities",
+        "span": "whole file"
+      },
+      {
+        "source_id": "writing-meaning",
+        "span": "whole file"
+      },
+      {
+        "source_id": "writing-flow",
+        "span": "whole file"
+      },
+      {
+        "source_id": "writing-expression",
+        "span": "whole file"
+      },
+      {
+        "source_id": "s05-candidate-v02",
+        "span": "Continuous view, Discussion 5.1:P1, from its bold paragraph label through statement 5"
+      },
+      {
+        "source_id": "s05-original",
+        "span": "Continuous view, Discussion 5.1:P1, from its bold paragraph label through statement 5; Continuous view, Discussion 5.1:P2, from its bold paragraph label through statement 6, before heading 5.2; Annotated view, 5.1:P1 paragraph job and register only, before annotated statement 1"
+      },
+      {
+        "source_id": "discussion-plan",
+        "span": "Section 5.1, Paragraphs 1 and 2 only (lines 325–353)"
+      },
+      {
+        "source_id": "section-3-statements",
+        "span": "Continuous view, Section 3.1 only (lines 17–34)"
+      },
+      {
+        "source_id": "section-4-statements",
+        "span": "Continuous view, 4:P1 and 4:P2 only (lines 15–29)"
+      },
+      {
+        "source_id": "main-terminology",
+        "span": "From the heading `## WM fidelity` through the end of `## Relationship between fidelity and loading threshold`, before `## Robustness` (lines 47–110)"
+      },
+      {
+        "source_id": "results-evidence",
+        "span": "Results §2.4 (lines 137–174) and §§2.6–2.7 (lines 197–261), including the page-anchored captions within these spans"
+      }
+    ]
+  },
+  "exclusions": [
+    "Original recovery copy, unrelated manuscript passages, process records and assessments from other rounds are outside the assignment."
+  ],
+  "size": {
+    "method": "not_measured",
+    "value": null,
+    "policy": "undecided"
+  }
+}

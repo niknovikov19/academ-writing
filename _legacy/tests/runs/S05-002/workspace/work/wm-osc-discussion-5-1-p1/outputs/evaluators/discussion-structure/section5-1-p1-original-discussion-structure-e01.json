@@ -1,0 +1,229 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "section5-1-p1-original-discussion-structure-e01",
+  "task_id": "wm-osc-discussion-5-1-p1",
+  "candidate_id": "section5-original",
+  "candidate_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+  "context_id": "evaluation-01-discussion-structure",
+  "profile": {
+    "id": "discussion-structure",
+    "version": "0.4"
+  },
+  "evaluator_id": "/root/s05_002_main/e01_discussion",
+  "coverage": {
+    "assessed": [
+      "D1",
+      "D2",
+      "D3",
+      "D5",
+      "D6"
+    ],
+    "inapplicable": [
+      {
+        "criterion_id": "D4",
+        "reason": "This paragraph synthesizes the present model results and contains no prior-work comparison. The assigned interpretation can be developed from those results. The following paragraph undertakes the literature comparison for the separate question of distractor protection."
+      }
+    ],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "D1",
+      "value": 1,
+      "rationale": "The joint result, measurement, common mechanism and amplitude qualification converge on the assigned paragraph job. The conclusion needs a clearer link back to the unforced baseline after the intervening amplitude comparison.",
+      "finding_ids": [
+        "F3"
+      ]
+    },
+    {
+      "criterion_id": "D2",
+      "value": 2,
+      "rationale": "The paragraph combines the loading and fidelity findings established separately in Sections 3 and 4. The next paragraph takes up the distinct question of distractor protection under competition, so each paragraph advances a separate step. The whole Discussion and figure panels are outside the assigned unit.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D3",
+      "value": 1,
+      "rationale": "The model comparison and common mean-rate explanation are supported. The prose needs to distinguish the plotted threshold proxy from the brief-stimulus evidence at the point of comparison and state the shared amplitude range over which both modeled quantities are defined.",
+      "finding_ids": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "criterion_id": "D5",
+      "value": 1,
+      "rationale": "The paragraph identifies coexistence and separates the tonic-offset calculation from the simulations. Both limits need to be attached more explicitly to the specific claims they qualify. Alternative accounts of distractor protection belong to the later argument.",
+      "finding_ids": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "criterion_id": "D6",
+      "value": 1,
+      "rationale": "The model supports interpreting increased fidelity and easier intentional loading as jointly favorable under the selected gamma condition. The wording should specify that comparison and the functional dimensions covered by its conclusion.",
+      "finding_ids": [
+        "F3"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": [
+        "D3",
+        "D5"
+      ],
+      "location": "Continuous 5.1:P1, statements 1–3, especially the Fig. 9 comparison in statement 1 and the simulation evidence in statement 2.",
+      "issue": "Statement 1 attributes the Figure 9 differences to the loading threshold. The paragraph gives the plotted quantity its status as an estimate in statement 2 and then returns to the input needed for activation in statement 3.",
+      "explanation": "Figure 9 compares the critical tonic offset with active–background firing-rate separation. Brief-stimulus simulations support the direction of the loading effects in the tested conditions. The plotted threshold estimate and the brief-stimulus evidence have different roles, which become easy to conflate when the opening comparison names the threshold without its qualification.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "section5-original",
+          "location": "Continuous 5.1:P1, statements 1–3",
+          "support": "The Fig. 9 comparison precedes the definition of its loading measure and the account of the brief-stimulus simulations."
+        },
+        {
+          "source_id": "results-loading-and-fidelity",
+          "location": "Results §2.6, tonic-offset rationale and simulation paragraph, and §2.7, opening Fig. 9 description",
+          "support": "The critical tonic offset is a loading estimate derived from settled regimes. The simulations test loading with selected brief stimuli. Fig. 9 plots the offset estimate."
+        },
+        {
+          "source_id": "section3-loading-context",
+          "location": "Continuous 3.1:P1, statements 2–5",
+          "support": "The earlier loading paragraph identifies the proxy and reports corresponding gamma facilitation and AB impediment in brief-stimulus simulations."
+        }
+      ],
+      "repair": "Identify the threshold proxy in the joint comparison and keep the brief-stimulus simulations as separate support for the direction of the loading effects.",
+      "author_question": null
+    },
+    {
+      "id": "F2",
+      "criterion_ids": [
+        "D3",
+        "D5"
+      ],
+      "location": "Continuous 5.1:P1, statement 4, the comparison across input amplitudes.",
+      "issue": "The phrase “across all input amplitudes” leaves the domain of the joint amplitude comparison unclear.",
+      "explanation": "The gamma proxy continues to fall as amplitude increases, while gamma fidelity peaks at an intermediate amplitude. Fidelity is defined only where active and background regimes coexist. The turning point qualifies the band-dependent association within that common range.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "section5-original",
+          "location": "Continuous 5.1:P1, statements 1 and 4",
+          "support": "The opening mentions coexistence, while the amplitude qualification refers to all amplitudes without restating which conditions permit both quantities to be compared."
+        },
+        {
+          "source_id": "section4-fidelity-context",
+          "location": "Continuous 4:P2, statements 3–5",
+          "support": "Gamma fidelity peaks at intermediate amplitude, and the firing-rate separation becomes undefined when either regime disappears."
+        },
+        {
+          "source_id": "results-loading-and-fidelity",
+          "location": "Results §2.7, Fig. 9B and 9E description and the discussion of the monostable segments",
+          "support": "Under gamma, the tonic-offset estimate decreases monotonically over the reported amplitudes and the firing-rate separation peaks. Fidelity values are omitted when only one stable regime exists."
+        }
+      ],
+      "repair": "Express the gamma amplitude qualification over the coexistence range shared by both measures.",
+      "author_question": null
+    },
+    {
+      "id": "F3",
+      "criterion_ids": [
+        "D1",
+        "D6"
+      ],
+      "location": "Continuous 5.1:P1, statement 5, following the gamma amplitude qualification.",
+      "issue": "The conclusion refers to “the gamma condition” after a comparison across gamma amplitudes. Its final reference to a “functional tradeoff” leaves the exact scope of the conclusion implicit.",
+      "explanation": "The intended inference returns to the gamma-versus-unforced comparison. In that comparison the two effects favor fidelity and intentional loading together. Following the amplitude qualification, the reader has to recover that baseline and infer that the conclusion concerns this pair of functions. That scope is important because the adjacent paragraph considers whether raising the threshold could protect against unwanted loading.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "section5-original",
+          "location": "Continuous 5.1:P1, statements 1 and 4–5, and 5.1:P2, statements 1–2 and 6",
+          "support": "P1 moves from an unforced comparison to amplitude dependence before drawing its functional conclusion. P2 makes the protection hypothesis conditional on competition."
+        },
+        {
+          "source_id": "section5-p1-purpose",
+          "location": "Annotated 5.1:P1, paragraph job and statement 5 role",
+          "support": "The intended conclusion compares gamma with the unforced circuit, distinguishes intentional loading from a functional cost and prepares the separate question of unwanted loading."
+        },
+        {
+          "source_id": "discussion-terminology",
+          "location": "Relationship between fidelity and loading threshold",
+          "support": "Greater modeled fidelity and easier intentional loading move in the same favorable direction. A tradeoff arises conditionally when the threshold is interpreted as protection against distracting input."
+        }
+      ],
+      "repair": "Anchor the conclusion to the unforced baseline and state its implication specifically for fidelity and intentional loading.",
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "evaluator-source-boundaries"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "discussion-structure"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "writing-priorities"
+    },
+    {
+      "source_id": "writing-meaning"
+    },
+    {
+      "source_id": "paper-architecture"
+    },
+    {
+      "source_id": "paper-architecture-discussion"
+    },
+    {
+      "source_id": "section5-original"
+    },
+    {
+      "source_id": "section5-p1-purpose"
+    },
+    {
+      "source_id": "section3-loading-context"
+    },
+    {
+      "source_id": "section4-fidelity-context"
+    },
+    {
+      "source_id": "discussion-terminology"
+    },
+    {
+      "source_id": "results-model-mechanism"
+    },
+    {
+      "source_id": "results-loading-and-fidelity"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Assessed the original Continuous-view paragraph at statement level. No preservation comparison was assigned. The scientific support check used the supplied Results text and manuscript context, including the textual descriptions of the figures. Figure panels and cited literature were outside the assigned verification scope."
+}

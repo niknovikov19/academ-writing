@@ -1,0 +1,293 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "section5-1-p1-original-general-writing-e01",
+  "task_id": "wm-osc-discussion-5-1-p1",
+  "candidate_id": "section5-original",
+  "candidate_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+  "context_id": "evaluation-01-general-writing",
+  "profile": {
+    "id": "general-writing",
+    "version": "0.7"
+  },
+  "evaluator_id": "/root/s05_002_main/e01_general",
+  "coverage": {
+    "assessed": [
+      "G1a",
+      "G1c",
+      "G2a",
+      "G2b",
+      "G2c",
+      "G3a",
+      "G3b",
+      "G4"
+    ],
+    "inapplicable": [
+      {
+        "criterion_id": "G1b",
+        "reason": "The assignment identifies the starting text and supplies no designated preservation comparison."
+      }
+    ],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "G1a",
+      "value": 1,
+      "rationale": "Make the common coexistence condition, measured proxy, mechanistic links, and scope of the final functional comparison explicit.",
+      "finding_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F4"
+      ]
+    },
+    {
+      "criterion_id": "G1c",
+      "value": 1,
+      "rationale": "The Results support the modeled directions, mechanism, and gamma amplitude pattern at the stated parameter set. The text needs local qualifications for the common comparison range, measured threshold quantity, and intentional-loading interpretation.",
+      "finding_ids": [
+        "F1",
+        "F2",
+        "F4"
+      ]
+    },
+    {
+      "criterion_id": "G2a",
+      "value": 1,
+      "rationale": "The final subordinate condition in statement 1 can attach to the AB comparison alone. Other subjects and modifiers are clear enough at statement level.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "G2b",
+      "value": 2,
+      "rationale": "The main synthesis, explanation, range qualification and functional interpretation receive distinct statement positions. The main clauses give the respective jobs their intended emphasis.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2c",
+      "value": 2,
+      "rationale": "The opening pairs the two outcomes and gives AB the corresponding opposite combination. Other paired quantities and directions have recoverable grammatical roles.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3a",
+      "value": 2,
+      "rationale": "The preceding manuscript establishes the fidelity measure, loading proxy and mean-rate geometry. The heading and the specific references are interpretable in place.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3b",
+      "value": 1,
+      "rationale": "The synthesis-to-mechanism-to-interpretation sequence works, with local repairs needed to make the range, distinct evidence roles, common causal basis, and scope of the closing inference recoverable.",
+      "finding_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F4"
+      ]
+    },
+    {
+      "criterion_id": "G4",
+      "value": 1,
+      "rationale": "Use consistent proxy terminology through the modeled comparison, name the consequences of the mean-rate shifts directly, and streamline the closing inference.",
+      "finding_ids": [
+        "F2",
+        "F3",
+        "F4"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": [
+        "G1a",
+        "G1c",
+        "G2a",
+        "G3b"
+      ],
+      "location": "5.1:P1, statements 1 and 4, the placement of “while both activity regimes coexisted” and the amplitude qualification",
+      "issue": "The coexistence condition appears inside the AB clause, and the later amplitude statement does not explicitly carry that condition forward.",
+      "explanation": "The opening can be read as limiting only AB. Both band comparisons of fidelity require the two regimes to coexist under forcing before a tonic offset is added. The gamma fidelity peak and the continued decrease of the proxy show nonmonotonic association within that common range. Outside it, the threshold proxy can still be plotted, while the separation is undefined.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "results-loading-and-fidelity",
+          "location": "Results §2.7, Fig. 9A,B,D,E discussion",
+          "support": "The tonic-offset plots include monostable segments. The rate-difference plots omit those segments and show an intermediate gamma maximum."
+        },
+        {
+          "source_id": "section4-fidelity-context",
+          "location": "4:P2, statements 3–5",
+          "support": "The regime loss at stronger amplitudes makes the rate difference undefined, while the intermediate-amplitude gamma effect occurs within the bistable range."
+        }
+      ],
+      "repair": "Apply the coexistence condition to the whole band comparison. Make the amplitude qualification explicit about the range in which the two quantities can be compared and about the proxy continuing to decrease beyond the fidelity maximum within that range.",
+      "author_question": null
+    },
+    {
+      "id": "F2",
+      "criterion_ids": [
+        "G1a",
+        "G1c",
+        "G3b",
+        "G4"
+      ],
+      "location": "5.1:P1, statements 1–3, the Fig. 9 comparison, tonic-offset definition, and “additional input needed for activation”",
+      "issue": "The joint result calls the Fig. 9 quantity the loading threshold, then calls it an estimate and later describes it as unspecified additional input.",
+      "explanation": "The paragraph identifies the estimate and mentions separate simulations, but the measured quantity is not explicit in the claim attributed to Fig. 9. The tonic offset and brief loading input belong to different protocols. The simulations support the direction of loading modulation under the brief stimuli tested and do not measure the Fig. 9 threshold curve.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "results-loading-and-fidelity",
+          "location": "Results §2.6, tonic-offset argument and brief-stimulus simulations, and §2.7, opening Fig. 9 description",
+          "support": "The critical tonic offset comes from settled responses. Separate transient simulations test the qualitative prediction, and Fig. 9 compares the tonic-offset proxy with firing-rate separation."
+        },
+        {
+          "source_id": "section3-loading-context",
+          "location": "3.1:P1, statements 2–4",
+          "support": "Section 3 identifies the proxy and distinguishes it from brief-stimulus simulation evidence."
+        },
+        {
+          "source_id": "discussion-terminology",
+          "location": "Loading threshold, operational definition",
+          "support": "A loading threshold is relative to a specified input protocol."
+        }
+      ],
+      "repair": "Name the loading-threshold proxy in the Fig. 9 result itself and retain its identity through the mechanism and amplitude statements. Keep the brief-stimulus result as separate directional support.",
+      "author_question": null
+    },
+    {
+      "id": "F3",
+      "criterion_ids": [
+        "G1a",
+        "G3b",
+        "G4"
+      ],
+      "location": "5.1:P1, statement 3, “shifts in the time-averaged E/I geometry, which changed both”",
+      "issue": "The general description of the geometry leaves the reader to supply how the same mean-rate shifts affect the two quantities.",
+      "explanation": "The sentence correctly assigns both effects a common basis, but it compresses the explanation into a label and repeats the outcomes. The relevant consequences are different shifts in the excitatory rates of the active and background regimes and a change in proximity to the loss of the background regime.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "results-model-mechanism",
+          "location": "Results §2.4, Fig. 4A–C discussion",
+          "support": "The mean-rate geometry explains changes in the rate difference and movement toward either the active-loss or background-loss bifurcation."
+        },
+        {
+          "source_id": "section3-loading-context",
+          "location": "3.1:P1, statement 2",
+          "support": "The loading account identifies opposite movement relative to the background-regime bifurcation under the two bands."
+        },
+        {
+          "source_id": "section4-fidelity-context",
+          "location": "4:P2, statements 1–2",
+          "support": "The fidelity account connects changes in the mean excitatory rate difference to unequal shifts across the two regimes."
+        }
+      ],
+      "repair": "State the two consequences of the common mean-rate shifts directly at statement level, using the previously established rate and background-loss descriptions.",
+      "author_question": null
+    },
+    {
+      "id": "F4",
+      "criterion_ids": [
+        "G1a",
+        "G1c",
+        "G3b",
+        "G4"
+      ],
+      "location": "5.1:P1, statement 5, “therefore occurred together … so this combination did not itself impose a functional tradeoff”",
+      "issue": "The closing inference combines two connectors with a broad tradeoff label, leaving the comparison and the dimension of the functional claim implicit.",
+      "explanation": "The evidence supports compatibility between greater operational fidelity and easier intentional loading for gamma relative to the unforced circuit. The amplitude observation immediately before the conclusion does not establish this baseline comparison. Stating the compatibility directly would also leave the next paragraph free to develop the separate, hypothetical cost in protection against unwanted loading.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "section5-p1-purpose",
+          "location": "5.1:P1, paragraph job and annotated statement 5",
+          "support": "The intended conclusion concerns the gamma-versus-unforced comparison and intentional loading."
+        },
+        {
+          "source_id": "discussion-terminology",
+          "location": "Relationship between fidelity and loading threshold",
+          "support": "Fidelity and easier intentional loading are favorable in the same direction. Protection against unwanted loading requires a separate functional interpretation."
+        },
+        {
+          "source_id": "section5-original",
+          "location": "Continuous view, 5.1:P2, statements 1–2 and 6",
+          "support": "The next paragraph treats distractor protection as a hypothesis that requires a competing-population circuit."
+        }
+      ],
+      "repair": "Conclude with the scoped compatibility of the two favorable gamma effects relative to the unforced circuit, with intentional loading as the stated dimension.",
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "evaluator-source-boundaries"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "general-writing"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "writing-priorities"
+    },
+    {
+      "source_id": "writing-meaning"
+    },
+    {
+      "source_id": "writing-flow"
+    },
+    {
+      "source_id": "writing-expression"
+    },
+    {
+      "source_id": "section5-original"
+    },
+    {
+      "source_id": "section5-p1-purpose"
+    },
+    {
+      "source_id": "section3-loading-context"
+    },
+    {
+      "source_id": "section4-fidelity-context"
+    },
+    {
+      "source_id": "discussion-terminology"
+    },
+    {
+      "source_id": "results-model-mechanism"
+    },
+    {
+      "source_id": "results-loading-and-fidelity"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Local repairs are needed at statement level. The scientific assessment used the supplied manuscript text and figure descriptions. Figure panels and cited literature were outside the assigned verification scope. The Fig. 8 body and caption disagree on panel letters but agree on the qualitative simulation effects assessed here. No revision comparison was assigned."
+}

@@ -1,0 +1,189 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "review-03-general-writing",
+  "task_id": "S05-001",
+  "candidate_id": "s05-candidate-v02",
+  "candidate_sha256_lf": "13766bf05b297c79725fe9e77ee5d4457593a5bcf5d0d63a5b539a327a270140",
+  "context_id": "eval-03-general-writing",
+  "profile": {
+    "id": "general-writing",
+    "version": "0.7"
+  },
+  "evaluator_id": "/root/s05_001_main/eval_03_general",
+  "coverage": {
+    "assessed": [
+      "G1a",
+      "G1b",
+      "G1c",
+      "G2a",
+      "G2b",
+      "G2c",
+      "G3a",
+      "G3b",
+      "G4"
+    ],
+    "inapplicable": [],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "G1a",
+      "value": 1,
+      "rationale": "The opening identifies the modeled quantities and their common comparator. The coexistence restriction, threshold proxy, amplitude trend and intentional-loading inference are recoverable. Statement 3 can be read as asserting displacement of both intersections under each input condition.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "G1b",
+      "value": 2,
+      "rationale": "The candidate retains the selected parameter set and coexistence restriction, the opposed gamma and AB changes against the unforced circuit, the proxy and transient corroboration, the common geometric basis, and the divergence beyond the gamma fidelity peak. The closing compatibility claim preserves the inference that greater modeled fidelity and easier intentional loading can go together.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G1c",
+      "value": 1,
+      "rationale": "Results §§2.4 and 2.6–2.7 support the directions of the two modeled effects, the geometric account, the forcing timing in the brief-stimulus tests, and the amplitude qualification. The current manuscript supplies the AB context, and the brief-stimulus evidence specifically concerns alpha and gamma. The threshold supports the intentional-loading inference and the distraction claim is conditional. The wording about both intersections moving needs a local qualification.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "G2a",
+      "value": 2,
+      "rationale": "Subjects and verbs distinguish measurements, simulations and interpretation. The coexistence restriction governs both comparisons, the timing condition governs the simulation result, and the amplitude and protection qualifications attach locally. The heading reads clearly.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2b",
+      "value": 2,
+      "rationale": "The joint result opens the paragraph. The threshold definition, simulation check, geometric consequences, amplitude qualification and functional interpretation receive distinct, intelligible emphasis at statement level.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2c",
+      "value": 2,
+      "rationale": "The gamma and AB clauses give the two directions and comparator in parallel order. The geometric and amplitude statements keep the two measures distinguishable and comparable.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3a",
+      "value": 2,
+      "rationale": "Sections 3.1 and 4 supply the geometry, threshold and fidelity concepts. The paragraph refreshes the threshold definition before using it in the interpretation and provides clear antecedents for the shifts, amplitude range and threshold comparisons.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3b",
+      "value": 2,
+      "rationale": "The sequence from band comparison through proxy and geometry to amplitude qualification supports the scoped interpretation. The gamma sweep shows where the measures diverge in their amplitude trends. The conditional protection claim prepares P2’s hypothetical competitive circuit.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G4",
+      "value": 2,
+      "rationale": "The measures and regimes remain technically identifiable. Repetition makes the comparator clear and keeps the geometric consequences distinct. Sentence load is manageable at statement level.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": [
+        "G1a",
+        "G1c"
+      ],
+      "location": "Continuous 5.1:P1 statement 3, second sentence, “moved the active and background intersections by different amounts”",
+      "issue": "The coordinated verb can imply that both intersections must move detectably for oscillatory input to change fidelity.",
+      "explanation": "A change in the mean excitatory firing rate of the active regime can change its separation from the background rate even if the latter is effectively unchanged, as reported for weak alpha. The original attributes the change in separation to shifts in the geometry without requiring displacement of each intersection.",
+      "repair_size": "local",
+      "origin": "introduced",
+      "evidence": [
+        {
+          "source_id": "results-evidence",
+          "location": "§2.4, Fig. 4B description and Fig. 3 caption, PDF page 16",
+          "support": "Weak alpha reduces the active rate and the inter-state difference. The caption describes no alpha effect on the background rate."
+        },
+        {
+          "source_id": "section-4-statements",
+          "location": "Continuous view, 4:P1 statements 2–4 and 4:P2 statement 2",
+          "support": "Fidelity is the difference between the two mean excitatory rates and changes when their responses to oscillatory input differ."
+        },
+        {
+          "source_id": "s05-original",
+          "location": "Continuous view, 5.1:P1 statement 3",
+          "support": "The original attributes the separation change to shifts in time-averaged geometry without saying that each intersection moved."
+        },
+        {
+          "source_id": "writing-meaning",
+          "location": "Scope and comparisons",
+          "support": "The wording of a modeled relation should preserve the supported quantity and conditions."
+        }
+      ],
+      "repair": "Describe the change in the separation of the intersections along the excitatory firing-rate axis while allowing either intersection to remain effectively fixed.",
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "general-writing"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "writing-priorities"
+    },
+    {
+      "source_id": "writing-meaning"
+    },
+    {
+      "source_id": "writing-flow"
+    },
+    {
+      "source_id": "writing-expression"
+    },
+    {
+      "source_id": "s05-candidate-v02"
+    },
+    {
+      "source_id": "s05-original"
+    },
+    {
+      "source_id": "discussion-plan"
+    },
+    {
+      "source_id": "section-3-statements"
+    },
+    {
+      "source_id": "section-4-statements"
+    },
+    {
+      "source_id": "main-terminology"
+    },
+    {
+      "source_id": "results-evidence"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Compared with continuous 5.1:P1 in Materials/work_notes/plan_4_4_section_5_statements.md, the revision makes the shared baseline and coexistence restriction explicit, distinguishes the tonic proxy from the timed brief-stimulus simulations, spells out both geometric consequences, and states the fixed-frequency amplitude qualification directly. The ending places the conditional protection interpretation next to the intentional-loading implication and prepares the transition to P2. The geometric explanation introduces the local ambiguity in F1. Scientific support was checked against the supplied Results text and manuscript context. The original Results PDF, figure graphics and independent citation verification were outside the assignment. The Figure 8 panel-label discrepancy does not affect the assessment because the candidate cites the figure as a whole."
+}

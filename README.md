@@ -2,7 +2,17 @@
 
 This repository develops an AI workflow for academic manuscript revision. The main agent manages the author's request, delegates writing and evaluation, validates returns and reports results to the author.
 
-Implemented: writer preparation/execution, two parallel evaluator profiles, scoring and review validation. New reviews use format 0.3 and report source IDs only; the main agent defines the corresponding files and reading boundaries. A bounded revision cycle is implemented: the same writer receives repairs, fresh evaluators review the revision, and the main agent returns the result for author review. Each authorized cycle uses its task configuration's revision limit. In-place manuscript placement remains unimplemented.
+The workflow prepares writer and evaluator assignments, runs two evaluation profiles in parallel when applicable, and validates reviews. Reviews use format 0.3 and report source IDs. The main agent defines the files and reading boundaries. Iterative revision starts with evaluation of the selected text and uses the author's repair limit. Fresh evaluators assess each revision. Manuscript revisions are returned as separate candidates for author review.
+
+## Work on a manuscript in chat
+
+Open a Codex session in this repo and say **“Start a writing session”**, or begin with a manuscript request. Continue in the same session as you review candidates and request edits. The main agent resolves file paths, prepares the assignments, and links the results.
+
+- “For a test, use the prototype manuscript. Evaluate paragraph 2 of Discussion Section 2 at statement level.”
+- “Move the qualification in the second statement to the first statement.”
+- “Revise that paragraph for clarity. Allow one repair round.”
+
+See the [main-agent procedure](instructions/workflow/main-agent.md#start-a-writing-session) for how the session handles follow-ups. The main agent's [subagent settings](instructions/workflow/main-agent/subagent-settings.json) default writer and evaluator launches to Sol 6.2 with medium reasoning. The main agent uses the chat session's settings.
 
 | Location | Purpose |
 | --- | --- |

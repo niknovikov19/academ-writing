@@ -1,0 +1,40 @@
+{
+  "evaluation_number": 3,
+  "profile": {
+    "id": "general-writing",
+    "version": "0.7",
+    "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+    "content_sha256_lf": "770524780dc1a9ef14674fef97d1af2c95510d111cc8e3f9ba4317dae0804a6f"
+  },
+  "candidate_ref": {
+    "path": "work/S05-001/s05-candidate-v02.json",
+    "content_sha256_lf": "4f4039d4d1d5cbb376f9e61d0470392926ca8d5e5a7348910a0a21329bbee868"
+  },
+  "comparison_ref": {
+    "path": "work/S05-001/candidate.json",
+    "content_sha256_lf": "bab3fe53dac8b8702910f7aa7b7f2945862c1dd8fe3478b786db94140d5d5136"
+  },
+  "context": {
+    "path": "work/S05-001/contexts/eval-03-general-writing/context.json",
+    "content_sha256_lf": "e083c955edfebb59b7e46787737dac62d870056ab54fe9b2e0380a74da4945f9"
+  },
+  "assignment": {
+    "path": "work/S05-001/contexts/eval-03-general-writing/assignment.md",
+    "content_sha256_lf": "b6588b4dd8611375682ef76119cec11c9a174104a47cd3bfbd7b3a71c7f616f4"
+  },
+  "iteration_policy": {
+    "path": "work/S05-001/iteration-policy.json",
+    "content_sha256_lf": "8e2e3ad74d5d170e01dd3f2f23e58f7513de20e9f9c6e763f86695670df6b26b"
+  },
+  "candidate_id": "s05-candidate-v02",
+  "review_id": "review-03-general-writing",
+  "review_path": "work/S05-001/outputs/evaluators/general-writing/section-5.1-p1-statements-v02.json",
+  "exact_launch": "Act as evaluator. Read D:/WORK/Salvador/repo/writing/tests/runs/S05-001/workspace/work/S05-001/contexts/eval-03-general-writing/assignment.md and use D:/WORK/Salvador/repo/writing/tests/runs/S05-001/workspace for file operations. Assess the assigned text under the selected profile. Read only the permitted sources and passages. Write the review to the assigned file. Request more context through main agent.",
+  "runtime": {
+    "fork_turns": "none",
+    "model": "inherited (exact model unknown)",
+    "reasoning_effort": "inherited (exact setting unknown)",
+    "evaluator_id": "/root/s05_001_main/eval_03_general"
+  },
+  "identity_followup": "Actual evaluator_id for the assigned review: /root/s05_001_main/eval_03_general"
+}

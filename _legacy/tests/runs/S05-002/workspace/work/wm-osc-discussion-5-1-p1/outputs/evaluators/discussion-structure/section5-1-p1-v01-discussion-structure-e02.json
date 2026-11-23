@@ -1,0 +1,202 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "section5-1-p1-v01-discussion-structure-e02",
+  "task_id": "wm-osc-discussion-5-1-p1",
+  "candidate_id": "section5-v01",
+  "candidate_sha256_lf": "f2c304606140a9d66fd9beea17ab7c7abf32382bfcfb88e211989ba9ef531a10",
+  "context_id": "evaluation-02-discussion-structure",
+  "profile": {
+    "id": "discussion-structure",
+    "version": "0.4"
+  },
+  "evaluator_id": "/root/s05_002_main/e02_discussion",
+  "coverage": {
+    "assessed": [
+      "D1",
+      "D2",
+      "D3",
+      "D5",
+      "D6"
+    ],
+    "inapplicable": [
+      {
+        "criterion_id": "D4",
+        "reason": "The assigned paragraph synthesizes the present model results. Prior work enters the separate, adjacent paragraph on the hypothetical protection tradeoff."
+      }
+    ],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "D1",
+      "value": 1,
+      "rationale": "The joint result, proxy, common mechanism and amplitude qualification form one coherent sequence at statement level. The final statement needs to draw the functional inference from the co-occurrence of two favorable changes for intentional loading.",
+      "finding_ids": [
+        "discussion-01"
+      ]
+    },
+    {
+      "criterion_id": "D2",
+      "value": 1,
+      "rationale": "P1 synthesizes the evidence established in Sections 3 and 4, citing the relevant Results comparisons in the order they enter the argument. Its conclusion needs to establish the distinction on which the adjacent paragraph's conditional protection tradeoff depends.",
+      "finding_ids": [
+        "discussion-01"
+      ]
+    },
+    {
+      "criterion_id": "D3",
+      "value": 1,
+      "rationale": "The Results support the modeled directions, shared mean-rate mechanism, gamma maximum, falling tonic-offset proxy and interpretation of facilitated loading. Statement 1 needs to keep the claimed range tied to the sampled frequency–amplitude conditions.",
+      "finding_ids": [
+        "discussion-02"
+      ]
+    },
+    {
+      "criterion_id": "D5",
+      "value": 1,
+      "rationale": "The proxy and separate brief-stimulus simulations are distinguished, and the gamma amplitude result constrains the association. Statement 1 leaves the empirical limit of the joint comparison ambiguous by treating band-specific coexistence as its scope.",
+      "finding_ids": [
+        "discussion-02"
+      ]
+    },
+    {
+      "criterion_id": "D6",
+      "value": 2,
+      "rationale": "The stated implication concerns intentional loading in the selected model and uses the operational firing-rate measure. The adjacent paragraph separately frames distractor protection in a competitive circuit as hypothetical.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "discussion-01",
+      "criterion_ids": [
+        "D1",
+        "D2"
+      ],
+      "location": "5.1:P1, statement 5, final inference from the gamma versus unforced comparison",
+      "issue": "The conclusion restates the joint gamma effect and leaves its consequence for the intentional-loading tradeoff implicit.",
+      "explanation": "The reader can recover that both changes are favorable for intentional loading, but the statement stops at their co-occurrence. The next paragraph introduces a potential fidelity cost when a higher threshold is valued as protection against unwanted loading. The missing inference blurs the distinct functional jobs of P1 and P2.",
+      "repair_size": "local",
+      "origin": "introduced",
+      "evidence": [
+        {
+          "source_id": "section5-original",
+          "location": "Continuous 5.1:P1, statement 5",
+          "support": "The original explicitly inferred that the joint improvement did not itself impose a functional tradeoff."
+        },
+        {
+          "source_id": "section5-p1-purpose",
+          "location": "Paragraph job and statement 5 role",
+          "support": "The job includes distinguishing the observed association from a functional cost and preparing the distinct question of unwanted loading."
+        },
+        {
+          "source_id": "section5-continuous-v01",
+          "location": "5.1:P2, statements 1–2 and 6",
+          "support": "Protection against distractor-driven replacement is a conditional interpretation in a hypothetical competitive system."
+        },
+        {
+          "source_id": "discussion-terminology",
+          "location": "Relationship between fidelity and loading threshold",
+          "support": "Greater firing-rate separation and easier intentional loading change in the same favorable direction. A possible cost arises when higher threshold is interpreted as protection against unwanted loading."
+        }
+      ],
+      "repair": "Make the functional consequence of the gamma comparison explicit under the model's operational definitions, so the next paragraph can establish the separate conditional protection tradeoff.",
+      "author_question": null
+    },
+    {
+      "id": "discussion-02",
+      "criterion_ids": [
+        "D3",
+        "D5"
+      ],
+      "location": "5.1:P1, statement 1, sentence beginning “Each comparison applies within the input amplitude range”",
+      "issue": "The new band-specific range wording can imply that coexistence is sufficient for the stated effects across a band's frequencies and amplitudes.",
+      "explanation": "The joint comparison is supported by the described slices of the frequency–amplitude space. Coexistence is required to calculate fidelity. The prose in §2.7 describes frequency sweeps at two amplitudes and amplitude sweeps at two selected frequencies, so coexistence alone does not establish the reported effect directions for other combinations.",
+      "repair_size": "local",
+      "origin": "introduced",
+      "evidence": [
+        {
+          "source_id": "section5-original",
+          "location": "Continuous 5.1:P1, statement 1",
+          "support": "The original included coexistence as a condition without formulating an amplitude range of applicability for each band."
+        },
+        {
+          "source_id": "results-loading-and-fidelity",
+          "location": "Results §2.7, Fig. 9 A, B, D and E descriptions",
+          "support": "Frequency effects are shown for two input amplitudes and amplitude dependence for two selected input frequencies. Inter-state separation is undefined where only one stable regime remains."
+        }
+      ],
+      "repair": "Anchor the gamma and AB comparisons to the modeled conditions represented in Fig. 9 and retain coexistence as a condition for interpreting the fidelity comparison.",
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "evaluator-source-boundaries"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "discussion-structure"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "writing-priorities"
+    },
+    {
+      "source_id": "writing-meaning"
+    },
+    {
+      "source_id": "paper-architecture"
+    },
+    {
+      "source_id": "paper-architecture-discussion"
+    },
+    {
+      "source_id": "section5-v01"
+    },
+    {
+      "source_id": "section5-continuous-v01"
+    },
+    {
+      "source_id": "section5-original"
+    },
+    {
+      "source_id": "section5-p1-purpose"
+    },
+    {
+      "source_id": "section3-loading-context"
+    },
+    {
+      "source_id": "section4-fidelity-context"
+    },
+    {
+      "source_id": "discussion-terminology"
+    },
+    {
+      "source_id": "results-model-mechanism"
+    },
+    {
+      "source_id": "results-loading-and-fidelity"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Compared with section5-original (original Continuous 5.1:P1), the revision makes the shared unforced baseline, proxy status and separate transient evidence easier to track. It explains how the mean-rate geometry changes both measures and makes the divergence above the gamma fidelity peak concrete. The numbered statement form and overall argument sequence are preserved. The final step drops the original inference about intentional loading and the revised opening introduces ambiguity about the band-specific amplitude range. Scientific support was assessed from the supplied Results text and its figure descriptions. Fig. 8 panel labels disagree between the Results body and caption, but both support the direction cited for the figure as a whole. Figure panels and cited literature were outside the assigned verification."
+}

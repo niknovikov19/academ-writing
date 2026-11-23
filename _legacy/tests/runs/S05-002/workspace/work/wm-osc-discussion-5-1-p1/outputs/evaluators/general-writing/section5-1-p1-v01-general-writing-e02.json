@@ -1,0 +1,263 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "section5-1-p1-v01-general-writing-e02",
+  "task_id": "wm-osc-discussion-5-1-p1",
+  "candidate_id": "section5-v01",
+  "candidate_sha256_lf": "f2c304606140a9d66fd9beea17ab7c7abf32382bfcfb88e211989ba9ef531a10",
+  "context_id": "evaluation-02-general-writing",
+  "profile": {
+    "id": "general-writing",
+    "version": "0.7"
+  },
+  "evaluator_id": "/root/s05_002_main/e02_general",
+  "coverage": {
+    "assessed": [
+      "G1a",
+      "G1b",
+      "G1c",
+      "G2a",
+      "G2b",
+      "G2c",
+      "G3a",
+      "G3b",
+      "G4"
+    ],
+    "inapplicable": [],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "G1a",
+      "value": 1,
+      "rationale": "The unforced baseline, operational proxy, and distinction between modeled results and functional interpretation are identifiable. The amplitude comparison needs the evaluated frequency scope, and the brief-stimulus evidence needs the timing condition that determined whether the effect occurred.",
+      "finding_ids": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "criterion_id": "G1b",
+      "value": 1,
+      "rationale": "The revision retains the opposed effects relative to the unforced circuit, the common mean-rate explanation, the distinction between proxy and simulations, and the amplitude qualification. Its final statement keeps the joint gamma result but leaves the original inference about the absence of an inherent cost for intentional loading implicit.",
+      "finding_ids": [
+        "F3"
+      ]
+    },
+    {
+      "criterion_id": "G1c",
+      "value": 1,
+      "rationale": "The Results support the directions of both effects in the modeled comparisons, the critical tonic offset, the two consequences of the mean-rate geometry, the intermediate gamma fidelity peak, and easier loading in the tested concurrent-input case. The frequency coverage of the amplitude comparison and the timing boundary of the transient evidence need local qualification.",
+      "finding_ids": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "criterion_id": "G2a",
+      "value": 2,
+      "rationale": "The subjects and verbs identify which input changes each quantity, and the conditions and modifiers attach to the intended regimes and comparisons. The heading is grammatically clear.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2b",
+      "value": 2,
+      "rationale": "The main clauses foreground the paired model results, their proxy definition and transient evidence, the mechanism, and the amplitude behavior. The sentence boundaries keep the two consequences of the mechanism distinct and allow the conditions to be stated separately.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2c",
+      "value": 2,
+      "rationale": "The corresponding gamma and AB effects use parallel verb phrases in the comparison and in the bifurcation explanation. The proxy definition and transient evidence remain separate.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3a",
+      "value": 2,
+      "rationale": "The paragraph builds on the loading proxy and fidelity measure introduced earlier. The proxy, the shared baseline, and the background-loss bifurcation have recoverable referents. The paragraph moves from the two measures to their mechanism and then the within-gamma amplitude comparison.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3b",
+      "value": 1,
+      "rationale": "The mechanism supplies a common source for the changes without implying that either quantity causes the other. The amplitude example distinguishes variation within gamma from comparison with the unforced circuit. The last step needs to draw out the implication of two favorable changes so that the subsequent conditional tradeoff has a clear basis for contrast.",
+      "finding_ids": [
+        "F3"
+      ]
+    },
+    {
+      "criterion_id": "G4",
+      "value": 2,
+      "rationale": "Loading threshold, tonic-offset proxy, and WM fidelity are used consistently with their different technical and functional roles. Repetition keeps the common baseline and the two modeled quantities identifiable at statement level.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": [
+        "G1a",
+        "G1c"
+      ],
+      "location": "5.1:P1 statement 1, second sentence, “within the input amplitude range in which the active and background regimes coexist for that band”; read with statement 4’s gamma amplitude comparison.",
+      "issue": "The band-level amplitude wording can be read as covering the entire coexistence range throughout each frequency band.",
+      "explanation": "Coexistence is necessary to define fidelity, but it does not describe the sampling in Fig. 9. The frequency sweeps used two amplitudes, and the amplitude sweeps used one frequency in each band. On the supplied Results text, the peak, decline, and continuing decrease in the proxy are supported for the gamma frequency in the amplitude sweep.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "results-loading-and-fidelity",
+          "location": "§2.7, description of Fig. 9A,B,D,E and pp. 23–25 amplitude results",
+          "support": "Panels A and D vary frequency at two amplitudes. Panels B and E vary amplitude at two selected frequencies, one per band. Only the fidelity traces require both regimes to exist."
+        },
+        {
+          "source_id": "section4-fidelity-context",
+          "location": "Continuous 4:P2, statements 1 and 3–5",
+          "support": "The directions are reported for the selected parameter set, with an intermediate gamma peak and loss of definability outside coexistence."
+        },
+        {
+          "source_id": "section5-original",
+          "location": "Continuous 5.1:P1 statements 1 and 4",
+          "support": "The original uses band labels and a coexistence condition but does not explicitly identify the sampled frequencies for the amplitude comparison."
+        }
+      ],
+      "repair": "Keep the coexistence qualification and tie the amplitude sweep and peak to the evaluated frequencies or plotted conditions.",
+      "author_question": null
+    },
+    {
+      "id": "F2",
+      "criterion_ids": [
+        "G1a",
+        "G1c"
+      ],
+      "location": "5.1:P1 statement 2, “with gamma facilitating loading and AB impeding it under the tested conditions (Fig. 8).”",
+      "issue": "The brief-stimulus claim does not identify which tested timing produced the directional effects.",
+      "explanation": "Fig. 8 also tested oscillatory input that began after the stimulus and reported that it did not produce the same loading effects. The general reference to tested conditions does not tell the reader that these directional effects were specific to oscillations present during stimulus presentation.",
+      "repair_size": "local",
+      "origin": "preexisting",
+      "evidence": [
+        {
+          "source_id": "results-loading-and-fidelity",
+          "location": "§2.6, p. 23, final paragraph on the Fig. 8 brief-stimulus simulations",
+          "support": "The section reports facilitation and impediment when oscillations were present during stimulus presentation, and contrasts these trials with oscillations begun afterward."
+        },
+        {
+          "source_id": "section3-loading-context",
+          "location": "Continuous 3.1:P1, statements 3–4",
+          "support": "The earlier statements distinguish the tonic-offset proxy from brief-stimulus corroboration but give no timing detail."
+        },
+        {
+          "source_id": "section5-original",
+          "location": "Continuous 5.1:P1 statement 2",
+          "support": "The original also reports the directional brief-stimulus effects without specifying their timing."
+        }
+      ],
+      "repair": "Identify the timing of the brief-stimulus cases supporting the two directions while keeping that evidence distinct from the tonic-offset proxy.",
+      "author_question": null
+    },
+    {
+      "id": "F3",
+      "criterion_ids": [
+        "G1b",
+        "G3b"
+      ],
+      "location": "5.1:P1 statement 5, after the co-occurrence of easier intentional loading and greater model-defined fidelity.",
+      "issue": "The conclusion retains the favorable co-occurrence but drops the original inference about the relationship to a functional tradeoff.",
+      "explanation": "The intended comparison with the unforced circuit establishes two favorable effects for intentional loading and fidelity. Stopping at their co-occurrence leaves the reader to supply the premise for 5.1:P2, where a cost arises only if the loading threshold is considered in relation to protection against unwanted input.",
+      "repair_size": "local",
+      "origin": "introduced",
+      "evidence": [
+        {
+          "source_id": "section5-original",
+          "location": "Continuous 5.1:P1 statement 5",
+          "support": "The original draws the explicit inference that the joint gamma effect does not itself impose a functional tradeoff."
+        },
+        {
+          "source_id": "section5-p1-purpose",
+          "location": "Annotated 5.1:P1 paragraph job and statement 5 role",
+          "support": "The intended conclusion distinguishes the joint intentional-loading result from a functional cost and prepares the separate question of unwanted loading."
+        },
+        {
+          "source_id": "discussion-terminology",
+          "location": "Relationship between fidelity and loading threshold",
+          "support": "Greater fidelity and easier intentional loading are favorable together. The hypothetical cost depends on interpreting the threshold as protection against unwanted input."
+        },
+        {
+          "source_id": "section5-continuous-v01",
+          "location": "5.1:P2 statements 1–2 and 6",
+          "support": "The next paragraph considers a conditional cost in a hypothetical competitive circuit and leaves its existence to be tested."
+        }
+      ],
+      "repair": "Make explicit that the two favorable gamma effects do not themselves entail a tradeoff for intentional loading, preserving the unforced comparison and the restricted model interpretation.",
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "evaluator-source-boundaries"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "general-writing"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "writing-priorities"
+    },
+    {
+      "source_id": "writing-meaning"
+    },
+    {
+      "source_id": "writing-flow"
+    },
+    {
+      "source_id": "writing-expression"
+    },
+    {
+      "source_id": "section5-v01"
+    },
+    {
+      "source_id": "section5-continuous-v01"
+    },
+    {
+      "source_id": "section5-original"
+    },
+    {
+      "source_id": "section5-p1-purpose"
+    },
+    {
+      "source_id": "section3-loading-context"
+    },
+    {
+      "source_id": "section4-fidelity-context"
+    },
+    {
+      "source_id": "discussion-terminology"
+    },
+    {
+      "source_id": "results-model-mechanism"
+    },
+    {
+      "source_id": "results-loading-and-fidelity"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Compared with the original Continuous 5.1:P1 in plan_4_4_section_5_statements.md, the candidate retains five ordered statement steps, names both directions against the same baseline, applies coexistence to both band comparisons, distinguishes the tonic-offset proxy from the brief-stimulus evidence, and spells out both the rate-separation and bifurcation consequences. The decline in fidelity beyond the gamma peak is also clearer. The concluding inference about the absence of an inherent tradeoff for intentional loading is now implicit. Scientific support was checked against the permitted Results text and supplied manuscript context. The Fig. 8 body text and caption disagree on the panel letters for the directional effects, but agree on their direction and the candidate cites the whole figure. Figure panels and cited literature were outside the verification scope."
+}

@@ -9,4 +9,4 @@ Each profile is a shared, versioned set of questions. Its `instruction_refs` poi
 
 The questions define what each score measures. Each `rule_sections` entry names a guide ID from `instruction_refs` and can select an exact heading with `#`, as in `writing-expression#parallelism-and-sentence-load`. The cited sections supply the applicable rules and their conditions.
 
-See the [main-agent procedure](../workflow/main-agent.md#8-prepare-an-evaluation) for scope and dispatch, and the [evaluator procedure](../workflow/evaluator.md#evaluate) for applicability, scoring, and return.
+See the [main-agent evaluation procedure](../workflow/main-agent/evaluation.md#prepare-evaluator-assignments) for scope and dispatch, and the [evaluator procedure](../workflow/evaluator.md#evaluate) for applicability, scoring, and return.

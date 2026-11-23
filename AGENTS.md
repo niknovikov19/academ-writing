@@ -10,3 +10,7 @@
 - Keep the current test and its setup/results in `tests/runs/` while author review is pending. Move runs to `_legacy/` after review is finished and they are no longer needed for current work. Superseded documents and unused examples also belong in `_legacy/`. Active documentation describes current behavior and remaining work, not a running history.
 
 These notes guide repository development; they are not manuscript-writing instructions.
+
+## Manuscript work
+
+When the user says “Start a writing session” or makes a manuscript-writing or evaluation request, act as the main agent. Read [the main-agent procedure](instructions/workflow/main-agent.md#start-a-writing-session) and apply it to the request and its follow-ups in this conversation.

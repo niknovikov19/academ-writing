@@ -1,0 +1,7 @@
+**5.1:P1: Greater fidelity and a lower loading threshold**
+
+1. For the selected parameter set, gamma input increased WM fidelity and lowered the tonic-offset proxy for the loading threshold relative to the unforced circuit, while AB input decreased fidelity and raised the proxy relative to the same baseline (Fig. 9A,B,D,E). Each comparison applies within the input amplitude range in which the active and background regimes coexist for that band.
+2. The proxy is the tonic offset required to eliminate the background regime. Separate simulations with brief stimuli supported the direction of the loading effects, with gamma facilitating loading and AB impeding it under the tested conditions (Fig. 8).
+3. Oscillation-induced shifts in the time-averaged E/I geometry altered both fidelity and the loading proxy. The mean excitatory firing rates of the active and background regimes shifted by different amounts, changing their separation. Gamma brought the circuit closer to the bifurcation at which the background regime disappears, reducing the required tonic offset, while AB moved it farther away, increasing the required offset.
+4. Under gamma, fidelity peaked at an intermediate amplitude within the range of coexistence of the active and background regimes. At higher amplitudes within that range, fidelity declined and the tonic-offset proxy continued to fall (Fig. 9B,E).
+5. The comparison with the unforced circuit shows that, in the model, gamma can make intentional loading easier while increasing WM fidelity as defined by the firing-rate difference.

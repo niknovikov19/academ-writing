@@ -1,0 +1,68 @@
+{
+  "reviewed_candidate": "section5-v01",
+  "evaluation_number": 2,
+  "writing_number": 2,
+  "reason": "evaluation found issues",
+  "editable_statements": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "mapping": [
+    {
+      "statements": [
+        1,
+        4
+      ],
+      "object": "Bound the joint directions and gamma amplitude pattern by sampled conditions and preserve the fidelity coexistence requirement.",
+      "findings": [
+        {
+          "review_id": "section5-1-p1-v01-general-writing-e02",
+          "finding_id": "F1",
+          "review_path": "work/wm-osc-discussion-5-1-p1/outputs/evaluators/general-writing/section5-1-p1-v01-general-writing-e02.json"
+        },
+        {
+          "review_id": "section5-1-p1-v01-discussion-structure-e02",
+          "finding_id": "discussion-02",
+          "review_path": "work/wm-osc-discussion-5-1-p1/outputs/evaluators/discussion-structure/section5-1-p1-v01-discussion-structure-e02.json"
+        }
+      ]
+    },
+    {
+      "statements": [
+        2
+      ],
+      "object": "Specify that the directional brief-stimulus effects involved oscillations during the stimulus.",
+      "findings": [
+        {
+          "review_id": "section5-1-p1-v01-general-writing-e02",
+          "finding_id": "F2",
+          "review_path": "work/wm-osc-discussion-5-1-p1/outputs/evaluators/general-writing/section5-1-p1-v01-general-writing-e02.json"
+        }
+      ]
+    },
+    {
+      "statements": [
+        5
+      ],
+      "object": "Make explicit the jointly favorable implication for intentional loading and fidelity relative to the unforced circuit.",
+      "findings": [
+        {
+          "review_id": "section5-1-p1-v01-general-writing-e02",
+          "finding_id": "F3",
+          "review_path": "work/wm-osc-discussion-5-1-p1/outputs/evaluators/general-writing/section5-1-p1-v01-general-writing-e02.json"
+        },
+        {
+          "review_id": "section5-1-p1-v01-discussion-structure-e02",
+          "finding_id": "discussion-01",
+          "review_path": "work/wm-osc-discussion-5-1-p1/outputs/evaluators/discussion-structure/section5-1-p1-v01-discussion-structure-e02.json"
+        }
+      ]
+    }
+  ],
+  "direction": "Revise statements 1, 2, 4 and 5 of 5.1:P1 v01. In statement 1, report the joint gamma and AB effects relative to the unforced circuit for the selected parameter set and the conditions evaluated in Fig. 9. Make clear that fidelity can be compared when the active and background regimes coexist. In statement 4, limit the amplitude pattern to the gamma frequency in the amplitude sweep, and retain the intermediate fidelity peak and continuing decrease of the tonic-offset proxy within coexistence. In statement 2, specify that the directional brief-stimulus effects occurred when oscillatory input was present during stimulus presentation. Keep the proxy and its simulation support distinct. In statement 5, make the interpretation explicit: explain why increased model-defined fidelity and easier intentional loading are jointly favorable in the gamma-versus-unforced comparison, preserving the original inference about a tradeoff between those two functions. This conclusion should prepare the next paragraph’s separate question of protection against unwanted loading under competition.",
+  "reviewed_text_record": "work/wm-osc-discussion-5-1-p1/candidate-v01.json",
+  "reviewed_text_digest": "f2c304606140a9d66fd9beea17ab7c7abf32382bfcfb88e211989ba9ef531a10",
+  "repair_allowance_before": 1
+}

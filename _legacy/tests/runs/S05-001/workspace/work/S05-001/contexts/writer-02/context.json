@@ -1,0 +1,146 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "writer-02",
+  "task_id": "S05-001",
+  "role": "writer",
+  "candidate_id": "s05-candidate-v01",
+  "operation": "revise",
+  "output_level": "statements",
+  "scope_ref": "work/S05-001/task.json#target",
+  "assignment_ref": "work/S05-001/contexts/writer-02/writer-assignment.json",
+  "guidance_refs": [
+    {
+      "module_id": "development-levels",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/development-levels.md",
+      "content_sha256_lf": "da6616d7cb74e3832c7729b1d6d2d14ab46e27f7b455c83253ea348880db3cde",
+      "reason": "Development levels"
+    },
+    {
+      "module_id": "assignment-boundary",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "reason": "Assignment boundaries"
+    },
+    {
+      "module_id": "writer-receipt",
+      "version": "0.4",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/writer-receipt.md",
+      "content_sha256_lf": "60555dc9f45ea1485e98b85c1211a93badd67fb53332e00f9930aa5caa3a2303",
+      "reason": "Writer assignment checks and source report"
+    },
+    {
+      "module_id": "writing-priorities",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/priorities.md",
+      "content_sha256_lf": "24dbe6103617e0a05522ae61f52ac9647beb12f7e0a4ba8e25c351bc439649eb",
+      "reason": "Writing priorities"
+    },
+    {
+      "module_id": "writing-meaning",
+      "version": "0.3",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/meaning.md",
+      "content_sha256_lf": "2530c9a66c95fe502974b7084e2a9786222e449cd59c50ac86991467cdd8897c",
+      "reason": "Scientific meaning"
+    },
+    {
+      "module_id": "writing-flow",
+      "version": "0.3",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow.md",
+      "content_sha256_lf": "12afa7eee63c4952600ac1ba1f1de07717205a318cf0823e1eda6f323cb8ecf9",
+      "reason": "Argument and information flow"
+    },
+    {
+      "module_id": "writing-expression",
+      "version": "0.3",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/expression.md",
+      "content_sha256_lf": "8611cfc661c354210b840e8ef3383b27ee5ff47f037fae59e25ef1a25bccb103",
+      "reason": "Academic expression"
+    },
+    {
+      "module_id": "paper-architecture",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/paper-architecture.md",
+      "content_sha256_lf": "64ca42249cb863b7b3db6a171fa9f44e2f0a6ca50afb550daaa6f9028598fb15",
+      "reason": "Paper architecture"
+    },
+    {
+      "module_id": "paper-architecture-discussion",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/paper-architecture-discussion.md",
+      "content_sha256_lf": "3c2d6ad08b15b8fd78bdf604cc8c6ac95ee5479c00b17041983599dfafef047b",
+      "reason": "Discussion"
+    }
+  ],
+  "entries": [
+    {
+      "source_id": "s05-candidate-v01",
+      "path": "work/S05-001/outputs/writer/section-5.1-p1-statements-v01.md",
+      "content_sha256_lf": "7ec241b26b7c001706d1efbf41935ca9b879b9c02b2c34045292ad658e196564",
+      "location": "Continuous view 5.1:P1",
+      "reason": "Assigned candidate text; mirror its target lines in the annotated view for the return."
+    },
+    {
+      "source_id": "writer-context-1",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "content_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+      "location": "**5.1:P2: A conditional tradeoff between fidelity and protection**",
+      "reason": "Read the following paragraph in the continuous view for the handoff."
+    },
+    {
+      "source_id": "writer-context-2",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "content_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+      "location": "### 5.1:P1: Greater fidelity and a lower loading threshold",
+      "reason": "Use the paragraph job and Role / Status / Support notes. The original numbered lines here predate the assigned candidate."
+    },
+    {
+      "source_id": "writer-context-3",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "content_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+      "location": "### 3.1. Frequency-dependent modulation of the WM loading threshold",
+      "reason": "Read the continuous Section 3.1 statements."
+    },
+    {
+      "source_id": "writer-context-4",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_4_statements.md",
+      "content_sha256_lf": "d46106922a9d939cbc7258d8d895ab9e50324e24916b7a9c45ae563f68fba9c2",
+      "location": "**4:P1: Firing-rate differences and WM fidelity**",
+      "reason": "Read the first two continuous paragraph plans."
+    },
+    {
+      "source_id": "writer-context-5",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/main_terminology.md",
+      "content_sha256_lf": "58fb54773d60089256fe6e22d11b4b90a160d9329ba2bb99dfbd41eaccc2a6ae",
+      "location": "## WM fidelity",
+      "reason": "Read the WM fidelity, loading threshold and relationship entries."
+    },
+    {
+      "source_id": "writer-context-6",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "content_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "location": "#### 2.6 Effects of alpha and gamma oscillations on loading of information into WM",
+      "reason": "Read §§2.6–2.7 and consult §2.4 for mean-rate geometry as needed. This is an extract; the original PDF and figure graphics are unavailable in the collection."
+    },
+    {
+      "source_id": "writer-context-7",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_enriched.md",
+      "content_sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "location": "#### Paragraph 1 — Greater WM fidelity accompanies a lower loading threshold",
+      "reason": "See both paragraph jobs under 5.1."
+    }
+  ],
+  "decision_ids": [],
+  "reading": {
+    "mode": "guided",
+    "allowed_sources": null
+  },
+  "exclusions": [],
+  "size": {
+    "method": "not_measured",
+    "value": null,
+    "policy": "undecided"
+  }
+}

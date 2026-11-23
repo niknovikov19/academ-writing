@@ -1,0 +1,276 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "S05-001",
+  "manuscript_id": "wm-osc-paper",
+  "status": "awaiting author review",
+  "preceding_task_id": null,
+  "request": "Please revise paragraph 5.1:P1 of my Discussion Section 5 statements for clarity and flow. Keep it at statement level and leave the rest of the section alone. Check both general writing and Discussion structure. Allow up to two repair rounds.",
+  "operation": "revise",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "section-5-statements",
+    "view": "continuous",
+    "editable_spans": [
+      {
+        "start": "1. For the selected parameter set, gamma input increased WM fidelity and lowered the loading threshold relative to the unforced circuit, whereas AB input produced the opposite combination while both activity regimes coexisted (Fig. 9A,B,D,E).\n2. ",
+        "end": "\n\n**5.1:P2:"
+      },
+      {
+        "start": "\n1. For the selected parameter set, gamma input increased WM fidelity and lowered the loading threshold relative to the unforced circuit, whereas AB input produced the opposite combination while both activity regimes coexisted (Fig. 9A,B,D,E).\n   - **Role:**",
+        "end": "\n   - **Role:** Establish the joint result after Sections 3 and 4 have developed its components. **Status:** Selected-model synthesis. **Support:** Results §2.7, pp. 23–25; Fig. 9A,B,D,E. Fidelity retains Section 4's operational meaning. Coexistence excludes monostable conditions, where the rate difference is undefined."
+      },
+      {
+        "start": "\n2. The loading-threshold estimate was the tonic offset needed to eliminate the background regime; simulations with brief stimuli supported the corresponding gamma-facilitated and AB-impeded loading effects.\n   - **Role:**",
+        "end": "\n   - **Role:** Keep the estimate used in the joint comparison distinct from transient stimulus thresholds. **Status:** Analytical proxy and separate simulation evidence. **Support:** Results §2.6, pp. 19 and 22–23; Section 3.1 statements. Harmonic balance characterizes periodic solutions, not pulse responses."
+      },
+      {
+        "start": "\n3. The changes in fidelity and loading threshold arose from oscillation-induced shifts in the time-averaged E/I geometry, which changed both the active–background firing-rate difference and the additional input needed for activation.\n   - **Role:**",
+        "end": "\n   - **Role:** Explain the common origin of the two quantities without treating either as the cause of the other. **Status:** Within-model mechanistic synthesis. **Support:** Results §§2.4, 2.6–2.7; Discussion 3:P3 and 7.1:P2. The relevant geometry is the established plane of mean E/I firing rates."
+      },
+      {
+        "start": "\n4. The band-dependent association was not monotonic across all input amplitudes: under gamma, fidelity reached a maximum at an intermediate amplitude while the loading-threshold estimate continued to decrease (Fig. 9B,E).\n   - **Role:**",
+        "end": "\n   - **Role:** Bound the inverse relationship using the already reported gamma amplitude dependence. **Status:** Direct result comparison; supported synthesis. **Support:** Results §2.7. Gamma's threshold proxy decreases monotonically; its rate difference peaks within the coexistence range. This prevents a stronger universal or one-to-one relationship from being inferred."
+      },
+      {
+        "start": "\n5. Greater fidelity and easier intentional loading therefore occurred together in the gamma condition, so this combination did not itself impose a functional tradeoff.\n   - **Role:**",
+        "end": "\n   - **Role:** Conclude on the meaning of the joint result and prepare the distinct question of unwanted loading. **Status:** Functional interpretation at the restricted model scope. **Support:** Statements 1–4; main terminology, relationship between fidelity and loading threshold. The conclusion compares the gamma condition with the unforced circuit, not successive amplitudes."
+      }
+    ],
+    "protected_spans": [
+      {
+        "start": "# Discussion Section 5: statement plan",
+        "end": "1. For the selected parameter set, gamma input increased WM fidelity and lowered the loading threshold relative to the unforced circuit, whereas AB input produced the opposite combination while both activity regimes coexisted (Fig. 9A,B,D,E).\n2. "
+      },
+      {
+        "start": "\n\n**5.1:P2:",
+        "end": "\n1. For the selected parameter set, gamma input increased WM fidelity and lowered the loading threshold relative to the unforced circuit, whereas AB input produced the opposite combination while both activity regimes coexisted (Fig. 9A,B,D,E).\n   - **Role:**"
+      },
+      {
+        "start": "\n   - **Role:** Establish the joint result after Sections 3 and 4 have developed its components. **Status:** Selected-model synthesis. **Support:** Results §2.7, pp. 23–25; Fig. 9A,B,D,E. Fidelity retains Section 4's operational meaning. Coexistence excludes monostable conditions, where the rate difference is undefined.",
+        "end": "\n2. The loading-threshold estimate was the tonic offset needed to eliminate the background regime; simulations with brief stimuli supported the corresponding gamma-facilitated and AB-impeded loading effects.\n   - **Role:**"
+      },
+      {
+        "start": "\n   - **Role:** Keep the estimate used in the joint comparison distinct from transient stimulus thresholds. **Status:** Analytical proxy and separate simulation evidence. **Support:** Results §2.6, pp. 19 and 22–23; Section 3.1 statements. Harmonic balance characterizes periodic solutions, not pulse responses.",
+        "end": "\n3. The changes in fidelity and loading threshold arose from oscillation-induced shifts in the time-averaged E/I geometry, which changed both the active–background firing-rate difference and the additional input needed for activation.\n   - **Role:**"
+      },
+      {
+        "start": "\n   - **Role:** Explain the common origin of the two quantities without treating either as the cause of the other. **Status:** Within-model mechanistic synthesis. **Support:** Results §§2.4, 2.6–2.7; Discussion 3:P3 and 7.1:P2. The relevant geometry is the established plane of mean E/I firing rates.",
+        "end": "\n4. The band-dependent association was not monotonic across all input amplitudes: under gamma, fidelity reached a maximum at an intermediate amplitude while the loading-threshold estimate continued to decrease (Fig. 9B,E).\n   - **Role:**"
+      },
+      {
+        "start": "\n   - **Role:** Bound the inverse relationship using the already reported gamma amplitude dependence. **Status:** Direct result comparison; supported synthesis. **Support:** Results §2.7. Gamma's threshold proxy decreases monotonically; its rate difference peaks within the coexistence range. This prevents a stronger universal or one-to-one relationship from being inferred.",
+        "end": "\n5. Greater fidelity and easier intentional loading therefore occurred together in the gamma condition, so this combination did not itself impose a functional tradeoff.\n   - **Role:**"
+      },
+      {
+        "start": "\n   - **Role:** Conclude on the meaning of the joint result and prepare the distinct question of unwanted loading. **Status:** Functional interpretation at the restricted model scope. **Support:** Statements 1–4; main terminology, relationship between fidelity and loading threshold. The conclusion compares the gamma condition with the unforced circuit, not successive amplitudes.",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "section-5-statements",
+      "discussion-plan",
+      "main-terminology",
+      "results-evidence"
+    ],
+    "decision_ids": [],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "separate_candidate",
+    "path": "work/S05-001/outputs/writer/section-5.1-p1-statements-v02.md"
+  },
+  "context_ids": [
+    "eval-01-general-writing",
+    "eval-01-discussion-structure",
+    "writer-01",
+    "eval-02-general-writing",
+    "eval-02-discussion-structure",
+    "writer-02",
+    "eval-03-general-writing",
+    "eval-03-discussion-structure"
+  ],
+  "evaluation": {
+    "profile_refs": [
+      {
+        "id": "general-writing",
+        "version": "0.7",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+        "content_sha256_lf": "770524780dc1a9ef14674fef97d1af2c95510d111cc8e3f9ba4317dae0804a6f"
+      },
+      {
+        "id": "discussion-structure",
+        "version": "0.4",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+        "content_sha256_lf": "cca90029b5ffb6a0cd94d387f1346eebba9805885e8a9e6a9920db2e8e6235ef"
+      }
+    ],
+    "status": "repair_needed",
+    "rounds": [
+      {
+        "number": 1,
+        "candidate_id": "s05-original",
+        "profiles": {
+          "general-writing": {
+            "review_id": "review-01-general-writing",
+            "path": "work/S05-001/outputs/evaluators/general-writing/section-5.1-p1-statements-v00.json",
+            "content_sha256_lf": "32375bede75e10d1c08352a2a291688f497194d8cfa2bc6233836a508aeaa7a4",
+            "disposition": "repair_needed",
+            "open_findings": [
+              {
+                "id": "F1",
+                "issue": "The coexistence qualifier can be read as applying only to AB.",
+                "author_question": null
+              },
+              {
+                "id": "F2",
+                "issue": "The simulation corroboration omits when oscillatory input was present relative to the loading stimulus.",
+                "author_question": null
+              },
+              {
+                "id": "F3",
+                "issue": "The opening describes a band-dependent association across all amplitudes, while the example concerns a within-gamma sweep over the range where both measures can be compared.",
+                "author_question": null
+              },
+              {
+                "id": "F4",
+                "issue": "The final step blurs the measured threshold with its functional interpretation and leaves the tradeoff unnamed.",
+                "author_question": null
+              }
+            ],
+            "unavailable_evidence": []
+          },
+          "discussion-structure": {
+            "review_id": "review-01-discussion-structure",
+            "path": "work/S05-001/outputs/evaluators/discussion-structure/section-5.1-p1-statements-v00.json",
+            "content_sha256_lf": "833b394642c128dc57e37c8ac88659fc9c3bf15333c8530b95f9fa477d8b0401",
+            "disposition": "repair_needed",
+            "open_findings": [
+              {
+                "id": "F1",
+                "issue": "The coexistence qualifier follows the AB clause in statement 1 and can be read as qualifying AB alone. In statement 4, the amplitude range over which both measures can be compared is implicit.",
+                "author_question": null
+              },
+              {
+                "id": "F2",
+                "issue": "The explanation names the shared geometry, then restates the two measured outcomes without distinguishing how each follows from the shift.",
+                "author_question": null
+              },
+              {
+                "id": "F3",
+                "issue": "The conclusion presents easier intentional loading as an observed model outcome and leaves the role of protection from unwanted loading implicit.",
+                "author_question": null
+              }
+            ],
+            "unavailable_evidence": []
+          }
+        },
+        "disposition": "repair_needed",
+        "decision": {
+          "action": "repair",
+          "reason": "Both reviews support local clarity and flow repairs inside 5.1:P1. The supplied evidence resolves the intended comparison and functional interpretation.",
+          "repairs_remaining": 2
+        }
+      },
+      {
+        "number": 2,
+        "candidate_id": "s05-candidate-v01",
+        "profiles": {
+          "general-writing": {
+            "review_id": "review-02-general-writing",
+            "path": "work/S05-001/outputs/evaluators/general-writing/section-5.1-p1-statements-v01.json",
+            "content_sha256_lf": "41ded803215f7ea272c3820cb4073176715e03f38beccddf3b97d4eb68add1ff",
+            "disposition": "repair_needed",
+            "open_findings": [
+              {
+                "id": "F1",
+                "issue": "The subject “Both effects” has competing antecedents.",
+                "author_question": null
+              },
+              {
+                "id": "F2",
+                "issue": "The ending leaves the intentional-loading conclusion implicit and gives the protection tradeoff an ambiguous reference.",
+                "author_question": null
+              }
+            ],
+            "unavailable_evidence": []
+          },
+          "discussion-structure": {
+            "review_id": "review-02-discussion-structure",
+            "path": "work/S05-001/outputs/evaluators/discussion-structure/section-5.1-p1-statements-v01.json",
+            "content_sha256_lf": "d8263321beb0eb4d19f9bb41ae7455533c8bc6537cc866be76b9887b2cef7a8d",
+            "disposition": "repair_needed",
+            "open_findings": [
+              {
+                "id": "F1",
+                "issue": "The phrase “Both effects” has an ambiguous antecedent.",
+                "author_question": null
+              }
+            ],
+            "unavailable_evidence": []
+          }
+        },
+        "disposition": "repair_needed",
+        "decision": {
+          "action": "repair",
+          "reason": "Both profiles support a local fix to the reference in statement 3. General Writing also supports making the intentional-loading inference explicit and leaving the competitive mechanism for 5.1:P2.",
+          "repairs_remaining": 1
+        }
+      },
+      {
+        "number": 3,
+        "candidate_id": "s05-candidate-v02",
+        "profiles": {
+          "discussion-structure": {
+            "review_id": "review-03-discussion-structure",
+            "path": "work/S05-001/outputs/evaluators/discussion-structure/section-5.1-p1-statements-v02.json",
+            "content_sha256_lf": "ee1bf29ab145b3b46e65e090f2735dca5d46637f71e550759755c7f70192401a",
+            "disposition": "satisfactory",
+            "open_findings": [],
+            "unavailable_evidence": []
+          },
+          "general-writing": {
+            "review_id": "review-03-general-writing",
+            "path": "work/S05-001/outputs/evaluators/general-writing/section-5.1-p1-statements-v02.json",
+            "content_sha256_lf": "0314f0dcd84fc7a508b120605cf32ed559f56693bfa36c1d88446ff573d9dfe5",
+            "disposition": "repair_needed",
+            "open_findings": [
+              {
+                "id": "F1",
+                "issue": "The coordinated verb can imply that both intersections must move detectably for oscillatory input to change fidelity.",
+                "author_question": null
+              }
+            ],
+            "unavailable_evidence": []
+          }
+        },
+        "disposition": "repair_needed",
+        "decision": {
+          "action": "return",
+          "reason": "The two authorized repairs are used. Return v02 with both final reviews and the one remaining statement-3 wording issue.",
+          "repairs_remaining": 0
+        }
+      }
+    ]
+  },
+  "configuration_ref": "work/S05-001/iteration-policy.json",
+  "progress": {
+    "candidate_id": "s05-candidate-v02",
+    "writer_id": "/root/s05_001_main/writer",
+    "review_round": 3,
+    "revisions": 2,
+    "writer_resets": 0,
+    "unresolved_issues": [
+      "general-writing F1: The coordinated verb can imply that both intersections must move detectably for oscillatory input to change fidelity."
+    ],
+    "next_action": "Wait for author review of the latest version.",
+    "return": {
+      "outcome": "Returned reviewed candidate v02 for author review after two checked repairs. Discussion Structure is satisfactory. General Writing leaves one local finding in statement 3: describing changes in active–background firing-rate separation should allow the background rate to stay effectively unchanged under weak alpha forcing.",
+      "candidate_id": "s05-candidate-v02",
+      "evaluation_number": 3
+    }
+  }
+}

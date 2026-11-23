@@ -1,0 +1,40 @@
+{
+  "evaluation_number": 2,
+  "profile": {
+    "id": "discussion-structure",
+    "version": "0.4",
+    "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+    "content_sha256_lf": "cca90029b5ffb6a0cd94d387f1346eebba9805885e8a9e6a9920db2e8e6235ef"
+  },
+  "candidate_ref": {
+    "path": "work/S05-001/s05-candidate-v01.json",
+    "content_sha256_lf": "c71b823161c059044b8782b74b59134ff95e7e7626547c995f337653c577da5b"
+  },
+  "comparison_ref": {
+    "path": "work/S05-001/candidate.json",
+    "content_sha256_lf": "bab3fe53dac8b8702910f7aa7b7f2945862c1dd8fe3478b786db94140d5d5136"
+  },
+  "context": {
+    "path": "work/S05-001/contexts/eval-02-discussion-structure/context.json",
+    "content_sha256_lf": "eeebc7ccc51b16b00bf53a23631de3c96e9a9b172cb33aa3b0b85d005bbc8cde"
+  },
+  "assignment": {
+    "path": "work/S05-001/contexts/eval-02-discussion-structure/assignment.md",
+    "content_sha256_lf": "eeb403239f9a4ff74f225a112a0c118233ec5326a5dae24d42e577037c256203"
+  },
+  "iteration_policy": {
+    "path": "work/S05-001/iteration-policy.json",
+    "content_sha256_lf": "8e2e3ad74d5d170e01dd3f2f23e58f7513de20e9f9c6e763f86695670df6b26b"
+  },
+  "candidate_id": "s05-candidate-v01",
+  "review_id": "review-02-discussion-structure",
+  "review_path": "work/S05-001/outputs/evaluators/discussion-structure/section-5.1-p1-statements-v01.json",
+  "exact_launch": "Act as evaluator. Read D:/WORK/Salvador/repo/writing/tests/runs/S05-001/workspace/work/S05-001/contexts/eval-02-discussion-structure/assignment.md and use D:/WORK/Salvador/repo/writing/tests/runs/S05-001/workspace for file operations. Assess the assigned text under the selected profile. Read only the permitted sources and passages. Write the review to the assigned file. Request more context through main agent.",
+  "runtime": {
+    "fork_turns": "none",
+    "model": "inherited (exact model unknown)",
+    "reasoning_effort": "inherited (exact setting unknown)",
+    "evaluator_id": "/root/s05_001_main/eval_02_discussion"
+  },
+  "identity_followup": "Actual evaluator_id for the assigned review: /root/s05_001_main/eval_02_discussion"
+}

@@ -1,0 +1,287 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "review-01-general-writing",
+  "task_id": "S05-001",
+  "candidate_id": "s05-original",
+  "candidate_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+  "context_id": "eval-01-general-writing",
+  "profile": {
+    "id": "general-writing",
+    "version": "0.7"
+  },
+  "evaluator_id": "/root/s05_001_main/eval_01_general",
+  "coverage": {
+    "assessed": [
+      "G1a",
+      "G1c",
+      "G2a",
+      "G2b",
+      "G2c",
+      "G3a",
+      "G3b",
+      "G4"
+    ],
+    "inapplicable": [
+      {
+        "criterion_id": "G1b",
+        "reason": "The assignment evaluates the original paragraph as the baseline and specifies no preservation comparison."
+      }
+    ],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "G1a",
+      "value": 1,
+      "rationale": "The opening identifies the selected parameter set and unforced baseline. The bistability condition, stimulus timing, gamma amplitude comparison and scope of the final functional inference need clearer wording.",
+      "finding_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F4"
+      ]
+    },
+    {
+      "criterion_id": "G1c",
+      "value": 1,
+      "rationale": "The supplied evidence supports the modeled comparisons, the tonic-offset proxy, the direction of brief-stimulus effects and the shared mean-rate basis. Specifying stimulus timing, the amplitude range shared by the two measures and the status of the intentional-loading inference would match the claims to the evidence.",
+      "finding_ids": [
+        "F2",
+        "F3",
+        "F4"
+      ]
+    },
+    {
+      "criterion_id": "G2a",
+      "value": 1,
+      "rationale": "The trailing coexistence qualifier can attach to the AB clause alone. Subjects, verbs and modifiers elsewhere identify the modeled quantities and relationships.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "G2b",
+      "value": 2,
+      "rationale": "At statement level, the opening comparison, proxy account, common explanation, amplitude qualification and implication each receive main-clause emphasis in separate numbered steps. The coordinated clauses preserve the intended hierarchy.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2c",
+      "value": 2,
+      "rationale": "The shared baseline and the reversed pairing of effects are recoverable in the gamma and AB clauses. The two measures stay distinct in the proxy account and common-geometry explanation.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3a",
+      "value": 2,
+      "rationale": "Sections 3.1 and 4 establish the threshold and fidelity quantities before the Discussion uses them. The paragraph identifies its measures early, and the backward references have recoverable antecedents.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3b",
+      "value": 1,
+      "rationale": "The common-geometry step connects both measures to their modeled basis. The gamma sweep needs a clearer comparison, and the last step needs a scoped inference from the modeled stimulus response to the specific intentional-loading question.",
+      "finding_ids": [
+        "F3",
+        "F4"
+      ]
+    },
+    {
+      "criterion_id": "G4",
+      "value": 1,
+      "rationale": "WM fidelity and loading threshold carry the meanings established in the preceding sections. The phrase band-dependent association compresses the within-gamma comparison enough to obscure which quantities change over which range.",
+      "finding_ids": [
+        "F3"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": [
+        "G1a",
+        "G2a"
+      ],
+      "location": "Continuous 5.1:P1, statement 1, trailing clause “while both activity regimes coexisted”",
+      "issue": "The coexistence qualifier can be read as applying only to AB.",
+      "explanation": "It follows the AB clause of the contrast. The fidelity comparison requires an active and a background regime in each forced condition, and the unforced comparison also uses the two unforced states.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "s05-original",
+          "location": "Continuous 5.1:P1, statement 1",
+          "support": "The selected parameter set and unforced circuit are explicit, but the coexistence qualifier follows the AB result."
+        },
+        {
+          "source_id": "section-4-statements",
+          "location": "4:P1, statements 1–4, and 4:P2, statements 1 and 4–5",
+          "support": "Fidelity compares the active and background mean excitatory rates, and it ceases to be defined when either regime disappears."
+        },
+        {
+          "source_id": "results-evidence",
+          "location": "§2.7, lines 237–243",
+          "support": "The fidelity measure uses both regimes, and its curves omit monostable segments."
+        }
+      ],
+      "repair": "Place the coexistence condition where it governs both modeled comparisons with the same unforced baseline.",
+      "author_question": null
+    },
+    {
+      "id": "F2",
+      "criterion_ids": [
+        "G1a",
+        "G1c"
+      ],
+      "location": "Continuous 5.1:P1, statement 2, brief-stimulus simulation clause",
+      "issue": "The simulation corroboration omits when oscillatory input was present relative to the loading stimulus.",
+      "explanation": "The tonic-offset analysis estimates loading ease. In the direct simulations, the effects depended on forcing during stimulus presentation. A brief stimulus by itself does not establish the conditions under which the two directional effects were observed.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "s05-original",
+          "location": "Continuous 5.1:P1, statement 2",
+          "support": "The statement separates the tonic-offset estimate from corroboration by brief stimuli but gives no timing relationship."
+        },
+        {
+          "source_id": "results-evidence",
+          "location": "§2.6, lines 199–207 and 231–233",
+          "support": "The critical tonic offset is an estimate. Gamma facilitation and alpha impedance were seen with forcing present during the stimulus, and the corresponding effects were absent when forcing began after presentation."
+        }
+      ],
+      "repair": "Identify the modeled timing condition for the brief-stimulus evidence and preserve its role as corroboration of the directions predicted by the tonic-offset estimate.",
+      "author_question": null
+    },
+    {
+      "id": "F3",
+      "criterion_ids": [
+        "G1a",
+        "G1c",
+        "G3b",
+        "G4"
+      ],
+      "location": "Continuous 5.1:P1, statement 4, amplitude qualification",
+      "issue": "The opening describes a band-dependent association across all amplitudes, while the example concerns a within-gamma sweep over the range where both measures can be compared.",
+      "explanation": "The intended comparison is the decrease in the gamma threshold estimate with increasing amplitude alongside a fidelity maximum at intermediate amplitude. Fidelity is undefined once the background regime has disappeared, so the divergence of the two trends has to be interpreted within the range where both measures exist.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "s05-original",
+          "location": "Continuous 5.1:P1, statement 4",
+          "support": "The second clause names the gamma maximum and continued decrease. The first clause leaves the comparison range and what varies together implicit."
+        },
+        {
+          "source_id": "section-4-statements",
+          "location": "4:P2, statements 3–5",
+          "support": "Gamma shows an intermediate maximum in firing-rate difference, and the difference cannot be computed at amplitudes where one regime is lost."
+        },
+        {
+          "source_id": "results-evidence",
+          "location": "§2.7, lines 237–243 and 250–253",
+          "support": "The plotted gamma tonic-offset estimate decreases with amplitude. The fidelity curve peaks and omits the monostable range."
+        }
+      ],
+      "repair": "Make increasing gamma amplitude the explicit comparison axis and state the two trends within the range where both measures are defined.",
+      "author_question": null
+    },
+    {
+      "id": "F4",
+      "criterion_ids": [
+        "G1a",
+        "G1c",
+        "G3b"
+      ],
+      "location": "Continuous 5.1:P1, statement 5, inference from co-occurrence to “a functional tradeoff”",
+      "issue": "The final step blurs the measured threshold with its functional interpretation and leaves the tradeoff unnamed.",
+      "explanation": "The model supports co-occurrence of greater rate separation and a lower threshold in the selected gamma condition. The brief-stimulus result supports interpreting that lower threshold as facilitating desired external loading. The tradeoff distinction concerns fidelity versus intentional loading here and fidelity versus distractor protection under the competitive interpretation introduced in the next paragraph.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "s05-original",
+          "location": "Continuous 5.1:P1, statement 5, and 5.1:P2, statements 1–2 and 6",
+          "support": "The first paragraph concludes with an unspecified functional tradeoff, while the next paragraph makes protection conditional on extending the single-circuit effects to competing populations."
+        },
+        {
+          "source_id": "discussion-plan",
+          "location": "Section 5.1, Paragraphs 1–2, lines 327–345",
+          "support": "The plan distinguishes a modeled association from a tradeoff that would require interpreting a higher threshold as protection from unwanted loading."
+        },
+        {
+          "source_id": "main-terminology",
+          "location": "Loading threshold and Relationship between fidelity and loading threshold, lines 75–109",
+          "support": "Ease of loading is a functional reading of the model measure. The fidelity–protection tradeoff is conditional on competitive distractor loading."
+        },
+        {
+          "source_id": "results-evidence",
+          "location": "§2.6, lines 199–207 and 231–233, and §2.7, lines 253–259",
+          "support": "The estimate and stimulus simulations concern activation of a single circuit. Rewriting by distractors is proposed in a hypothetical multi-population model."
+        }
+      ],
+      "repair": "Frame easier intentional loading as the functional interpretation of the modeled stimulus response, and specify which pair of outcomes the conclusion concerns so the following protection hypothesis has a clear basis.",
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "general-writing"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "writing-priorities"
+    },
+    {
+      "source_id": "writing-meaning"
+    },
+    {
+      "source_id": "writing-flow"
+    },
+    {
+      "source_id": "writing-expression"
+    },
+    {
+      "source_id": "s05-original"
+    },
+    {
+      "source_id": "discussion-plan"
+    },
+    {
+      "source_id": "section-3-statements"
+    },
+    {
+      "source_id": "section-4-statements"
+    },
+    {
+      "source_id": "main-terminology"
+    },
+    {
+      "source_id": "results-evidence"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Baseline assessment of s05-original at statement level. The scientific check used the supplied Results extract and current manuscript passages. The manuscript labels its low-frequency condition AB. The Results extract describes the illustrated comparison as alpha, which scopes the check to the tested condition. Figure graphics and independent citation verification were outside scope. The Figure 8 body and caption disagree on panel labels but agree on the directions of the stimulus effects used here."
+}

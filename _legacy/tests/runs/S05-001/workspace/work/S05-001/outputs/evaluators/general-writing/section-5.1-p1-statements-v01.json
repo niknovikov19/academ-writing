@@ -1,0 +1,236 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "review-02-general-writing",
+  "task_id": "S05-001",
+  "candidate_id": "s05-candidate-v01",
+  "candidate_sha256_lf": "7ec241b26b7c001706d1efbf41935ca9b879b9c02b2c34045292ad658e196564",
+  "context_id": "eval-02-general-writing",
+  "profile": {
+    "id": "general-writing",
+    "version": "0.7"
+  },
+  "evaluator_id": "/root/s05_001_main/eval_02_general",
+  "coverage": {
+    "assessed": [
+      "G1a",
+      "G1b",
+      "G1c",
+      "G2a",
+      "G2b",
+      "G2c",
+      "G3a",
+      "G3b",
+      "G4"
+    ],
+    "inapplicable": [],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "G1a",
+      "value": 1,
+      "rationale": "The selected parameter set, coexistence condition, unforced baseline and measured-versus-interpreted quantities are recoverable. Statements 3 and 5 need clearer identification of the claims they connect.",
+      "finding_ids": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "criterion_id": "G1b",
+      "value": 1,
+      "rationale": "The candidate retains the directional comparisons, threshold proxy, brief-stimulus support, common geometry, gamma amplitude qualification and paired gamma effects. The original closed by explicitly stating the implication for an inherent intentional-loading tradeoff. The revision leaves that boundary implicit as it introduces the protection hypothesis.",
+      "finding_ids": [
+        "F2"
+      ]
+    },
+    {
+      "criterion_id": "G1c",
+      "value": 2,
+      "rationale": "Results §§2.4 and 2.7 support the excitatory-rate separation, opposite effects relative to the unforced baseline during coexistence and the fixed-frequency gamma peak. Results §§2.6–2.7 support the tonic-offset estimate, the timing and directions of brief-stimulus effects and the common geometric account. The gamma intentional-loading inference is confined to the model, and the protection inference is conditional on a competitive circuit.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2a",
+      "value": 1,
+      "rationale": "The coexistence, stimulation timing and gamma frequency qualifiers attach clearly. The opening subject of statement 3 can refer to the preceding simulation outcomes instead of the two quantities the statement explains.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "G2b",
+      "value": 2,
+      "rationale": "Main clauses carry the directional findings, the explanation of the threshold estimate and the gamma implication. The sentence divisions in statements 2–3 keep the proxy separate from the transient tests and give each geometric consequence its own emphasis.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2c",
+      "value": 2,
+      "rationale": "The opening comparisons name each condition and use parallel verbs for the two measures. The simulation effects and the two geometric consequences likewise use parallel structure, while the proxy and simulation tests remain distinct.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3a",
+      "value": 1,
+      "rationale": "Sections 3.1 and 4 supply the threshold, curve geometry and fidelity definitions. The backward references in statements 3 and 5 create a local ambiguity about the relevant measures or effects.",
+      "finding_ids": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "criterion_id": "G3b",
+      "value": 1,
+      "rationale": "The measured directions, common cause and gamma amplitude qualification form a recoverable sequence. The mechanism sentence needs to name the two quantities it explains, and the ending needs to state how the modeled gains lead into the separate conditional protection argument.",
+      "finding_ids": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "criterion_id": "G4",
+      "value": 1,
+      "rationale": "The technical vocabulary is established and the geometric detail serves the comparison. The final sentence repeats the competitive setup that the next paragraph immediately develops, where a shorter handoff could preserve the division of work.",
+      "finding_ids": [
+        "F2"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": [
+        "G1a",
+        "G2a",
+        "G3a",
+        "G3b"
+      ],
+      "location": "Continuous 5.1:P1, statement 3, opening sentence",
+      "issue": "The subject “Both effects” has competing antecedents.",
+      "explanation": "The preceding sentence names gamma-facilitated and alpha-impeded loading, so the opening reads as an explanation of those two simulation outcomes. The rest of statement 3 explains the two measures introduced in statement 1, namely fidelity and the estimated loading threshold. Readers have to reinterpret the subject after encountering the firing-rate explanation.",
+      "repair_size": "local",
+      "origin": "introduced",
+      "evidence": [
+        {
+          "source_id": "s05-candidate-v01",
+          "location": "Continuous 5.1:P1, statements 1–3",
+          "support": "Statement 1 compares two measures. Statement 2 ends with opposite loading effects in the brief-stimulus simulations. Statement 3 then opens with a reference to two effects before explaining both measures."
+        },
+        {
+          "source_id": "s05-original",
+          "location": "Continuous 5.1:P1, statement 3",
+          "support": "The original explicitly named the fidelity and loading-threshold changes as the outcomes that share a geometric basis."
+        },
+        {
+          "source_id": "results-evidence",
+          "location": "Results §2.4, lines 145–149 and 156, and §2.6, lines 201–207 and 222–226",
+          "support": "The time-averaged geometry explains changes to firing-rate separation and the tonic offset required to eliminate the background fixed point."
+        }
+      ],
+      "repair": "Name the fidelity and estimated loading-threshold changes as the two consequences of the shifts in time-averaged E/I geometry.",
+      "author_question": null
+    },
+    {
+      "id": "F2",
+      "criterion_ids": [
+        "G1a",
+        "G1b",
+        "G3a",
+        "G3b",
+        "G4"
+      ],
+      "location": "Continuous 5.1:P1, statement 5, especially the move from “intentional loading” to “the same effects”",
+      "issue": "The ending leaves the intentional-loading conclusion implicit and gives the protection tradeoff an ambiguous reference.",
+      "explanation": "The first sentence identifies two favorable gamma effects. The second sentence shifts to a tradeoff “with protection” without naming the other side, and “the same effects” most immediately refers to the gamma pair even though the following paragraph develops the protective interpretation through AB. The candidate also uses the close of P1 to introduce the competitive distractor mechanism that P2 immediately presents. This weakens the original distinction between the co-occurring modeled benefits and the conditional fidelity–protection tradeoff.",
+      "repair_size": "local",
+      "origin": "introduced",
+      "evidence": [
+        {
+          "source_id": "s05-candidate-v01",
+          "location": "Continuous 5.1:P1, statement 5",
+          "support": "The paired gains are stated directly. The second sentence adds a conditional competitive scenario but leaves the fidelity side of the proposed tradeoff and the antecedent of “the same effects” to inference."
+        },
+        {
+          "source_id": "s05-original",
+          "location": "Continuous 5.1:P1, statement 5, and 5.1:P2, statements 1–2 and 6",
+          "support": "The original draws the direct implication for intentional loading at the end of P1. P2 introduces competition, connects the higher AB threshold and lower fidelity to possible protection, and states that this remains to be tested."
+        },
+        {
+          "source_id": "discussion-plan",
+          "location": "Section 5.1, Paragraphs 1–2, lines 327–353",
+          "support": "Paragraph 1 synthesizes the inverse relationship and separates it from an inherent intentional-loading tradeoff. Paragraph 2 supplies the conditional competitive account of protection."
+        },
+        {
+          "source_id": "main-terminology",
+          "location": "Relationship between fidelity and loading threshold, lines 91–109",
+          "support": "Greater fidelity and easier intentional loading are favorable on both measures. A tradeoff is conditional on interpreting a higher threshold as protection against unwanted loading."
+        }
+      ],
+      "repair": "Make the implication of the two favorable gamma effects explicit. If the closing points forward to protection, name the fidelity–protection relation and keep the competitive mechanism for 5.1:P2.",
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "general-writing"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "writing-priorities"
+    },
+    {
+      "source_id": "writing-meaning"
+    },
+    {
+      "source_id": "writing-flow"
+    },
+    {
+      "source_id": "writing-expression"
+    },
+    {
+      "source_id": "s05-candidate-v01"
+    },
+    {
+      "source_id": "s05-original"
+    },
+    {
+      "source_id": "discussion-plan"
+    },
+    {
+      "source_id": "section-3-statements"
+    },
+    {
+      "source_id": "section-4-statements"
+    },
+    {
+      "source_id": "main-terminology"
+    },
+    {
+      "source_id": "results-evidence"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Compared with the original continuous 5.1:P1 in plan_4_4_section_5_statements.md, the revision spells out both comparisons against the same baseline, distinguishes the tonic-offset proxy from the brief-stimulus tests, states their timing and gives a more concrete account of the common geometry. The fixed-frequency gamma qualification is clearer. The mechanism’s opening reference is less precise, and the original’s explicit conclusion about the paired gains in fidelity and intentional loading has become implicit as the ending anticipates P2. The scientific check uses the designated original, supplied Results extract and manuscript context. Independent citation and figure verification were outside scope. The Fig. 8 panel-letter discrepancy does not affect the directional and timing claims checked here."
+}

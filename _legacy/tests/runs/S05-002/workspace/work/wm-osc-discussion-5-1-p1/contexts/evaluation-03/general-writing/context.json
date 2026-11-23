@@ -1,0 +1,262 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "evaluation-03-general-writing",
+  "task_id": "wm-osc-discussion-5-1-p1",
+  "role": "evaluator",
+  "candidate_id": "section5-v02",
+  "operation": "evaluate",
+  "output_level": "statements",
+  "scope_ref": "work/wm-osc-discussion-5-1-p1/task.json#target",
+  "assignment_ref": "work/wm-osc-discussion-5-1-p1/contexts/evaluation-03/general-writing/assignment.md",
+  "guidance_refs": [
+    {
+      "module_id": "evaluator-procedure",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/evaluator.md",
+      "version": "0.9",
+      "content_sha256_lf": "44aad6e388fe2fde9b0fdc731a606d58039cb544b07bd8cc6779d3b3f7cc70ad",
+      "reason": "Assigned evaluation guidance. Reading boundary: whole file."
+    },
+    {
+      "module_id": "evaluator-source-boundaries",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/evaluator-sources.md",
+      "version": "0.3",
+      "content_sha256_lf": "be86c6ad77cce2b6dc3a69235010f952ce574ec66a43ea830b2f67895cb3e770",
+      "reason": "Assigned evaluation guidance. Reading boundary: whole file."
+    },
+    {
+      "module_id": "development-levels",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/development-levels.md",
+      "version": "0.2",
+      "content_sha256_lf": "da6616d7cb74e3832c7729b1d6d2d14ab46e27f7b455c83253ea348880db3cde",
+      "reason": "Assigned evaluation guidance. Reading boundary: whole file."
+    },
+    {
+      "module_id": "assignment-boundary",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/assignment-boundary.md",
+      "version": "0.2",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "reason": "Assigned evaluation guidance. Reading boundary: whole file."
+    },
+    {
+      "module_id": "review-skeleton",
+      "path": "D:/WORK/Salvador/repo/writing/templates/review.json",
+      "version": "0.3",
+      "content_sha256_lf": "2a3c5f62bb0171a2de5919fa55bfea0e599012812f396c66e104b3919fde9032",
+      "reason": "Assigned evaluation guidance. Reading boundary: whole file."
+    },
+    {
+      "module_id": "review-contract",
+      "path": "D:/WORK/Salvador/repo/writing/templates/README.md",
+      "version": "0.3",
+      "content_sha256_lf": "5067f6ab53f9e54f9022ae784ae282f5d72d64cce61d396a73e073d0fe7c6516",
+      "reason": "Assigned evaluation guidance. Reading boundary: Review section only, from the `## Review` heading through the end of the file."
+    },
+    {
+      "module_id": "general-writing",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+      "version": "0.7",
+      "content_sha256_lf": "770524780dc1a9ef14674fef97d1af2c95510d111cc8e3f9ba4317dae0804a6f",
+      "reason": "Assigned evaluation guidance. Reading boundary: whole file."
+    },
+    {
+      "module_id": "writing-review-scoring",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/scoring.json",
+      "version": "0.2",
+      "content_sha256_lf": "e5a3d47fc05458065839997921914ba0d6a6ef1bdd50441d87ab085211635c70",
+      "reason": "Assigned evaluation guidance. Reading boundary: whole file."
+    },
+    {
+      "module_id": "writing-priorities",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/priorities.md",
+      "version": "0.1",
+      "content_sha256_lf": "24dbe6103617e0a05522ae61f52ac9647beb12f7e0a4ba8e25c351bc439649eb",
+      "reason": "Assigned evaluation guidance. Reading boundary: whole file."
+    },
+    {
+      "module_id": "writing-meaning",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/meaning.md",
+      "version": "0.3",
+      "content_sha256_lf": "2530c9a66c95fe502974b7084e2a9786222e449cd59c50ac86991467cdd8897c",
+      "reason": "Assigned evaluation guidance. Reading boundary: whole file."
+    },
+    {
+      "module_id": "writing-flow",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow.md",
+      "version": "0.3",
+      "content_sha256_lf": "12afa7eee63c4952600ac1ba1f1de07717205a318cf0823e1eda6f323cb8ecf9",
+      "reason": "Assigned evaluation guidance. Reading boundary: whole file."
+    },
+    {
+      "module_id": "writing-expression",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/expression.md",
+      "version": "0.3",
+      "content_sha256_lf": "8611cfc661c354210b840e8ef3383b27ee5ff47f037fae59e25ef1a25bccb103",
+      "reason": "Assigned evaluation guidance. Reading boundary: whole file."
+    }
+  ],
+  "entries": [
+    {
+      "source_id": "section5-v02",
+      "path": "work/wm-osc-discussion-5-1-p1/outputs/writer/section-5-1-p1-statements-v02.md",
+      "location": "whole file",
+      "content_sha256_lf": "f592dbf60bc47061c9035df8236e909752b5f0378e35cac291fd4217e487a77c",
+      "reason": "Fixed text to assess"
+    },
+    {
+      "source_id": "section5-continuous-v02",
+      "path": "work/wm-osc-discussion-5-1-p1/contexts/evaluation-03/section-5-continuous-v02.md",
+      "location": "whole file",
+      "content_sha256_lf": "9ee9dd2789e92519be57bbdf15e04019abdc311d44eee401a2a2693057e6f508",
+      "reason": "Current section in reading order"
+    },
+    {
+      "source_id": "section5-original",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "location": "Continuous 5.1:P1 only, from its bold paragraph label through the line before the bold 5.1:P2 label",
+      "content_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+      "reason": "Original for claim and qualification preservation"
+    },
+    {
+      "source_id": "section5-p1-purpose",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "location": "Annotated view, 5.1:P1 only, from `### 5.1:P1: Greater fidelity and a lower loading threshold` to the line before the next level-three heading",
+      "content_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+      "reason": "Purpose and support pointers for the assigned paragraph"
+    },
+    {
+      "source_id": "section3-loading-context",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "location": "Continuous view only, 3.1:P1 from its bold paragraph label to the line before the bold 3.1:P2 label",
+      "content_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+      "reason": "What earlier text establishes about loading, geometry and transient evidence"
+    },
+    {
+      "source_id": "section4-fidelity-context",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_4_statements.md",
+      "location": "Continuous view only, opening 4:P1 and 4:P2, from the bold 4:P1 label to the line before the bold 4:P3 label",
+      "content_sha256_lf": "d46106922a9d939cbc7258d8d895ab9e50324e24916b7a9c45ae563f68fba9c2",
+      "reason": "What earlier text establishes about the fidelity measure and its amplitude scope"
+    },
+    {
+      "source_id": "discussion-terminology",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/main_terminology.md",
+      "location": "from `## WM fidelity`, inclusive, to the line before `## Robustness`",
+      "content_sha256_lf": "58fb54773d60089256fe6e22d11b4b90a160d9329ba2bb99dfbd41eaccc2a6ae",
+      "reason": "Operational definitions and limitations"
+    },
+    {
+      "source_id": "results-model-mechanism",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "location": "§2.4 from its heading to the line before the §2.5 heading",
+      "content_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "reason": "Mean-rate geometry for regime changes, available as derived text"
+    },
+    {
+      "source_id": "results-loading-and-fidelity",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "location": "§§2.6–2.7 from the §2.6 heading to the line before the PDF page 26 anchor",
+      "content_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "reason": "Tonic-offset proxy, brief simulations, Fig. 9 text and amplitude limits, available as derived text"
+    }
+  ],
+  "decision_ids": [],
+  "reading": {
+    "mode": "listed",
+    "allowed_sources": [
+      {
+        "source_id": "evaluator-procedure",
+        "span": "whole file"
+      },
+      {
+        "source_id": "evaluator-source-boundaries",
+        "span": "whole file"
+      },
+      {
+        "source_id": "development-levels",
+        "span": "whole file"
+      },
+      {
+        "source_id": "assignment-boundary",
+        "span": "whole file"
+      },
+      {
+        "source_id": "review-skeleton",
+        "span": "whole file"
+      },
+      {
+        "source_id": "review-contract",
+        "span": "Review section only, from the `## Review` heading through the end of the file"
+      },
+      {
+        "source_id": "general-writing",
+        "span": "whole file"
+      },
+      {
+        "source_id": "writing-review-scoring",
+        "span": "whole file"
+      },
+      {
+        "source_id": "writing-priorities",
+        "span": "whole file"
+      },
+      {
+        "source_id": "writing-meaning",
+        "span": "whole file"
+      },
+      {
+        "source_id": "writing-flow",
+        "span": "whole file"
+      },
+      {
+        "source_id": "writing-expression",
+        "span": "whole file"
+      },
+      {
+        "source_id": "section5-v02",
+        "span": "whole file"
+      },
+      {
+        "source_id": "section5-continuous-v02",
+        "span": "whole file"
+      },
+      {
+        "source_id": "section5-original",
+        "span": "Continuous 5.1:P1 only, from its bold paragraph label through the line before the bold 5.1:P2 label"
+      },
+      {
+        "source_id": "section5-p1-purpose",
+        "span": "Annotated view, 5.1:P1 only, from `### 5.1:P1: Greater fidelity and a lower loading threshold` to the line before the next level-three heading"
+      },
+      {
+        "source_id": "section3-loading-context",
+        "span": "Continuous view only, 3.1:P1 from its bold paragraph label to the line before the bold 3.1:P2 label"
+      },
+      {
+        "source_id": "section4-fidelity-context",
+        "span": "Continuous view only, opening 4:P1 and 4:P2, from the bold 4:P1 label to the line before the bold 4:P3 label"
+      },
+      {
+        "source_id": "discussion-terminology",
+        "span": "from `## WM fidelity`, inclusive, to the line before `## Robustness`"
+      },
+      {
+        "source_id": "results-model-mechanism",
+        "span": "§2.4 from its heading to the line before the §2.5 heading"
+      },
+      {
+        "source_id": "results-loading-and-fidelity",
+        "span": "§§2.6–2.7 from the §2.6 heading to the line before the PDF page 26 anchor"
+      }
+    ]
+  },
+  "exclusions": [
+    "Previous reviews and writer rationale are outside the independent assessment.",
+    "Inspection of the figure panels and verification of cited literature are outside the assignment."
+  ],
+  "size": {
+    "method": "not_measured",
+    "value": null,
+    "policy": "undecided"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "s05-candidate-v01",
+  "task_id": "S05-001",
+  "origin": "writer_output",
+  "parent_candidate_id": "s05-original",
+  "source_id": "section-5-statements",
+  "path": "work/S05-001/outputs/writer/section-5.1-p1-statements-v01.md",
+  "content_sha256_lf": "7ec241b26b7c001706d1efbf41935ca9b879b9c02b2c34045292ad658e196564",
+  "level": "statements",
+  "view": "continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [
+    "Explicitly scopes both model contrasts and the gamma sweep, states the timing of the separate brief-stimulus simulations, explains how the shared geometry affects each measure, and revises the closing link to conditional protection."
+  ],
+  "unresolved_issues": []
+}

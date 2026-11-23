@@ -1,0 +1,148 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "writing-01",
+  "task_id": "wm-osc-discussion-5-1-p1",
+  "role": "writer",
+  "candidate_id": "section5-original",
+  "operation": "revise",
+  "output_level": "statements",
+  "scope_ref": "work/wm-osc-discussion-5-1-p1/task.json#target",
+  "assignment_ref": "work/wm-osc-discussion-5-1-p1/contexts/writing-01/writer-assignment.json",
+  "guidance_refs": [
+    {
+      "module_id": "development-levels",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/development-levels.md",
+      "version": "0.2",
+      "content_sha256_lf": "da6616d7cb74e3832c7729b1d6d2d14ab46e27f7b455c83253ea348880db3cde",
+      "reason": "Applicable statement-level writer guidance"
+    },
+    {
+      "module_id": "assignment-boundary",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/assignment-boundary.md",
+      "version": "0.2",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "reason": "Applicable statement-level writer guidance"
+    },
+    {
+      "module_id": "writer-receipt",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/writer-receipt.md",
+      "version": "0.4",
+      "content_sha256_lf": "60555dc9f45ea1485e98b85c1211a93badd67fb53332e00f9930aa5caa3a2303",
+      "reason": "Applicable statement-level writer guidance"
+    },
+    {
+      "module_id": "writing-priorities",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/priorities.md",
+      "version": "0.1",
+      "content_sha256_lf": "24dbe6103617e0a05522ae61f52ac9647beb12f7e0a4ba8e25c351bc439649eb",
+      "reason": "Applicable statement-level writer guidance"
+    },
+    {
+      "module_id": "writing-meaning",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/meaning.md",
+      "version": "0.3",
+      "content_sha256_lf": "2530c9a66c95fe502974b7084e2a9786222e449cd59c50ac86991467cdd8897c",
+      "reason": "Applicable statement-level writer guidance"
+    },
+    {
+      "module_id": "writing-flow",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow.md",
+      "version": "0.3",
+      "content_sha256_lf": "12afa7eee63c4952600ac1ba1f1de07717205a318cf0823e1eda6f323cb8ecf9",
+      "reason": "Applicable statement-level writer guidance"
+    },
+    {
+      "module_id": "writing-expression",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/expression.md",
+      "version": "0.3",
+      "content_sha256_lf": "8611cfc661c354210b840e8ef3383b27ee5ff47f037fae59e25ef1a25bccb103",
+      "reason": "Applicable statement-level writer guidance"
+    },
+    {
+      "module_id": "paper-architecture",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/paper-architecture.md",
+      "version": "0.2",
+      "content_sha256_lf": "64ca42249cb863b7b3db6a171fa9f44e2f0a6ca50afb550daaa6f9028598fb15",
+      "reason": "Applicable statement-level writer guidance"
+    },
+    {
+      "module_id": "paper-architecture-discussion",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/paper-architecture-discussion.md",
+      "version": "0.2",
+      "content_sha256_lf": "3c2d6ad08b15b8fd78bdf604cc8c6ac95ee5479c00b17041983599dfafef047b",
+      "reason": "Applicable statement-level writer guidance"
+    }
+  ],
+  "entries": [
+    {
+      "source_id": "section5-original",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "location": "Continuous 5.1:P1",
+      "content_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+      "reason": "Assigned input text"
+    },
+    {
+      "source_id": "section5-continuous-source",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "location": "## Continuous view",
+      "content_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+      "reason": "Read 5.1:P1 in sequence with 5.1:P2 for the handoff from intentional loading to unwanted loading."
+    },
+    {
+      "source_id": "section5-p1-purpose",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "location": "### 5.1:P1: Greater fidelity and a lower loading threshold",
+      "content_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+      "reason": "Use the paragraph job and support pointers for the two comparisons and the conclusion."
+    },
+    {
+      "source_id": "section4-fidelity-context",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_4_statements.md",
+      "location": "**4:P1: Firing-rate differences and WM fidelity**",
+      "content_sha256_lf": "d46106922a9d939cbc7258d8d895ab9e50324e24916b7a9c45ae563f68fba9c2",
+      "reason": "Use the established fidelity measure, rate shifts and coexistence range."
+    },
+    {
+      "source_id": "section3-loading-context",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "location": "**3.1:P1 – Gamma lowers the WM loading threshold, whereas AB raises it**",
+      "content_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+      "reason": "Locate the geometric loading account, tonic-offset proxy and separate pulse simulations."
+    },
+    {
+      "source_id": "discussion-plan-4-4",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_enriched.md",
+      "location": "### 5.1. Functional interpretation",
+      "content_sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "reason": "Use the joint result and functional interpretation called for in Paragraph 1."
+    },
+    {
+      "source_id": "discussion-terminology",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/main_terminology.md",
+      "location": "## WM fidelity",
+      "content_sha256_lf": "58fb54773d60089256fe6e22d11b4b90a160d9329ba2bb99dfbd41eaccc2a6ae",
+      "reason": "Check the operational quantities and distinction between intentional loading and protection."
+    },
+    {
+      "source_id": "results-extract",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "location": "#### 2.4 Effects of alpha and gamma oscillations on WM retention",
+      "content_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "reason": "Check the direction of effects, the proxy calculation and the gamma amplitude curves in the derived text. The text supplies qualitative brief-stimulus results, with conflicting Fig. 8 panel letters in the body and caption."
+    }
+  ],
+  "decision_ids": [],
+  "reading": {
+    "mode": "guided",
+    "allowed_sources": null
+  },
+  "exclusions": [
+    "Earlier evaluator verdicts and execution records remain with the main agent."
+  ],
+  "size": {
+    "method": "not_measured",
+    "value": null,
+    "policy": "undecided"
+  }
+}

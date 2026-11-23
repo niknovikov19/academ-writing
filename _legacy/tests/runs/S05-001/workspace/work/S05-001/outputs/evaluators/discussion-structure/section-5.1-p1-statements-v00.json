@@ -1,0 +1,233 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "review-01-discussion-structure",
+  "task_id": "S05-001",
+  "candidate_id": "s05-original",
+  "candidate_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+  "context_id": "eval-01-discussion-structure",
+  "profile": {
+    "id": "discussion-structure",
+    "version": "0.4"
+  },
+  "evaluator_id": "/root/s05_001_main/eval_01_discussion",
+  "coverage": {
+    "assessed": [
+      "D1",
+      "D2",
+      "D3",
+      "D5",
+      "D6"
+    ],
+    "inapplicable": [
+      {
+        "criterion_id": "D4",
+        "reason": "5.1:P1 synthesizes two results from the present model and needs no prior-work comparison for that job. The literature comparisons in 5.1:P2 are outside the assessed unit."
+      }
+    ],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "D1",
+      "value": 1,
+      "rationale": "The opening gives the model result and the middle identifies its measures, common basis and amplitude qualification. The common-basis step needs a clearer explanation, and the conclusion needs to distinguish the measured synthesis from its functional reading.",
+      "finding_ids": [
+        "F2",
+        "F3"
+      ]
+    },
+    {
+      "criterion_id": "D2",
+      "value": 1,
+      "rationale": "5.1:P1 supplies the modeled effects that 5.1:P2 interprets in a hypothetical competitive circuit. The conclusion needs to establish the role of protection against unwanted loading to make this handoff explicit.",
+      "finding_ids": [
+        "F3"
+      ]
+    },
+    {
+      "criterion_id": "D3",
+      "value": 1,
+      "rationale": "The unforced comparison, opposing band effects, threshold proxy, directional brief-stimulus support, and intermediate gamma maximum are supported. The joint comparison needs a clear bistability scope, the common mean-rate basis needs a clearer logical link, and the account of intentional loading needs to read as an inference.",
+      "finding_ids": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    {
+      "criterion_id": "D5",
+      "value": 1,
+      "rationale": "Statement 2 distinguishes the stationary threshold estimate from the brief-stimulus simulations. The bistability limit needs to govern the paired measures throughout, and the conclusion needs to retain the single-circuit limit when interpreting intentional loading.",
+      "finding_ids": [
+        "F1",
+        "F3"
+      ]
+    },
+    {
+      "criterion_id": "D6",
+      "value": 1,
+      "rationale": "The modeled directions support a conditional implication about deliberate loading. The wording presents that application as a measured outcome and leaves the condition for a protection tradeoff implicit.",
+      "finding_ids": [
+        "F3"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": [
+        "D3",
+        "D5"
+      ],
+      "location": "Continuous 5.1:P1, statements 1 and 4, especially “while both activity regimes coexisted” and “across all input amplitudes”",
+      "issue": "The coexistence qualifier follows the AB clause in statement 1 and can be read as qualifying AB alone. In statement 4, the amplitude range over which both measures can be compared is implicit.",
+      "explanation": "The favorable co-occurrence under gamma and the opposite effect under AB both depend on a well-defined fidelity measure. The mean active–background rate difference ceases to be defined when either regime disappears. The gamma peak and continued threshold decrease qualify the relation between the measures over their common range, so the within-band amplitude comparison should stay distinct from the contrast between bands.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "results-evidence",
+          "location": "§2.7, lines 237–243 and 253",
+          "support": "The two plotted measures have an unforced reference. Fidelity requires both regimes. The gamma amplitude sweep contains a fidelity maximum and a decreasing critical offset."
+        },
+        {
+          "source_id": "section-4-statements",
+          "location": "Continuous 4:P2, statements 1 and 3–5",
+          "support": "The modeled amplitude effects are compared with the unforced circuit where both regimes exist, and the draft states which regime is lost at stronger forcing."
+        }
+      ],
+      "repair": "Make the coexistence restriction govern both bands explicitly, and frame the divergence after the gamma fidelity peak as a comparison within the tested range where both measures remain defined.",
+      "author_question": null
+    },
+    {
+      "id": "F2",
+      "criterion_ids": [
+        "D1",
+        "D3"
+      ],
+      "location": "Continuous 5.1:P1, statement 3, “shifts in the time-averaged E/I geometry, which changed both”",
+      "issue": "The explanation names the shared geometry, then restates the two measured outcomes without distinguishing how each follows from the shift.",
+      "explanation": "This is the paragraph's move from reporting parallel effects to explaining their common basis. The reader can follow it by distinguishing shifts in the active and background mean excitatory rates, which change their separation, from shifts in the amount of added input needed to eliminate the background regime.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "results-evidence",
+          "location": "§2.4, lines 141–149; §2.6, lines 219–226",
+          "support": "Oscillatory input moves the intersections of the time-averaged curves. The active and background rates determine their separation. Additional drive moves the E curve until the background intersection disappears."
+        },
+        {
+          "source_id": "discussion-plan",
+          "location": "§5.1, Paragraph 1, second bullet and Checks before drafting",
+          "support": "The plan calls for a shared mean-rate basis for the two changes and distinguishes it from a direct coupling between the measures."
+        },
+        {
+          "source_id": "section-3-statements",
+          "location": "Continuous 3.1:P1, statements 2–3",
+          "support": "This passage supplies the established account of threshold shifts as changes in the added input required to lose the background regime."
+        }
+      ],
+      "repair": "Explain the two consequences of the common curve shifts using the mean excitatory rates and the background regime's disappearance under additional input.",
+      "author_question": null
+    },
+    {
+      "id": "F3",
+      "criterion_ids": [
+        "D1",
+        "D2",
+        "D3",
+        "D5",
+        "D6"
+      ],
+      "location": "Continuous 5.1:P1, statement 5, “easier intentional loading therefore occurred together” and “functional tradeoff”",
+      "issue": "The conclusion presents easier intentional loading as an observed model outcome and leaves the role of protection from unwanted loading implicit.",
+      "explanation": "The model measures firing-rate separation and the critical offset for activation, with directional support from imposed brief stimuli. It does not distinguish intended inputs from distractors. The warranted inference is that, for a stimulus to be loaded, the modeled changes can favor fidelity and loading together. The potential cost arises when the higher threshold is valued for protection from unwanted recruitment, which is the conditional question developed in 5.1:P2.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "results-evidence",
+          "location": "§2.6, lines 199–207 and 233; §2.7, lines 253–259",
+          "support": "The reported tests use tonic offsets or brief stimuli. The account of distractors acting on non-active populations belongs to a hypothetical multi-population interpretation."
+        },
+        {
+          "source_id": "discussion-plan",
+          "location": "§5.1, Paragraphs 1–2, third bullet of Paragraph 1 and last bullet of Paragraph 2",
+          "support": "The plan makes the tradeoff conditional on treating a higher threshold as protection from unwanted loading and says the current model does not test competition or distractor-driven replacement."
+        },
+        {
+          "source_id": "s05-original",
+          "location": "Continuous 5.1:P2, statements 1–2 and 6",
+          "support": "The next paragraph develops the conditional protection inference and identifies the competitive-circuit test that remains."
+        },
+        {
+          "source_id": "main-terminology",
+          "location": "Relationship between fidelity and loading threshold",
+          "support": "The terminology distinguishes favorable co-occurrence for desirable loading from a possible protection cost when the input should be blocked."
+        }
+      ],
+      "repair": "Present intentional loading as a functional reading of the modeled stimulus-loading result, and establish the condition under which protection against unwanted loading gives the threshold a competing benefit.",
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "discussion-structure"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "writing-priorities"
+    },
+    {
+      "source_id": "writing-meaning"
+    },
+    {
+      "source_id": "paper-architecture"
+    },
+    {
+      "source_id": "paper-architecture-discussion"
+    },
+    {
+      "source_id": "s05-original"
+    },
+    {
+      "source_id": "discussion-plan"
+    },
+    {
+      "source_id": "section-3-statements"
+    },
+    {
+      "source_id": "section-4-statements"
+    },
+    {
+      "source_id": "main-terminology"
+    },
+    {
+      "source_id": "results-evidence"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "The baseline assesses the original under this profile. The scientific check used the supplied Results text and manuscript context. The extract calls the low-frequency condition alpha, while the supplied manuscript statements use AB. The assessment of the reported direction does not independently verify a beta-specific effect. Figure 8's caption and body disagree on panel labels but agree on the directions cited in the paragraph. Independent figure and citation verification were outside scope."
+}

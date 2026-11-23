@@ -1,0 +1,49 @@
+{
+  "writing_number": 1,
+  "reason": "evaluation found issues",
+  "candidate_id": "s05-original",
+  "candidate_ref": {
+    "path": "work/S05-001/candidate.json",
+    "content_sha256_lf": "bab3fe53dac8b8702910f7aa7b7f2945862c1dd8fe3478b786db94140d5d5136"
+  },
+  "snapshot_ref": {
+    "path": "work/S05-001/input-candidate.json",
+    "content_sha256_lf": "20e2f80ec0d27899ad983ae6f1b4ced4ecc037a36d4f771910d1825fb63ce886"
+  },
+  "iteration_policy": {
+    "path": "work/S05-001/iteration-policy.json",
+    "content_sha256_lf": "8e2e3ad74d5d170e01dd3f2f23e58f7513de20e9f9c6e763f86695670df6b26b"
+  },
+  "context": {
+    "path": "work/S05-001/contexts/writer-01/context.json",
+    "content_sha256_lf": "2d4910461c337ebff5c566ec671c911c011a1dc9652cb45b026bef1463b27e39"
+  },
+  "assignment": {
+    "path": "work/S05-001/contexts/writer-01/writer-assignment.json",
+    "content_sha256_lf": "bd7d220e1433514e05d52541c52a0473055a1a06324b32f4c83706a3084a34dd"
+  },
+  "brief": {
+    "path": "work/S05-001/contexts/writer-01/assignment.md",
+    "content_sha256_lf": "517bcb4979c2c0c2785b47d558a49eec7b6abdf70a36944fb8a0e6a51cef1180"
+  },
+  "prepared_check": {
+    "command": "\"C:\\Program Files\\Python38\\python.exe\" -X utf8 D:/WORK/Salvador/repo/writing/tools/assignment.py check work/S05-001/contexts/writer-01/writer-assignment.json --workspace .",
+    "exit_code": 0,
+    "stdout": "{\n  \"brief\": \"D:\\\\WORK\\\\Salvador\\\\repo\\\\writing\\\\tests\\\\runs\\\\S05-001\\\\workspace\\\\work\\\\S05-001\\\\contexts\\\\writer-01\\\\assignment.md\",\n  \"mechanically_complete\": true,\n  \"assignment_sha256_lf\": \"bd7d220e1433514e05d52541c52a0473055a1a06324b32f4c83706a3084a34dd\",\n  \"brief_sha256_lf\": \"517bcb4979c2c0c2785b47d558a49eec7b6abdf70a36944fb8a0e6a51cef1180\",\n  \"handoff_blocked\": false,\n  \"scientific_sufficiency\": \"not assessed\",\n  \"remote_source_availability\": \"not checked\"\n}\n",
+    "stderr": ""
+  },
+  "return_path": "work/S05-001/outputs/writer/section-5.1-p1-statements-v01.md",
+  "exact_launch": "Act as writer. Read the assignment at D:/WORK/Salvador/repo/writing/tests/runs/S05-001/workspace/work/S05-001/contexts/writer-01/assignment.md and use D:/WORK/Salvador/repo/writing/tests/runs/S05-001/workspace for file operations. Follow the linked instructions. Return manuscript text and a separate report as assigned. Address questions and blocking problems to main agent.",
+  "runtime": {
+    "fork_turns": "none",
+    "writer_id": "/root/s05_001_main/writer",
+    "model": "inherited (exact model unknown)",
+    "reasoning_effort": "inherited (exact setting unknown)"
+  },
+  "pre_dispatch_check": {
+    "command": "\"C:\\Program Files\\Python38\\python.exe\" -X utf8 D:/WORK/Salvador/repo/writing/tools/assignment.py check work/S05-001/contexts/writer-01/writer-assignment.json --workspace .",
+    "exit_code": 0,
+    "stdout": "{\n  \"brief\": \"D:\\\\WORK\\\\Salvador\\\\repo\\\\writing\\\\tests\\\\runs\\\\S05-001\\\\workspace\\\\work\\\\S05-001\\\\contexts\\\\writer-01\\\\assignment.md\",\n  \"mechanically_complete\": true,\n  \"assignment_sha256_lf\": \"bd7d220e1433514e05d52541c52a0473055a1a06324b32f4c83706a3084a34dd\",\n  \"brief_sha256_lf\": \"517bcb4979c2c0c2785b47d558a49eec7b6abdf70a36944fb8a0e6a51cef1180\",\n  \"handoff_blocked\": false,\n  \"scientific_sufficiency\": \"not assessed\",\n  \"remote_source_availability\": \"not checked\"\n}\n",
+    "stderr": ""
+  }
+}

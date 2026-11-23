@@ -1,0 +1,22 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "section5-v01",
+  "task_id": "wm-osc-discussion-5-1-p1",
+  "origin": "writer_output",
+  "parent_candidate_id": "section5-original",
+  "source_id": "wm-osc-discussion-section-5-statements",
+  "path": "work/wm-osc-discussion-5-1-p1/outputs/writer/section-5-1-p1-statements-v01-utf8.md",
+  "content_sha256_lf": "f2c304606140a9d66fd9beea17ab7c7abf32382bfcfb88e211989ba9ef531a10",
+  "level": "statements",
+  "view": "Continuous view",
+  "author_status": "unreviewed",
+  "substantive_changes": [
+    "Revised statement 1 within the checked repair scope.",
+    "Revised statement 2 within the checked repair scope.",
+    "Revised statement 3 within the checked repair scope.",
+    "Revised statement 4 within the checked repair scope.",
+    "Revised statement 5 within the checked repair scope."
+  ],
+  "unresolved_issues": []
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "number": 3,
+    "profile_id": "general-writing",
+    "assignment": "work/wm-osc-discussion-5-1-p1/contexts/evaluation-03/general-writing/assignment.md",
+    "assignment_digest": "2e2aad3ee2c0a176455a9dfe6f82fdf305e96f26773b75c9a12d151e282729d6",
+    "context": "work/wm-osc-discussion-5-1-p1/contexts/evaluation-03/general-writing/context.json",
+    "context_id": "evaluation-03-general-writing",
+    "context_digest": "e7d96db954a9c8ca1ef87d7e76ea53528b310cd8014b93ea0a235bbece3fd257",
+    "candidate": "work/wm-osc-discussion-5-1-p1/candidate-v02.json",
+    "candidate_digest": "16e853c2606744d5dce39e2041554d752561fe97079dad20e3ca58a49958675a",
+    "candidate_text_digest": "f592dbf60bc47061c9035df8236e909752b5f0378e35cac291fd4217e487a77c",
+    "comparison_original": {
+      "path": "work/wm-osc-discussion-5-1-p1/candidate.json",
+      "record_digest": "f1b1091cc2d76d36aa6b65ddaf2f14bb2751016f7969e0085330f3c7f299787f",
+      "text_digest": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987"
+    },
+    "profile": {
+      "id": "general-writing",
+      "version": "0.7",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+      "content_sha256_lf": "770524780dc1a9ef14674fef97d1af2c95510d111cc8e3f9ba4317dae0804a6f"
+    },
+    "return_path": "work/wm-osc-discussion-5-1-p1/outputs/evaluators/general-writing/section5-1-p1-v02-general-writing-e03.json",
+    "review_id": "section5-1-p1-v02-general-writing-e03",
+    "launch": "Act as evaluator. Read D:/WORK/Salvador/repo/writing/tests/runs/S05-002/workspace/work/wm-osc-discussion-5-1-p1/contexts/evaluation-03/general-writing/assignment.md and use D:/WORK/Salvador/repo/writing/tests/runs/S05-002/workspace for file operations. Assess the assigned text under the selected profile. Read only the permitted sources and passages. Write the review to the assigned file. Request more context through main agent.",
+    "assembly_id": "section5-continuous-v02"
+  },
+  {
+    "number": 3,
+    "profile_id": "discussion-structure",
+    "assignment": "work/wm-osc-discussion-5-1-p1/contexts/evaluation-03/discussion-structure/assignment.md",
+    "assignment_digest": "6e628e428c58ad70119563c9d5b074c1956cc1e19eae120d50f3b10562c67052",
+    "context": "work/wm-osc-discussion-5-1-p1/contexts/evaluation-03/discussion-structure/context.json",
+    "context_id": "evaluation-03-discussion-structure",
+    "context_digest": "c38046226b91155634ddd82f45fd7b02b62c04b5aea3b41b842a910b0a4d8123",
+    "candidate": "work/wm-osc-discussion-5-1-p1/candidate-v02.json",
+    "candidate_digest": "16e853c2606744d5dce39e2041554d752561fe97079dad20e3ca58a49958675a",
+    "candidate_text_digest": "f592dbf60bc47061c9035df8236e909752b5f0378e35cac291fd4217e487a77c",
+    "comparison_original": {
+      "path": "work/wm-osc-discussion-5-1-p1/candidate.json",
+      "record_digest": "f1b1091cc2d76d36aa6b65ddaf2f14bb2751016f7969e0085330f3c7f299787f",
+      "text_digest": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987"
+    },
+    "profile": {
+      "id": "discussion-structure",
+      "version": "0.4",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+      "content_sha256_lf": "cca90029b5ffb6a0cd94d387f1346eebba9805885e8a9e6a9920db2e8e6235ef"
+    },
+    "return_path": "work/wm-osc-discussion-5-1-p1/outputs/evaluators/discussion-structure/section5-1-p1-v02-discussion-structure-e03.json",
+    "review_id": "section5-1-p1-v02-discussion-structure-e03",
+    "launch": "Act as evaluator. Read D:/WORK/Salvador/repo/writing/tests/runs/S05-002/workspace/work/wm-osc-discussion-5-1-p1/contexts/evaluation-03/discussion-structure/assignment.md and use D:/WORK/Salvador/repo/writing/tests/runs/S05-002/workspace for file operations. Assess the assigned text under the selected profile. Read only the permitted sources and passages. Write the review to the assigned file. Request more context through main agent.",
+    "assembly_id": "section5-continuous-v02"
+  }
+]

@@ -1,0 +1,125 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "review-03-discussion-structure",
+  "task_id": "S05-001",
+  "candidate_id": "s05-candidate-v02",
+  "candidate_sha256_lf": "13766bf05b297c79725fe9e77ee5d4457593a5bcf5d0d63a5b539a327a270140",
+  "context_id": "eval-03-discussion-structure",
+  "profile": {
+    "id": "discussion-structure",
+    "version": "0.4"
+  },
+  "evaluator_id": "/root/s05_001_main/eval_03_discussion",
+  "coverage": {
+    "assessed": [
+      "D1",
+      "D2",
+      "D3",
+      "D5",
+      "D6"
+    ],
+    "inapplicable": [
+      {
+        "criterion_id": "D4",
+        "reason": "The assigned paragraph synthesizes measures from the present model. The Discussion plan reserves literature comparisons for the following paragraph, which is supplied for transition context."
+      }
+    ],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "D1",
+      "value": 2,
+      "rationale": "Statements 1–2 establish the band comparison, define the loading estimate and supply brief-stimulus corroboration. Statement 3 explains the shared mean-rate basis, and statement 4 identifies the limit of the association within the gamma amplitude sweep. Statement 5 draws the functional implication and prepares the question of protection.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D2",
+      "value": 2,
+      "rationale": "Paragraph 5.1:P1 brings together the loading and fidelity results developed separately in Sections 3.1 and 4. Its closing condition gives 5.1:P2 a distinct next job: explain how competitive recruitment could turn raised loading thresholds into protection from interference. The Figure 8 and 9 references are placed with the evidence they support in the supplied Results text.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D3",
+      "value": 2,
+      "rationale": "The selected parameter set, coexistence condition and unforced baseline scope the modeled comparisons. Results §§2.4 and 2.6–2.7 and Sections 3.1 and 4 support the contrast in mean excitatory rates, the tonic-offset proxy, the shared geometry and the directions of change. The paragraph attributes measurement to the authors, brief-stimulus support to the simulations and loading of intended inputs to an inference from the threshold estimate.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D5",
+      "value": 2,
+      "rationale": "The coexistence qualification limits the two-regime fidelity comparison. The paragraph distinguishes the stationary tonic-offset estimate from the brief-stimulus simulations and gives the timing of forcing for the latter. It identifies the intermediate gamma fidelity peak and the continued decrease in the threshold within coexistence, making the amplitude limit on the bandwise association visible.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D6",
+      "value": 2,
+      "rationale": "The conclusion confines easier intentional loading to an implication of the modeled threshold. The proposed fidelity–protection tradeoff depends on a higher threshold reducing unwanted loading. The next paragraph places that proposition in a hypothetical competitive circuit and identifies the test the present analysis leaves open.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [],
+  "disposition": "satisfactory",
+  "sources_used": [
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "discussion-structure"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "writing-priorities"
+    },
+    {
+      "source_id": "writing-meaning"
+    },
+    {
+      "source_id": "paper-architecture"
+    },
+    {
+      "source_id": "paper-architecture-discussion"
+    },
+    {
+      "source_id": "s05-candidate-v02"
+    },
+    {
+      "source_id": "s05-original"
+    },
+    {
+      "source_id": "discussion-plan"
+    },
+    {
+      "source_id": "section-3-statements"
+    },
+    {
+      "source_id": "section-4-statements"
+    },
+    {
+      "source_id": "main-terminology"
+    },
+    {
+      "source_id": "results-evidence"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Compared with the original continuous 5.1:P1 in plan_4_4_section_5_statements.md (s05-original), v02 scopes both bands to coexistence and the same baseline, distinguishes the tonic-offset estimate from the timing-specific brief-stimulus simulations, identifies alpha as the forcing used to represent AB in those simulations, and makes the shared geometry and gamma amplitude qualification more explicit. The close frames easier intentional loading as a model-based inference and introduces the condition that P2 develops for a fidelity–protection tradeoff. The original argument is preserved at statement level, and no actionable regression was identified. Scientific support was checked against the supplied Results extract and manuscript context. Original graphics and independent citation checks were outside scope. The Figure 8 caption and body assign different panel letters to the loading effects, and the candidate cites Figure 8 without panel letters."
+}

@@ -8,6 +8,8 @@ Original file contents are preserved. The six corrected run verdicts have separa
 
 ## Workflow and evaluation runs
 
+- Discussion Section 5 workflow baseline and retest. [S05-001](tests/runs/S05-001/README.md) · [S05-002](tests/runs/S05-002/README.md)
+
 - Writer and evaluator handoffs and revision tests. [C01-001](tests/runs/C01-001/README.md) · [C02-001](tests/runs/C02-001/README.md) · [C02-002](tests/runs/C02-002/README.md)
 - Evaluator scoring, reading boundaries, and completion messages. [E02-001](tests/runs/E02-001/README.md) · [E02-002](tests/runs/E02-002/README.md)
 - Scientific-meaning scoring examples. [G01-001](tests/runs/G01-001/README.md)
@@ -25,6 +27,10 @@ Original file contents are preserved. The six corrected run verdicts have separa
 [The previous writing guides](writing-guides-before-consolidation/) preserve the fuller rule file, the three short writer guides, and the coverage audit of that arrangement.
 
 The [completed prototype plan](minimal-prototype.md) records the scope and settings used in the initial workflow trials.
+
+## Main-agent procedure before the split
+
+[The previous main-agent procedure](main-agent-before-split.md) preserves the file formerly at `instructions/workflow/main-agent.md`.
 
 ## Evaluation profiles before shortening
 
