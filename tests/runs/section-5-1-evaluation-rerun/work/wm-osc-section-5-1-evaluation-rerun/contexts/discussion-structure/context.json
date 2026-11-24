@@ -1,0 +1,297 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "section-5-1-rerun-discussion-structure",
+  "task_id": "wm-osc-section-5-1-evaluation-rerun",
+  "role": "evaluator",
+  "candidate_id": "section-5-1-shared",
+  "operation": "evaluate",
+  "output_level": "statements",
+  "scope_ref": "work/wm-osc-section-5-1-evaluation-rerun/task.json",
+  "assignment_ref": "work/wm-osc-section-5-1-evaluation-rerun/contexts/discussion-structure/assignment.md",
+  "guidance_refs": [
+    {
+      "module_id": "evaluator-procedure",
+      "version": "0.9",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/evaluator.md",
+      "content_sha256_lf": "44aad6e388fe2fde9b0fdc731a606d58039cb544b07bd8cc6779d3b3f7cc70ad",
+      "reason": "Evaluator procedure"
+    },
+    {
+      "module_id": "evaluator-sources",
+      "version": "0.3",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/evaluator-sources.md",
+      "content_sha256_lf": "64a61467e80f3f01f19a6beeb18df25118064cbf1e744d9493581c6f208bc4f3",
+      "reason": "Evaluator source boundaries"
+    },
+    {
+      "module_id": "development-levels",
+      "version": null,
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/development-levels.md",
+      "content_sha256_lf": "da6616d7cb74e3832c7729b1d6d2d14ab46e27f7b455c83253ea348880db3cde",
+      "reason": "Development levels"
+    },
+    {
+      "module_id": "assignment-boundary",
+      "version": null,
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/assignment-boundary.md",
+      "content_sha256_lf": "65641d901ff739ece8b9e86e17329e78b7c6fc6853a79591377e7d8696c63217",
+      "reason": "Assignment boundaries"
+    },
+    {
+      "module_id": "review-skeleton",
+      "version": "0.3",
+      "path": "D:/WORK/Salvador/repo/writing/templates/review.json",
+      "content_sha256_lf": "2a3c5f62bb0171a2de5919fa55bfea0e599012812f396c66e104b3919fde9032",
+      "reason": "Review skeleton"
+    },
+    {
+      "module_id": "review-contract",
+      "version": null,
+      "path": "D:/WORK/Salvador/repo/writing/templates/README.md",
+      "content_sha256_lf": "5067f6ab53f9e54f9022ae784ae282f5d72d64cce61d396a73e073d0fe7c6516",
+      "reason": "Review field contract"
+    },
+    {
+      "module_id": "discussion-structure",
+      "version": "0.4",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+      "content_sha256_lf": "cca90029b5ffb6a0cd94d387f1346eebba9805885e8a9e6a9920db2e8e6235ef",
+      "reason": "Structure and Discussion function"
+    },
+    {
+      "module_id": "writing-review-scoring",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/scoring.json",
+      "content_sha256_lf": "e5a3d47fc05458065839997921914ba0d6a6ef1bdd50441d87ab085211635c70",
+      "reason": "Shared scoring scale"
+    },
+    {
+      "module_id": "writing-priorities",
+      "version": "0.1",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/priorities.md",
+      "content_sha256_lf": "24dbe6103617e0a05522ae61f52ac9647beb12f7e0a4ba8e25c351bc439649eb",
+      "reason": "Writing priorities"
+    },
+    {
+      "module_id": "writing-meaning",
+      "version": "0.3",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/meaning.md",
+      "content_sha256_lf": "2530c9a66c95fe502974b7084e2a9786222e449cd59c50ac86991467cdd8897c",
+      "reason": "Writing meaning"
+    },
+    {
+      "module_id": "paper-architecture",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/paper-architecture.md",
+      "content_sha256_lf": "64ca42249cb863b7b3db6a171fa9f44e2f0a6ca50afb550daaa6f9028598fb15",
+      "reason": "Paper architecture"
+    },
+    {
+      "module_id": "paper-architecture-discussion",
+      "version": "0.2",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/paper-architecture-discussion.md",
+      "content_sha256_lf": "3c2d6ad08b15b8fd78bdf604cc8c6ac95ee5479c00b17041983599dfafef047b",
+      "reason": "Paper architecture discussion"
+    }
+  ],
+  "entries": [
+    {
+      "source_id": "section-5-1-shared",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "location": "From \"## Continuous view\" (included) to \"## Annotated view\" (excluded)",
+      "content_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+      "reason": "Section 5 statement plan and paragraph jobs"
+    },
+    {
+      "source_id": "section-3",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "location": "From \"### 3.1. Frequency-dependent modulation of the WM loading threshold\" (included) to \"### 3.2. Oscillation-induced WM erasure and activation\" (excluded), within the Continuous view only",
+      "content_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+      "reason": "Loading threshold context"
+    },
+    {
+      "source_id": "section-4",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_4_statements.md",
+      "location": "Lines 15-30 inclusive, within the Continuous view",
+      "content_sha256_lf": "d46106922a9d939cbc7258d8d895ab9e50324e24916b7a9c45ae563f68fba9c2",
+      "reason": "Fidelity context"
+    },
+    {
+      "source_id": "results",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "location": "From \"#### 2.6 Effects of alpha and gamma oscillations on loading of information into WM\" (included) through end of file, including Section 2.7 and Figures 7-9 captions",
+      "content_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "reason": "Results on loading and fidelity"
+    },
+    {
+      "source_id": "figure-index",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_figure_index.md",
+      "location": "From \"## Current Figure 7 - Loading threshold under periodic input\" (included) through end of file",
+      "content_sha256_lf": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958",
+      "reason": "Figure index and extraction notes"
+    },
+    {
+      "source_id": "discussion-source",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Discussion_upd_4_text.md",
+      "location": "From \"#### 7.1 Our results\" (included) to \"#### 7.2 Experimental support\" (excluded)",
+      "content_sha256_lf": "0dd95c4d6223cc33dbcf0c92261287f69ad795e404586ec5ef2acd5690842ac1",
+      "reason": "Discussion source on loading"
+    },
+    {
+      "source_id": "terminology",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/main_terminology.md",
+      "location": "From \"## WM fidelity\" (included) to \"## Preferred and avoided formulations\" (excluded)",
+      "content_sha256_lf": "58fb54773d60089256fe6e22d11b4b90a160d9329ba2bb99dfbd41eaccc2a6ae",
+      "reason": "Main terminology"
+    },
+    {
+      "source_id": "discussion-plan",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_enriched.md",
+      "location": "From \"### 5.1. Functional interpretation\" (included) to \"### 5.2. Scope and broader implications\" (excluded)",
+      "content_sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "reason": "Plan 4.4"
+    },
+    {
+      "source_id": "section-5-annotations",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "location": "Lines 56, 73, 82, 84 and 86 only",
+      "content_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+      "reason": "Paragraph jobs and bibliographic support notes"
+    },
+    {
+      "source_id": "results-retention",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "location": "From \"#### 2.4 Effects of alpha and gamma oscillations on WM retention\" (included) to \"#### 2.5 Gamma-based WM retention in a metastable system\" (excluded)",
+      "content_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "reason": "Results on retention and circuit geometry"
+    },
+    {
+      "source_id": "discussion-fidelity",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Discussion_upd_4_text.md",
+      "location": "From \"#### 10.1 Our results\" (included) to \"#### 10.2 Experimental support\" (excluded)",
+      "content_sha256_lf": "0dd95c4d6223cc33dbcf0c92261287f69ad795e404586ec5ef2acd5690842ac1",
+      "reason": "Discussion source on model fidelity"
+    },
+    {
+      "source_id": "discussion-tradeoff",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Discussion_upd_4_text.md",
+      "location": "From \"### 11 - Tradeoff between retention fidelity and robustness to loading\" (included) to \"## Separate review and note layers\" (excluded)",
+      "content_sha256_lf": "0dd95c4d6223cc33dbcf0c92261287f69ad795e404586ec5ef2acd5690842ac1",
+      "reason": "Discussion source on the proposed tradeoff"
+    }
+  ],
+  "decision_ids": [],
+  "reading": {
+    "mode": "listed",
+    "allowed_sources": [
+      {
+        "source_id": "evaluator-procedure",
+        "span": "whole file"
+      },
+      {
+        "source_id": "evaluator-sources",
+        "span": "whole file"
+      },
+      {
+        "source_id": "development-levels",
+        "span": "whole file"
+      },
+      {
+        "source_id": "assignment-boundary",
+        "span": "whole file"
+      },
+      {
+        "source_id": "review-skeleton",
+        "span": "whole file"
+      },
+      {
+        "source_id": "review-contract",
+        "span": "Review heading through end of file"
+      },
+      {
+        "source_id": "discussion-structure",
+        "span": "whole file"
+      },
+      {
+        "source_id": "writing-review-scoring",
+        "span": "whole file"
+      },
+      {
+        "source_id": "writing-priorities",
+        "span": "whole file"
+      },
+      {
+        "source_id": "writing-meaning",
+        "span": "whole file"
+      },
+      {
+        "source_id": "paper-architecture",
+        "span": "whole file"
+      },
+      {
+        "source_id": "paper-architecture-discussion",
+        "span": "whole file"
+      },
+      {
+        "source_id": "section-5-1-shared",
+        "span": "From \"## Continuous view\" (included) to \"## Annotated view\" (excluded)"
+      },
+      {
+        "source_id": "section-3",
+        "span": "From \"### 3.1. Frequency-dependent modulation of the WM loading threshold\" (included) to \"### 3.2. Oscillation-induced WM erasure and activation\" (excluded), within the Continuous view only"
+      },
+      {
+        "source_id": "section-4",
+        "span": "Lines 15-30 inclusive, within the Continuous view"
+      },
+      {
+        "source_id": "results",
+        "span": "From \"#### 2.6 Effects of alpha and gamma oscillations on loading of information into WM\" (included) through end of file, including Section 2.7 and Figures 7-9 captions"
+      },
+      {
+        "source_id": "figure-index",
+        "span": "From \"## Current Figure 7 - Loading threshold under periodic input\" (included) through end of file"
+      },
+      {
+        "source_id": "discussion-source",
+        "span": "From \"#### 7.1 Our results\" (included) to \"#### 7.2 Experimental support\" (excluded)"
+      },
+      {
+        "source_id": "terminology",
+        "span": "From \"## WM fidelity\" (included) to \"## Preferred and avoided formulations\" (excluded)"
+      },
+      {
+        "source_id": "discussion-plan",
+        "span": "From \"### 5.1. Functional interpretation\" (included) to \"### 5.2. Scope and broader implications\" (excluded)"
+      },
+      {
+        "source_id": "section-5-annotations",
+        "span": "Lines 56, 73, 82, 84 and 86 only"
+      },
+      {
+        "source_id": "results-retention",
+        "span": "From \"#### 2.4 Effects of alpha and gamma oscillations on WM retention\" (included) to \"#### 2.5 Gamma-based WM retention in a metastable system\" (excluded)"
+      },
+      {
+        "source_id": "discussion-fidelity",
+        "span": "From \"#### 10.1 Our results\" (included) to \"#### 10.2 Experimental support\" (excluded)"
+      },
+      {
+        "source_id": "discussion-tradeoff",
+        "span": "From \"### 11 - Tradeoff between retention fidelity and robustness to loading\" (included) to \"## Separate review and note layers\" (excluded)"
+      }
+    ]
+  },
+  "exclusions": [
+    {
+      "description": "Prior verdicts, prose draft, and external papers",
+      "reason": "Evaluate the current statement plan using the supplied manuscript and its source notes."
+    }
+  ],
+  "size": {
+    "method": "not_measured",
+    "value": null,
+    "policy": "listed sources"
+  }
+}

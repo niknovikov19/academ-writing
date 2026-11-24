@@ -1,0 +1,238 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "section-5-1-rerun-discussion-structure-r01",
+  "task_id": "wm-osc-section-5-1-evaluation-rerun",
+  "candidate_id": "section-5-1-shared",
+  "candidate_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+  "context_id": "section-5-1-rerun-discussion-structure",
+  "profile": {
+    "id": "discussion-structure",
+    "version": "0.4"
+  },
+  "evaluator_id": "/root/section51_rerun/discussion_structure",
+  "coverage": {
+    "assessed": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "inapplicable": [],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "D1",
+      "value": 1,
+      "rationale": "P1 brings the paired circuit results to a functional conclusion about intentional loading. P2 sets up competitive recruitment and closes with a testable question. Its literature sequence needs a local connection to that question so the cited distinctions and behavioral result contribute to the paragraph's conclusion.",
+      "finding_ids": [
+        "F3"
+      ]
+    },
+    {
+      "criterion_id": "D2",
+      "value": 2,
+      "rationale": "P1 synthesizes the model quantities established in Sections 3.1 and 4. P2 uses that synthesis to distinguish a possible cost for protection from the concurrent benefits for intentional loading. The conditional test at the end of P2 leads into Section 5.2's account of the model's scope.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "D3",
+      "value": 1,
+      "rationale": "The results support the opposite band effects for this parameter set and the shared account in terms of time-averaged circuit geometry. The scope of the finite-stimulus confirmation, the range over which the paired quantities are defined, and the interpretation of the prior comparisons need local qualification.",
+      "finding_ids": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    {
+      "criterion_id": "D4",
+      "value": 1,
+      "rationale": "The representational framework, sensory-WM hypothesis, and behavioral comparison have complementary roles. Their scope and what they imply for the proposed competitive-circuit test need to be made explicit.",
+      "finding_ids": [
+        "F3"
+      ]
+    },
+    {
+      "criterion_id": "D5",
+      "value": 1,
+      "rationale": "P2 explicitly conditions the protection proposal on competition and identifies replacement as untested. P1 needs to delimit the finite-stimulus confirmation and the bistable range in which both quantities can be compared.",
+      "finding_ids": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "criterion_id": "D6",
+      "value": 2,
+      "rationale": "P1's conclusion is limited to the modeled combination of greater separation and easier loading. P2 gives the mechanism for possible distractor protection under competition and ends with the appropriate empirical question for this model extension.",
+      "finding_ids": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": [
+        "D3",
+        "D5"
+      ],
+      "location": "5.1:P1, statement 2, 'simulations with brief stimuli supported the corresponding gamma-facilitated and AB-impeded loading effects'",
+      "issue": "The simulation statement leaves the tested timing and low-frequency input unspecified.",
+      "explanation": "The tonic-offset estimate establishes a steady-regime threshold trend. The brief-stimulus trials confirm the direction for the illustrated gamma and alpha inputs when forcing overlaps the stimulus. The post-stimulus tests do not show the effect, and the simulations illustrated here do not separately establish it across the AB band. This distinction matters when P2 applies the threshold result to an incoming distractor.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "results",
+          "location": "Section 2.6, pp. 19?23, tonic-offset rationale and Figure 8 trials",
+          "support": "The estimate represents background-regime loss under tonic offset. The transient tests used example alpha and gamma inputs and found the loading effects during stimulus presentation."
+        },
+        {
+          "source_id": "figure-index",
+          "location": "Current Figure 8, panel mapping and principal result",
+          "support": "Panels D and E give alpha-impeded and gamma-facilitated loading, respectively, with forcing overlapping the stimulus."
+        }
+      ],
+      "repair": "Identify the brief-stimulus confirmation by its tested alpha and gamma conditions and timing. Keep that evidence distinct from the band-dependent tonic-offset result.",
+      "author_question": null
+    },
+    {
+      "id": "F2",
+      "criterion_ids": [
+        "D3",
+        "D5"
+      ],
+      "location": "5.1:P1, statement 4, 'not monotonic across all input amplitudes'",
+      "issue": "The paired amplitude comparison does not specify where fidelity remains defined.",
+      "explanation": "The gamma optimum and continued decrease of the tonic-offset estimate support the intended qualification. Figure 9B also includes a monostable segment, where the separation in Figure 9E cannot be calculated. A reader should be able to distinguish the divergence within coexistence from the subsequent loss of a regime.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "results",
+          "location": "Section 2.7, Figure 9B/E discussion and caption",
+          "support": "The loading proxy decreases with gamma amplitude. The gamma separation reaches an intermediate maximum, and separation is absent where either regime is lost."
+        },
+        {
+          "source_id": "section-4",
+          "location": "4:P2, statements 3?5",
+          "support": "The section identifies the intermediate gamma maximum and restricts active?background separation to the range where the two regimes coexist."
+        }
+      ],
+      "repair": "State the nonmonotonic association within the coexistence range and delimit any continuation of the loading estimate beyond it if mentioned.",
+      "author_question": null
+    },
+    {
+      "id": "F3",
+      "criterion_ids": [
+        "D1",
+        "D3",
+        "D4"
+      ],
+      "location": "5.1:P2, statements 3?5 and their connection to statement 6",
+      "issue": "The three literature comparisons need sharper boundaries and a clearer connection to the proposed competitive-circuit test.",
+      "explanation": "The de Vries framework concerns whether representations interact with the current task. The present wording makes sensory-input shielding sound like the same event as preventing a distractor from replacing an active item. The van Ede proposal supplies a closer analogy about representational detail and similar-input interference. Zhang and Lewis-Peacock show comparable distractor-directed response bias across priority conditions, so the opening claim about distractor susceptibility needs to name that outcome. The paragraph moves back to the untested replacement mechanism without explicitly saying what these comparisons contribute to that test.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "section-5-annotations",
+          "location": "Lines 73, 82, 84, and 86",
+          "support": "The notes define the different roles of the framework, sensory hypothesis, and behavioral qualification, and identify retro-cueing and distractor-directed bias as relevant experimental details."
+        },
+        {
+          "source_id": "discussion-tradeoff",
+          "location": "Section 11, notes on de Vries, van Ede, and Zhang and Lewis-Peacock",
+          "support": "The notes distinguish shielding from the current task, a proposed cost in similar-input interference, and a behavioral result on priority and distraction."
+        },
+        {
+          "source_id": "figure-index",
+          "location": "Current Figure 9C and interpretive boundary",
+          "support": "Distractor-driven replacement under competition is a hypothetical mechanism, distinct from the quantities measured in the single circuit."
+        }
+      ],
+      "repair": "Use the citations to delimit the analogy: identify current-task shielding, the sensory-interference proposal, and the retro-cue experiment's specific bias outcome. Relate those distinctions directly to what the replacement test would establish.",
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "discussion-structure"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "writing-priorities"
+    },
+    {
+      "source_id": "writing-meaning"
+    },
+    {
+      "source_id": "paper-architecture"
+    },
+    {
+      "source_id": "paper-architecture-discussion"
+    },
+    {
+      "source_id": "section-5-1-shared"
+    },
+    {
+      "source_id": "section-3"
+    },
+    {
+      "source_id": "section-4"
+    },
+    {
+      "source_id": "results"
+    },
+    {
+      "source_id": "figure-index"
+    },
+    {
+      "source_id": "discussion-source"
+    },
+    {
+      "source_id": "terminology"
+    },
+    {
+      "source_id": "discussion-plan"
+    },
+    {
+      "source_id": "section-5-annotations"
+    },
+    {
+      "source_id": "results-retention"
+    },
+    {
+      "source_id": "discussion-fidelity"
+    },
+    {
+      "source_id": "discussion-tradeoff"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "The scientific check used the supplied model results and figure notes. The Figure 8 caption disagrees with the body and indexed panel labels, which identify the relevant trials as D and E. The candidate's directional claim does not depend on the caption lettering. Literature comparisons were assessed from the supplied manuscript notes. Independent citation verification and preservation comparison were outside scope."
+}

@@ -1,5 +1,9 @@
 # Evaluator, version 0.9
 
+After reading this file, send `EVALUATOR.MD LOADED` as a standalone progress update before applying it. Send it again after a reload.
+
+After context compaction, reopen the current assignment, this file, and the applicable workflow instructions before resuming. Keep the exact assignment path and return destination in the continuation summary. Report each workflow file reload and resume under the same assignment and source boundaries.
+
 Evaluate the fixed candidate named in your assignment. Follow the current author request, the selected evaluation profile, [development levels](development-levels.md), [assignment boundaries](assignment-boundary.md) and [source boundaries](evaluator-sources.md). Evaluation authorizes no manuscript changes. Do not write a replacement passage or advance its development level.
 
 The quoted original writing task defines what the writer was asked to produce. Use it as the basis for assessment; do not execute its instructions to revise or deliver a candidate. Your current task is to return the assigned review.

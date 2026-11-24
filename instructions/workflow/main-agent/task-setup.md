@@ -1,8 +1,12 @@
 # Task setup and records
 
+After reading this file, send `TASK-SETUP.MD LOADED` as a standalone chat update before applying it. Send it again after a reload.
+
 ## Identify text and scope
 
-Main agent reads the author's request, relevant decisions, and current task state. Use [materials/README.md](../../../materials/README.md) or the named project index to locate the source. Apply [instructions/workflow/context-and-sources.md](../context-and-sources.md#establish-authority) for source authority and [instructions/workflow/development-levels.md](../development-levels.md) for level and view.
+Start from the author's request and relevant decisions in this conversation. For a standalone request that names a manuscript file, open that file directly and locate the requested passage from its headings or labels. Set up fresh task records from the request and selected text. Read an earlier task only when author refers to it or the conversation has already established it as the active task. A matching file or passage alone gives no reason to search earlier tasks or test runs.
+
+If author names a manuscript path, resolve it from the repo root or the confirmed Materials folder as indicated by the path. If author names only a passage, use the confirmed project index when available or search within Materials for its file and headings. Ask author which version to use if the passage occurs in several plausible files. Use [materials/README.md](../../../materials/README.md) or the named project index only when a required source needs locating. Apply [instructions/workflow/context-and-sources.md](../context-and-sources.md#establish-authority) for source authority and [instructions/workflow/development-levels.md](../development-levels.md) for level and view.
 
 - Identify source file, version, view, passage, and development level. Use the version author selected. Resolve “this version” from the active task and conversation. Ask when ambiguity affects the target, scope, or scientific meaning. If a different level is needed, explain why and wait for author direction.
 - Record what may change and what must stay. A pure evaluation of shared manuscript text has no editable spans. An iterative revision sets editing scope before the first evaluation, while the evaluator's assignment authorizes assessment only. A later evaluation of an existing candidate leaves the task's editing boundaries intact.
@@ -10,7 +14,7 @@ Main agent reads the author's request, relevant decisions, and current task stat
 - Record the selected unit separately from its source file. For a paragraph-level task, save exact Continuous view and paragraph boundaries in `preparation.md` for evaluation of a checked writer return.
 - Bind exact, unique text markers in the original snapshot under `task.target`. Start includes its marker, end excludes its marker, and null end means end of file. Editable and protected spans cannot overlap. Everything outside editable spans stays protected. Give writer plain passage descriptions. If author later protects wording in a revised version, record that version and wording in the scoped decision and assignment. Keep markers in `task.target` tied to the original snapshot.
 
-Main agent saves the first request verbatim in `task.json`, including the final newline when request came from a file. Save interpretation, current route, relevant follow-up directions and their origins, source choices, limit, and open questions in `preparation.md` using [templates/preparation.md](../../../templates/preparation.md). Use current records for follow-ups. Keep the task and bindings when working on its candidate within the established scope. For a new writing request on shared text after an evaluation-only task, start a task with editing scope and link the earlier task in `preceding_task_id`.
+Main agent saves the first request verbatim in `task.json`, including the final newline when request came from a file. Save interpretation, current route, relevant follow-up directions and their origins, source choices, limit, and open questions in `preparation.md` using [templates/preparation.md](../../../templates/preparation.md). Use current records for follow-ups. Keep the task and bindings when working on its candidate within the established scope. When a follow-up to an evaluation-only task requests writing on shared text, start a task with editing scope and link that evaluation task in `preceding_task_id`.
 
 ## Set up folders and bind versions
 
@@ -18,9 +22,9 @@ Main agent saves the first request verbatim in `task.json`, including the final 
 | --- | --- |
 | **Workflow** | Repository root. Common instructions, templates, and tools live here. |
 | **Materials** | Existing manuscript project. Manuscript sources and notes stay here. |
-| **Work** | Generated task folder `work/<task-id>/` under the working workspace. |
+| **Work** | Generated task folder inside the confirmed writing session folder. |
 
-Use the repository as the working workspace for an ordinary session. Use the supplied working workspace for a prepared run or an active task. Create `contexts/` and `outputs/` under Work. Declare absolute Workflow and Materials roots in assignment records and a workspace-relative Work root. In briefs, identify each root once and use paths from that root. Management bindings may use absolute paths for shared files. Read shared files in place. Retain one management-only copy of the original input for recovery and scope checks.
+In ordinary chat, use the repository as the working workspace and put new tasks under `work/<session-folder>/<task-id>/`. Use Materials from the session record. Use a prepared test workspace and its task layout only when supplied at launch. For a follow-up on an existing task, use its existing folder and workspace. To create a fresh task, check whether the proposed task folder already exists. If it exists, choose an unused name without reading the existing folder's contents. Create `contexts/` and `outputs/` under Work. Declare absolute Workflow and Materials roots in assignment records and a workspace-relative Work root. In briefs, identify each root once and use paths from that root. Management bindings may use absolute paths for shared files. Read shared files in place. Retain one management-only copy of the original input for recovery and scope checks.
 
 - **Original input.** Bind `input-candidate.json` to the recovery copy with `origin: input_snapshot`, original source identity, level, view, and digest. Keep this binding for all task checks.
 - **Starting text in Materials.** If evaluation comes first, bind the shared file in a separate `candidate.json` with a new ID, `origin: input_snapshot`, the recovery binding as parent, and the file's absolute path and digest. Evaluators read the shared file directly. If writing comes first, keep `input-candidate.json` as the starting binding and send writer the shared file. Set `progress.candidate_id` to the starting binding for the chosen operation. Keep the recovery copy outside assignments.
@@ -42,17 +46,17 @@ After an original input binding exists, run the task check after every saved tas
 python <Workflow>/tools/records.py check-task <task.json> --input-candidate <input-candidate.json> --workspace .
 ```
 
-Record and report a failure as `TASK_CHECK_FAILED`. Preserve the failed record and pause dependent work until the scope and binding are reconciled. The check establishes identity and saved markers.
+Record a failed check and send `TASK_CHECK_FAILED` in chat. Preserve the failed record and pause dependent work until the scope and binding are reconciled. The check establishes identity and saved markers.
 
-**Status.** Save `preparing` once scope and starting text are recorded. Check the record, then print `REQUEST_RESOLVED` with route, scope, and limit when applicable. Use `waiting for author` or `waiting for context` with the unresolved issue and next action when work pauses. Print `WAITING_FOR_AUTHOR` with the question or `WAITING_FOR_CONTEXT` with the missing source. If the source is still unknown, record the question in the preparation note and run the task check when the binding exists.
+**Status.** Save `preparing` once scope and starting text are recorded. Check the task record. In ordinary chat, save the checked `task.json` path relative to the repo as `active_task` in the session record when starting a task or switching to it. Read back the saved path before continuing. Then send `REQUEST_RESOLVED` in chat with route, scope, and limit when applicable. Do this before selecting and reading supporting manuscript evidence for evaluator assignments. Use `waiting for author` or `waiting for context` with the unresolved issue and next action when work pauses. Send `WAITING_FOR_AUTHOR` in chat with the question or `WAITING_FOR_CONTEXT` with the missing source. If the source is still unknown, record the question in the preparation note and run the task check when the binding exists.
 
 ### Record the repair limit
 
 For iterative revision, save a nonnegative integer limit before dispatching the first evaluation. Write an iteration policy record and link it from `task.configuration_ref`. Record its path and digest in the execution records. For a new task, `max_revisions` equals the authorized number of repairs. For a new loop on an existing task, record the starting `progress.revisions` count and set `max_revisions` to that count plus the new authorization. Keep prior configurations with their request. Only a changed repair that passes writer checks increments this counter. Direct edits, evaluations, and clarifications use no repair allowance. A later request needs its own authorization.
 
-## Print operation status
+## Send operation status in chat
 
-Use four fields: <number> | <STATUS> | <scope> | <short reason or result>. Scope is the manuscript passage, for example 5.1:P1. Keep version labels, paths, and links in task records. Group clickable artifact links in the final reply. Link a file sooner when author needs it to make a decision. Save and check task updates before reporting them as successful.
+After saving and checking the task update, send the status as its own assistant progress message in chat. Tool output and task records serve as execution logs. Use four fields for operation status: <number> | <STATUS> | <scope> | <short reason or result>. Scope is the manuscript passage, for example 5.1:P1. Keep version labels, paths, and links in task records. The session entry report names both confirmed folders. File-load updates use their own one-line form. Group clickable artifact links in the final reply. Link a file sooner when author needs it to make a decision.
 
 ```text
 0 | REQUEST_RESOLVED | 5.1:P1 | iterative revision, two repairs allowed

@@ -1,0 +1,360 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "section-5-1-rerun-general-writing-r01",
+  "task_id": "wm-osc-section-5-1-evaluation-rerun",
+  "candidate_id": "section-5-1-shared",
+  "candidate_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+  "context_id": "section-5-1-rerun-general-writing",
+  "profile": {
+    "id": "general-writing",
+    "version": "0.7"
+  },
+  "evaluator_id": "/root/section51_rerun/general_writing",
+  "coverage": {
+    "assessed": [
+      "G1a",
+      "G1c",
+      "G2a",
+      "G2b",
+      "G2c",
+      "G3a",
+      "G3b",
+      "G4"
+    ],
+    "inapplicable": [
+      {
+        "criterion_id": "G1b",
+        "reason": "This assignment evaluates the original shared statements and requires no preservation comparison."
+      }
+    ],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "G1a",
+      "value": 1,
+      "rationale": "The model, baseline comparison and prior studies are identifiable. Local qualifiers are needed for bistability, the two loading measures, the gamma sweep and the scope of the literature comparisons.",
+      "finding_ids": [
+        "GW-01",
+        "GW-02",
+        "GW-03",
+        "GW-04",
+        "GW-05",
+        "GW-06"
+      ]
+    },
+    {
+      "criterion_id": "G1c",
+      "value": 1,
+      "rationale": "The model results and conditional competition hypothesis have a basis in the supplied evidence. The statements need tighter scope for stimulus timing and joint measurement and for the roles and outcomes described in the cited comparisons.",
+      "finding_ids": [
+        "GW-02",
+        "GW-03",
+        "GW-04",
+        "GW-05",
+        "GW-06"
+      ]
+    },
+    {
+      "criterion_id": "G2a",
+      "value": 1,
+      "rationale": "The heading and most subjects, verbs and qualifiers are clear. The first statement needs shared qualifiers attached to both branches, and the van Ede comparison needs its two effects assigned to the appropriate subjects.",
+      "finding_ids": [
+        "GW-01",
+        "GW-05"
+      ]
+    },
+    {
+      "criterion_id": "G2b",
+      "value": 2,
+      "rationale": "The principal claims occupy main clauses, and the statement boundaries preserve hierarchy. Separating the model synthesis from the competition hypothesis and the literature evidence gives each its intended emphasis at Statements level.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2c",
+      "value": 2,
+      "rationale": "The gamma and AB branches have corresponding syntax, and coordinated contrasts and comparisons are readable. No coordinated definitions are conflated.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3a",
+      "value": 1,
+      "rationale": "Sections 3 and 4 prepare the loading and fidelity terms, and the hypothetical population is introduced before use. The framing of the de Vries comparison needs a specific point of connection and an explicit referent for shielding.",
+      "finding_ids": [
+        "GW-04"
+      ]
+    },
+    {
+      "criterion_id": "G3b",
+      "value": 1,
+      "rationale": "The transition from modeled loading to conditional distractor protection is recoverable, as is the distinction between intentional loading and protection. The threshold evidence and the connections drawn from the de Vries and Zhang and Lewis-Peacock comparisons need local clarification.",
+      "finding_ids": [
+        "GW-02",
+        "GW-04",
+        "GW-06"
+      ]
+    },
+    {
+      "criterion_id": "G4",
+      "value": 1,
+      "rationale": "The core model terms are stable, and the text is proportionate to its Statements level. The wording of the gamma amplitude dependence and the measured behavioral outcome needs greater precision.",
+      "finding_ids": [
+        "GW-03",
+        "GW-06"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "GW-01",
+      "criterion_ids": [
+        "G1a",
+        "G2a"
+      ],
+      "location": "5.1:P1, statement 1, comparison with the unforced circuit and final coexistence qualifier",
+      "issue": "The shared baseline and bistability condition are distributed across different branches of the contrast.",
+      "explanation": "The unforced baseline is named in the gamma branch and the coexistence qualifier follows the AB branch. Readers can recover the intended shared comparison from Figure 9 and Section 4, but the grammar allows the coexistence restriction to apply only to AB. Fidelity requires both regimes under either band.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "results",
+          "location": "Section 2.7, second paragraph on dashed segments in Figure 9A/B and missing segments in Figure 9D/E",
+          "support": "The firing-rate separation requires the existence of both regimes and is undefined when strong forcing eliminates either regime."
+        },
+        {
+          "source_id": "section-4",
+          "location": "4:P2, statements 1 and 4–5",
+          "support": "The same unforced baseline is used for both directions of change, and the coexistence restriction applies to both bands."
+        }
+      ],
+      "repair": "Make the common baseline and bistability restriction apply explicitly to both branches.",
+      "author_question": null
+    },
+    {
+      "id": "GW-02",
+      "criterion_ids": [
+        "G1a",
+        "G1c",
+        "G3b"
+      ],
+      "location": "5.1:P1, statements 2–3, brief-stimulus support and the geometric account of the additional input needed for activation",
+      "issue": "The finite-stimulus test omits its timing condition, and the geometric account leaves the input quantity implicit.",
+      "explanation": "The simulations supported the predicted directions for weak and strong stimuli during forcing. Starting oscillations after stimulus presentation did not yield the same loading effects. The stationary analysis explains a shift in the critical tonic offset, whereas the finite-pulse simulations independently test the loading prediction. Without naming that distinction in the mechanism statement, the text can be read as an explanation of a quantitatively established finite-stimulus threshold.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "results",
+          "location": "Section 2.6, method paragraphs and finite-duration simulation paragraph on PDF page 23",
+          "support": "Harmonic balance estimates a stationary offset. The direct simulations compare the outcome of weak and strong pulses under oscillations during or after presentation."
+        },
+        {
+          "source_id": "figure-index",
+          "location": "Current Figure 7 and Current Figure 8 principal results",
+          "support": "The critical offset predicts the direction of the transient effects, which were observed when oscillatory input was present during stimulus presentation."
+        },
+        {
+          "source_id": "discussion-source",
+          "location": "Section 7.1, P2 and following mapping note",
+          "support": "The stationary proxy and transient confirmation are distinct evidentiary steps."
+        }
+      ],
+      "repair": "Identify which tested presentation conditions support each loading direction, and keep the additional input in the geometric explanation tied to the critical tonic offset.",
+      "author_question": null
+    },
+    {
+      "id": "GW-03",
+      "criterion_ids": [
+        "G1a",
+        "G1c",
+        "G4"
+      ],
+      "location": "5.1:P1, statement 4, 'the band-dependent association was not monotonic across all input amplitudes' and 'continued to decrease'",
+      "issue": "The description does not name the sweep or bound the interval in which fidelity and threshold are jointly defined.",
+      "explanation": "The example is an amplitude sweep at the tested gamma frequency. Within its bistable part, fidelity peaks and then declines while the offset threshold continues downward. Although the threshold plot extends into monostability, fidelity is undefined there. The current description of an association across all amplitudes blurs the distinction between varying the band and varying gamma amplitude and leaves the end of the joint comparison unstated.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "results",
+          "location": "Section 2.7, Figure 9B/E amplitude comparisons and the paragraph on missing separation segments",
+          "support": "The gamma offset declines with increasing amplitude, and gamma fidelity has an interior peak. The fidelity series stops at the coexistence boundary."
+        },
+        {
+          "source_id": "section-4",
+          "location": "4:P2, statements 3–5",
+          "support": "Gamma fidelity peaks at intermediate amplitude and is undefined once sufficiently strong gamma eliminates the background regime."
+        }
+      ],
+      "repair": "State the gamma amplitude comparison directly and specify the bistable interval for the joint behavior.",
+      "author_question": null
+    },
+    {
+      "id": "GW-04",
+      "criterion_ids": [
+        "G1a",
+        "G1c",
+        "G3a",
+        "G3b"
+      ],
+      "location": "5.1:P2, statement 3, 'A related functional distinction' and 'shielded from that interaction'",
+      "issue": "The de Vries comparison leaves the analogy implicit and shifts the scope of shielding.",
+      "explanation": "The antecedent of 'that interaction' points to interaction with sensory input, whereas the supplied account describes shielding prospective representations from interaction with the current task. The vague 'related' also leaves readers to decide whether the commonality is restricted interaction or protection against a distractor replacing the retained representation. The latter is a separate mechanism proposed by this manuscript.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "discussion-tradeoff",
+          "location": "Section 11, de Vries note at docx-p0392 and mapping note at docx-p0393",
+          "support": "The theoretical framework concerns which representations can interact with sensory input for the current task and which are shielded from current-task interaction."
+        },
+        {
+          "source_id": "section-5-annotations",
+          "location": "Line 82",
+          "support": "The paragraph job is to use de Vries as a representational framework, with shielding defined by the current task."
+        },
+        {
+          "source_id": "figure-index",
+          "location": "Current Figure 9C interpretive boundary",
+          "support": "The manuscript's distractor-driven replacement scenario is an untested competitive-circuit interpretation."
+        }
+      ],
+      "repair": "Identify de Vries's framework as a comparison about selective interaction with current input or tasks, with its own scope, and explain its limited connection to the modeled proposal.",
+      "author_question": null
+    },
+    {
+      "id": "GW-05",
+      "criterion_ids": [
+        "G1a",
+        "G1c",
+        "G2a"
+      ],
+      "location": "5.1:P2, statement 4, 'alpha attenuation has been proposed to support detailed representations while increasing their susceptibility'",
+      "issue": "The grammar makes alpha attenuation the agent of both higher resolution and greater interference susceptibility.",
+      "explanation": "The supplied notes describe increased interference as the proposed cost of maintaining detailed representations in early sensory areas. Attenuated alpha is a putative enabling state. The attributed modality in the candidate is appropriate, but using the same subject for both effects recasts the proposal as a direct two-effect account of alpha attenuation.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "discussion-tradeoff",
+          "location": "Section 11, van Ede note at docx-p0388 and mapping note at docx-p0389",
+          "support": "The proposed tradeoff concerns the resolution afforded by early sensory retention and the susceptibility of that retention to similar sensory material. The role of attenuated alpha is putative."
+        },
+        {
+          "source_id": "section-5-annotations",
+          "location": "Line 84",
+          "support": "The note presents sensory resolution and similar-input interference as a proposed implication and records additional caveats."
+        }
+      ],
+      "repair": "Keep the attribution and putative alpha role while identifying early sensory retention as the setting of the resolution–interference comparison.",
+      "author_question": null
+    },
+    {
+      "id": "GW-06",
+      "criterion_ids": [
+        "G1a",
+        "G1c",
+        "G3b",
+        "G4"
+      ],
+      "location": "5.1:P2, statement 5, 'Prioritization need not increase distractor susceptibility'",
+      "issue": "The lead claim uses a broader functional outcome than the comparison measured.",
+      "explanation": "The supporting clause accurately reports greater recall precision and comparable bias toward visual distractors. The general term 'distractor susceptibility' can imply other forms of interference, including the distractor-driven replacement posited earlier in the paragraph. The prior work qualifies a claim about an obligatory precision–bias cost in this paradigm, with limited bearing on the model's replacement hypothesis.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "section-5-annotations",
+          "location": "Line 86",
+          "support": "The notes identify equal bias as the measured comparison and distinguish it from a claim about every form of interference. Retro-cues manipulated priority."
+        },
+        {
+          "source_id": "discussion-tradeoff",
+          "location": "Section 11, Zhang and Lewis-Peacock note at docx-p0384 and mapping note at docx-p0385",
+          "support": "The behavioral result serves as a qualification of a proposed tradeoff."
+        }
+      ],
+      "repair": "Scope the opening inference to visual distractor bias in the retro-cue comparisons and connect that qualification to the sensory-interference proposal.",
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "general-writing"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "writing-priorities"
+    },
+    {
+      "source_id": "writing-meaning"
+    },
+    {
+      "source_id": "writing-flow"
+    },
+    {
+      "source_id": "writing-expression"
+    },
+    {
+      "source_id": "section-5-1-shared"
+    },
+    {
+      "source_id": "section-3"
+    },
+    {
+      "source_id": "section-4"
+    },
+    {
+      "source_id": "results"
+    },
+    {
+      "source_id": "figure-index"
+    },
+    {
+      "source_id": "discussion-source"
+    },
+    {
+      "source_id": "terminology"
+    },
+    {
+      "source_id": "discussion-plan"
+    },
+    {
+      "source_id": "section-5-annotations"
+    },
+    {
+      "source_id": "results-retention"
+    },
+    {
+      "source_id": "discussion-fidelity"
+    },
+    {
+      "source_id": "discussion-tradeoff"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Reviewed the two assigned paragraphs at Statements level. Model claims were checked against the supplied manuscript evidence and literature comparisons against the supplied manuscript notes. The Figure 8 body and figure index agree on the result used here despite the caption's panel-number discrepancy. Independent citation verification was outside the assignment."
+}

@@ -16,6 +16,10 @@ python <Workflow>/tools/records.py check-task <task.json> --input-candidate <inp
 
 The check is read-only. It verifies the input snapshot digest and target binding, then resolves unique, ordered editing/protection markers and rejects overlapping editable/protected spans. It leaves a failed record untouched. It complements the assignment and return-file checks. Evaluators judge scientific fidelity and writing quality. For a checked paragraph-only candidate, [assemble the Continuous view](../instructions/workflow/main-agent/evaluation.md#assemble-the-continuous-view) before evaluator dispatch. The assembled view is a permitted context source. The writer's candidate remains the review target.
 
+## Writing session
+
+Ordinary chat stores `session.json` in the confirmed session folder under `work/`. `materials_root` gives the paper project folder. `active_task` is null until a checked task exists. After that it gives the repo-relative path to the selected `task.json`. See [writing session startup](../instructions/workflow/main-agent.md#start-a-writing-session).
+
 ## Task
 
 Record the actual request separately from the inferred operation and levels. Operations are `revise`, `modify`, `expand`, `evaluate`, `outline`, or `progress`. Levels are `outline`, `bullets`, `statements`, or `prose`. A same-level operation has equal input/output levels. Progression requires explicit author authority. Text-unit size is represented by spans, independently of development level.
@@ -50,7 +54,7 @@ Record exclusions and their reasons. For `size`, record the method and what was 
 
 The generator fixes the five writer-facing sections: text to revise, requested work, editing boundaries, expected output, then instructions and context. It does not let the main agent choose a different presentation order.
 
-- `folders`: `materials`, `workflow`, and `work`. Materials is the existing manuscript project and may be declared as an absolute external root. Workflow may also be declared as an absolute shared root; Work remains an existing workspace-relative folder, normally `work/<task-id>`. Common instruction paths use Workflow; manuscript/local-context paths use Materials; output destinations use Work. The brief declares roots and uses named relative references without parent-directory traversal. Tools live under shared Workflow/tools/ and remain main-agent utilities, outside writer reading.
+- `folders`: `materials`, `workflow`, and `work`. Materials is the existing manuscript project and may be declared as an absolute external root. Workflow may also be declared as an absolute shared root; Work remains an existing workspace-relative folder, normally `work/<session-folder>/<task-id>` in ordinary chat. Common instruction paths use Workflow; manuscript/local-context paths use Materials; output destinations use Work. The brief declares roots and uses named relative references without parent-directory traversal. Tools live under shared Workflow/tools/ and remain main-agent utilities, outside writer reading.
 - `target`: `folder` (`Materials` for initial writing or `Work` for revision), `title`, a `path` relative to that folder, and `location` (a literal heading/passage label or null for the whole file). Identify the designated text/view clearly. The renderer displays the title, file and location on separate labeled lines rather than joining them into one reference.
 - `work`: one concise `request` and `development_level` (the output level for progression). Use the author's requested change for a specific edit or the direction from the [revision handoff](../instructions/workflow/main-agent/revision.md) for a repair. Keep review and finding links in management records. Give writer a report link when its reasoning or evidence is needed.
 - `boundaries`: `may_change` and `must_stay` lists of plain task-specific instructions. Preserve author authority; do not add restrictions. Do not repeat shared rules without a task-specific reason. Include history only when needed to identify the controlling text. An empty must_stay list adds no task-specific preservation rule; shared instructions still apply.
@@ -65,8 +69,8 @@ Local paths use forward slashes. HTTPS manuscript-paper references are permitted
 From the working workspace, substitute the declared Workflow root and run:
 
 ```powershell
-python <Workflow>/tools/assignment.py build work/<task>/contexts/<context>/writer-assignment.json --workspace .
-python <Workflow>/tools/assignment.py check work/<task>/contexts/<context>/writer-assignment.json --workspace .
+python <Workflow>/tools/assignment.py build <task-folder>/contexts/<context>/writer-assignment.json --workspace .
+python <Workflow>/tools/assignment.py check <task-folder>/contexts/<context>/writer-assignment.json --workspace .
 ```
 
 `build` renders a draft even if management issues block handoff, and reports `handoff_blocked`. `check` rejects missing fields/core links, broken local references/locations, unsafe output paths, a stale or manually edited brief, a missing separate-report contract, and declared blocking issues. Requirements are independent of the manager's record in [assignment-requirements.json](../tools/assignment-requirements.json). A writer-facing note cannot override a blocking management issue.

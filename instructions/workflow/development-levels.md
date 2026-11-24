@@ -1,5 +1,7 @@
 # Development levels, version 0.2
 
+After reading this file, send `DEVELOPMENT-LEVELS.MD LOADED` as a standalone progress update before applying it. Send it again after a reload.
+
 | Level | Working representation |
 | --- | --- |
 | Outline | Unit purposes, intended coverage, and overall argument progression |

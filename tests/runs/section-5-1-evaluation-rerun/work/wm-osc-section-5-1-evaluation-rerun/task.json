@@ -1,0 +1,76 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "wm-osc-section-5-1-evaluation-rerun",
+  "manuscript_id": "wm-osc-paper",
+  "status": "review received",
+  "preceding_task_id": null,
+  "request": "Evaluate Section 5.1 in materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md.",
+  "operation": "evaluate",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "section-5-statements",
+    "view": "Continuous view",
+    "editable_spans": [],
+    "protected_spans": [
+      {
+        "start": "# Discussion Section 5: statement plan",
+        "end": "\n#### 5.1. Functional interpretation\n"
+      },
+      {
+        "start": "\n#### 5.1. Functional interpretation\n",
+        "end": "\n#### 5.2. Scope and broader implications\n"
+      },
+      {
+        "start": "\n#### 5.2. Scope and broader implications\n",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "section-5-statements"
+    ],
+    "decision_ids": [],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "assessment",
+    "path": "work/wm-osc-section-5-1-evaluation-rerun/outputs/evaluators"
+  },
+  "context_ids": [
+    "section-5-1-rerun-general-writing",
+    "section-5-1-rerun-discussion-structure"
+  ],
+  "evaluation": {
+    "profile_refs": [
+      {
+        "id": "general-writing",
+        "version": "0.7",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+        "content_sha256_lf": "770524780dc1a9ef14674fef97d1af2c95510d111cc8e3f9ba4317dae0804a6f"
+      },
+      {
+        "id": "discussion-structure",
+        "version": "0.4",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+        "content_sha256_lf": "cca90029b5ffb6a0cd94d387f1346eebba9805885e8a9e6a9920db2e8e6235ef"
+      }
+    ],
+    "status": "repair_needed"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "section-5-1-shared",
+    "writer_id": null,
+    "review_round": 1,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [
+      "In 5.1:P1, make the unforced baseline and coexistence condition common to both bands. Distinguish the tonic-offset estimate from the brief-stimulus evidence for the tested alpha/gamma inputs during stimulus presentation and specify the bistable range of the gamma amplitude comparison.",
+      "In 5.1:P2, identify what de Vries means by shielding, attribute the van Ede sensory-retention tradeoff precisely, and scope the Zhang and Lewis-Peacock conclusion to distractor-directed response bias. Connect the comparisons to the untested competitive replacement mechanism."
+    ],
+    "next_action": "Return the two validated reports and wait for further author direction."
+  }
+}

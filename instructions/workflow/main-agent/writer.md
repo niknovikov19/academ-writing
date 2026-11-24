@@ -1,5 +1,7 @@
 # Main-agent procedure for writing
 
+After reading this file, send `WRITER.MD LOADED` as a standalone chat update before applying it. Send it again after a reload.
+
 ## Prepare writer assignment
 
 **Input.** Use the selected text and editing boundaries from task setup. Choose the editing direction from one of two sources.
@@ -19,7 +21,7 @@ Ask writer to return only the unit author asked to revise unless author requests
 
 Save the structured assignment, context, source identities, and preparation decisions. Build and check the Markdown assignment using [templates/README.md](../../../templates/README.md#structured-writer-assignment-and-generated-brief). Use the writer assignment format required by the generator. Inspect the generated brief and structured assignment for correct target, scope, requested output, and context links. Make sure the saved preparation note reflects the final selection. For a repair, read the generated brief on its own without opening the reviews. It must name the input text, problem, intended change, and exact editing boundaries. Remove redundant directions, process history, and source-administration links. Record preparation issues in the management-only part of the structured assignment. Unresolved consequential conflicts block handoff even when a brief can be built.
 
-**Report.** After the assignment passes its checks, save `preparing`, context ID, and next action. Run the task check and print `WRITER_ASSIGNMENT_PREPARED` with writing number, passage scope, and the exact reason `author request` or `evaluation found issues`. A blocked assignment uses the waiting status for its dependency.
+**Report.** After the assignment passes its checks, save `preparing`, context ID, and next action. Run the task check and send `WRITER_ASSIGNMENT_PREPARED` in chat with writing number, passage scope, and the exact reason `author request` or `evaluation found issues`. A blocked assignment uses the waiting status for its dependency.
 
 ## Send assignment to writer
 
@@ -29,13 +31,13 @@ Start a fresh writer for the first writing pass of a task. Read the writer defau
 
 > Act as writer. Read the assignment at <absolute assignment.md path> and use <absolute working workspace> for file operations. Follow the linked instructions. Return manuscript text and a separate report as assigned. Address questions and blocking problems to main agent.
 
-In `execution.md`, record the exact message, writing number and reason, assigned text, context and input binding, assignment and brief digests from the check, writer ID, and the model and reasoning effort passed at launch. Record the effective values if the runtime reports them. For a follow-up, retain the new context and exact follow-up separately. Save `progress.writer_id`, status `writing`, and next action. Dispatch uses no repair allowance. After the saved task passes its check, print `WRITING_STARTED` with writing number, passage scope, and the exact reason `author request` or `evaluation found issues`.
+In `execution.md`, record the exact message, writing number and reason, assigned text, context and input binding, assignment and brief digests from the check, writer ID, and the model and reasoning effort passed at launch. Record the effective values if the runtime reports them. For a follow-up, retain the new context and exact follow-up separately. Save `progress.writer_id`, status `writing`, and next action. Dispatch uses no repair allowance. After the saved task passes its check, send `WRITING_STARTED` in chat with writing number, passage scope, and the exact reason `author request` or `evaluation found issues`.
 
 ### Handle questions and interruptions
 
 Writer reports problems with the assignment when they occur. Main agent resolves routine path or source issues. For a material change, save a new context and send the same writer a correction or clarification. Keep exact exchanges in `execution.md`. Choose a new return path if writer already wrote a file. Clarification keeps the same writing number.
 
-When a consequential scientific conflict remains, stop the assignment and record both positions, sources, and the affected work. Save the appropriate waiting status and print it with the missing source or author question. Keep partial work and the writer's response if a session fails. Resume only after the dependency is resolved. A slow or interrupted session does not authorize a duplicate writer.
+When a consequential scientific conflict remains, stop the assignment and record both positions, sources, and the affected work. Save the appropriate waiting status and send it in chat with the missing source or author question. Keep partial work and the writer's response if a session fails. Resume only after the dependency is resolved. A slow or interrupted session does not authorize a duplicate writer.
 
 ## Receive writer result
 
@@ -43,8 +45,8 @@ Wait for the actual completion message and the assigned manuscript file. Store t
 
 Run the saved task check. Separately confirm source identities, delivery of the assigned manuscript unit, separation of manuscript text from process notes, and compliance with editing boundaries. Compare original protected text with the original snapshot. Compare wording protected by later author directions with the version author specified. Apply these comparisons only to the assigned return unit. Compare wording outside this pass's changes with the exact version writer received. Confirm that a paragraph-only return contains its label and revised statements. Keep the writer's source report separate. Keep source additions and gaps in the context record and update context when a premise changes. Evaluators assess scientific fidelity and writing quality.
 
-- **Changed result passes.** Bind it as a new `writer_output` candidate with an unused ID, parent ID of the input to this pass, path, digest, level, view, and `author_status: unreviewed`. Keep earlier bindings and files. Update `progress.candidate_id`. Set evaluation status to `pending` if profiles are configured, or `not_configured` otherwise. For iterative revision, increment `progress.revisions` once and save `awaiting evaluation`. For a specific edit, save `awaiting author review`. Save next action and run the task check. Print `WRITING_COMPLETED` with writing number, passage scope, the exact reason `author request` or `evaluation found issues`, and a short description of what changed.
-- **Result cannot pass.** Keep the prior text binding and preserve the failed return. Save the unresolved issue, waiting status, and next action. Run the task check and print `WRITING_BLOCKED` with writing number, passage scope, the exact reason, and delivery problem or dependency. Increment no repair counter.
-- **Result is unchanged.** Keep the prior text binding and preserve the return. Stop automatic repair. Save `awaiting author review` and next action. Run the task check and print `WRITING_UNCHANGED` with writing number, passage scope, the exact reason, and any open findings. Increment no repair counter.
+- **Changed result passes.** Bind it as a new `writer_output` candidate with an unused ID, parent ID of the input to this pass, path, digest, level, view, and `author_status: unreviewed`. Keep earlier bindings and files. Update `progress.candidate_id`. Set evaluation status to `pending` if profiles are configured, or `not_configured` otherwise. For iterative revision, increment `progress.revisions` once and save `awaiting evaluation`. For a specific edit, save `awaiting author review`. Save next action and run the task check. Send `WRITING_COMPLETED` in chat with writing number, passage scope, the exact reason `author request` or `evaluation found issues`, and a short description of what changed.
+- **Result cannot pass.** Keep the prior text binding and preserve the failed return. Save the unresolved issue, waiting status, and next action. Run the task check and send `WRITING_BLOCKED` in chat with writing number, passage scope, the exact reason, and delivery problem or dependency. Increment no repair counter.
+- **Result is unchanged.** Keep the prior text binding and preserve the return. Stop automatic repair. Save `awaiting author review` and next action. Run the task check and send `WRITING_UNCHANGED` in chat with writing number, passage scope, the exact reason, and any open findings. Increment no repair counter.
 
 Main agent records checks, results, and next action in `execution.md`. Return the candidate or the reason work stopped to the entry point. The entry point chooses the next operation.

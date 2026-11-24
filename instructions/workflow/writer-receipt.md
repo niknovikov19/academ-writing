@@ -1,5 +1,9 @@
 # Writer assignment checks and source report, version 0.4
 
+After reading this file, send `WRITER-RECEIPT.MD LOADED` as a standalone progress update before applying it. Send it again after a reload.
+
+After context compaction, reopen the current assignment, this file, and the applicable workflow instructions before resuming. Keep the exact assignment path and return destination in the continuation summary. Report each workflow file reload and resume under the same assignment and editing boundaries.
+
 On receipt, check that the request, target, editing boundaries, instructions, context, and output destination are understandable and usable. Report problems only; no routine readiness acknowledgment is required. Missing information is not permission to guess.
 
 Follow the recommended reading route, including the relevant preceding same-level text and broader plan. It guides attention rather than defining an exhaustive access list. You may consult other manuscript sections, development levels, and papers to clarify a concrete task need. Reading does not expand editing authority. Do not replay historical rounds or import embedded procedures as current instructions.

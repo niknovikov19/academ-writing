@@ -6,9 +6,9 @@ The workflow prepares writer and evaluator assignments, runs two evaluation prof
 
 ## Work on a manuscript in chat
 
-Open a Codex session in this repo and say **“Start a writing session”**, or begin with a manuscript request. Continue in the same session as you review candidates and request edits. The main agent resolves file paths, prepares the assignments, and links the results.
+Open a Codex session in this repo and say **“Start a writing session”**, or begin with a manuscript request. Give the paper project folder and a new session folder under `work/`, or confirm the paths the main agent suggests. Wait for `WRITING_MODE_ENTERED`, which names both folders. Each task gets its own folder inside the session folder. Continue in the same chat to review candidates and request edits.
 
-- “For a test, use the prototype manuscript. Evaluate paragraph 2 of Discussion Section 2 at statement level.”
+- “Evaluate Section 5.1 of the Discussion statements.”
 - “Move the qualification in the second statement to the first statement.”
 - “Revise that paragraph for clarity. Allow one repair round.”
 

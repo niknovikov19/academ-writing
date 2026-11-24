@@ -1,5 +1,7 @@
 # Context and sources, version 1.0
 
+After reading this file, send `CONTEXT-AND-SOURCES.MD LOADED` as a standalone progress update before applying it. Send it again after a reload.
+
 ## Establish authority
 
 Start with the current author request, relevant dialogue, source index, applicable decisions, and compact current task state. If setup is absent, locate the named input and relevant index through targeted discovery. Do not load the archive or all guidelines just to discover what might matter.

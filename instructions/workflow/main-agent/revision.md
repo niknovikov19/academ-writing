@@ -1,5 +1,7 @@
 # Revision handoff
 
+After reading this file, send `REVISION.MD LOADED` as a standalone chat update before applying it. Send it again after a reload.
+
 ## Turn findings into an editing direction
 
 **Input.** Use the reviewed version and validated reviews from one evaluation round. Entry point checks the repair limit and selects this operation. Use only findings supported by the review, assigned sources, and current author scope.
@@ -10,4 +12,4 @@
 
 **Output.** Pass the reviewed text, editing boundaries, and self-contained editing direction to [instructions/workflow/main-agent/writer.md](writer.md#prepare-writer-assignment). Use **evaluation found issues** as the writing reason. The writer procedure prepares a new context, checks and sends the assignment, and processes the return. The first repair to the original manuscript starts a fresh writer. Later repairs use the same live writer and target the latest checked revision in Work.
 
-**Report.** Print `REPAIR_DIRECTION_PREPARED` with the evaluation number, passage scope, and a short description of the supported repairs. Save the relevant review links for the final reply. The writer receives the editing direction and only the evidence needed for it.
+**Report.** Send `REPAIR_DIRECTION_PREPARED` in chat with the evaluation number, passage scope, and a short description of the supported repairs. Save the relevant review links for the final reply. The writer receives the editing direction and only the evidence needed for it.
