@@ -1,0 +1,93 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "section-5-1",
+  "manuscript_id": "wm-osc-paper",
+  "status": "review received",
+  "preceding_task_id": null,
+  "request": "Evaluate Section 5.1 of the Discussion statements.\n",
+  "operation": "evaluate",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "discussion-section-5-statements",
+    "view": "Continuous",
+    "editable_spans": [],
+    "protected_spans": [
+      {
+        "start": "# Discussion Section 5: statement plan",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "discussion-section-5-statements"
+    ],
+    "decision_ids": [],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "assessment",
+    "path": "section-5-1/evaluation-01/author-evaluation.md"
+  },
+  "context_ids": [
+    "evaluation-01-general-writing",
+    "evaluation-01-discussion-structure"
+  ],
+  "evaluation": {
+    "profile_refs": [
+      {
+        "profile_id": "general-writing",
+        "version": "0.7",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+        "content_sha256_lf": "770524780dc1a9ef14674fef97d1af2c95510d111cc8e3f9ba4317dae0804a6f"
+      },
+      {
+        "profile_id": "discussion-structure",
+        "version": "0.4",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+        "content_sha256_lf": "cca90029b5ffb6a0cd94d387f1346eebba9805885e8a9e6a9920db2e8e6235ef"
+      }
+    ],
+    "status": "repair_needed",
+    "round": 1,
+    "reviews": [
+      {
+        "profile_id": "general-writing",
+        "review_id": "evaluation-01-general-writing",
+        "evaluator_id": "/root/section_5_1_round_records_main/general_writing",
+        "path": "section-5-1/outputs/evaluators/general-writing/section-5-1-original-statements-e01-review.json",
+        "markdown_path": "section-5-1/outputs/evaluators/general-writing/section-5-1-original-statements-e01-review.md",
+        "content_sha256_lf": "9f8379e572e9767b96b09c14bc45193e108f08fe76eaf153496af18887add7df",
+        "disposition": "repair_needed",
+        "unresolved_issues": [],
+        "receipt": "section-5-1/evaluation-01/general-writing-receipt-49a2621769a2.json"
+      },
+      {
+        "profile_id": "discussion-structure",
+        "review_id": "evaluation-01-discussion-structure",
+        "evaluator_id": "/root/section_5_1_round_records_main/discussion_structure",
+        "path": "section-5-1/outputs/evaluators/discussion-structure/section-5-1-original-statements-e01-review.json",
+        "markdown_path": "section-5-1/outputs/evaluators/discussion-structure/section-5-1-original-statements-e01-review.md",
+        "content_sha256_lf": "37faa753ce36ad8b96802da11d3b532957252af492508d3a51d63537a3bc874e",
+        "disposition": "repair_needed",
+        "unresolved_issues": [],
+        "receipt": "section-5-1/evaluation-01/discussion-structure-receipt-7167e51b23ee.json"
+      }
+    ],
+    "pending_profiles": [],
+    "blocker": null,
+    "author_report": "section-5-1/evaluation-01/author-evaluation.md"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "section-5-1-original",
+    "writer_id": null,
+    "review_round": 1,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "Wait for the author."
+  }
+}

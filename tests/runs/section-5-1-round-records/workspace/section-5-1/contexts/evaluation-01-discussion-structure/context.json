@@ -1,0 +1,270 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "evaluation-01-discussion-structure",
+  "task_id": "section-5-1",
+  "role": "evaluator",
+  "candidate_id": "section-5-1-original",
+  "operation": "evaluate",
+  "output_level": "statements",
+  "scope_ref": "section-5-1/evaluation-01-input.json#/target",
+  "assignment_ref": "section-5-1/contexts/evaluation-01-discussion-structure/assignment.md",
+  "guidance_refs": [
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/evaluator.md",
+      "content_sha256_lf": "914b0e7993041df5674d0ac5d3c8b1a5768eceb2d1dfe9f6bdf155ecff091853",
+      "reason": "Evaluator procedure",
+      "module_id": "evaluator-procedure",
+      "version": null
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/evaluator-sources.md",
+      "content_sha256_lf": "ac6e7ee41388f96599f8e3cc90b7f61345d1b254bf6f67600d7e6a68687c205f",
+      "reason": "Evaluator source boundaries",
+      "module_id": "evaluator-sources",
+      "version": null
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/development-levels.md",
+      "content_sha256_lf": "9b1e85d77448c323a4d332a9a413614f9c5bd228d1af9e541ac7f7d5d4630c25",
+      "reason": "Development levels",
+      "module_id": "development-levels",
+      "version": null
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/assignment-boundary.md",
+      "content_sha256_lf": "44cf5bc1cdb496b0c9e946dc5dffe0973ac33bf4f5152963e6ac8e91fcd45126",
+      "reason": "Assignment boundaries",
+      "module_id": "assignment-boundary",
+      "version": null
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/templates/review.json",
+      "content_sha256_lf": "2a3c5f62bb0171a2de5919fa55bfea0e599012812f396c66e104b3919fde9032",
+      "reason": "Review skeleton",
+      "module_id": "review-skeleton",
+      "version": null
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/templates/README.md",
+      "content_sha256_lf": "cd780871ead77aca618d74aee201e647bde689fc44ad286fa47f94d644910e3b",
+      "reason": "Review field contract",
+      "module_id": "review-contract",
+      "version": null
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+      "content_sha256_lf": "cca90029b5ffb6a0cd94d387f1346eebba9805885e8a9e6a9920db2e8e6235ef",
+      "reason": "Structure and Discussion function",
+      "module_id": "discussion-structure",
+      "version": "0.4"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/scoring.json",
+      "content_sha256_lf": "e5a3d47fc05458065839997921914ba0d6a6ef1bdd50441d87ab085211635c70",
+      "reason": "Scoring rules",
+      "module_id": "writing-review-scoring",
+      "version": "0.2"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/priorities.md",
+      "content_sha256_lf": "24dbe6103617e0a05522ae61f52ac9647beb12f7e0a4ba8e25c351bc439649eb",
+      "reason": "Writing priorities, version 0.1",
+      "module_id": "writing-priorities",
+      "version": "0.1"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/meaning.md",
+      "content_sha256_lf": "2530c9a66c95fe502974b7084e2a9786222e449cd59c50ac86991467cdd8897c",
+      "reason": "Scientific meaning, version 0.3",
+      "module_id": "writing-meaning",
+      "version": "0.3"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/paper-architecture.md",
+      "content_sha256_lf": "64ca42249cb863b7b3db6a171fa9f44e2f0a6ca50afb550daaa6f9028598fb15",
+      "reason": "Paper architecture, version 0.2",
+      "module_id": "paper-architecture",
+      "version": "0.2"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/paper-architecture-discussion.md",
+      "content_sha256_lf": "3c2d6ad08b15b8fd78bdf604cc8c6ac95ee5479c00b17041983599dfafef047b",
+      "reason": "Discussion, version 0.2",
+      "module_id": "paper-architecture-discussion",
+      "version": "0.2"
+    }
+  ],
+  "entries": [
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "content_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+      "reason": "Discussion Section 5.1. Functional interpretation (Continuous view)",
+      "source_id": "section-5-1-original",
+      "location": "Include “#### 5.1. Functional interpretation” and stop before “#### 5.2. Scope and broader implications”."
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "content_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+      "reason": "Section 5 statement plan contract and placement",
+      "source_id": "section-5-purpose",
+      "location": "Read only these lines (inclusive): 7–13."
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "content_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+      "reason": "Section 5.1 annotations, including paragraph purposes and literature provenance",
+      "source_id": "section-5-1-annotations",
+      "location": "Include “### 5.1:P1: Greater fidelity and a lower loading threshold” and stop before “### 5.2:P1: Scope of the mean-rate mechanism”."
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "content_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+      "reason": "Following Section 5.2 statements",
+      "source_id": "section-5-2",
+      "location": "Include “#### 5.2. Scope and broader implications” and stop before “## Annotated view”."
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "content_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+      "reason": "Earlier Discussion statements on the loading threshold",
+      "source_id": "section-3-1",
+      "location": "Read only these lines (inclusive): 17–34."
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_4_statements.md",
+      "content_sha256_lf": "d46106922a9d939cbc7258d8d895ab9e50324e24916b7a9c45ae563f68fba9c2",
+      "reason": "Preceding Section 4 statements on firing-rate separation and WM fidelity",
+      "source_id": "section-4",
+      "location": "Include “## Continuous view” and stop before “## Annotated view”."
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/main_terminology.md",
+      "content_sha256_lf": "58fb54773d60089256fe6e22d11b4b90a160d9329ba2bb99dfbd41eaccc2a6ae",
+      "reason": "Discussion terminology for fidelity, loading threshold, and robustness",
+      "source_id": "terminology",
+      "location": "Include “## WM fidelity” and stop before “## Preferred and avoided formulations”."
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "content_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "reason": "Derived Results extract for circuit geometry, loading, fidelity, and hypothetical competition",
+      "source_id": "results-loading-and-fidelity",
+      "location": "Read only these lines (inclusive): 137–153, 197–207, 220–259."
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_figure_index.md",
+      "content_sha256_lf": "a897d37adfe28d91d6e2a5af397593261ce2df3a73e6f8185bad40f165518958",
+      "reason": "Derived figure index for the loading simulations and the fidelity–threshold comparison",
+      "source_id": "figures-8-9",
+      "location": "Include “## Current Figure 8 - Finite-duration loading tests” and continue to the end of the file."
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Discussion_upd_4_text.md",
+      "content_sha256_lf": "0dd95c4d6223cc33dbcf0c92261287f69ad795e404586ec5ef2acd5690842ac1",
+      "reason": "Local Discussion source notes for the precedents on prioritization, alpha, and distractor susceptibility",
+      "source_id": "literature-notes",
+      "location": "Read only these lines (inclusive): 1505–1514, 1524–1547."
+    }
+  ],
+  "decision_ids": [],
+  "reading": {
+    "mode": "listed",
+    "allowed_sources": [
+      {
+        "source_id": "evaluator-procedure",
+        "span": "Whole file."
+      },
+      {
+        "source_id": "evaluator-sources",
+        "span": "Whole file."
+      },
+      {
+        "source_id": "development-levels",
+        "span": "Whole file."
+      },
+      {
+        "source_id": "assignment-boundary",
+        "span": "Whole file."
+      },
+      {
+        "source_id": "review-skeleton",
+        "span": "Whole file."
+      },
+      {
+        "source_id": "review-contract",
+        "span": "Include “## Review” and continue to the end of the file."
+      },
+      {
+        "source_id": "discussion-structure",
+        "span": "Whole file."
+      },
+      {
+        "source_id": "writing-review-scoring",
+        "span": "Whole file."
+      },
+      {
+        "source_id": "writing-priorities",
+        "span": "Whole file."
+      },
+      {
+        "source_id": "writing-meaning",
+        "span": "Whole file."
+      },
+      {
+        "source_id": "paper-architecture",
+        "span": "Whole file."
+      },
+      {
+        "source_id": "paper-architecture-discussion",
+        "span": "Whole file."
+      },
+      {
+        "source_id": "section-5-1-original",
+        "span": "Include “#### 5.1. Functional interpretation” and stop before “#### 5.2. Scope and broader implications”."
+      },
+      {
+        "source_id": "section-5-purpose",
+        "span": "Read only these lines (inclusive): 7–13."
+      },
+      {
+        "source_id": "section-5-1-annotations",
+        "span": "Include “### 5.1:P1: Greater fidelity and a lower loading threshold” and stop before “### 5.2:P1: Scope of the mean-rate mechanism”."
+      },
+      {
+        "source_id": "section-5-2",
+        "span": "Include “#### 5.2. Scope and broader implications” and stop before “## Annotated view”."
+      },
+      {
+        "source_id": "section-3-1",
+        "span": "Read only these lines (inclusive): 17–34."
+      },
+      {
+        "source_id": "section-4",
+        "span": "Include “## Continuous view” and stop before “## Annotated view”."
+      },
+      {
+        "source_id": "terminology",
+        "span": "Include “## WM fidelity” and stop before “## Preferred and avoided formulations”."
+      },
+      {
+        "source_id": "results-loading-and-fidelity",
+        "span": "Read only these lines (inclusive): 137–153, 197–207, 220–259."
+      },
+      {
+        "source_id": "figures-8-9",
+        "span": "Include “## Current Figure 8 - Finite-duration loading tests” and continue to the end of the file."
+      },
+      {
+        "source_id": "literature-notes",
+        "span": "Read only these lines (inclusive): 1505–1514, 1524–1547."
+      }
+    ]
+  },
+  "exclusions": [],
+  "size": {
+    "method": "not_measured",
+    "value": null,
+    "policy": "undecided"
+  }
+}

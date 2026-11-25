@@ -1,0 +1,120 @@
+{
+  "task": "section-5-1-statements-evaluation/task.json",
+  "candidate": "section-5-1-statements-evaluation/candidate.json",
+  "round": 1,
+  "profiles": [
+    "instructions/evaluation/general-writing.json",
+    "instructions/evaluation/discussion-structure.json"
+  ],
+  "target": {
+    "title": "Discussion Section 5.1. Functional interpretation (Continuous view)",
+    "boundary": {
+      "start": "#### 5.1. Functional interpretation",
+      "before": "#### 5.2. Scope and broader implications"
+    }
+  },
+  "sources": [
+    {
+      "id": "section-5-contract",
+      "title": "Section 5 statement-plan purpose and form",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "boundary": {
+        "lines": [
+          [
+            7,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "id": "section-5-1-purpose",
+      "title": "Current plan for Section 5.1",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_enriched.md",
+      "boundary": {
+        "start": "### 5.1. Functional interpretation",
+        "before": "### 5.2. Scope and broader implications"
+      }
+    },
+    {
+      "id": "section-5-1-annotations",
+      "title": "Annotated view of 5.1 (paragraph jobs and support notes; duplicated statements are contextual)",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "boundary": {
+        "start": "### 5.1:P1: Greater fidelity and a lower loading threshold",
+        "before": "### 5.2:P1: Scope of the mean-rate mechanism"
+      }
+    },
+    {
+      "id": "preceding-loading-statements",
+      "title": "Section 3.1 loading discussion, Continuous view",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "boundary": {
+        "lines": [
+          [
+            17,
+            34
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preceding-fidelity-statements",
+      "title": "Section 4 fidelity discussion, Continuous view",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_4_statements.md",
+      "boundary": {
+        "start": "### 4. Oscillatory control of firing-rate differences between maintained and background activity",
+        "before": "## Annotated view"
+      }
+    },
+    {
+      "id": "following-section-5-2",
+      "title": "Following Section 5.2 statements, Continuous view",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "boundary": {
+        "start": "#### 5.2. Scope and broader implications",
+        "before": "## Annotated view"
+      }
+    },
+    {
+      "id": "discussion-terminology",
+      "title": "Manuscript definitions of fidelity, loading threshold, their relationship, and robustness",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/main_terminology.md",
+      "boundary": {
+        "start": "## WM fidelity",
+        "before": "## Preferred and avoided formulations"
+      }
+    },
+    {
+      "id": "results-loading-and-separation",
+      "title": "Results text extract, loading and fidelity/threshold results in Sections 2.6 and 2.7",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "boundary": {
+        "lines": [
+          [
+            197,
+            207
+          ],
+          [
+            220,
+            247
+          ],
+          [
+            251,
+            259
+          ]
+        ]
+      }
+    },
+    {
+      "id": "results-loading-and-separation-figures",
+      "title": "Results figure index, Figures 7 to 9",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_figure_index.md",
+      "boundary": {
+        "start": "## Current Figure 7 - Loading threshold under periodic input",
+        "before": null
+      }
+    }
+  ],
+  "evidence": "Check the model claims against the supplied local Results text and figure index: the measures, comparison baseline, coexistence and amplitude limits, tonic-offset estimate versus finite-duration simulations, geometric mechanism, and distinction between measured effects and speculative competitive protection. Assess how the cited work is positioned using the local annotations, which summarize cited work. Independent paper verification is outside this review."
+}

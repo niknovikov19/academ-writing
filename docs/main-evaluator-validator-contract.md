@@ -6,7 +6,7 @@ Documentation of the current contract. The operative rules are in the [main-agen
 
 An **evaluation profile** is a reusable set of criteria in a shared file, such as [general-writing.json](../instructions/evaluation/general-writing.json) or [discussion-structure.json](../instructions/evaluation/discussion-structure.json). It contains an ID/version, criterion names and IDs, evaluation questions, writing-rule references and a scoring-rule reference. The main agent uses the profiles configured for the task. A profile remains fixed during a review and can be revised separately for later assignments.
 
-The main agent writes a task-specific **assignment**, named `assignment.md`, containing:
+The main agent writes one [round input](../templates/README.md#evaluation-round-input) with the target, profiles and permitted sources. The preparation script writes an **assignment** and `context.json` for each evaluator. The assignment contains the following items.
 
 | Item | Meaning |
 | --- | --- |
@@ -19,7 +19,7 @@ The main agent writes a task-specific **assignment**, named `assignment.md`, con
 | Shared instructions | Workflow-relative paths for evaluator instructions, reading boundaries, writing rules, scoring rules, review skeleton and Review field contract. |
 | Return | Exact JSON review destination and identifiers required in the review. |
 
-Each readable file or section has a source ID, named-root path and permitted reading boundary in the assignment. Main agent may add a needed locator or note a source limitation. Evaluator decides what the supplied material supports. Main also records those definitions and hashes in `context.json` for validation. The evaluator reads the assignment and linked files, including its evaluation profile; it does not need `context.json`.
+Each readable file or section has a source ID, named-root path and permitted reading boundary in the assignment. The script binds those definitions and hashes in `context.json` for validation. Evaluator reads the assignment and listed sources and decides what the supplied material supports. Main agent uses `context.json` for dispatch and receipt checks.
 
 ## Launch and reading
 
@@ -40,7 +40,7 @@ The evaluator applies the profile to the assigned unit and development level. In
 
 Criterion scores describe repairs still needed in the current text. Main names each comparison source and its purpose. The evaluator records supported improvements or regressions separately in `completion_note`; an actionable regression also receives a repair finding. Unchanged text can be satisfactory, and improved text can still need repair. Neither the score scale nor review format changes for these comparison observations.
 
-The evaluator writes only its review file: criterion coverage, scores with reasons, located findings with evidence and repair purposes, missing evidence, disposition and consulted source IDs. Review format 0.3 reports IDs without repeating permission descriptions:
+The evaluator writes a JSON review containing criterion coverage, scores with reasons, located findings with explanations and evidence, missing evidence, disposition and consulted source IDs. The review can include a clarification question to the author. Review format 0.3 reports IDs without repeating permission descriptions:
 
 ```json
 {"sources_used": [{"source_id": "review-contract"}]}
@@ -48,9 +48,11 @@ The evaluator writes only its review file: criterion coverage, scores with reaso
 
 The target may be a file inside the working directory or an explicitly bound absolute path to a shared manuscript file. The main agent records the same file and digest in the candidate and evaluator context. Evaluation does not require another content copy or a link. Review output files remain inside the working directory.
 
-Main runs the validation script with the review, candidate record, evaluation profile, context record and evaluator ID. The script checks structure, identifiers, target identity, permitted source IDs, coverage and score/finding consistency. It does not assess writing quality, interpret descriptive wording or prove source access.
+Main records actual evaluator IDs with `evaluation_round.py dispatch`. The round tool uses the prepared record, dispatch and actual completion message to find the review and validate the bindings. The underlying validator checks structure, identifiers, target identity, permitted source IDs, coverage and score/finding consistency.
 
-Main handles missing information and validation failures. It may request clarification or evidence-based reconsideration, but cannot demand a predetermined verdict or invent criteria. Corrected returns use new files; original reviews remain preserved. Main alone updates task status, candidate records and counters.
+`receive` saves the validated receipt and full Markdown review. `finish` updates the task and writes one `author-evaluation.md`. Main copies the evaluator sections into chat exactly. The file groups criterion titles, verbatim 0/1 rationales and verbatim evidence gaps by profile, with links to full reviews and assignments.
+
+Main handles missing information and validation failures. It may request clarification or evidence-based reconsideration. Corrected returns use new files and preserve the originals. The round tool updates evaluation status and counts valid review rounds. Main decides what to do with the result.
 
 An evaluator reports a consequential scientific conflict and waits. Main agent presents unresolved consequential scientific disagreements to the author. The [main-agent procedure](../instructions/workflow/main-agent.md#decide-after-evaluation) decides whether to start a repair. Fresh evaluators assess each revised candidate using the applicable comparison and relevant context.
 

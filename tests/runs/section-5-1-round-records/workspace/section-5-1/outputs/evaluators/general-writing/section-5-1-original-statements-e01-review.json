@@ -1,0 +1,367 @@
+{
+  "record_version": "0.3",
+  "record_type": "review",
+  "review_id": "evaluation-01-general-writing",
+  "task_id": "section-5-1",
+  "candidate_id": "section-5-1-original",
+  "candidate_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+  "context_id": "evaluation-01-general-writing",
+  "profile": {
+    "id": "general-writing",
+    "version": "0.7"
+  },
+  "evaluator_id": "/root/section_5_1_round_records_main/general_writing",
+  "coverage": {
+    "assessed": [
+      "G1a",
+      "G1c",
+      "G2a",
+      "G2b",
+      "G2c",
+      "G3a",
+      "G3b",
+      "G4"
+    ],
+    "inapplicable": [
+      {
+        "criterion_id": "G1b",
+        "reason": "The assignment requires no preservation comparison."
+      }
+    ],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "G1a",
+      "value": 1,
+      "rationale": "The model, hypothetical extension and cited work are distinguishable, with local ambiguities in the coexistence condition, timing and proxy, baseline shift, and literature comparisons.",
+      "finding_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06"
+      ]
+    },
+    {
+      "criterion_id": "G1c",
+      "value": 1,
+      "rationale": "The Results and figure index support the unforced comparison within bistability, the common mean-rate explanation, the gamma-amplitude boundary and the explicitly hypothetical competitive extension. The loading tests require a protocol qualification, and the local notes require narrower attribution for the de Vries and van Ede claims.",
+      "finding_ids": [
+        "F02",
+        "F04",
+        "F05"
+      ]
+    },
+    {
+      "criterion_id": "G2a",
+      "value": 1,
+      "rationale": "The principal actions are generally assigned clearly. The coexistence qualifier and the subject of the interference claim have consequential scope or attachment problems.",
+      "finding_ids": [
+        "F01",
+        "F05"
+      ]
+    },
+    {
+      "criterion_id": "G2b",
+      "value": 2,
+      "rationale": "Principal claims occupy main clauses and the statements give comparisons, conditions and hypotheses suitable emphasis at the Statements level. The sentence boundaries preserve the hierarchy.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2c",
+      "value": 2,
+      "rationale": "The alpha and gamma arms and the behavioral comparison use adequate parallel structure. The ellipsis in the comparison leaves the paired quantities recoverable.",
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3a",
+      "value": 1,
+      "rationale": "Earlier sections supply the model terms and the hypothetical population sequence prepares the protection claim. The return to the unforced baseline and the antecedent of shielding in the literature comparison need clarification.",
+      "finding_ids": [
+        "F03",
+        "F04"
+      ]
+    },
+    {
+      "criterion_id": "G3b",
+      "value": 1,
+      "rationale": "The two paragraphs develop the joint model effect and the necessary competition premise. The links from the finite-pulse tests to the proxy result, from the amplitude comparison to intentional loading, and from the literature to the conditional hypothesis need local clarification.",
+      "finding_ids": [
+        "F02",
+        "F03",
+        "F04",
+        "F06"
+      ]
+    },
+    {
+      "criterion_id": "G4",
+      "value": 1,
+      "rationale": "Established technical terms and repetitions generally maintain continuity with Sections 3 and 4. In P1 the wording needs to maintain the distinction between the analytical proxy and a protocol-specific threshold. Further prose-level rhythm work is outside the assigned development level.",
+      "finding_ids": [
+        "F02"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F01",
+      "criterion_ids": [
+        "G1a",
+        "G2a"
+      ],
+      "location": "5.1:P1, statement 1, final clause about coexistence",
+      "issue": "The coexistence qualifier can attach only to the AB clause.",
+      "explanation": "The sentence places the defining condition inside the second arm of the comparison. The firing-rate separation requires two regimes for the gamma and AB results alike. A reader can otherwise take the gamma finding to cover amplitudes that eliminate the background regime.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "results-loading-and-fidelity",
+          "location": "Results §2.7, PDF p. 23, discussion of dashed segments and panels D and E",
+          "support": "The firing-rate separation is undefined at monostable amplitudes. Strong gamma can leave only the active regime and strong AB only the background regime."
+        },
+        {
+          "source_id": "section-5-1-annotations",
+          "location": "5.1:P1, statement 1, Support",
+          "support": "The scope of the comparison excludes monostable conditions."
+        },
+        {
+          "source_id": "writing-expression",
+          "location": "Preserve emphasis and grammatical relations",
+          "support": "Defining modifiers must attach unambiguously."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F02",
+      "criterion_ids": [
+        "G1a",
+        "G1c",
+        "G3b",
+        "G4"
+      ],
+      "location": "5.1:P1, statements 2–3, the brief-stimulus support and the return to 'loading threshold'",
+      "issue": "The loading tests lose their timing condition, and the mechanism statement blurs the proxy and the finite-pulse threshold.",
+      "explanation": "The simulations show loading changes when weak oscillatory input is present during presentation of the tested stimuli. Starting the same oscillatory input after presentation does not produce those changes. The unqualified simulation summary and the subsequent description of input needed for activation can read as if a finite-pulse threshold was calculated and linked directly to the time-averaged geometry. Figure 9 compares the critical tonic offset, while Figure 8 tests directional effects with a separate finite-duration protocol.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "results-loading-and-fidelity",
+          "location": "Results §2.6, PDF pp. 19 and 23, proxy definition and finite-duration simulations",
+          "support": "Harmonic balance characterizes stationary regimes, and timed simulations test the directional loading effects with specific stimuli."
+        },
+        {
+          "source_id": "figures-8-9",
+          "location": "Current Figures 8 and 9, principal results",
+          "support": "Figure 8 shows loading effects for oscillations present during presentation. Figure 9A,B compares critical offsets."
+        },
+        {
+          "source_id": "section-3-1",
+          "location": "3.1:P1, statements 2–4",
+          "support": "The preceding discussion separately states the mean-rate account, the tonic-offset proxy, and transient simulation support."
+        },
+        {
+          "source_id": "terminology",
+          "location": "Loading threshold, Operational definition",
+          "support": "A threshold is defined for a specified stimulus protocol."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F03",
+      "criterion_ids": [
+        "G1a",
+        "G3a",
+        "G3b"
+      ],
+      "location": "5.1:P1, statements 4–5, 'therefore' and 'the gamma condition'",
+      "issue": "The conclusion leaves its comparison implicit immediately after switching to the within-gamma amplitude comparison.",
+      "explanation": "Statement 4 compares successive gamma amplitudes, for which threshold can keep declining after fidelity peaks. Statement 5 draws the favorable joint effect from the gamma-versus-unforced comparison in statement 1. Its wording makes both antecedents plausible and obscures which comparison supports the conclusion about intentional loading.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "section-5-1-annotations",
+          "location": "5.1:P1, statements 4–5, Support",
+          "support": "The amplitude boundary is a within-gamma comparison. The intentional-loading conclusion explicitly returns to the unforced baseline."
+        },
+        {
+          "source_id": "terminology",
+          "location": "Relationship between fidelity and loading threshold",
+          "support": "The functional interpretation concerns the paired favorable changes in fidelity and intentional loading."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F04",
+      "criterion_ids": [
+        "G1a",
+        "G1c",
+        "G3a",
+        "G3b"
+      ],
+      "location": "5.1:P2, statement 3 and its transition from statement 2",
+      "issue": "The de Vries comparison leaves the relation to the model unspecified and broadens the shielding referent.",
+      "explanation": "The local account describes prospective representations shielded from interaction with the current task. 'Shielded from that interaction' points back to current sensory input and can imply a broader shielding claim. In this position, 'related' also leaves the reader to infer how a distinction between present and future task relevance bears on a hypothetical effect of AB on loading a distractor. A priority-dependent interaction with current input supplies the point of contact, while the model's competitive replacement scenario supplies a different outcome.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "literature-notes",
+          "location": "Source paragraph 392 and mapping note 393",
+          "support": "The framework distinguishes presently prioritized representations from prospective ones that are shielded from interaction with the current task."
+        },
+        {
+          "source_id": "section-5-1-annotations",
+          "location": "5.1:P2, statement 3, Role and Support",
+          "support": "This is a theoretical analogy. Shielding is defined by interaction with the current task, with replacement protection left open."
+        },
+        {
+          "source_id": "writing-meaning",
+          "location": "Literature comparisons",
+          "support": "State the exact commonality, difference and contribution of the literature."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F05",
+      "criterion_ids": [
+        "G1a",
+        "G1c",
+        "G2a"
+      ],
+      "location": "5.1:P2, statement 4, grammatical subject 'alpha attenuation' and the 'while increasing' clause",
+      "issue": "The sentence makes alpha attenuation the causal subject of both detailed representation and interference susceptibility.",
+      "explanation": "The local notes associate finer resolution from retention in sensory areas with susceptibility to similar sensory interference, and describe attenuated alpha as a putative means of supporting that sensory retention. The sentence retains proposal language but changes its internal claim by making attenuation itself the proposed cause of both consequences.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "literature-notes",
+          "location": "Source paragraph 388 and mapping note 389",
+          "support": "The stated tradeoff concerns perceptual resolution in early sensory areas and similar-input interference. The role of attenuated alpha is putative."
+        },
+        {
+          "source_id": "section-5-1-annotations",
+          "location": "5.1:P2, statement 4, Role and Support",
+          "support": "The intended use is an attributed sensory-resolution proposal with limits on the alpha mechanism."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F06",
+      "criterion_ids": [
+        "G1a",
+        "G3b"
+      ],
+      "location": "5.1:P2, statements 5–6, behavioral qualification and return to the model",
+      "issue": "The behavioral qualification is reported clearly, but its bearing on the model hypothesis is left implicit.",
+      "explanation": "The measured contrast is recall precision versus bias toward visual distractors after prioritization. The model compares firing-rate separation and a loading proxy, with replacement by a competitor untested. Without a link at the transition, the behavioral result could be read as direct counterevidence to the specific model hypothesis. It instead qualifies a broader expectation that a gain in representational quality generally accompanies increased susceptibility to distraction.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "section-5-1-annotations",
+          "location": "5.1:P2, statements 5–6, Role and Support",
+          "support": "The behavioral measure is distractor bias, while the proposed model consequence is replacement by a competing population."
+        },
+        {
+          "source_id": "section-4",
+          "location": "4:P1, statement 4, and 4:P4, statement 6",
+          "support": "The model's operational fidelity is a firing-rate difference. Its relation to recall precision remains untested."
+        },
+        {
+          "source_id": "literature-notes",
+          "location": "Source paragraphs 384–385",
+          "support": "The notes use the Zhang and Lewis-Peacock result as a qualification rather than evidence of a common tradeoff."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "general-writing"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "writing-priorities"
+    },
+    {
+      "source_id": "writing-meaning"
+    },
+    {
+      "source_id": "writing-flow"
+    },
+    {
+      "source_id": "writing-expression"
+    },
+    {
+      "source_id": "section-5-1-original"
+    },
+    {
+      "source_id": "section-5-purpose"
+    },
+    {
+      "source_id": "section-5-1-annotations"
+    },
+    {
+      "source_id": "section-5-2"
+    },
+    {
+      "source_id": "section-3-1"
+    },
+    {
+      "source_id": "section-4"
+    },
+    {
+      "source_id": "terminology"
+    },
+    {
+      "source_id": "results-loading-and-fidelity"
+    },
+    {
+      "source_id": "figures-8-9"
+    },
+    {
+      "source_id": "literature-notes"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Assessment is at the Statements level. Literature attribution and use were checked against the supplied local notes and annotations. Original publications were outside the assignment. The Figure 8 index resolves the extracted caption's inconsistent panel references using the labeled figure and Results narrative (D for AB and E for gamma). The candidate makes no panel-specific assertion about Figure 8."
+}

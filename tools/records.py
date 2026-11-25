@@ -3,14 +3,46 @@ import argparse
 import json
 import re
 from pathlib import Path
+from tempfile import NamedTemporaryFile
 
 from assignment import AssignmentError, fields, load as read_json, local, nonempty, require, text_digest
 
 
-def write_json(path, value):
+def write_json(path, value, *, atomic=False):
     """Save JSON as explicit UTF-8 bytes, independent of the host code page."""
-    text = json.dumps(value, ensure_ascii=False, indent=2) + "\n"
-    Path(path).write_bytes(text.encode("utf-8"))
+    path, data = Path(path), json_bytes(value)
+    if not atomic:
+        path.write_bytes(data)
+        return
+    saved = None
+    try:
+        with NamedTemporaryFile(dir=path.parent, delete=False) as output:
+            saved = Path(output.name)
+            output.write(data)
+        saved.replace(path)
+    finally:
+        if saved is not None:
+            saved.unlink(missing_ok=True)
+
+
+def json_bytes(value):
+    return (json.dumps(value, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+
+
+def save_once(path, data):
+    """Write bytes without replacing a file. Allow a retry with identical bytes."""
+    try:
+        output = path.open("xb")
+    except FileExistsError:
+        require(not path.is_symlink() and path.is_file() and path.read_bytes() == data,
+                "Destination already exists with different content: " + str(path))
+        return
+    try:
+        with output:
+            output.write(data)
+    except OSError:
+        path.unlink(missing_ok=True)
+        raise
 
 
 def _checked_task(task_path, input_candidate_path, root):

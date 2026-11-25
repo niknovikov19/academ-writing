@@ -1,0 +1,29 @@
+{
+  "profile_id": "discussion-structure",
+  "review_id": "evaluation-01-discussion-structure",
+  "evaluator_id": "/root/section_5_1_round_records_main/discussion_structure",
+  "path": "section-5-1/outputs/evaluators/discussion-structure/section-5-1-original-statements-e01-review.json",
+  "markdown_path": "section-5-1/outputs/evaluators/discussion-structure/section-5-1-original-statements-e01-review.md",
+  "content_sha256_lf": "37faa753ce36ad8b96802da11d3b532957252af492508d3a51d63537a3bc874e",
+  "disposition": "repair_needed",
+  "unresolved_issues": [],
+  "completion": "[Discussion-structure review](/D:/WORK/Salvador/repo/writing/tests/runs/section-5-1-round-records/workspace/section-5-1/outputs/evaluators/discussion-structure/section-5-1-original-statements-e01-review.json) saved and verified. The review identifies four local repairs involving coexistence, stimulus timing, attribution of shielding, and the connection between the behavioral evidence and the competitive-circuit hypothesis.\n\nLiterature checks used the supplied notes and annotations. The Figure 8 caption discrepancy did not affect the assessment.\n",
+  "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit",
+  "binding": {
+    "profile": "discussion-structure",
+    "context_id": "evaluation-01-discussion-structure",
+    "assignment": "section-5-1/contexts/evaluation-01-discussion-structure/assignment.md",
+    "assignment_sha256_lf": "b854a482cb1a7cac9d97812f9d8f5c7c90be00badecd18e284c69153a17cdfca",
+    "context": "section-5-1/contexts/evaluation-01-discussion-structure/context.json",
+    "context_sha256_lf": "f04f1a5ae36c307c2955e2a91cdd15505ed40590a284358a8926fa0aca65aed8",
+    "review": "section-5-1/outputs/evaluators/discussion-structure/section-5-1-original-statements-e01-review.json",
+    "launch_message": "Act as evaluator. Read D:/WORK/Salvador/repo/writing/tests/runs/section-5-1-round-records/workspace/section-5-1/contexts/evaluation-01-discussion-structure/assignment.md and use D:/WORK/Salvador/repo/writing/tests/runs/section-5-1-round-records/workspace for file operations. Assess the assigned text under the selected profile. Read only the permitted sources and passages. Write the review to the assigned file. Request more context through main agent. Your evaluator ID follows separately."
+  },
+  "profile_ref": {
+    "profile_id": "discussion-structure",
+    "version": "0.4",
+    "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+    "content_sha256_lf": "cca90029b5ffb6a0cd94d387f1346eebba9805885e8a9e6a9920db2e8e6235ef"
+  },
+  "candidate": "section-5-1/candidate.json"
+}

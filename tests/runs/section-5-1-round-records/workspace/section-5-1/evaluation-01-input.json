@@ -1,0 +1,73 @@
+{
+  "task": "section-5-1/task.json",
+  "candidate": "section-5-1/candidate.json",
+  "round": 1,
+  "profiles": [
+    "instructions/evaluation/general-writing.json",
+    "instructions/evaluation/discussion-structure.json"
+  ],
+  "target": {
+    "title": "Discussion Section 5.1. Functional interpretation (Continuous view)",
+    "boundary": {
+      "start": "#### 5.1. Functional interpretation",
+      "before": "#### 5.2. Scope and broader implications"
+    }
+  },
+  "sources": [
+    {
+      "id": "section-5-purpose",
+      "title": "Section 5 statement plan contract and placement",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "boundary": {"lines": [[7, 13]]}
+    },
+    {
+      "id": "section-5-1-annotations",
+      "title": "Section 5.1 annotations, including paragraph purposes and literature provenance",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "boundary": {"start": "### 5.1:P1: Greater fidelity and a lower loading threshold", "before": "### 5.2:P1: Scope of the mean-rate mechanism"}
+    },
+    {
+      "id": "section-5-2",
+      "title": "Following Section 5.2 statements",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "boundary": {"start": "#### 5.2. Scope and broader implications", "before": "## Annotated view"}
+    },
+    {
+      "id": "section-3-1",
+      "title": "Earlier Discussion statements on the loading threshold",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "boundary": {"lines": [[17, 34]]}
+    },
+    {
+      "id": "section-4",
+      "title": "Preceding Section 4 statements on firing-rate separation and WM fidelity",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_4_statements.md",
+      "boundary": {"start": "## Continuous view", "before": "## Annotated view"}
+    },
+    {
+      "id": "terminology",
+      "title": "Discussion terminology for fidelity, loading threshold, and robustness",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/main_terminology.md",
+      "boundary": {"start": "## WM fidelity", "before": "## Preferred and avoided formulations"}
+    },
+    {
+      "id": "results-loading-and-fidelity",
+      "title": "Derived Results extract for circuit geometry, loading, fidelity, and hypothetical competition",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "boundary": {"lines": [[137, 153], [197, 207], [220, 259]]}
+    },
+    {
+      "id": "figures-8-9",
+      "title": "Derived figure index for the loading simulations and the fidelity–threshold comparison",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_figure_index.md",
+      "boundary": {"start": "## Current Figure 8 - Finite-duration loading tests", "before": null}
+    },
+    {
+      "id": "literature-notes",
+      "title": "Local Discussion source notes for the precedents on prioritization, alpha, and distractor susceptibility",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Discussion_upd_4_text.md",
+      "boundary": {"lines": [[1505, 1514], [1524, 1547]]}
+    }
+  ],
+  "evidence": "Use the listed Results extracts and figure index to assess the model claims, including the unforced comparison, coexistence, amplitude dependence, the finite-duration loading tests, and the evidential boundary of hypothetical competition. Assess how the cited literature is used against the listed local notes and annotations. The notes are secondary manuscript context. Independent verification against the original papers is outside this evaluation."
+}

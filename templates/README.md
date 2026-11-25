@@ -101,23 +101,73 @@ Candidate IDs are immutable bindings to a file's canonical text digest. Canonica
 
 A review target's `path` may be workspace-relative or an absolute shared manuscript path. The evaluator context must register the same resolved file under the candidate ID and pin its digest. This permits reading an existing shared target; review output files still belong inside the working workspace. For evaluation-only tasks, the management-only recovery binding remains separate from the current shared-target binding.
 
+## Evaluation round input
+
+Save one UTF-8 `evaluation-NN-input.json` beside the task record. The preparation command reads the existing task, recovery binding (`input-candidate.json`), and selected candidate record. The selected candidate gives the target file, digest, development level, and any named view.
+
+```json
+{
+  "task": "work/session-01/task-1/task.json",
+  "candidate": "work/session-01/task-1/candidate.json",
+  "round": 1,
+  "profiles": [
+    "instructions/evaluation/general-writing.json",
+    "instructions/evaluation/discussion-structure.json"
+  ],
+  "target": {
+    "title": "Discussion section 5.1",
+    "boundary": {"start": "#### 5.1. Functional interpretation", "before": "#### 5.2. Scope and broader implications"}
+  },
+  "sources": [
+    {
+      "id": "section-4",
+      "title": "Preceding Discussion statements",
+      "file": "materials/paper/work_notes/section-4.md",
+      "boundary": {"whole_file": true}
+    },
+    {
+      "id": "results-loading",
+      "title": "Stimulus loading results",
+      "file": "materials/paper/results/stimulus-loading.md",
+      "boundary": {"whole_file": true}
+    }
+  ],
+  "evidence": "Check model claims against the listed Results extracts."
+}
+```
+
+- **Paths.** Task, candidate record and local source paths are relative to the working workspace. Profile paths are relative to Workflow. An explicitly bound shared source can use an absolute path. Materials comes from the session record. Supply `materials` in the input for a prepared workspace without a session record.
+- **Passages.** Use `{"start": "exact first line", "before": "exact stop line"}` to include the first line and stop before the second. Both must be unique in the file. Use `null` for `before` to continue to the end. Use `{"lines": [[21, 26], [31, 31]]}` for inclusive line ranges, or `{"whole_file": true}`. A file can have a single view.
+- **Sources.** Each entry applies to all selected profiles. Add `"profiles": ["discussion-structure"]` to limit an entry to that profile. Use separate IDs for separate passages in one file, including annotations.
+- **Optional assessment fields.** `evidence` names claims or evidence to check. `comparison` contains `file`, `boundary`, `purpose` and a Boolean `preservation`. `current_section` contains `file` and `boundary` for an assembled passage in context. `directions` contains objects with `text` and `origin` for author directions that affect assessment.
+
+Run from the working workspace.
+
+```powershell
+python <Workflow>/tools/prepare_evaluation.py <evaluation-NN-input.json>
+```
+
+The command writes one assignment and context per profile and saves their paths, hashes and profile references in `evaluation-NN-prepared.json`. It updates the checked task and prints the prepared record path and launch messages. Run with `--check` before dispatch to verify that the saved files match and review destinations are unused. Identical artifacts can be reused.
+
+## Evaluation round records
+
+Use the [evaluation procedure](../instructions/workflow/main-agent/evaluation.md) for `evaluation_round.py` commands. Run them in sequence for one task. Paths passed to this tool are from the workspace. The tool uses the prepared record to find and check the task, candidate, profiles, assignments, contexts, and planned reviews.
+
+- `dispatch` saves launched evaluator IDs, launch settings and the prepared record digest in `evaluation-NN/dispatch.json`. The prepared record contains the launch messages. Use the execution note for runtime-reported settings and launch exceptions.
+- `receive` uses the saved evaluator ID, context and profile to validate the review. It renders the full Markdown review, records an immutable receipt with the completion message and validation result, and updates the task. Run once per actual evaluator return. For a corrected return, use `--review <new-path>` beside the original. If a permitted reading change was recorded and sent in a follow-up, pass `--follow-up <binding.json>` in the task folder. This binding contains `assignment`, `assignment_sha256_lf`, `context`, and `context_sha256_lf` for the dispatched follow-up. Retain original assignments and returns.
+- `finish` records `satisfactory` when all reviews are satisfactory, `incomplete` when any review is missing evidence or unable to complete, and `repair_needed` otherwise. Use `--blocker-file` for an unavailable review or a blocker that needs resolution, along with `--author-decision` when it requires the author's choice. The counter advances once all selected profiles have valid receipts. The tool writes `evaluation-NN/author-evaluation.md` with verbatim evaluator text and links. Paste the report when returning the round. For intermediate iterative rounds, use the recorded review files to decide the next step.
+
+The underlying `review.py` command can still validate a single review independently. It checks the review, candidate, profile and context identities, consulted source IDs, coverage, and score/finding/disposition consistency. `--markdown` renders a full Markdown review beside the JSON. `--chat` returns criterion titles and verbatim 0/1 rationales for that one review. The round tool handles separate dispatch digests, receipt records and task state. Main agent assesses substantive relevance and presents consequential scientific disagreements to author.
+
 ## Review
 
 A version 0.3 report binds a task, candidate ID/digest, context, evaluator and evaluation profile version. Each review covers one configured [evaluation profile](../instructions/evaluation/README.md). The configured reviews against the same candidate form one evaluation round.
 
 - `coverage.assessed` lists criterion IDs. `inapplicable` and `not_assessed` contain objects with `criterion_id` and `reason`. Every profile criterion appears exactly once across these arrays.
 - Each `scores` entry has `criterion_id`, integer `value`, `rationale` and `finding_ids`. Only assessed criteria receive scores. Use 0 for substantial repair, 1 for local repair and 2 for satisfactory. Reasons are required for all scores; 0/1 require linked findings. No averages, totals or compensating scores are permitted.
-- Each `findings` entry has `id`, `criterion_ids`, `location`, `issue`, `explanation`, `repair_size` (`local` or `substantial`), `origin` (`introduced`, `preexisting` or `uncertain`), `evidence`, `repair` and `author_question`. Location identifies a precise candidate passage. Supply a repair purpose or an author question; the unused field is null. Do not infer introduced/preexisting status without a comparison basis.
+- Each `findings` entry has `id`, `criterion_ids`, `location`, `issue`, `explanation`, `repair_size` (`local` or `substantial`), `origin` (`introduced`, `preexisting` or `uncertain`), `evidence`, `repair` and `author_question`. Location identifies a precise candidate passage. In format 0.3, `repair` and `author_question` each accept text or null and may both be null. Evaluators leave `repair` null and use `author_question` for a genuine clarification. Do not infer introduced/preexisting status without a comparison basis.
 - Each evidence entry has `source_id`, `location` and `support`. The support explains the relevant observation or rule; it need not reproduce source text. Evidence sources must be reported as consulted. For a shared problem, link one finding to all affected criteria in that review. Each assessed criterion's `finding_ids` must identify exactly its findings. The largest required repair determines its score; no required repair means 2.
 - `sources_used` lists objects containing only `source_id`, for registered and permitted sources actually consulted, including shared guidance. For example: `{"source_id": "review-contract"}`. Each ID identifies one file and reading boundary defined by the main agent in the assignment/context. Do not add a `span` field or recreate permission descriptions. The candidate is registered under its candidate ID and must be reported as consulted. Main-agent records retain paths, reading boundaries and hashes. An ID does not authorize reading beyond that boundary or prove that any particular passage was read. Evidence `location` fields remain descriptions of the passages supporting findings; they are not permission labels.
 - Each `unavailable_evidence` entry has affected `criterion_ids`, `needed` and `reason`. A criterion whose judgment requires missing evidence is not assessed and receives no score. Retain supported findings even when that criterion cannot be fully assessed. `completion_note` is null or concise comparison observations and limitations, identifying the comparison source when discussing changes; it must explain an `unable_to_complete` result. An actionable regression also needs a repair finding. Execution failure may leave criteria unassessed without falsely describing an evidence gap.
 
 Dispositions are `satisfactory`, `repair_needed`, `insufficient_context` or `unable_to_complete`. A satisfactory profile has at least one assessed criterion, all applicable criteria assessed and scoring 2, and no required repairs or evidence gaps. A complete review with repairs is `repair_needed`; missing required evidence gives `insufficient_context`. An inapplicable criterion needs a reason and does not count as passed. Neither profile nor pair satisfaction establishes author acceptance.
-
-Use [evaluator-assignment.md](evaluator-assignment.md) for the concise worker assignment. It separates the current assessment task from the quoted original writing task and links both the review skeleton and field contract. Keep approval history and execution settings in management records. Use [evaluation-execution.md](evaluation-execution.md) for management-only launch/receipt evidence. The main agent prepares each configured context before dispatch and checks each return:
-
-```powershell
-python <Workflow>/tools/review.py <review.json> --candidate <candidate.json> --profile <profile.json> --context <context.json> --workspace <workspace> --evaluator <actual-worker-id>
-```
-
-The validation script requires a version 0.2 listed evaluator context, the current fixed candidate, the selected evaluation profile and shared scoring file pinned in guidance_refs, and registered, pinned UTF-8 source files. For version 0.3 reviews, it verifies permitted source IDs without comparing descriptive wording. It also checks identity, coverage and score/finding/disposition consistency. The script does not grade scientific correctness, relevance or clarity of reasons, prove actual source access, check the separate assignment's content, or establish author authority. The main agent compares assignment/context digests with dispatch records and performs the remaining receipt checks. The writer assignment generator does not generate evaluator assignments.

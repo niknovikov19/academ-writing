@@ -1,27 +1,8 @@
-# Evaluation execution
+# Evaluation execution notes
 
-Management only; do not supply this record to the evaluator.
+Main-agent record for exceptions. Routine dispatch, validation and outcome live in the [evaluation round records](README.md#evaluation-round-records).
 
-## Dispatch
-
-Record the exact launch, evaluation number, and actual evaluator identifier and settings. Link the task, fixed text binding, comparison binding when used, evaluator context, assignment, profile, and allowed-source manifest. Save their versions and canonical digests. Record the saved-task check, source identity checks, and unused review destination. Preserve the exact author request and consequential directions supplied.
-
-For new evaluations, record review format 0.3. Define the source-ID-to-file-and-reading-boundary mapping in the assignment/context; evaluators return IDs only. Keep this management record and `context.json` outside evaluator reading.
-
-Keep separate dispatch and receipt entries for each configured profile. Prepare all assignments before launch. Use parallel dispatch for multiple profiles and keep their assignments and results independent. The main agent updates the shared management records. The configured reviews together form one evaluation round.
-
-## Questions and interruptions
-
-Record consequential requests, replies and their basis. Preserve earlier contexts when the allowed set or premises change. Report scientific disagreements to the author and wait. Preserve partial or failed results; do not silently restart.
-
-## Receipt
-
-Preserve the actual completion message and review path. Record identity, coverage, score/finding and disposition checks against the dispatched profile and inputs. Missing evidence remains a gap. Record any request to the same evaluator for missing or inconsistent fields, without choosing its substantive judgment.
-
-Clarification or reconsideration requests identify the relevant passage, assigned rule or inconsistency. They must not demand a predetermined score/verdict, invent a criterion or editing restriction, or direct resolution of a scientific question that requires the author. Preserve original reviews and record any correction in a separate return file.
-
-Record the `review.py` receipt command and result for each return. Check the relevance of findings and the authority for repairs. Cross-reference duplicate problems after receiving all reviews and retain the original returns. Present consequential disagreements to the author.
-
-## Recorded result
-
-Link the immutable review, its digest, disposition, and unresolved issues. Record the version reviewed, author status, and revision counters. Save the task update and check its markers. Use the [main-agent decision after evaluation](../instructions/workflow/main-agent.md#decide-after-evaluation) to choose the next action. Keep each round tied to the version it reviewed. Author decides whether to accept a candidate.
+- Record the round, profile, failure or question, main agent's response, and any required decision.
+- Record actual model and effort if the launch runtime reports them. Record launch failures by profile.
+- Record new source and context bindings and the exact follow-up when reading scope changes. Preserve earlier contexts and reviews.
+- Ground requests for reconsideration in a specific passage, rule, or inconsistency. Evaluator supplies the judgment. Author resolves consequential scientific disagreements.

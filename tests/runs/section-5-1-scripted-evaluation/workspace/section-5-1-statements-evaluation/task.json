@@ -1,0 +1,131 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "section-5-1-statements-evaluation",
+  "manuscript_id": "wm-osc-paper",
+  "status": "review received",
+  "preceding_task_id": null,
+  "request": "Evaluate Section 5.1 of the Discussion statements.\n",
+  "operation": "evaluate",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "discussion-section-5-statements",
+    "view": "Continuous view",
+    "editable_spans": [],
+    "protected_spans": [
+      {
+        "start": "# Discussion Section 5: statement plan",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "discussion-section-5-statements"
+    ],
+    "decision_ids": [],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "assessment",
+    "path": "section-5-1-statements-evaluation/outputs/evaluators"
+  },
+  "context_ids": [
+    "evaluation-01-general-writing",
+    "evaluation-01-discussion-structure"
+  ],
+  "evaluation": {
+    "profile_refs": [
+      {
+        "profile_id": "general-writing",
+        "version": "0.7",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+        "content_sha256_lf": "770524780dc1a9ef14674fef97d1af2c95510d111cc8e3f9ba4317dae0804a6f"
+      },
+      {
+        "profile_id": "discussion-structure",
+        "version": "0.4",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+        "content_sha256_lf": "cca90029b5ffb6a0cd94d387f1346eebba9805885e8a9e6a9920db2e8e6235ef"
+      }
+    ],
+    "status": "repair_needed",
+    "reviews": [
+      {
+        "profile_id": "general-writing",
+        "review_id": "evaluation-01-general-writing",
+        "evaluator_id": "/root/scripted_section_5_1_main/general_writing",
+        "path": "section-5-1-statements-evaluation/outputs/evaluators/general-writing/section-5-statements-v00-statements-e01-review.json",
+        "markdown_path": "section-5-1-statements-evaluation/outputs/evaluators/general-writing/section-5-statements-v00-statements-e01-review.md",
+        "content_sha256_lf": "ff0f7e7488ffcc765b1d818a80e3de5ff660fc5ae1e3a256002b2473fe1702a2",
+        "disposition": "repair_needed",
+        "unresolved_issues": [],
+        "findings": [
+          {
+            "id": "F1",
+            "location": "5.1:P1, statements 1 and 4 (lines 19 and 22)",
+            "repair_size": "local",
+            "issue": "The coexistence qualifier reads most naturally as part of the AB clause, and the later amplitude statement does not explicitly bound the joint comparison."
+          },
+          {
+            "id": "F2",
+            "location": "5.1:P1, statements 1 and 2 (lines 19–20)",
+            "repair_size": "local",
+            "issue": "The wording assigns the reported alpha comparator to AB without identifying alpha as the specific condition, and omits the timing limit of the brief-stimulus evidence."
+          },
+          {
+            "id": "F3",
+            "location": "5.1:P2, statement 3 (line 29), in relation to statements 2 and 4–5",
+            "repair_size": "local",
+            "issue": "The de Vries comparison leaves the meaning of shielding and the basis of the analogy implicit."
+          }
+        ]
+      },
+      {
+        "profile_id": "discussion-structure",
+        "review_id": "evaluation-01-discussion-structure",
+        "evaluator_id": "/root/scripted_section_5_1_main/discussion_structure",
+        "path": "section-5-1-statements-evaluation/outputs/evaluators/discussion-structure/section-5-statements-v00-statements-e01-review.json",
+        "markdown_path": "section-5-1-statements-evaluation/outputs/evaluators/discussion-structure/section-5-statements-v00-statements-e01-review.md",
+        "content_sha256_lf": "95f845f20264fa93043f9cc3dc21dcce8ac7fe7c88162b91982bd0712d828534",
+        "disposition": "repair_needed",
+        "unresolved_issues": [],
+        "findings": [
+          {
+            "id": "F1",
+            "location": "5.1:P1, statements 4–5 (lines 22–23)",
+            "repair_size": "local",
+            "issue": "The amplitude sweep and the unforced comparison are left too close to distinguish which result supports the conclusion."
+          },
+          {
+            "id": "F2",
+            "location": "5.1:P1, statement 2 (line 20)",
+            "repair_size": "local",
+            "issue": "The brief-stimulus evidence is attributed to AB broadly and the relevant timing condition is implicit."
+          },
+          {
+            "id": "F3",
+            "location": "5.1:P2, statements 3–5 (lines 29–31)",
+            "repair_size": "local",
+            "issue": "The prior work's distinct relationships to the proposed model tradeoff remain implicit."
+          }
+        ]
+      }
+    ]
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "section-5-statements-v00",
+    "writer_id": null,
+    "review_round": 1,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [
+      "Clarify the domain of coexistence and the unforced baseline for the functional conclusion in 5.1:P1.",
+      "Specify the tested alpha and gamma conditions and stimulus timing for the brief-stimulus evidence in 5.1:P1.",
+      "Explain how the cited literature bears on the conditional competitive replacement hypothesis in 5.1:P2."
+    ],
+    "next_action": "Wait for an author request following delivery of both evaluations."
+  }
+}

@@ -19,13 +19,17 @@ def require(condition, message):
 
 
 def load(path):
+    return parse_json(Path(path).read_text(encoding="utf-8"))
+
+
+def parse_json(text):
     def unique(pairs):
         result = {}
         for key, value in pairs:
             require(key not in result, "Duplicate JSON key: " + key)
             result[key] = value
         return result
-    return json.loads(Path(path).read_text(encoding="utf-8"), object_pairs_hook=unique)
+    return json.loads(text, object_pairs_hook=unique)
 
 
 def text_digest(text):

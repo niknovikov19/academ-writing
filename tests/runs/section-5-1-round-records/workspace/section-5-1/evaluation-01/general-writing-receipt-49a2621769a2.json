@@ -1,0 +1,29 @@
+{
+  "profile_id": "general-writing",
+  "review_id": "evaluation-01-general-writing",
+  "evaluator_id": "/root/section_5_1_round_records_main/general_writing",
+  "path": "section-5-1/outputs/evaluators/general-writing/section-5-1-original-statements-e01-review.json",
+  "markdown_path": "section-5-1/outputs/evaluators/general-writing/section-5-1-original-statements-e01-review.md",
+  "content_sha256_lf": "9f8379e572e9767b96b09c14bc45193e108f08fe76eaf153496af18887add7df",
+  "disposition": "repair_needed",
+  "unresolved_issues": [],
+  "completion": "Saved the [general-writing review](D:/WORK/Salvador/repo/writing/tests/runs/section-5-1-round-records/workspace/section-5-1/outputs/evaluators/general-writing/section-5-1-original-statements-e01-review.json). The review identifies six local repairs involving comparison scope, the loading tests, and the links between the model and cited literature. Literature claims were assessed against the supplied notes and annotations.\n",
+  "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit",
+  "binding": {
+    "profile": "general-writing",
+    "context_id": "evaluation-01-general-writing",
+    "assignment": "section-5-1/contexts/evaluation-01-general-writing/assignment.md",
+    "assignment_sha256_lf": "ff49c6212be26616640bd0f4372b14c7a83a7ea6406deb88ffbd24fc8f8c0930",
+    "context": "section-5-1/contexts/evaluation-01-general-writing/context.json",
+    "context_sha256_lf": "072fea4cff7a21a1d34fae32565d7aa38f319a23c6e7729cea327a63d0bee957",
+    "review": "section-5-1/outputs/evaluators/general-writing/section-5-1-original-statements-e01-review.json",
+    "launch_message": "Act as evaluator. Read D:/WORK/Salvador/repo/writing/tests/runs/section-5-1-round-records/workspace/section-5-1/contexts/evaluation-01-general-writing/assignment.md and use D:/WORK/Salvador/repo/writing/tests/runs/section-5-1-round-records/workspace for file operations. Assess the assigned text under the selected profile. Read only the permitted sources and passages. Write the review to the assigned file. Request more context through main agent. Your evaluator ID follows separately."
+  },
+  "profile_ref": {
+    "profile_id": "general-writing",
+    "version": "0.7",
+    "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+    "content_sha256_lf": "770524780dc1a9ef14674fef97d1af2c95510d111cc8e3f9ba4317dae0804a6f"
+  },
+  "candidate": "section-5-1/candidate.json"
+}

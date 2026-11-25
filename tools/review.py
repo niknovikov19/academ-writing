@@ -1,17 +1,70 @@
-"""Read-only review receipt: identities, coverage and score consistency; never grade text."""
+"""Validate a review receipt and optionally render the evaluator's assessment."""
 import argparse
 import json
 from pathlib import Path
 
-from assignment import AssignmentError, fields, local, nonempty, require, text_digest
-from records import read_json
+from assignment import AssignmentError, fields, local, nonempty, parse_json, require, text_digest
+from records import read_json, save_once
 
 
-def check_review(review_path, candidate_path, profile_path, context_path, workspace, evaluator_id):
+def _render_review(review, profile, manuscript_path, spans):
+    titles = {criterion["id"]: criterion.get("title", criterion["id"]) for criterion in profile["criteria"]}
+    lines = [
+        "# " + profile.get("title", profile["id"]), "",
+        f"**Review** `{review['review_id']}`", "",
+        f"**Reviewed file** `{manuscript_path}`", "",
+        "**Reviewed passage**", "", "\n\n".join(spans), "",
+        f"**Outcome** {review['disposition'].replace('_', ' ').capitalize()}", "",
+        "## Criterion assessments", "",
+    ]
+    for score in review["scores"]:
+        cid = score["criterion_id"]
+        lines.extend([
+            f"### {titles[cid]} ({cid})", "", f"**Score** {score['value']} / 2", "", score["rationale"], "",
+        ])
+        if score["finding_ids"]:
+            lines.extend(["**Findings** " + ", ".join(score["finding_ids"]), ""])
+    for kind in ("inapplicable", "not_assessed"):
+        for assessment in review["coverage"][kind]:
+            cid = assessment["criterion_id"]
+            status = kind.replace("_", " ").capitalize()
+            lines.extend([f"### {titles[cid]} ({cid})", "", f"**{status}**", "", assessment["reason"], ""])
+    if review["findings"]:
+        lines.extend(["## Findings", ""])
+    for finding in review["findings"]:
+        lines.extend([
+            "### " + finding["id"], "", "**Location** " + finding["location"], "",
+            f"**Repair size** {finding['repair_size']} · **Origin** {finding['origin']}", "",
+            finding["issue"], "", finding["explanation"], "", "**Evidence**", "",
+        ])
+        for evidence in finding["evidence"]:
+            lines.extend([f"**{evidence['source_id']}** · {evidence['location']}", "", evidence["support"], ""])
+        if finding.get("author_question"):
+            lines.extend(["**Question for the author**", "", finding["author_question"], ""])
+    if review["unavailable_evidence"]:
+        lines.extend(["## Unavailable evidence", ""])
+    for gap in review["unavailable_evidence"]:
+        criteria = ", ".join(titles[cid] for cid in gap["criterion_ids"])
+        lines.extend(["### " + criteria, "", gap["needed"], "", gap["reason"], ""])
+    if review["completion_note"]:
+        lines.extend(["## Completion note", "", review["completion_note"], ""])
+    lines.extend(["## Sources consulted", ""])
+    lines.extend(f"- `{source['source_id']}`" for source in review["sources_used"])
+    return "\n".join(lines) + "\n"
+
+
+def render_chat(review, profile):
+    titles = {criterion["id"]: criterion.get("title", criterion["id"]) for criterion in profile["criteria"]}
+    return "\n\n".join(f"**{titles[score['criterion_id']]}**\n\n{score['rationale']}"
+                       for score in review["scores"] if score["value"] in (0, 1))
+
+
+def check_review(review_path, candidate_path, profile_path, context_path, workspace, evaluator_id, *, markdown=False, chat=False):
     root = Path(workspace).resolve()
     review_path = Path(review_path).resolve()
     require(root in review_path.parents, "Review must be inside the working workspace")
-    review = read_json(review_path)
+    review_text = review_path.read_text(encoding="utf-8")
+    review = parse_json(review_text)
     candidate, profile, context = map(read_json, (candidate_path, profile_path, context_path))
     version = review["record_version"]
     require(review["record_type"] == "review" and version in ("0.2", "0.3"),
@@ -105,7 +158,12 @@ def check_review(review_path, candidate_path, profile_path, context_path, worksp
         require(all(nonempty(item[key]) for key in ("location", "issue", "explanation")), "Finding needs location and explanation")
         require(item["repair_size"] in ("local", "substantial"), "Finding needs repair size")
         require(item["origin"] in ("introduced", "preexisting", "uncertain"), "Finding needs origin classification")
-        require(nonempty(item["repair"]) or nonempty(item["author_question"]), "Finding needs repair purpose or author question")
+        if version == "0.2":
+            require(nonempty(item["repair"]) or nonempty(item["author_question"]),
+                    "Finding needs repair purpose or author question")
+        else:
+            require(all(item[key] is None or nonempty(item[key]) for key in ("repair", "author_question")),
+                    "Optional finding repair and author question must be text or null")
         require(item["evidence"], "Finding needs support")
         for support in item["evidence"]:
             require(support["source_id"] in used_ids and nonempty(support["location"])
@@ -136,9 +194,21 @@ def check_review(review_path, candidate_path, profile_path, context_path, worksp
         require(assessed or not_assessed, "All-inapplicable review cannot establish a result")
         expected = "insufficient_context" if not_assessed else ("repair_needed" if findings else "satisfactory")
         require(disposition == expected, "Disposition contradicts coverage or findings")
-    return {"receipt_valid": True, "review_id": review["review_id"], "disposition": disposition,
-            "review_sha256_lf": text_digest(review_path.read_text(encoding="utf-8")),
-            "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"}
+    receipt = {"receipt_valid": True, "review_id": review["review_id"], "disposition": disposition,
+               "review_sha256_lf": text_digest(review_text),
+               "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"}
+    if chat:
+        receipt["chat_markdown"] = render_chat(review, profile)
+    if markdown:
+        path = review_path.with_suffix(".md")
+        spans = [entry["span"] for entry in context["reading"]["allowed_sources"]
+                 if entry["source_id"] == candidate["candidate_id"]]
+        try:
+            save_once(path, _render_review(review, profile, candidate["path"], spans).encode("utf-8"))
+            receipt["markdown_path"] = path.relative_to(root).as_posix()
+        except (AssignmentError, OSError, UnicodeError) as error:
+            receipt["markdown_error"] = str(error)
+    return receipt
 
 
 def main():
@@ -147,10 +217,15 @@ def main():
     for name in ("candidate", "profile", "context", "workspace"):
         parser.add_argument("--" + name, type=Path, required=True)
     parser.add_argument("--evaluator", required=True)
+    parser.add_argument("--markdown", action="store_true", help="Render the validated review beside its JSON file")
+    parser.add_argument("--chat", action="store_true", help="Include only titles and verbatim 0–1 rationales in chat_markdown")
     args = parser.parse_args()
     try:
-        result = check_review(args.review, args.candidate, args.profile, args.context, args.workspace, args.evaluator)
+        result = check_review(args.review, args.candidate, args.profile, args.context, args.workspace,
+                              args.evaluator, markdown=args.markdown, chat=args.chat)
         print(json.dumps(result, ensure_ascii=True, indent=2))
+        if "markdown_error" in result:
+            raise SystemExit(1)
     except (AssignmentError, OSError, ValueError, TypeError, KeyError) as error:
         print(json.dumps({"receipt_valid": False, "error": str(error)}))
         raise SystemExit(1)

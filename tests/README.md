@@ -6,11 +6,14 @@ From the repository root, using Python 3.8 or later and the standard library:
 python -m unittest discover -s tests -p 'test_*.py' -v
 ```
 
-The 42 tests cover:
+The automated tests cover the following behavior.
 
 - Assignment generation, source paths, pre-dispatch checks and returned-file handling, including a revision target in Work without overwriting it.
+- Evaluator assignment preparation for selected headings, numbered lines and whole files, including shared sources and profile-specific permissions.
+- Scripted evaluator dispatch, receipt and round closure, including an invalid return, a correction, a partial round, and verbatim chat output.
 - Explicit UTF-8 task-record updates, saved editing markers, and evaluation views that insert one paragraph while preserving surrounding bytes.
 - Review identity, criterion coverage, source IDs, missing evidence and score/finding consistency. A shared absolute target path is accepted with the same identity checks; review outputs must remain inside the working workspace.
+- Markdown rendering from validated reviews, including a chat excerpt with verbatim rationales for scores of 0 or 1, preservation of UTF-8, and handling of an existing report.
 
 New review format 0.3 reports consulted source IDs without repeating permission descriptions. Reading boundaries remain in the main agent's assignment/context. Tests use temporary files under the ignored `tests/.workspaces/` directory and clean up their temporary files.
 

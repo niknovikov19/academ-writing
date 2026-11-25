@@ -38,7 +38,7 @@ Put each assignment and `context.json` in its own folder under `contexts/`. Keep
 
 ## Save and check state
 
-Use [templates/README.md](../../../templates/README.md#task) for task fields. Main agent uses `read_json` and `write_json` from [tools/records.py](../../../tools/records.py). Use explicit UTF-8 for all management JSON and manuscript Markdown. Bind shared files by SHA-256 of UTF-8 text with line endings normalized to LF. Preserve other characters, including final newlines.
+Read the [Task](../../../templates/README.md#task) and [Candidate](../../../templates/README.md#candidate) sections for task setup. Read other sections when the operation needs them. Use the file commands in each operation procedure. For management records that need manual saving, use `read_json` and `write_json` from [tools/records.py](../../../tools/records.py). Use explicit UTF-8 for all management JSON and manuscript Markdown. Bind shared files by SHA-256 of UTF-8 text with line endings normalized to LF. Preserve other characters, including final newlines.
 
 After an original input binding exists, run the task check after every saved task update, before dispatch, and before accepting a return. Run from the working workspace.
 
