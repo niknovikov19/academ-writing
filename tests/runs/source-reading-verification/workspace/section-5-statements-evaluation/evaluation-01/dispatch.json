@@ -1,0 +1,19 @@
+{
+  "round": 1,
+  "prepared": "section-5-statements-evaluation/evaluation-01-prepared.json",
+  "prepared_sha256_lf": "06cc6e07bf0b4fcfd52373afbc3693fad74959d908b7d1bb9b4b63b06807a7dd",
+  "requested_settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "medium"
+  },
+  "evaluators": {
+    "general-writing": {
+      "id": "/root/source_reading_verification_main/general_writing",
+      "identity_message": "evaluator_id: /root/source_reading_verification_main/general_writing"
+    },
+    "discussion-structure": {
+      "id": "/root/source_reading_verification_main/discussion_structure",
+      "identity_message": "evaluator_id: /root/source_reading_verification_main/discussion_structure"
+    }
+  }
+}

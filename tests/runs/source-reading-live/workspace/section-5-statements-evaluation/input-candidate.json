@@ -1,0 +1,16 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "section-5-statements-snapshot",
+  "task_id": "section-5-statements-evaluation",
+  "origin": "input_snapshot",
+  "parent_candidate_id": null,
+  "source_id": "plan-4-4-section-5-statements",
+  "path": "section-5-statements-evaluation/input-snapshot.md",
+  "content_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+  "level": "statements",
+  "view": "Continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [],
+  "unresolved_issues": []
+}

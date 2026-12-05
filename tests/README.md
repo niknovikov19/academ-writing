@@ -15,7 +15,7 @@ The automated tests cover the following behavior.
 - Review identity, criterion coverage, source IDs, missing evidence and score/finding consistency. A shared absolute target path is accepted with the same identity checks; review outputs must remain inside the working workspace.
 - Markdown rendering from validated reviews, including a chat excerpt with verbatim rationales for scores of 0 or 1, preservation of UTF-8, and handling of an existing report.
 
-New review format 0.3 reports consulted source IDs without repeating permission descriptions. Reading boundaries remain in the main agent's assignment/context. Tests use temporary files under the ignored `tests/.workspaces/` directory and clean up their temporary files.
+Review format 0.4 keeps numeric scores and saves rationales for scores of 0 and 1. The source reader tests cover permissions, source integrity and bounded UTF-8 output. Tests use temporary files under the ignored `tests/.workspaces/` directory and clean up their temporary files.
 
 These tests do not launch agents or establish writing quality, scientific correctness, actual source access or defect-detection sensitivity. Upcoming live evaluations are listed in the [evaluation criteria inventory](../plans/evaluation-criteria-inventory.md#focused-test).
 

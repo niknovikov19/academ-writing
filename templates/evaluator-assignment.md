@@ -26,9 +26,15 @@ $assessment
 
 Review file: Work: $review
 
-Use review format 0.3 and report only source IDs in `sources_used`. Tell main agent where you saved the review and give any consequential limitations.
+Use review format $review_version. Save the JSON with the UTF-8 file editor. Give main agent the path, disposition, and any blocker that requires action.
 
 ## Instructions and permitted sources
+
+Read one source per tool call. Replace `<source-id>` with its ID from the lists below. Use the continuation command only when you need more of that source.
+
+```powershell
+$reader
+```
 
 ### Shared instructions
 

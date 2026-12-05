@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 from assignment import AssignmentError, text_digest
 from prepare_evaluation import prepare_evaluation
+from read_evaluation_source import read_chunk
 from records import read_json, write_json
 from review import check_review
 
@@ -79,7 +80,7 @@ class EvaluationPreparationTests(unittest.TestCase):
         for criterion in profile["criteria"]:
             review["coverage"]["assessed"].append(criterion["id"])
             review["scores"].append({"criterion_id": criterion["id"], "value": 2,
-                                     "rationale": "Satisfactory in this synthetic review.", "finding_ids": []})
+                                     "rationale": None, "finding_ids": []})
         return review
 
     def test_cli_prepares_two_profiles_and_review_validator_accepts_generated_context(self):
@@ -109,6 +110,7 @@ class EvaluationPreparationTests(unittest.TestCase):
             self.assertIn("> Keep the comparison’s scope.", brief)
             self.assertEqual(brief.count("Materials: results.md"), 1)
             self.assertIn("Read only these lines (inclusive): 1, 3.", brief)
+            self.assertIn("read_evaluation_source.py", brief)
             self.assertEqual("Purpose notes" in brief, summary["profile"] == "discussion-structure")
             self.assertIn("Include “## Review” and continue to the end of the file.", brief)
             self.assertEqual(summary["assignment_sha256_lf"], text_digest(brief))
@@ -119,6 +121,29 @@ class EvaluationPreparationTests(unittest.TestCase):
             receipt = check_review(path, self.workspace / self.input["candidate"], profile_ref["path"],
                                    self.workspace / summary["context"], self.workspace, "test-evaluator")
             self.assertTrue(receipt["receipt_valid"])
+
+    def test_source_reader_checks_permissions_and_continues_a_long_line(self):
+        long_line = "α" * 9000
+        self.source.write_text(f"First line — α\nExcluded.\n{long_line}\n", encoding="utf-8")
+        prepared = self.prepare()
+        assignment = self.workspace / prepared["assignments"][0]["assignment"]
+        command = [sys.executable, "-B", str(ROOT / "tools/read_evaluation_source.py"), str(assignment), "results"]
+        result = subprocess.run(command, cwd=self.workspace, capture_output=True, check=True)
+        self.assertIn("1: First line — α\n", result.stdout.decode("utf-8"))
+        self.assertIn("Continue: python", result.stdout.decode("utf-8"))
+        first, offset = read_chunk(assignment, self.workspace, "results")
+        self.assertEqual(first, "1: First line — α\n")
+        second, offset = read_chunk(assignment, self.workspace, "results", offset)
+        self.assertEqual(len(second), 8000)
+        third, offset = read_chunk(assignment, self.workspace, "results", offset)
+        self.assertTrue(third.startswith("3: "))
+        self.assertIsNone(offset)
+        self.assertEqual(second[3:] + third[3:], long_line + "\n")
+        with self.assertRaisesRegex(AssignmentError, "not uniquely permitted"):
+            read_chunk(assignment, self.workspace, "annotations")
+        self.source.write_bytes(b"Changed since preparation.\n")
+        with self.assertRaisesRegex(AssignmentError, "Assigned source changed"):
+            read_chunk(assignment, self.workspace, "results")
 
     def test_round_records_returns_and_builds_verbatim_author_report(self):
         prepared = self.prepare()
@@ -162,6 +187,10 @@ class EvaluationPreparationTests(unittest.TestCase):
         self.assertTrue(list((self.work / "evaluation-01").glob("failed-general-writing-*.json")))
         self.assertEqual(read_json(task_path)["evaluation"]["reviews"], [])
         corrected = review_path.with_name("corrected.json")
+        review["record_version"] = "0.3"
+        write_json(corrected, review)
+        run(*receive_args, "--review", corrected.relative_to(self.workspace).as_posix(), ok=False)
+        review["record_version"] = "0.4"
         write_json(corrected, review)
         receive_args += ("--review", corrected.relative_to(self.workspace).as_posix())
         receipt = run(*receive_args)
@@ -197,10 +226,12 @@ class EvaluationPreparationTests(unittest.TestCase):
         self.assertEqual(task["progress"]["review_round"], 1)
         self.assertEqual(task["status"], "waiting for context")
         report = (self.workspace / final["report"]).read_text(encoding="utf-8")
-        self.assertIn(rationale, report)
-        self.assertIn(needed + "\n\n" + reason, report)
+        self.assertIn("[Reviewed text]", report)
+        self.assertIn("(0/2)**\n\n" + rationale, report)
+        self.assertNotIn(needed, report)
+        self.assertNotIn(reason, report)
         self.assertNotIn("Detailed finding", report)
-        self.assertNotIn("Satisfactory in this synthetic review.", report)
+        self.assertNotIn("2/2", report)
 
     def test_single_view_uses_prose_lines_or_whole_bullets(self):
         self.input["profiles"] = self.input["profiles"][:1]

@@ -1,0 +1,101 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "section-5-statements-evaluation",
+  "manuscript_id": "wm-osc-paper",
+  "status": "waiting for context",
+  "preceding_task_id": null,
+  "request": "evaluate plan_4_4_section_5_statements.md",
+  "operation": "evaluate",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "section-5-statement-plan",
+    "view": "Continuous view",
+    "editable_spans": [],
+    "protected_spans": [
+      {
+        "start": "# Discussion Section 5: statement plan",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "section-5-statement-plan"
+    ],
+    "decision_ids": [],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "assessment",
+    "path": "section-5-statements-evaluation/evaluation-01/author-evaluation.md"
+  },
+  "context_ids": [
+    "evaluation-01-general-writing",
+    "evaluation-01-discussion-structure"
+  ],
+  "evaluation": {
+    "profile_refs": [
+      {
+        "profile_id": "general-writing",
+        "version": "0.7",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+        "content_sha256_lf": "770524780dc1a9ef14674fef97d1af2c95510d111cc8e3f9ba4317dae0804a6f"
+      },
+      {
+        "profile_id": "discussion-structure",
+        "version": "0.4",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+        "content_sha256_lf": "cca90029b5ffb6a0cd94d387f1346eebba9805885e8a9e6a9920db2e8e6235ef"
+      }
+    ],
+    "status": "incomplete",
+    "round": 1,
+    "reviews": [
+      {
+        "profile_id": "discussion-structure",
+        "review_id": "evaluation-01-discussion-structure",
+        "evaluator_id": "/root/source_reading_verification_main/discussion_structure",
+        "path": "section-5-statements-evaluation/outputs/evaluators/discussion-structure/section-5-statements-evaluation-shared-statements-e01-review.json",
+        "markdown_path": "section-5-statements-evaluation/outputs/evaluators/discussion-structure/section-5-statements-evaluation-shared-statements-e01-review.md",
+        "content_sha256_lf": "673411de618ae13651e400b29d26be230f44a38fe01270c07660220c8bfe8b90",
+        "disposition": "repair_needed",
+        "unresolved_issues": [],
+        "receipt": "section-5-statements-evaluation/evaluation-01/discussion-structure-receipt-8df3056ccef9.json"
+      },
+      {
+        "profile_id": "general-writing",
+        "review_id": "evaluation-01-general-writing",
+        "evaluator_id": "/root/source_reading_verification_main/general_writing",
+        "path": "section-5-statements-evaluation/outputs/evaluators/general-writing/section-5-statements-evaluation-shared-statements-e01-review.json",
+        "markdown_path": "section-5-statements-evaluation/outputs/evaluators/general-writing/section-5-statements-evaluation-shared-statements-e01-review.md",
+        "content_sha256_lf": "2cc1b0ed4dbaf11d6c82b3dbac6de9bb1f85f28e31ea3c3bf12a2a48b5eec762",
+        "disposition": "insufficient_context",
+        "unresolved_issues": [
+          {
+            "criterion_ids": [
+              "G1c"
+            ],
+            "needed": "An attributed source excerpt or supplied note confirming the number of behavioral experiments in Zhang and Lewis-Peacock (2023), cited in 5.1:P2 statement 5 (line 31).",
+            "reason": "The supplied annotations and notes support the recall precision and equal visual-distractor bias comparison but give no experiment count. No supplemental local source was available, and the count was not independently verified within this round."
+          }
+        ],
+        "receipt": "section-5-statements-evaluation/evaluation-01/general-writing-receipt-e49f8f07c9ce.json"
+      }
+    ],
+    "pending_profiles": [],
+    "blocker": null,
+    "author_report": "section-5-statements-evaluation/evaluation-01/author-evaluation.md"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "section-5-statements-evaluation-shared",
+    "writer_id": null,
+    "review_round": 1,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "Resolve the recorded blocker before continuing."
+  }
+}

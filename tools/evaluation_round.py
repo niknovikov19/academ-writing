@@ -88,7 +88,7 @@ def receive(args, workspace, prepared, folder, task):
     try:
         contents = read_json(review_path)
         result = check_review(review_path, local(workspace, prepared["candidate"]), profile, context, workspace,
-                              evaluator_id, markdown=True)
+                              evaluator_id, markdown=True, expected_version=prepared.get("review_version"))
         require("markdown_error" not in result, "Validated review could not be rendered: " + result.get("markdown_error", ""))
         if any(entry["source_id"] == "current-section" for entry in review_context["entries"]):
             require("current-section" in {entry["source_id"] for entry in contents["sources_used"]},
@@ -118,33 +118,35 @@ def receive(args, workspace, prepared, folder, task):
     return {"profile": args.profile, "disposition": entry["disposition"], "receipt": entry["receipt"]}
 
 
-def artifact_link(workspace, path, label):
-    resolved = local(workspace, path)
+def artifact_link(workspace, path, label, line=None):
+    resolved = Path(path)
+    resolved = resolved.resolve() if resolved.is_absolute() else local(workspace, path)
     display_path = ("/" if resolved.drive else "") + resolved.as_posix()
+    if line is not None:
+        display_path += f":{line}"
     return f"[{label}](<{display_path}>)"
 
 
 def author_report(workspace, prepared, reviews):
-    sections = []
+    candidate = read_json(local(workspace, prepared["candidate"]))
+    sections = [artifact_link(workspace, candidate["path"], "Reviewed text", prepared.get("target_line"))]
+    assignments = {entry["profile"]: entry["assignment"] for entry in prepared["assignments"]}
     for ref in prepared["profile_refs"]:
-        entry = reviews.get(ref["profile_id"])
+        pid = ref["profile_id"]
+        entry = reviews.get(pid)
+        profile = read_json(checked_file(workspace, ref["path"], ref["content_sha256_lf"]))
+        title = profile["title"]
         if entry is None:
+            sections.append(artifact_link(workspace, assignments[pid], f"{title} assignment"))
             continue
         receipt = read_json(local(workspace, entry["receipt"]))
         review = read_json(checked_file(workspace, entry["path"], entry["content_sha256_lf"]))
-        profile = read_json(checked_file(workspace, ref["path"], ref["content_sha256_lf"]))
-        sections += ["### " + profile["title"],
-                     artifact_link(workspace, entry["markdown_path"], "Full review") + " · " +
-                     artifact_link(workspace, receipt["binding"]["assignment"], "Assignment")]
+        sections.append(artifact_link(workspace, entry["markdown_path"], f"{title} review") + " · " +
+                        artifact_link(workspace, receipt["binding"]["assignment"], "Assignment"))
         rationales = render_chat(review, profile)
         if rationales:
             sections.append(rationales)
-        for gap in review["unavailable_evidence"]:
-            criteria = ", ".join(gap["criterion_ids"])
-            sections += [f"**Unavailable evidence ({criteria})**", gap["needed"], gap["reason"]]
-        if review["disposition"] == "unable_to_complete":
-            sections.append(review["completion_note"])
-    return "\n\n".join(sections) + "\n" if sections else ""
+    return "\n\n".join(sections) + "\n"
 
 
 def finish(args, workspace, prepared, folder, task):

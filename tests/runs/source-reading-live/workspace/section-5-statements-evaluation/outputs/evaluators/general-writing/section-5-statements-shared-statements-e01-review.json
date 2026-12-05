@@ -1,0 +1,293 @@
+{
+  "record_version": "0.4",
+  "record_type": "review",
+  "review_id": "evaluation-01-general-writing",
+  "task_id": "section-5-statements-evaluation",
+  "candidate_id": "section-5-statements-shared",
+  "candidate_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+  "context_id": "evaluation-01-general-writing",
+  "profile": {
+    "id": "general-writing",
+    "version": "0.7"
+  },
+  "evaluator_id": "/root/source_reading_live_main/general_writing",
+  "coverage": {
+    "assessed": [
+      "G1a",
+      "G2a",
+      "G2b",
+      "G2c",
+      "G3a",
+      "G3b",
+      "G4"
+    ],
+    "inapplicable": [
+      {
+        "criterion_id": "G1b",
+        "reason": "The assignment specifies no preservation comparison."
+      }
+    ],
+    "not_assessed": [
+      {
+        "criterion_id": "G1c",
+        "reason": "The permitted local evidence leaves the behavioral experiment count unconfirmed."
+      }
+    ]
+  },
+  "scores": [
+    {
+      "criterion_id": "G1a",
+      "value": 1,
+      "rationale": "The comparison axes, the distinction between a tonic-offset estimate and pulse loading, and the outcome measured in the behavioral comparison require local clarification.",
+      "finding_ids": [
+        "G-F01",
+        "G-F02",
+        "G-F03"
+      ]
+    },
+    {
+      "criterion_id": "G2a",
+      "value": 2,
+      "rationale": null,
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2b",
+      "value": 2,
+      "rationale": null,
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2c",
+      "value": 2,
+      "rationale": null,
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3a",
+      "value": 1,
+      "rationale": "The scope paragraph refers to an unnamed combination of effects before its components can be identified.",
+      "finding_ids": [
+        "G-F04"
+      ]
+    },
+    {
+      "criterion_id": "G3b",
+      "value": 1,
+      "rationale": "The amplitude sweep needs to be distinguished from the band comparison, and the behavioral qualification needs to follow the actual endpoint measured.",
+      "finding_ids": [
+        "G-F01",
+        "G-F03"
+      ]
+    },
+    {
+      "criterion_id": "G4",
+      "value": 1,
+      "rationale": "The loading threshold terminology needs to distinguish the estimate from finite-stimulus behavior, and the unnamed response pattern obscures the scope of the parameter qualifier.",
+      "finding_ids": [
+        "G-F02",
+        "G-F04"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "G-F01",
+      "criterion_ids": [
+        "G1a",
+        "G1c",
+        "G3b"
+      ],
+      "location": "Section 5 heading and 5.1:P1, statements 1 and 4 (lines 13, 19 and 22)",
+      "issue": "The heading and amplitude qualification leave the domain of the inverse relationship unclear.",
+      "explanation": "The first statement gives the directions relative to the unforced baseline during coexistence. The fourth statement discusses the association across all amplitudes, but a gamma sweep reaches the loss of the background regime, beyond which fidelity has no defined value. Even before this boundary, post-peak gamma fidelity and the critical offset both decrease with increasing amplitude. The band comparison and the relationship along the gamma sweep have different meanings.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "section-5-statements-shared",
+          "location": "Section 5 heading and 5.1:P1, statements 1 and 4",
+          "support": "The heading states an inverse relationship and the two statements supply different comparison axes."
+        },
+        {
+          "source_id": "results-fidelity-threshold",
+          "location": "Results §2.7, Fig. 9B/E discussion, lines 237–243 and 253",
+          "support": "The critical offset declines along the gamma sweep, the separation peaks at an intermediate amplitude, and the separation is absent when the background regime is lost."
+        },
+        {
+          "source_id": "section-4-fidelity",
+          "location": "Section 4:P2, statements 3–5",
+          "support": "The preceding section identifies the amplitude limits and says the separation is defined when both regimes remain."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "G-F02",
+      "criterion_ids": [
+        "G1a",
+        "G1c",
+        "G4"
+      ],
+      "location": "5.1:P1, statements 1–3 (lines 19–21)",
+      "issue": "The Fig. 9 measurement and the finite-stimulus loading result share the label ‘loading threshold’ before their evidentiary roles are clear.",
+      "explanation": "Fig. 9 compares a critical offset in the settled system. The pulse simulations support the predicted direction of the effects for tested weak and strong stimuli delivered during oscillatory input. Calling the Fig. 9 result the loading threshold and then referring to additional input needed for activation can suggest that a minimum brief-pulse amplitude was measured. The intervening statement identifies the proxy but leaves the scope of the brief-stimulus evidence implicit.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "section-5-statements-shared",
+          "location": "5.1:P1, statements 1–3",
+          "support": "The first statement cites Fig. 9 for a loading threshold, while the second names the estimate and separate simulations."
+        },
+        {
+          "source_id": "results-loading",
+          "location": "Results §2.6, lines 199–207 and 233",
+          "support": "The critical tonic offset is an estimate derived from a settled response. The Fig. 8 pulse tests show direction-specific effects during stimulus presentation."
+        },
+        {
+          "source_id": "terminology",
+          "location": "Loading threshold, lines 75–87",
+          "support": "The operational loading threshold is defined with respect to a specified stimulus protocol."
+        },
+        {
+          "source_id": "section-3-loading",
+          "location": "3.1:P1, statements 2–5",
+          "support": "The preceding discussion connects the bifurcation, tonic-offset proxy and brief-stimulus simulations as distinct pieces of evidence."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "G-F03",
+      "criterion_ids": [
+        "G1a",
+        "G1c",
+        "G3b"
+      ],
+      "location": "5.1:P2, statements 3–5 (lines 29–31)",
+      "issue": "The opening claim of statement 5 broadens the behavioral qualification beyond the outcome measured.",
+      "explanation": "In a paragraph about protection against replacement, ‘distractor susceptibility’ can encompass displacement or other interference. The cited comparison measured the degree of recall bias toward visual distractors and found the same bias for prioritized and unprioritized items despite greater precision for prioritized items. The broad sentence obscures which proposed cost the behavioral evidence qualifies.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "section-5-statements-shared",
+          "location": "5.1:P2, statements 3–5",
+          "support": "The passage moves from protection and sensory interference to a categorical statement about susceptibility followed by a specific measured bias."
+        },
+        {
+          "source_id": "prior-work-notes",
+          "location": "Lines 82, 84, 86 and 123",
+          "support": "The three references supply a framework, a proposal and a behavioral qualification, respectively. The behavioral comparison concerns measured bias and does not cover every form of interference or competitive replacement."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "G-F04",
+      "criterion_ids": [
+        "G3a",
+        "G4"
+      ],
+      "location": "5.2:P1, statement 2 (line 39)",
+      "issue": "‘The combined WM response pattern’ has no explicit referent when it appears.",
+      "explanation": "The preceding discussion emphasizes the fidelity and loading pair. The scope statement appears to refer to the larger set of loading, retention, erasure, activation and firing-rate effects enumerated in 5.2:P2. The reader cannot tell which collection of effects the chosen parameters qualify until reading the subsequent paragraph.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "section-5-statements-shared",
+          "location": "5.1:P1 and 5.2:P1–P2",
+          "support": "The broader set of effects is named only in 5.2:P2, statement 3."
+        },
+        {
+          "source_id": "results-wm-circuit",
+          "location": "Results §§2.3–2.5, lines 113–123, 175–179, 186, 212 and 217",
+          "support": "The chosen baseline WM model and its lower-tonic-input variant support different retention and switching effects."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    }
+  ],
+  "disposition": "insufficient_context",
+  "sources_used": [
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "general-writing"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "writing-priorities"
+    },
+    {
+      "source_id": "writing-meaning"
+    },
+    {
+      "source_id": "writing-flow"
+    },
+    {
+      "source_id": "writing-expression"
+    },
+    {
+      "source_id": "section-5-statements-shared"
+    },
+    {
+      "source_id": "prior-work-notes"
+    },
+    {
+      "source_id": "section-3-loading"
+    },
+    {
+      "source_id": "section-4-fidelity"
+    },
+    {
+      "source_id": "terminology"
+    },
+    {
+      "source_id": "results-fidelity-threshold"
+    },
+    {
+      "source_id": "results-loading"
+    },
+    {
+      "source_id": "results-wm-circuit"
+    },
+    {
+      "source_id": "results-harmonic-balance"
+    }
+  ],
+  "unavailable_evidence": [
+    {
+      "criterion_ids": [
+        "G1c"
+      ],
+      "needed": "A permitted local manuscript source that reports the number of behavioral experiments summarized in 5.1:P2, statement 5.",
+      "reason": "The available notes support the precision and distractor-bias comparison but supply no experiment count. Independent citation verification is outside the assignment."
+    }
+  ],
+  "completion_note": null
+}

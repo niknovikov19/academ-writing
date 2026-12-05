@@ -1,0 +1,37 @@
+{
+  "profile_id": "general-writing",
+  "review_id": "evaluation-01-general-writing",
+  "evaluator_id": "/root/source_reading_verification_main/general_writing",
+  "path": "section-5-statements-evaluation/outputs/evaluators/general-writing/section-5-statements-evaluation-shared-statements-e01-review.json",
+  "markdown_path": "section-5-statements-evaluation/outputs/evaluators/general-writing/section-5-statements-evaluation-shared-statements-e01-review.md",
+  "content_sha256_lf": "2cc1b0ed4dbaf11d6c82b3dbac6de9bb1f85f28e31ea3c3bf12a2a48b5eec762",
+  "disposition": "insufficient_context",
+  "unresolved_issues": [
+    {
+      "criterion_ids": [
+        "G1c"
+      ],
+      "needed": "An attributed source excerpt or supplied note confirming the number of behavioral experiments in Zhang and Lewis-Peacock (2023), cited in 5.1:P2 statement 5 (line 31).",
+      "reason": "The supplied annotations and notes support the recall precision and equal visual-distractor bias comparison but give no experiment count. No supplemental local source was available, and the count was not independently verified within this round."
+    }
+  ],
+  "completion": "General-writing review saved and verified as UTF-8 JSON at D:/WORK/Salvador/repo/writing/tests/runs/source-reading-verification/workspace/section-5-statements-evaluation/outputs/evaluators/general-writing/section-5-statements-evaluation-shared-statements-e01-review.json. Disposition insufficient_context. G1c is unassessed because the exact five-experiment count was outside the supplied support and not independently verified; five supported local findings stand. No other blocker requires action.",
+  "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit",
+  "binding": {
+    "profile": "general-writing",
+    "context_id": "evaluation-01-general-writing",
+    "assignment": "section-5-statements-evaluation/contexts/evaluation-01-general-writing/assignment.md",
+    "assignment_sha256_lf": "2bf733cb650ada7abff0c66b10ee4698c9eb2a234fc088faff946fddbd9b22cb",
+    "context": "section-5-statements-evaluation/contexts/evaluation-01-general-writing/context.json",
+    "context_sha256_lf": "015c3b879438c9a4f42838e31bc9586460e76e8cb3cc3f1938a7af1eb742a3a7",
+    "review": "section-5-statements-evaluation/outputs/evaluators/general-writing/section-5-statements-evaluation-shared-statements-e01-review.json",
+    "launch_message": "Act as evaluator. Read D:/WORK/Salvador/repo/writing/tests/runs/source-reading-verification/workspace/section-5-statements-evaluation/contexts/evaluation-01-general-writing/assignment.md and use D:/WORK/Salvador/repo/writing/tests/runs/source-reading-verification/workspace for file operations. Assess the assigned text under the selected profile. Read only the permitted sources and passages. Write the review to the assigned file. Request more context through main agent. Your evaluator ID follows separately."
+  },
+  "profile_ref": {
+    "profile_id": "general-writing",
+    "version": "0.7",
+    "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+    "content_sha256_lf": "770524780dc1a9ef14674fef97d1af2c95510d111cc8e3f9ba4317dae0804a6f"
+  },
+  "candidate": "section-5-statements-evaluation/candidate.json"
+}

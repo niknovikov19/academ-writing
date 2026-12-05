@@ -19,7 +19,7 @@ The main agent writes one [round input](../templates/README.md#evaluation-round-
 | Shared instructions | Workflow-relative paths for evaluator instructions, reading boundaries, writing rules, scoring rules, review skeleton and Review field contract. |
 | Return | Exact JSON review destination and identifiers required in the review. |
 
-Each readable file or section has a source ID, named-root path and permitted reading boundary in the assignment. The script binds those definitions and hashes in `context.json` for validation. Evaluator reads the assignment and listed sources and decides what the supplied material supports. Main agent uses `context.json` for dispatch and receipt checks.
+Each readable passage has a source ID, named-root path and permitted reading boundary in the assignment. The script binds those definitions, resolved line ranges and hashes in `context.json`. Evaluator uses the printed command with one source ID at a time and requests supporting passages as needed. The command reads the management record internally. Main agent uses `context.json` for dispatch and receipt checks.
 
 ## Launch and reading
 
@@ -38,9 +38,9 @@ Information passes through the launch message, the Markdown assignment and linke
 
 The evaluator applies the profile to the assigned unit and development level. In a Discussion review it infers an unstated purpose from the supplied context and asks main when uncertainty would change the judgment. The evaluator marks a criterion inapplicable if none of its questions applies. If required context remains unavailable, it marks the affected criterion unassessed.
 
-Criterion scores describe repairs still needed in the current text. Main names each comparison source and its purpose. The evaluator records supported improvements or regressions separately in `completion_note`; an actionable regression also receives a repair finding. Unchanged text can be satisfactory, and improved text can still need repair. Neither the score scale nor review format changes for these comparison observations.
+Criterion scores describe repairs still needed in the current text. Main names each comparison source and its purpose. The evaluator records a substantive comparison observation in `completion_note` and adds any actionable regression as a finding. A score of 2 has a null rationale. Keep assessment prose for scores of 0 and 1.
 
-The evaluator writes a JSON review containing criterion coverage, scores with reasons, located findings with explanations and evidence, missing evidence, disposition and consulted source IDs. The review can include a clarification question to the author. Review format 0.3 reports IDs without repeating permission descriptions:
+The evaluator uses the UTF-8 file editor to save a JSON review with coverage, scores, actionable findings, and any missing evidence. Review format 0.4 retains the consulted source IDs:
 
 ```json
 {"sources_used": [{"source_id": "review-contract"}]}
@@ -50,7 +50,7 @@ The target may be a file inside the working directory or an explicitly bound abs
 
 Main records actual evaluator IDs with `evaluation_round.py dispatch`. The round tool uses the prepared record, dispatch and actual completion message to find the review and validate the bindings. The underlying validator checks structure, identifiers, target identity, permitted source IDs, coverage and score/finding consistency.
 
-`receive` saves the validated receipt and full Markdown review. `finish` updates the task and writes one `author-evaluation.md`. Main copies the evaluator sections into chat exactly. The file groups criterion titles, verbatim 0/1 rationales and verbatim evidence gaps by profile, with links to full reviews and assignments.
+`receive` saves the validated receipt and full Markdown review. `finish` updates the task and writes `author-evaluation.md`. Main copies the whole file into chat. It contains links to the reviewed text, full reviews and assignments, plus criterion titles, scores, and verbatim 0/1 rationales. Detailed findings, gaps, and completion notes stay in the full reviews.
 
 Main handles missing information and validation failures. It may request clarification or evidence-based reconsideration. Corrected returns use new files and preserve the originals. The round tool updates evaluation status and counts valid review rounds. Main decides what to do with the result.
 

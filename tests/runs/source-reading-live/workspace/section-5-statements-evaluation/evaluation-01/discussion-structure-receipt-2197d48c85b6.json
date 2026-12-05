@@ -1,0 +1,29 @@
+{
+  "profile_id": "discussion-structure",
+  "review_id": "evaluation-01-discussion-structure",
+  "evaluator_id": "/root/source_reading_live_main/discussion_structure",
+  "path": "section-5-statements-evaluation/outputs/evaluators/discussion-structure/section-5-statements-shared-statements-e01-review.json",
+  "markdown_path": "section-5-statements-evaluation/outputs/evaluators/discussion-structure/section-5-statements-shared-statements-e01-review.md",
+  "content_sha256_lf": "02d96436447e438fff90be5ecdd903557401f55ce23e881c378557b851d86f41",
+  "disposition": "repair_needed",
+  "unresolved_issues": [],
+  "completion": "Completed assigned UTF-8 review at D:/WORK/Salvador/repo/writing/tests/runs/source-reading-live/workspace/section-5-statements-evaluation/outputs/evaluators/discussion-structure/section-5-statements-shared-statements-e01-review.json. Disposition repair_needed; no blockers. Three local findings: unqualified Section 5 heading, missing explicit bridge from competitive replacement to the de Vries/van Ede comparisons, and general distractor susceptibility overstated relative to the measured visual-distractor bias. D1–D5 score 1, D6 scores 2. JSON parse verified.",
+  "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit",
+  "binding": {
+    "profile": "discussion-structure",
+    "context_id": "evaluation-01-discussion-structure",
+    "assignment": "section-5-statements-evaluation/contexts/evaluation-01-discussion-structure/assignment.md",
+    "assignment_sha256_lf": "ade44206196b54cddd4527265202cb840a2bdbb645fa574c42926c2820e75c9a",
+    "context": "section-5-statements-evaluation/contexts/evaluation-01-discussion-structure/context.json",
+    "context_sha256_lf": "0f762cd809d21d3fdd967ec05cf88c4235b259e5cfccae76bf5c1aba165d7b4d",
+    "review": "section-5-statements-evaluation/outputs/evaluators/discussion-structure/section-5-statements-shared-statements-e01-review.json",
+    "launch_message": "Act as evaluator. Read D:/WORK/Salvador/repo/writing/tests/runs/source-reading-live/workspace/section-5-statements-evaluation/contexts/evaluation-01-discussion-structure/assignment.md and use D:/WORK/Salvador/repo/writing/tests/runs/source-reading-live/workspace for file operations. Assess the assigned text under the selected profile. Read only the permitted sources and passages. Write the review to the assigned file. Request more context through main agent. Your evaluator ID follows separately."
+  },
+  "profile_ref": {
+    "profile_id": "discussion-structure",
+    "version": "0.4",
+    "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+    "content_sha256_lf": "cca90029b5ffb6a0cd94d387f1346eebba9805885e8a9e6a9920db2e8e6235ef"
+  },
+  "candidate": "section-5-statements-evaluation/candidate.json"
+}

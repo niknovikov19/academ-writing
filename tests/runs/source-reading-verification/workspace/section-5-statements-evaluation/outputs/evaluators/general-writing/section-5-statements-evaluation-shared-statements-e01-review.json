@@ -1,0 +1,320 @@
+{
+  "record_version": "0.4",
+  "record_type": "review",
+  "review_id": "evaluation-01-general-writing",
+  "task_id": "section-5-statements-evaluation",
+  "candidate_id": "section-5-statements-evaluation-shared",
+  "candidate_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+  "context_id": "evaluation-01-general-writing",
+  "profile": {
+    "id": "general-writing",
+    "version": "0.7"
+  },
+  "evaluator_id": "/root/source_reading_verification_main/general_writing",
+  "coverage": {
+    "assessed": [
+      "G1a",
+      "G2a",
+      "G2b",
+      "G2c",
+      "G3a",
+      "G3b",
+      "G4"
+    ],
+    "inapplicable": [
+      {
+        "criterion_id": "G1b",
+        "reason": "The assignment requires no preservation comparison."
+      }
+    ],
+    "not_assessed": [
+      {
+        "criterion_id": "G1c",
+        "reason": "The supplied notes support the behavioral comparison but omit the exact number of experiments."
+      }
+    ]
+  },
+  "scores": [
+    {
+      "criterion_id": "G1a",
+      "value": 1,
+      "rationale": "Local wording obscures the scope of the inverse relationship, the two prior-work comparisons, and the distinction between a modeled effect and the underlying rate separation.",
+      "finding_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ]
+    },
+    {
+      "criterion_id": "G2a",
+      "value": 1,
+      "rationale": "The location of the coexistence qualifier makes its attachment to both halves of the frequency comparison unclear.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "G2b",
+      "value": 2,
+      "rationale": null,
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2c",
+      "value": 1,
+      "rationale": "The final item in the closing list omits the expression of change that makes it parallel to the other effects being explained.",
+      "finding_ids": [
+        "F5"
+      ]
+    },
+    {
+      "criterion_id": "G3a",
+      "value": 1,
+      "rationale": "The reference to shielding and the labels for the selected-model results need more precise antecedents or local context.",
+      "finding_ids": [
+        "F2",
+        "F4"
+      ]
+    },
+    {
+      "criterion_id": "G3b",
+      "value": 1,
+      "rationale": "The representational framework's link to the competition hypothesis needs to be specified, and the concluding list makes the mechanism explain a baseline quantity.",
+      "finding_ids": [
+        "F2",
+        "F5"
+      ]
+    },
+    {
+      "criterion_id": "G4",
+      "value": 1,
+      "rationale": "The section heading and the labels for the demonstrated response pattern and conditional retention need more precise scope.",
+      "finding_ids": [
+        "F1",
+        "F4"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": [
+        "G1a",
+        "G2a",
+        "G4"
+      ],
+      "location": "Section 5 heading and 5.1:P1 statement 1 (lines 13 and 19)",
+      "issue": "The heading names an inverse relationship without a scope qualifier, and the coexistence clause sits inside the AB half of the opening comparison.",
+      "explanation": "Read on its own, the heading suggests a general inverse relationship. In the opening statement, readers can attach the coexistence condition to AB alone, even though WM fidelity requires both regimes in either band. The amplitude statement limits the trend later, but readers should be able to interpret the heading and the opening comparison at their point of use.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "section-purpose",
+          "location": "Section contract, line 9",
+          "support": "The synthesis is explicitly bounded by the gamma amplitude result."
+        },
+        {
+          "source_id": "results-fidelity-and-protection",
+          "location": "Results §2.7, lines 237–243 and 253",
+          "support": "The joint measures are compared to the unforced circuit and the firing-rate difference is undefined once either regime is lost. The gamma firing-rate difference reaches a maximum while the threshold estimate decreases."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F2",
+      "criterion_ids": [
+        "G1a",
+        "G1c",
+        "G3a",
+        "G3b"
+      ],
+      "location": "5.1:P2 statements 2–4, especially statement 3 (lines 28–30)",
+      "issue": "The de Vries et al. comparison uses “that interaction” for both representational states and leaves its relation to the circuit hypothesis implicit.",
+      "explanation": "The phrase carries over direct interaction with sensory input from the first state. The prior-work note describes prospective representations as shielded from interaction with the current task. The more specific wording obscures the cited distinction and can make it sound like prior evidence for shielding a memory against sensory loading or replacement. The intended commonality is a functional distinction in how representations interact with ongoing inputs or demands. The following alpha-attenuation proposal makes the closer fidelity–interference comparison.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "local-literature-notes",
+          "location": "de Vries framework, line 1543, and van Ede proposal, lines 1526–1527",
+          "support": "The framework distinguishes current relevance and direct sensory interaction from prospective relevance and shielding from the current task. The sensory interference proposal addresses a separate resolution–interference relation."
+        },
+        {
+          "source_id": "section-5-annotations",
+          "location": "5.1:P2 support, lines 82 and 84",
+          "support": "The framework supplies representational context, with shielding defined relative to the current task. The alpha-related proposal is the closer comparison."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F3",
+      "criterion_ids": [
+        "G1a",
+        "G1c"
+      ],
+      "location": "5.1:P2 statement 5, opening sentence (line 31)",
+      "issue": "The behavioral qualification is framed around distractor susceptibility in general, while the comparison measures one form of response bias.",
+      "explanation": "The next sentence identifies the measure, but the initial claim can be read as covering susceptibility to other forms of distraction, including the distractor-driven replacement discussed immediately before and after it. The result provides a counterexample for visual-distractor bias under the reported priority manipulation and can qualify the proposed cost at that scope.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "section-5-annotations",
+          "location": "5.1:P2 statement 5 support, line 86",
+          "support": "Retro-cues manipulated test likelihood and/or reward. Equal bias was the measured comparison."
+        },
+        {
+          "source_id": "local-literature-notes",
+          "location": "Zhang and Lewis-Peacock note, line 1510",
+          "support": "The attributed note reports improved response fidelity after a retro-cue with no change in the measured interference."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F4",
+      "criterion_ids": [
+        "G1a",
+        "G3a",
+        "G4"
+      ],
+      "location": "5.2:P1 statement 2 (line 39)",
+      "issue": "“The combined WM response pattern” has no clear referent, and “conditional retention” leaves its experimental condition implicit.",
+      "explanation": "The previous paragraph ended on the conditional protection hypothesis, so the generic reference can include an untested response in the scope of the parameter result. The phrase “conditional retention” also asks readers to supply the stabilizing condition. The selected baseline circuit supports the reported loading and rate-separation comparison. The reduced-tonic-input variant has only the background state before forcing and supports persistent activity under the selected gamma input.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "section-5-annotations",
+          "location": "5.2:P1 statement 2 support, line 99",
+          "support": "This statement delimits parameter generality while preserving the separate result for the reduced-tonic-input variant."
+        },
+        {
+          "source_id": "results-model-and-retention",
+          "location": "Results §§2.3 and 2.5, lines 113–121 and 175–195",
+          "support": "The baseline circuit was deliberately selected. In the variant, gamma supports bistability and sustains activity while the input remains present."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F5",
+      "criterion_ids": [
+        "G1a",
+        "G1c",
+        "G2c",
+        "G3b"
+      ],
+      "location": "5.2:P2 statement 3, final item of the list (line 47)",
+      "issue": "The closing list gives the mean-rate changes credit for the firing-rate difference itself.",
+      "explanation": "The first item names modulation of model behavior and the second names oscillation-induced outcomes. The bare “firing-rate difference” in the final item instead denotes a separation already present in the unforced bistable circuit. The intended result is the oscillation-induced change in that separation. The uneven scope of the coordinated terms weakens the closing synthesis of the loading and fidelity branches.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "results-model-and-retention",
+          "location": "Results §2.3, line 135",
+          "support": "The unforced circuit has an active–background firing-rate difference, which increases or decreases under forcing."
+        },
+        {
+          "source_id": "section-4-context",
+          "location": "4:P2, lines 24–28",
+          "support": "The reported result is the change in the difference relative to the unforced circuit."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    }
+  ],
+  "disposition": "insufficient_context",
+  "sources_used": [
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "general-writing"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "writing-priorities"
+    },
+    {
+      "source_id": "writing-meaning"
+    },
+    {
+      "source_id": "writing-flow"
+    },
+    {
+      "source_id": "writing-expression"
+    },
+    {
+      "source_id": "section-5-statements-evaluation-shared"
+    },
+    {
+      "source_id": "section-purpose"
+    },
+    {
+      "source_id": "section-5-annotations"
+    },
+    {
+      "source_id": "model-terminology"
+    },
+    {
+      "source_id": "section-3-loading"
+    },
+    {
+      "source_id": "section-4-context"
+    },
+    {
+      "source_id": "results-harmonic-balance"
+    },
+    {
+      "source_id": "results-model-and-retention"
+    },
+    {
+      "source_id": "results-loading"
+    },
+    {
+      "source_id": "results-fidelity-and-protection"
+    },
+    {
+      "source_id": "local-literature-notes"
+    }
+  ],
+  "unavailable_evidence": [
+    {
+      "criterion_ids": [
+        "G1c"
+      ],
+      "needed": "An attributed source excerpt or supplied note confirming the number of behavioral experiments in Zhang and Lewis-Peacock (2023), cited in 5.1:P2 statement 5 (line 31).",
+      "reason": "The supplied annotations and notes support the recall precision and equal visual-distractor bias comparison but give no experiment count. No supplemental local source was available, and the count was not independently verified within this round."
+    }
+  ],
+  "completion_note": null
+}

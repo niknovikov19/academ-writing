@@ -1,0 +1,280 @@
+{
+  "record_version": "0.4",
+  "record_type": "review",
+  "review_id": "evaluation-01-discussion-structure",
+  "task_id": "section-5-statements-evaluation",
+  "candidate_id": "section-5-statements-evaluation-shared",
+  "candidate_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+  "context_id": "evaluation-01-discussion-structure",
+  "profile": {
+    "id": "discussion-structure",
+    "version": "0.4"
+  },
+  "evaluator_id": "/root/source_reading_verification_main/discussion_structure",
+  "coverage": {
+    "assessed": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "inapplicable": [],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "D1",
+      "value": 1,
+      "rationale": "The competitive hypothesis has a clear setup and conclusion, but the intervening comparisons leave the connection from the circuit hypothesis to the representational and sensory accounts implicit.",
+      "finding_ids": [
+        "F2"
+      ]
+    },
+    {
+      "criterion_id": "D2",
+      "value": 1,
+      "rationale": "The section progresses from the joint measurements through a conditional interpretation to scope and synthesis. The 5.2 heading does not identify the closing synthesis that the subsection delivers.",
+      "finding_ids": [
+        "F4"
+      ]
+    },
+    {
+      "criterion_id": "D3",
+      "value": 1,
+      "rationale": "The within-model mechanism and status of the competition hypothesis are supported. The gamma amplitude qualification needs its comparison range, and the behavioral inference needs the measured endpoint.",
+      "finding_ids": [
+        "F1",
+        "F3"
+      ]
+    },
+    {
+      "criterion_id": "D4",
+      "value": 1,
+      "rationale": "The references serve distinct intended functions, but the first two comparisons need an explicit relation to the model, and the behavioral comparison overextends the measured endpoint.",
+      "finding_ids": [
+        "F2",
+        "F3"
+      ]
+    },
+    {
+      "criterion_id": "D5",
+      "value": 1,
+      "rationale": "The analysis and simulation limits, untested competition and possible complementary mechanisms are visible. The points requiring local clarification are when fidelity is defined and which form of distractor susceptibility the behavioral result addresses.",
+      "finding_ids": [
+        "F1",
+        "F3"
+      ]
+    },
+    {
+      "criterion_id": "D6",
+      "value": 1,
+      "rationale": "The closing synthesis and proposed protection are appropriately scoped. The implication drawn from the prioritization experiments should stay at the measured visual distractor-bias endpoint.",
+      "finding_ids": [
+        "F3"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": [
+        "D3",
+        "D5"
+      ],
+      "location": "5.1:P1, statement 4 (line 22), “across all input amplitudes”",
+      "issue": "The amplitude qualification does not identify the range in which both quantities can be compared.",
+      "explanation": "Fidelity peaks within the coexistence range, and the tonic-offset estimate continues to decrease beyond that peak. Once stronger gamma eliminates the background regime, the active–background firing-rate difference is undefined. The statement needs this boundary to distinguish a failure of monotonicity within the comparable range from loss of the fidelity measure outside that range.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "results-fidelity-and-protection",
+          "location": "Results §2.7, lines 237–243 and 253",
+          "support": "Fig. 9E has an intermediate gamma maximum and omits monostable regimes, whereas Fig. 9B shows a monotonically decreasing gamma offset."
+        },
+        {
+          "source_id": "section-4-context",
+          "location": "4:P2, statements 3–5 (lines 26–28)",
+          "support": "At greater amplitude gamma eliminates the background regime, so the rate difference is undefined."
+        },
+        {
+          "source_id": "section-purpose",
+          "location": "Section contract, line 9",
+          "support": "The amplitude boundary is part of the section’s assigned interpretation."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F2",
+      "criterion_ids": [
+        "D1",
+        "D4"
+      ],
+      "location": "5.1:P2, statements 2–4 (lines 28–30), transition from the model hypothesis to de Vries et al. and van Ede",
+      "issue": "The transition leaves the functional relation between the competitive-circuit hypothesis and the two proposals implicit.",
+      "explanation": "The model hypothesis concerns blocking recruitment of a currently inactive population to protect a retained item. The cited framework concerns how currently and prospectively relevant representations already held in WM interact with an ongoing task. The alpha proposal concerns the resolution and interference susceptibility of a sensory representation. The paragraph gives three relevant premises but leaves the shared functional question and the limits of the analogy for the reader to infer. This weakens the route from the proposed circuit mechanism to its literature context.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "section-5-annotations",
+          "location": "5.1:P2 annotations, lines 78–84",
+          "support": "The first comparison supplies a representational framework with a distinct sense of shielding. The alpha-related proposal is the closer functional analogy."
+        },
+        {
+          "source_id": "local-literature-notes",
+          "location": "Derived Discussion notes, lines 1526–1527 and 1543",
+          "support": "Van Ede’s proposal concerns resolution and interference from similar material. The prioritized/prospective distinction concerns interaction with the current task."
+        },
+        {
+          "source_id": "results-fidelity-and-protection",
+          "location": "Results §2.7, lines 255–259",
+          "support": "The hypothesized distractor acts on an idle population and could distort or rewrite retained content if it activates that population."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F3",
+      "criterion_ids": [
+        "D3",
+        "D4",
+        "D5",
+        "D6"
+      ],
+      "location": "5.1:P2, statement 5 (line 31), “Prioritization need not increase distractor susceptibility”",
+      "issue": "The behavioral qualification uses a broader endpoint than the reported experiment measures.",
+      "explanation": "The result supports a dissociation between higher recall precision and visual distractor bias under the tested prioritization manipulations. General distractor susceptibility includes consequences beyond that particular bias, including the distractor-driven recruitment and replacement proposed in this paragraph. If the qualification is framed around the measured dissociation, the behavioral evidence can bound a general fidelity–interference inference while leaving the circuit hypothesis open.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "section-5-annotations",
+          "location": "5.1:P2 annotation for statement 5, line 86",
+          "support": "The reported endpoint is equal visual distractor bias following retro-cue manipulations. Other forms of interference remain outside that comparison."
+        },
+        {
+          "source_id": "local-literature-notes",
+          "location": "Derived Discussion note, line 1510",
+          "support": "The local note records improved response fidelity and no measured effect on distractor interference for this study."
+        },
+        {
+          "source_id": "model-terminology",
+          "location": "Relationship between fidelity and loading threshold and Robustness, lines 103–119",
+          "support": "The model identifies a loading-threshold effect. Resistance to replacement by a distractor-driven competitor requires a distinct multi-population test."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F4",
+      "criterion_ids": [
+        "D2"
+      ],
+      "location": "Subsection 5.2 heading (line 34), “Scope and broader implications”",
+      "issue": "The heading gives readers an inaccurate expectation of the subsection’s closing job.",
+      "explanation": "The first paragraph sets the scope of the mechanism. The second integrates the demonstrated model effects through a common E/I account and closes on what harmonic balance contributes. The heading’s promise of broader implications obscures this model-scoped synthesis and methodological close, the distinct step that follows the conditional functional interpretation in 5.1.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "section-purpose",
+          "location": "Section contract, line 9",
+          "support": "The assigned ending is the common E/I mean-rate account and harmonic-balance framework."
+        },
+        {
+          "source_id": "section-5-annotations",
+          "location": "Paragraph jobs, lines 92 and 107, and statement 5.2:P2.4 annotation, line 118",
+          "support": "The two jobs are delimiting the physical and analytical scope and closing the Discussion on the within-model mechanism and analytical contribution."
+        },
+        {
+          "source_id": "paper-architecture",
+          "location": "Subsection, lines 42–44",
+          "support": "A subsection’s heading should reflect its actual part of the section argument."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "discussion-structure"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "writing-priorities"
+    },
+    {
+      "source_id": "writing-meaning"
+    },
+    {
+      "source_id": "paper-architecture"
+    },
+    {
+      "source_id": "paper-architecture-discussion"
+    },
+    {
+      "source_id": "section-5-statements-evaluation-shared"
+    },
+    {
+      "source_id": "section-purpose"
+    },
+    {
+      "source_id": "section-5-annotations"
+    },
+    {
+      "source_id": "model-terminology"
+    },
+    {
+      "source_id": "section-3-loading"
+    },
+    {
+      "source_id": "section-4-context"
+    },
+    {
+      "source_id": "results-harmonic-balance"
+    },
+    {
+      "source_id": "results-model-and-retention"
+    },
+    {
+      "source_id": "results-loading"
+    },
+    {
+      "source_id": "results-fidelity-and-protection"
+    },
+    {
+      "source_id": "local-literature-notes"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": null
+}

@@ -7,7 +7,9 @@ from pathlib import Path
 from string import Template
 
 from assignment import fields, local, nonempty, require, text_digest
+from read_evaluation_source import checked_ranges, command_arg, source_lines
 from records import check_task, json_bytes, read_json, save_once, write_json
+from review import REVIEW_VERSION
 
 
 SHARED = (
@@ -46,32 +48,22 @@ def _line_at(lines, marker, source_id):
 
 def _span(text, boundary, source_id):
     require(isinstance(boundary, dict), f"{source_id}: specify a reading boundary")
-    lines = text.split("\n")
-    if lines[-1] == "":
-        lines.pop()
+    lines = source_lines(text)
     require(any(line.strip() for line in lines), f"{source_id}: source is empty")
     if boundary == {"whole_file": True} and boundary["whole_file"] is True:
-        return "Whole file."
+        return "Whole file.", [[1, len(lines)]]
     if "lines" in boundary:
         fields(boundary, ["lines"], source_id)
-        ranges = boundary["lines"]
-        require(isinstance(ranges, list) and ranges, f"{source_id}: supply at least one line range")
-        labels, previous = [], 0
-        for pair in ranges:
-            require(isinstance(pair, list) and len(pair) == 2 and all(type(n) is int for n in pair),
-                    f"{source_id}: supply line ranges as [first, last]")
-            first, last = pair
-            require(previous < first <= last <= len(lines), f"{source_id}: invalid or overlapping line ranges")
-            labels.append(str(first) if first == last else f"{first}–{last}")
-            previous = last
-        return "Read only these lines (inclusive): " + ", ".join(labels) + "."
+        ranges = checked_ranges(boundary["lines"], len(lines), source_id)
+        labels = [str(first) if first == last else f"{first}–{last}" for first, last in ranges]
+        return "Read only these lines (inclusive): " + ", ".join(labels) + ".", ranges
     fields(boundary, ["start", "before"], source_id)
     first = _line_at(lines, boundary["start"], source_id)
     stop = boundary["before"]
     last = len(lines) if stop is None else _line_at(lines, stop, source_id)
     require(first < last, f"{source_id}: stop must follow start")
     end = "continue to the end of the file." if stop is None else f'stop before “{stop}”.'
-    return f'Include “{boundary["start"]}” and {end}'
+    return f'Include “{boundary["start"]}” and {end}', [[first + 1, last]]
 
 
 @dataclass(frozen=True)
@@ -80,6 +72,7 @@ class Source:
     title: str
     path: Path
     span: str
+    lines: list
     digest: str
 
     def entry(self, workspace, *, guidance=False, version=None):
@@ -98,7 +91,8 @@ def _source(source_id, title, path, boundary):
     if title is None:
         title = text.split("\n", 1)[0].lstrip("# ").strip()
     require(nonempty(source_id) and nonempty(title), "Each source needs an ID and title")
-    return Source(source_id, title, path, _span(text, boundary, source_id), text_digest(text))
+    span, lines = _span(text, boundary, source_id)
+    return Source(source_id, title, path, span, lines, text_digest(text))
 
 
 def _guidance(workflow, profile_path, profile):
@@ -254,13 +248,17 @@ def prepare_evaluation(input_path, workspace, workflow, *, check=False):
                        entries=[source.entry(workspace) for source in [target] + context_sources],
                        decision_ids=task["authority"]["decision_ids"],
                        reading={"mode": "listed", "allowed_sources": [
-                           {"source_id": source.id, "span": source.span} for source in readable]})
+                           {"source_id": source.id, "span": source.span, "lines": source.lines} for source in readable]})
+        reader = command_arg((workflow / "tools/read_evaluation_source.py").as_posix())
         brief = template.substitute(
             materials=materials.as_posix(), workflow=workflow.as_posix(), work=_stored_path(workspace, work),
             title=target.title, file=_named_path(target.path, roots), span=target.span,
             level=level_label,
             author_section=author_section, profile=f"{profile['title']} ({pid})", assessment="\n\n".join(assessment),
-            review=review_name, guidance="\n".join(source.display((("Workflow", workflow),)) for source, _ in guidance),
+            review=review_name, review_version=REVIEW_VERSION,
+            reader=f"python -B {reader} {command_arg(assignment_path.as_posix())} '<source-id>' "
+                   f"--workspace {command_arg(workspace.as_posix())}",
+            guidance="\n".join(source.display((("Workflow", workflow),)) for source, _ in guidance),
             sources="\n".join([f"- {target.id} | Use the file and passage under **Text to assess**."] +
                               [source.display(roots) for source in context_sources]),
             review_id=context_id, task_id=task["task_id"], candidate_id=target.id, digest=target.digest,
@@ -290,7 +288,8 @@ def prepare_evaluation(input_path, workspace, workflow, *, check=False):
     prepared = {"ready": True, "round": number, "record": _stored_path(workspace, round_record),
                 "input": _stored_path(workspace, input_path), "input_sha256_lf": input_digest,
                 "task": spec["task"], "candidate": spec["candidate"], "candidate_id": target.id,
-                "candidate_sha256_lf": target.digest, "profile_refs": profile_refs, "assignments": assignments}
+                "candidate_sha256_lf": target.digest, "target_line": target.lines[0][0],
+                "review_version": REVIEW_VERSION, "profile_refs": profile_refs, "assignments": assignments}
     artifacts[round_record] = json_bytes(prepared)
     for path, data in artifacts.items():
         if check or path.exists():

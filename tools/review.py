@@ -7,6 +7,9 @@ from assignment import AssignmentError, fields, local, nonempty, parse_json, req
 from records import read_json, save_once
 
 
+REVIEW_VERSION = "0.4"
+
+
 def _render_review(review, profile, manuscript_path, spans):
     titles = {criterion["id"]: criterion.get("title", criterion["id"]) for criterion in profile["criteria"]}
     lines = [
@@ -19,9 +22,9 @@ def _render_review(review, profile, manuscript_path, spans):
     ]
     for score in review["scores"]:
         cid = score["criterion_id"]
-        lines.extend([
-            f"### {titles[cid]} ({cid})", "", f"**Score** {score['value']} / 2", "", score["rationale"], "",
-        ])
+        lines.extend([f"### {titles[cid]} ({cid})", "", f"**Score** {score['value']} / 2", ""])
+        if score["rationale"] is not None:
+            lines.extend([score["rationale"], ""])
         if score["finding_ids"]:
             lines.extend(["**Findings** " + ", ".join(score["finding_ids"]), ""])
     for kind in ("inapplicable", "not_assessed"):
@@ -55,11 +58,12 @@ def _render_review(review, profile, manuscript_path, spans):
 
 def render_chat(review, profile):
     titles = {criterion["id"]: criterion.get("title", criterion["id"]) for criterion in profile["criteria"]}
-    return "\n\n".join(f"**{titles[score['criterion_id']]}**\n\n{score['rationale']}"
+    return "\n\n".join(f"**{titles[score['criterion_id']]} ({score['value']}/2)**\n\n{score['rationale']}"
                        for score in review["scores"] if score["value"] in (0, 1))
 
 
-def check_review(review_path, candidate_path, profile_path, context_path, workspace, evaluator_id, *, markdown=False, chat=False):
+def check_review(review_path, candidate_path, profile_path, context_path, workspace, evaluator_id, *,
+                 markdown=False, chat=False, expected_version=None):
     root = Path(workspace).resolve()
     review_path = Path(review_path).resolve()
     require(root in review_path.parents, "Review must be inside the working workspace")
@@ -67,8 +71,10 @@ def check_review(review_path, candidate_path, profile_path, context_path, worksp
     review = parse_json(review_text)
     candidate, profile, context = map(read_json, (candidate_path, profile_path, context_path))
     version = review["record_version"]
-    require(review["record_type"] == "review" and version in ("0.2", "0.3"),
-            "Expected review version 0.2 or 0.3")
+    require(review["record_type"] == "review" and version in ("0.2", "0.3", REVIEW_VERSION),
+            f"Expected review version 0.2, 0.3 or {REVIEW_VERSION}")
+    require(expected_version is None or version == expected_version,
+            f"This assignment requires review version {expected_version}")
     require(candidate["record_type"] == "candidate", "Expected candidate binding")
     require(context["record_type"] == "context" and context["role"] == "evaluator"
             and context["reading"]["mode"] == "listed", "Expected listed evaluator context")
@@ -106,7 +112,7 @@ def check_review(review_path, candidate_path, profile_path, context_path, worksp
     permitted_ids = set()
     for entry in context["reading"]["allowed_sources"]:
         require(entry["source_id"] in sources and nonempty(entry["span"]), "Unknown or missing allowed source/span")
-        if version == "0.3":
+        if version != "0.2":
             require(entry["source_id"] not in permitted_ids,
                     "Each permitted source ID must identify one reading boundary")
         permitted_ids.add(entry["source_id"])
@@ -146,7 +152,10 @@ def check_review(review_path, candidate_path, profile_path, context_path, worksp
         cid, value = item["criterion_id"], item["value"]
         require(cid in assessed and cid not in scores, "Score duplicates or lacks assessed coverage")
         require(type(value) is int and str(value) in scoring["scores"], "Score outside assigned scale")
-        require(nonempty(item["rationale"]), "Score needs a rationale")
+        if version == REVIEW_VERSION and value == 2:
+            require(item["rationale"] is None, "Score 2 requires a null rationale")
+        else:
+            require(nonempty(item["rationale"]), "Score needs a rationale")
         scores[cid] = item
     require(set(scores) == assessed, "Every assessed criterion needs exactly one score")
     findings = {}
@@ -191,6 +200,9 @@ def check_review(review_path, candidate_path, profile_path, context_path, worksp
     if disposition == "unable_to_complete":
         require(nonempty(review["completion_note"]), "Execution failure needs an explanation")
     else:
+        if version == REVIEW_VERSION and review["completion_note"] is not None:
+            require("original-for-comparison" in used_ids and nonempty(review["completion_note"]),
+                    "Use a completion note only for an assigned comparison or an execution failure")
         require(assessed or not_assessed, "All-inapplicable review cannot establish a result")
         expected = "insufficient_context" if not_assessed else ("repair_needed" if findings else "satisfactory")
         require(disposition == expected, "Disposition contradicts coverage or findings")
@@ -218,7 +230,7 @@ def main():
         parser.add_argument("--" + name, type=Path, required=True)
     parser.add_argument("--evaluator", required=True)
     parser.add_argument("--markdown", action="store_true", help="Render the validated review beside its JSON file")
-    parser.add_argument("--chat", action="store_true", help="Include only titles and verbatim 0–1 rationales in chat_markdown")
+    parser.add_argument("--chat", action="store_true", help="Include titles, scores, and verbatim 0–1 rationales in chat_markdown")
     args = parser.parse_args()
     try:
         result = check_review(args.review, args.candidate, args.profile, args.context, args.workspace,

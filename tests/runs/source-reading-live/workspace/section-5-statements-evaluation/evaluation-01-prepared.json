@@ -1,0 +1,49 @@
+{
+  "ready": true,
+  "round": 1,
+  "record": "section-5-statements-evaluation/evaluation-01-prepared.json",
+  "input": "section-5-statements-evaluation/evaluation-01-input.json",
+  "input_sha256_lf": "df727d3b2cbb659cf6264eeca030ae2f52e26db293e12998cb502c9b73455671",
+  "task": "section-5-statements-evaluation/task.json",
+  "candidate": "section-5-statements-evaluation/candidate.json",
+  "candidate_id": "section-5-statements-shared",
+  "candidate_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+  "target_line": 11,
+  "review_version": "0.4",
+  "profile_refs": [
+    {
+      "profile_id": "general-writing",
+      "version": "0.7",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+      "content_sha256_lf": "770524780dc1a9ef14674fef97d1af2c95510d111cc8e3f9ba4317dae0804a6f"
+    },
+    {
+      "profile_id": "discussion-structure",
+      "version": "0.4",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+      "content_sha256_lf": "cca90029b5ffb6a0cd94d387f1346eebba9805885e8a9e6a9920db2e8e6235ef"
+    }
+  ],
+  "assignments": [
+    {
+      "profile": "general-writing",
+      "context_id": "evaluation-01-general-writing",
+      "assignment": "section-5-statements-evaluation/contexts/evaluation-01-general-writing/assignment.md",
+      "assignment_sha256_lf": "52306576d4bd90624e4f61e6bff3d69db0dc555218b52d4fb7286b0039e2f3c9",
+      "context": "section-5-statements-evaluation/contexts/evaluation-01-general-writing/context.json",
+      "context_sha256_lf": "dd0751f715e40d37a4994aaa837032b7e8945f8d2f2b3864df7bfea385624350",
+      "review": "section-5-statements-evaluation/outputs/evaluators/general-writing/section-5-statements-shared-statements-e01-review.json",
+      "launch_message": "Act as evaluator. Read D:/WORK/Salvador/repo/writing/tests/runs/source-reading-live/workspace/section-5-statements-evaluation/contexts/evaluation-01-general-writing/assignment.md and use D:/WORK/Salvador/repo/writing/tests/runs/source-reading-live/workspace for file operations. Assess the assigned text under the selected profile. Read only the permitted sources and passages. Write the review to the assigned file. Request more context through main agent. Your evaluator ID follows separately."
+    },
+    {
+      "profile": "discussion-structure",
+      "context_id": "evaluation-01-discussion-structure",
+      "assignment": "section-5-statements-evaluation/contexts/evaluation-01-discussion-structure/assignment.md",
+      "assignment_sha256_lf": "ade44206196b54cddd4527265202cb840a2bdbb645fa574c42926c2820e75c9a",
+      "context": "section-5-statements-evaluation/contexts/evaluation-01-discussion-structure/context.json",
+      "context_sha256_lf": "0f762cd809d21d3fdd967ec05cf88c4235b259e5cfccae76bf5c1aba165d7b4d",
+      "review": "section-5-statements-evaluation/outputs/evaluators/discussion-structure/section-5-statements-shared-statements-e01-review.json",
+      "launch_message": "Act as evaluator. Read D:/WORK/Salvador/repo/writing/tests/runs/source-reading-live/workspace/section-5-statements-evaluation/contexts/evaluation-01-discussion-structure/assignment.md and use D:/WORK/Salvador/repo/writing/tests/runs/source-reading-live/workspace for file operations. Assess the assigned text under the selected profile. Read only the permitted sources and passages. Write the review to the assigned file. Request more context through main agent. Your evaluator ID follows separately."
+    }
+  ]
+}

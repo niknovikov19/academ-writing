@@ -1,0 +1,223 @@
+{
+  "task": "section-5-statements-evaluation/task.json",
+  "candidate": "section-5-statements-evaluation/candidate.json",
+  "round": 1,
+  "profiles": [
+    "instructions/evaluation/general-writing.json",
+    "instructions/evaluation/discussion-structure.json"
+  ],
+  "target": {
+    "title": "Discussion Section 5 statement plan, Continuous view",
+    "boundary": {
+      "start": "## Continuous view",
+      "before": "## Annotated view"
+    }
+  },
+  "sources": [
+    {
+      "id": "section-purpose",
+      "title": "Section 5 contract and paragraph jobs",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "boundary": {
+        "lines": [
+          [
+            9,
+            9
+          ],
+          [
+            54,
+            56
+          ],
+          [
+            71,
+            73
+          ],
+          [
+            90,
+            92
+          ],
+          [
+            105,
+            107
+          ]
+        ]
+      },
+      "profiles": [
+        "discussion-structure"
+      ]
+    },
+    {
+      "id": "prior-work-notes",
+      "title": "Local source notes for the three prior-work comparisons",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "boundary": {
+        "lines": [
+          [
+            82,
+            82
+          ],
+          [
+            84,
+            84
+          ],
+          [
+            86,
+            86
+          ],
+          [
+            123,
+            123
+          ],
+          [
+            125,
+            125
+          ]
+        ]
+      }
+    },
+    {
+      "id": "section-3-loading",
+      "title": "Earlier Discussion statements on loading estimate and transient loading",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "boundary": {
+        "lines": [
+          [
+            17,
+            25
+          ]
+        ]
+      }
+    },
+    {
+      "id": "section-4-fidelity",
+      "title": "Preceding Discussion statements defining and interpreting fidelity",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_4_statements.md",
+      "boundary": {
+        "lines": [
+          [
+            13,
+            44
+          ]
+        ]
+      }
+    },
+    {
+      "id": "discussion-plan-logic",
+      "title": "Plan 4.4 paper-level argumentative progression",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_enriched.md",
+      "boundary": {
+        "lines": [
+          [
+            13,
+            15
+          ]
+        ]
+      },
+      "profiles": [
+        "discussion-structure"
+      ]
+    },
+    {
+      "id": "terminology",
+      "title": "Model fidelity, loading threshold, and protection terminology",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/main_terminology.md",
+      "boundary": {
+        "lines": [
+          [
+            47,
+            117
+          ]
+        ]
+      }
+    },
+    {
+      "id": "results-fidelity-threshold",
+      "title": "Results ?2.7, Fig. 9 comparison and hypothetical circuit",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "boundary": {
+        "lines": [
+          [
+            235,
+            243
+          ],
+          [
+            253,
+            259
+          ]
+        ]
+      }
+    },
+    {
+      "id": "results-loading",
+      "title": "Results ?2.6, tonic-offset estimate and pulse simulations",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "boundary": {
+        "lines": [
+          [
+            197,
+            207
+          ],
+          [
+            224,
+            226
+          ],
+          [
+            231,
+            233
+          ]
+        ]
+      }
+    },
+    {
+      "id": "results-wm-circuit",
+      "title": "Results ??2.3?2.5, operating points, forcing, switching and conditional retention",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "boundary": {
+        "lines": [
+          [
+            111,
+            123
+          ],
+          [
+            127,
+            129
+          ],
+          [
+            137,
+            149
+          ],
+          [
+            175,
+            181
+          ],
+          [
+            185,
+            187
+          ],
+          [
+            212,
+            212
+          ],
+          [
+            217,
+            217
+          ]
+        ]
+      }
+    },
+    {
+      "id": "results-harmonic-balance",
+      "title": "Results ?2.1, periodic response, mean rates and rate-plane geometry",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "boundary": {
+        "lines": [
+          [
+            24,
+            43
+          ]
+        ]
+      }
+    }
+  ],
+  "evidence": "Assess support within the permitted local manuscript evidence, especially the Fig. 9 comparison and gamma amplitude boundary, the tonic-offset estimate and separate pulse simulations, and the scope of the model and its proposed competitive extension. The permitted notes on the three cited studies are manuscript source summaries, with independent citation verification outside this review."
+}

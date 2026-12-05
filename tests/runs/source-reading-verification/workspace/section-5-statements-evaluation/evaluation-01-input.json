@@ -1,0 +1,254 @@
+{
+  "task": "section-5-statements-evaluation/task.json",
+  "candidate": "section-5-statements-evaluation/candidate.json",
+  "round": 1,
+  "profiles": [
+    "instructions/evaluation/general-writing.json",
+    "instructions/evaluation/discussion-structure.json"
+  ],
+  "target": {
+    "title": "Discussion Section 5 statement plan, Continuous view",
+    "boundary": {
+      "start": "## Continuous view",
+      "before": "## Annotated view"
+    }
+  },
+  "sources": [
+    {
+      "id": "section-purpose",
+      "title": "Section 5 contract",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "boundary": {
+        "lines": [
+          [
+            9,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "id": "section-5-annotations",
+      "title": "Section 5 paragraph purposes and support annotations",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "boundary": {
+        "lines": [
+          [
+            56,
+            58
+          ],
+          [
+            61,
+            61
+          ],
+          [
+            63,
+            63
+          ],
+          [
+            65,
+            65
+          ],
+          [
+            67,
+            67
+          ],
+          [
+            69,
+            69
+          ],
+          [
+            73,
+            75
+          ],
+          [
+            78,
+            78
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            82,
+            82
+          ],
+          [
+            84,
+            84
+          ],
+          [
+            86,
+            86
+          ],
+          [
+            88,
+            88
+          ],
+          [
+            92,
+            94
+          ],
+          [
+            97,
+            97
+          ],
+          [
+            99,
+            99
+          ],
+          [
+            101,
+            101
+          ],
+          [
+            103,
+            103
+          ],
+          [
+            107,
+            109
+          ],
+          [
+            112,
+            112
+          ],
+          [
+            114,
+            114
+          ],
+          [
+            116,
+            116
+          ],
+          [
+            118,
+            118
+          ]
+        ]
+      }
+    },
+    {
+      "id": "model-terminology",
+      "title": "Discussion terminology for fidelity, loading and protection",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/main_terminology.md",
+      "boundary": {
+        "lines": [
+          [
+            47,
+            120
+          ]
+        ]
+      }
+    },
+    {
+      "id": "section-3-loading",
+      "title": "Section 3.1 loading and proposed protection",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "boundary": {
+        "lines": [
+          [
+            17,
+            34
+          ]
+        ]
+      }
+    },
+    {
+      "id": "section-4-context",
+      "title": "Section 4 Continuous view and transition context",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_4_statements.md",
+      "boundary": {
+        "lines": [
+          [
+            11,
+            45
+          ]
+        ]
+      }
+    },
+    {
+      "id": "results-harmonic-balance",
+      "title": "Results 2.1: harmonic balance, validation and time-averaged state geometry",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "boundary": {
+        "lines": [
+          [
+            24,
+            44
+          ]
+        ]
+      }
+    },
+    {
+      "id": "results-model-and-retention",
+      "title": "Results 2.3?2.5: WM model, retention and switching",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "boundary": {
+        "lines": [
+          [
+            111,
+            196
+          ]
+        ]
+      }
+    },
+    {
+      "id": "results-loading",
+      "title": "Results 2.6: tonic offset and brief stimulus tests",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "boundary": {
+        "lines": [
+          [
+            197,
+            234
+          ],
+          [
+            248,
+            248
+          ]
+        ]
+      }
+    },
+    {
+      "id": "results-fidelity-and-protection",
+      "title": "Results 2.7: joint effects, amplitude boundaries and competition hypothesis",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "boundary": {
+        "lines": [
+          [
+            235,
+            244
+          ],
+          [
+            253,
+            260
+          ]
+        ]
+      }
+    },
+    {
+      "id": "local-literature-notes",
+      "title": "Derived Discussion notes on the three prior-work comparisons",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Discussion_upd_4_text.md",
+      "boundary": {
+        "lines": [
+          [
+            1510,
+            1510
+          ],
+          [
+            1526,
+            1527
+          ],
+          [
+            1543,
+            1543
+          ]
+        ]
+      }
+    }
+  ],
+  "materials": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project",
+  "evidence": "Check the model claims against the Results extract and the model-specific terminology. Use the Section 5 contract and neighboring statements to assess its role within the Discussion. Use the local annotations and derived Discussion notes to assess how prior work is used in the argument. The supplied material includes attributed notes and paraphrases for those papers; independent citation verification is outside this round."
+}

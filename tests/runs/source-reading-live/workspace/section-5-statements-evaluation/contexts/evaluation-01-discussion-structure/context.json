@@ -1,0 +1,487 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "evaluation-01-discussion-structure",
+  "task_id": "section-5-statements-evaluation",
+  "role": "evaluator",
+  "candidate_id": "section-5-statements-shared",
+  "operation": "evaluate",
+  "output_level": "statements",
+  "scope_ref": "section-5-statements-evaluation/evaluation-01-input.json#/target",
+  "assignment_ref": "section-5-statements-evaluation/contexts/evaluation-01-discussion-structure/assignment.md",
+  "guidance_refs": [
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/evaluator.md",
+      "content_sha256_lf": "30ff570404622dd7ef2e39ddf64e6ef57bc17e02cafa40d3afe140bbd25867de",
+      "reason": "Evaluator procedure",
+      "module_id": "evaluator-procedure",
+      "version": null
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/evaluator-sources.md",
+      "content_sha256_lf": "6ded71b30a0459a3303a760b67c785180ddb904ecababfb9e00eca0ce2d85de2",
+      "reason": "Evaluator source boundaries",
+      "module_id": "evaluator-sources",
+      "version": null
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/development-levels.md",
+      "content_sha256_lf": "9b1e85d77448c323a4d332a9a413614f9c5bd228d1af9e541ac7f7d5d4630c25",
+      "reason": "Development levels",
+      "module_id": "development-levels",
+      "version": null
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/assignment-boundary.md",
+      "content_sha256_lf": "44cf5bc1cdb496b0c9e946dc5dffe0973ac33bf4f5152963e6ac8e91fcd45126",
+      "reason": "Assignment boundaries",
+      "module_id": "assignment-boundary",
+      "version": null
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/templates/review.json",
+      "content_sha256_lf": "53b3b350ad9f5630bbff3df8f6246d7d805c37ea827efb1418721f295f414b87",
+      "reason": "Review skeleton",
+      "module_id": "review-skeleton",
+      "version": null
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/templates/README.md",
+      "content_sha256_lf": "411abf37880f2fcb7c2f181bcef7f11082e5dd1d3bc3740a20dd2e49dd65c720",
+      "reason": "Review field contract",
+      "module_id": "review-contract",
+      "version": null
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/discussion-structure.json",
+      "content_sha256_lf": "cca90029b5ffb6a0cd94d387f1346eebba9805885e8a9e6a9920db2e8e6235ef",
+      "reason": "Structure and Discussion function",
+      "module_id": "discussion-structure",
+      "version": "0.4"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/scoring.json",
+      "content_sha256_lf": "e5a3d47fc05458065839997921914ba0d6a6ef1bdd50441d87ab085211635c70",
+      "reason": "Scoring rules",
+      "module_id": "writing-review-scoring",
+      "version": "0.2"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/priorities.md",
+      "content_sha256_lf": "24dbe6103617e0a05522ae61f52ac9647beb12f7e0a4ba8e25c351bc439649eb",
+      "reason": "Writing priorities, version 0.1",
+      "module_id": "writing-priorities",
+      "version": "0.1"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/meaning.md",
+      "content_sha256_lf": "2530c9a66c95fe502974b7084e2a9786222e449cd59c50ac86991467cdd8897c",
+      "reason": "Scientific meaning, version 0.3",
+      "module_id": "writing-meaning",
+      "version": "0.3"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/paper-architecture.md",
+      "content_sha256_lf": "64ca42249cb863b7b3db6a171fa9f44e2f0a6ca50afb550daaa6f9028598fb15",
+      "reason": "Paper architecture, version 0.2",
+      "module_id": "paper-architecture",
+      "version": "0.2"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/paper-architecture-discussion.md",
+      "content_sha256_lf": "3c2d6ad08b15b8fd78bdf604cc8c6ac95ee5479c00b17041983599dfafef047b",
+      "reason": "Discussion, version 0.2",
+      "module_id": "paper-architecture-discussion",
+      "version": "0.2"
+    }
+  ],
+  "entries": [
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "content_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+      "reason": "Discussion Section 5 statement plan, Continuous view",
+      "source_id": "section-5-statements-shared",
+      "location": "Include “## Continuous view” and stop before “## Annotated view”."
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "content_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+      "reason": "Section 5 contract and paragraph jobs",
+      "source_id": "section-purpose",
+      "location": "Read only these lines (inclusive): 9, 54–56, 71–73, 90–92, 105–107."
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_5_statements.md",
+      "content_sha256_lf": "722d36ba15a4513b7823f77375f71b7cfc08cd881feb9c5629d217498bbcb987",
+      "reason": "Local source notes for the three prior-work comparisons",
+      "source_id": "prior-work-notes",
+      "location": "Read only these lines (inclusive): 82, 84, 86, 123, 125."
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "content_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+      "reason": "Earlier Discussion statements on loading estimate and transient loading",
+      "source_id": "section-3-loading",
+      "location": "Read only these lines (inclusive): 17–25."
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_4_statements.md",
+      "content_sha256_lf": "d46106922a9d939cbc7258d8d895ab9e50324e24916b7a9c45ae563f68fba9c2",
+      "reason": "Preceding Discussion statements defining and interpreting fidelity",
+      "source_id": "section-4-fidelity",
+      "location": "Read only these lines (inclusive): 13–44."
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_enriched.md",
+      "content_sha256_lf": "c70c159637f2d728d5f040a4b46301057f4dbcde063c1f38787a2b331505b26e",
+      "reason": "Plan 4.4 paper-level argumentative progression",
+      "source_id": "discussion-plan-logic",
+      "location": "Read only these lines (inclusive): 13–15."
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/main_terminology.md",
+      "content_sha256_lf": "58fb54773d60089256fe6e22d11b4b90a160d9329ba2bb99dfbd41eaccc2a6ae",
+      "reason": "Model fidelity, loading threshold, and protection terminology",
+      "source_id": "terminology",
+      "location": "Read only these lines (inclusive): 47–117."
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "content_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "reason": "Results ?2.7, Fig. 9 comparison and hypothetical circuit",
+      "source_id": "results-fidelity-threshold",
+      "location": "Read only these lines (inclusive): 235–243, 253–259."
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "content_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "reason": "Results ?2.6, tonic-offset estimate and pulse simulations",
+      "source_id": "results-loading",
+      "location": "Read only these lines (inclusive): 197–207, 224–226, 231–233."
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "content_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "reason": "Results ??2.3?2.5, operating points, forcing, switching and conditional retention",
+      "source_id": "results-wm-circuit",
+      "location": "Read only these lines (inclusive): 111–123, 127–129, 137–149, 175–181, 185–187, 212, 217."
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "content_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "reason": "Results ?2.1, periodic response, mean rates and rate-plane geometry",
+      "source_id": "results-harmonic-balance",
+      "location": "Read only these lines (inclusive): 24–43."
+    }
+  ],
+  "decision_ids": [],
+  "reading": {
+    "mode": "listed",
+    "allowed_sources": [
+      {
+        "source_id": "evaluator-procedure",
+        "span": "Whole file.",
+        "lines": [
+          [
+            1,
+            52
+          ]
+        ]
+      },
+      {
+        "source_id": "evaluator-sources",
+        "span": "Whole file.",
+        "lines": [
+          [
+            1,
+            9
+          ]
+        ]
+      },
+      {
+        "source_id": "development-levels",
+        "span": "Whole file.",
+        "lines": [
+          [
+            1,
+            18
+          ]
+        ]
+      },
+      {
+        "source_id": "assignment-boundary",
+        "span": "Whole file.",
+        "lines": [
+          [
+            1,
+            11
+          ]
+        ]
+      },
+      {
+        "source_id": "review-skeleton",
+        "span": "Whole file.",
+        "lines": [
+          [
+            1,
+            18
+          ]
+        ]
+      },
+      {
+        "source_id": "review-contract",
+        "span": "Include “## Review” and continue to the end of the file.",
+        "lines": [
+          [
+            162,
+            173
+          ]
+        ]
+      },
+      {
+        "source_id": "discussion-structure",
+        "span": "Whole file.",
+        "lines": [
+          [
+            1,
+            122
+          ]
+        ]
+      },
+      {
+        "source_id": "writing-review-scoring",
+        "span": "Whole file.",
+        "lines": [
+          [
+            1,
+            11
+          ]
+        ]
+      },
+      {
+        "source_id": "writing-priorities",
+        "span": "Whole file.",
+        "lines": [
+          [
+            1,
+            5
+          ]
+        ]
+      },
+      {
+        "source_id": "writing-meaning",
+        "span": "Whole file.",
+        "lines": [
+          [
+            1,
+            24
+          ]
+        ]
+      },
+      {
+        "source_id": "paper-architecture",
+        "span": "Whole file.",
+        "lines": [
+          [
+            1,
+            99
+          ]
+        ]
+      },
+      {
+        "source_id": "paper-architecture-discussion",
+        "span": "Whole file.",
+        "lines": [
+          [
+            1,
+            55
+          ]
+        ]
+      },
+      {
+        "source_id": "section-5-statements-shared",
+        "span": "Include “## Continuous view” and stop before “## Annotated view”.",
+        "lines": [
+          [
+            11,
+            49
+          ]
+        ]
+      },
+      {
+        "source_id": "section-purpose",
+        "span": "Read only these lines (inclusive): 9, 54–56, 71–73, 90–92, 105–107.",
+        "lines": [
+          [
+            9,
+            9
+          ],
+          [
+            54,
+            56
+          ],
+          [
+            71,
+            73
+          ],
+          [
+            90,
+            92
+          ],
+          [
+            105,
+            107
+          ]
+        ]
+      },
+      {
+        "source_id": "prior-work-notes",
+        "span": "Read only these lines (inclusive): 82, 84, 86, 123, 125.",
+        "lines": [
+          [
+            82,
+            82
+          ],
+          [
+            84,
+            84
+          ],
+          [
+            86,
+            86
+          ],
+          [
+            123,
+            123
+          ],
+          [
+            125,
+            125
+          ]
+        ]
+      },
+      {
+        "source_id": "section-3-loading",
+        "span": "Read only these lines (inclusive): 17–25.",
+        "lines": [
+          [
+            17,
+            25
+          ]
+        ]
+      },
+      {
+        "source_id": "section-4-fidelity",
+        "span": "Read only these lines (inclusive): 13–44.",
+        "lines": [
+          [
+            13,
+            44
+          ]
+        ]
+      },
+      {
+        "source_id": "discussion-plan-logic",
+        "span": "Read only these lines (inclusive): 13–15.",
+        "lines": [
+          [
+            13,
+            15
+          ]
+        ]
+      },
+      {
+        "source_id": "terminology",
+        "span": "Read only these lines (inclusive): 47–117.",
+        "lines": [
+          [
+            47,
+            117
+          ]
+        ]
+      },
+      {
+        "source_id": "results-fidelity-threshold",
+        "span": "Read only these lines (inclusive): 235–243, 253–259.",
+        "lines": [
+          [
+            235,
+            243
+          ],
+          [
+            253,
+            259
+          ]
+        ]
+      },
+      {
+        "source_id": "results-loading",
+        "span": "Read only these lines (inclusive): 197–207, 224–226, 231–233.",
+        "lines": [
+          [
+            197,
+            207
+          ],
+          [
+            224,
+            226
+          ],
+          [
+            231,
+            233
+          ]
+        ]
+      },
+      {
+        "source_id": "results-wm-circuit",
+        "span": "Read only these lines (inclusive): 111–123, 127–129, 137–149, 175–181, 185–187, 212, 217.",
+        "lines": [
+          [
+            111,
+            123
+          ],
+          [
+            127,
+            129
+          ],
+          [
+            137,
+            149
+          ],
+          [
+            175,
+            181
+          ],
+          [
+            185,
+            187
+          ],
+          [
+            212,
+            212
+          ],
+          [
+            217,
+            217
+          ]
+        ]
+      },
+      {
+        "source_id": "results-harmonic-balance",
+        "span": "Read only these lines (inclusive): 24–43.",
+        "lines": [
+          [
+            24,
+            43
+          ]
+        ]
+      }
+    ]
+  },
+  "exclusions": [],
+  "size": {
+    "method": "not_measured",
+    "value": null,
+    "policy": "undecided"
+  }
+}

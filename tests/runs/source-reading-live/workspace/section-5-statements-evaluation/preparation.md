@@ -1,0 +1,5 @@
+# Preparation record
+
+The author requested an open evaluation of the named statement plan. Assess all four paragraphs in Discussion Section 5 within the Continuous view at the statements level. The shared text is protected in full. The Annotated view can provide scoped context. No repair limit applies. Deliver an assessment in the task folder.
+
+Use General Writing and Discussion Structure for the open Discussion evaluation. The round input records the permitted spans. Section 3 provides the loading context and the available Section 4 statement plan supplies adjacent fidelity context. The Results passages cover the stated proxy, comparisons, operating conditions, and method. Terminology is the local authority for usage. Paragraph jobs and paper-level logic inform Discussion Structure only. Local annotation support lines identify the provenance and limits of prior-work interpretations. Independent citation verification is outside this request. Historical grades and newer prose are excluded.

@@ -53,7 +53,7 @@ class ReviewChecks(unittest.TestCase):
         self.context["reading"] = {"mode": "listed", "allowed_sources": allowed}
         write_json(self.context_path, self.context)
         self.value = read_json(ROOT / "templates/review.json")
-        self.value.update(review_id="r1", task_id="t1", candidate_id="c1", context_id=self.context["context_id"],
+        self.value.update(record_version="0.3", review_id="r1", task_id="t1", candidate_id="c1", context_id=self.context["context_id"],
                           candidate_sha256_lf=self.candidate["content_sha256_lf"], evaluator_id="worker-1",
                           profile={"id": profile_id, "version": self.profile["version"]},
                           sources_used=[{"source_id": entry["source_id"]} for entry in allowed],
@@ -211,8 +211,30 @@ class ReviewChecks(unittest.TestCase):
                 write_json(self.review_path, self.value)
                 receipt = check_review(self.review_path, self.candidate_path, self.profile_path, self.context_path,
                                        self.root, "worker-1", chat=True)
-                self.assertEqual(receipt["chat_markdown"], f"**{title}**\n\n{score['rationale']}")
+                self.assertEqual(receipt["chat_markdown"], f"**{title} ({value}/2)**\n\n{score['rationale']}")
                 self.assertFalse(self.review_path.with_suffix(".md").exists())
+
+    def test_compact_review_requires_text_only_for_low_scores(self):
+        self.value["record_version"] = "0.4"
+        with self.assertRaisesRegex(AssignmentError, "Score 2 requires a null rationale"):
+            self.check()
+        for score in self.value["scores"]:
+            score["rationale"] = None
+        self.assertTrue(self.check()["receipt_valid"])
+        self.value["completion_note"] = "Recap without a comparison."
+        with self.assertRaisesRegex(AssignmentError, "completion note only"):
+            self.check()
+        self.value["completion_note"] = None
+        _, score = self.add_local_finding()
+        rationale = score["rationale"]
+        score["rationale"] = None
+        with self.assertRaisesRegex(AssignmentError, "Score needs a rationale"):
+            self.check()
+        score["rationale"] = rationale
+        receipt = self.check(markdown=True)
+        review = (self.root / receipt["markdown_path"]).read_text(encoding="utf-8")
+        self.assertIn(rationale, review)
+        self.assertIn("**Score** 2 / 2\n\n###", review)
 
     def test_markdown_is_reusable_and_preserves_conflicting_file(self):
         first = self.check(markdown=True)

@@ -2,7 +2,7 @@
 
 This repository develops an AI workflow for academic manuscript revision. The main agent manages the author's request, delegates writing and evaluation, validates returns and reports results to the author.
 
-The workflow prepares writer and evaluator assignments, runs two evaluation profiles in parallel when applicable, and validates reviews. Reviews use format 0.3 and report source IDs. The main agent defines the files and reading boundaries. Iterative revision starts with evaluation of the selected text and uses the author's repair limit. Fresh evaluators assess each revision. Manuscript revisions are returned as separate candidates for author review.
+The workflow prepares writer and evaluator assignments, runs two evaluation profiles in parallel when applicable, and validates reviews. Reviews use format 0.4 and report source IDs. The main agent defines reading boundaries and evaluators use a shared source command to read within them. Iterative revision starts with evaluation of the selected text and uses the author's repair limit. Fresh evaluators assess each revision. Manuscript revisions are returned as separate candidates for author review.
 
 ## Work on a manuscript in chat
 

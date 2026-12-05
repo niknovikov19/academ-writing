@@ -8,9 +8,9 @@ Read just enough surrounding text and evidence to select source passages. Leave 
 
 **Input.** Use the selected version's candidate record. Select the [evaluation profiles](../../evaluation/README.md) that cover the request. Use General Writing for an open-ended review and add Discussion Structure for an open-ended Discussion review. Respect narrower scope or explicit profile choice. Keep profiles and scientific evidence scope fixed during iterative revision.
 
-Use the workspace file editor to save one UTF-8 `evaluation-NN-input.json` beside `task.json`. Follow the [round input contract](../../../templates/README.md#evaluation-round-input). Choose the target boundary and list permitted supporting passages once. Include any evidence check, comparison, and author directions with their origin. Quote author directions only when they add an assessment requirement or their wording matters. Keep the verbatim request, repair limits, model settings, launch details, writer rationale, and earlier reviews in main-agent records.
+Save one UTF-8 `evaluation-NN-input.json` beside `task.json` with the workspace file editor, such as `apply_patch`. Pass the JSON directly to the editor so Unicode survives. Follow the [round input contract](../../../templates/README.md#evaluation-round-input). Choose the target boundary and list permitted supporting passages once. Include any evidence check, comparison, and author directions with their origin. Quote author directions only when they add an assessment requirement or their wording matters. Keep the verbatim request, repair limits, model settings, launch details, writer rationale, and earlier reviews in main-agent records.
 
-For Discussion, include relevant surrounding text and the passage where author or the current plan states its purpose, when available. Evaluator infers an unstated purpose from that context and asks main agent if uncertainty would change judgment. Identify annotations separately. For comparison, name the designated original and state why it is needed. Scores concern repairs in the reviewed text. Independent citation verification is a separate evaluation.
+For each profile, select the passages its criteria need, using `profiles` when a source serves only some evaluators. Use specific evidence passages and terminology entries. Select annotation lines that add information beyond the target and list them separately. Include relevant surrounding text and any stated purpose. Evaluator infers an unstated purpose and asks main agent if uncertainty changes judgment. Name the original for any assigned comparison and state why it is needed. Independent citation verification is a separate evaluation.
 
 ```powershell
 python <Workflow>/tools/prepare_evaluation.py <evaluation-NN-input.json> --workspace <workspace>
@@ -46,7 +46,7 @@ Repeat `--evaluator` for each launched profile. Supply `--model` and `--effort` 
 
 ### Handle questions and interruptions
 
-Main agent resolves ordinary source requests. If evaluator needs another passage, retain the prior context, record the new allowed source and digest in a new context, update the assignment, and send the same evaluator the exact follow-up. Record the exchange and keep the same evaluation number. When a scientific conflict or missing evidence blocks work, retain returned reviews from other evaluators. Record the dependency, save and check the waiting status, and report the blocker in chat. Main agent presents consequential scientific disagreement to author.
+Main agent resolves ordinary source requests. If evaluator needs another passage, retain the prior assignment and context. Save a new assignment and its sibling `context.json` with the added source, digest, and resolved line ranges. Update the read command to name the new assignment. Send the same evaluator the new assignment and record the exchange under the same evaluation number. When a blocker prevents work, retain reviews already returned. Keep evidence-gap details in the review or execution notes. Use the waiting status in chat. Ask author directly if they need to provide a source or make a scientific decision.
 
 ## Receive evaluator results
 
@@ -64,6 +64,6 @@ The command checks the dispatched bindings and review, renders the full Markdown
 python <Workflow>/tools/evaluation_round.py <prepared-record> --workspace <workspace> finish
 ```
 
-The command records the combined disposition, counter, and next action. It writes `author-evaluation.md` with links and exact evaluator text. If a profile cannot return a valid review, or a scientific issue requires a decision, pass `--blocker-file <note>` and use `--author-decision` when the author must decide. Send `EVALUATION_COMPLETED` or `EVALUATION_INCOMPLETE` with the evaluation number, passage scope, and disposition. For an evaluation request, the checked task is ready for `RETURNED_TO_AUTHOR`. For an iterative round, use the entry point to decide what comes next.
+The command records the combined disposition, counter, and next action. It writes `author-evaluation.md` with links and exact evaluator text. If a profile cannot return a valid review, or a scientific issue requires a decision, pass `--blocker-file <note>` and use `--author-decision` when the author must decide. Send `EVALUATION_COMPLETED` or `EVALUATION_INCOMPLETE` with the evaluation number, passage scope, and recorded disposition only. For an evaluation request, the checked task is ready for `RETURNED_TO_AUTHOR`. For an iterative round, use the entry point to decide what comes next.
 
 Use the commands above for routine evaluation records and checks. Read their usage instructions here or use `--help`. Open implementation files when diagnosing a concrete command error.

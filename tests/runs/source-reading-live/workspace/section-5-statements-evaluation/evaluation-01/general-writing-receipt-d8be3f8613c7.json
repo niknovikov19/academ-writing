@@ -1,0 +1,37 @@
+{
+  "profile_id": "general-writing",
+  "review_id": "evaluation-01-general-writing",
+  "evaluator_id": "/root/source_reading_live_main/general_writing",
+  "path": "section-5-statements-evaluation/outputs/evaluators/general-writing/section-5-statements-shared-statements-e01-review.json",
+  "markdown_path": "section-5-statements-evaluation/outputs/evaluators/general-writing/section-5-statements-shared-statements-e01-review.md",
+  "content_sha256_lf": "182e35f776e66fd1142ce137e155eb94469d0b28cd8ece2947446086a662c746",
+  "disposition": "insufficient_context",
+  "unresolved_issues": [
+    {
+      "criterion_ids": [
+        "G1c"
+      ],
+      "needed": "A permitted local manuscript source that reports the number of behavioral experiments summarized in 5.1:P2, statement 5.",
+      "reason": "The available notes support the precision and distractor-bias comparison but supply no experiment count. Independent citation verification is outside the assignment."
+    }
+  ],
+  "completion": "Saved and parsed the version 0.4 general-writing review at D:/WORK/Salvador/repo/writing/tests/runs/source-reading-live/workspace/section-5-statements-evaluation/outputs/evaluators/general-writing/section-5-statements-shared-statements-e01-review.json. Disposition insufficient_context. G1c is unassessed because the in-scope local notes do not confirm the reported five behavioral experiments. Four supported local findings are retained, including the model comparison domain, tonic-offset/pulse distinction, behavioral endpoint, and vague scope reference. No execution blocker.",
+  "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit",
+  "binding": {
+    "profile": "general-writing",
+    "context_id": "evaluation-01-general-writing",
+    "assignment": "section-5-statements-evaluation/contexts/evaluation-01-general-writing/assignment.md",
+    "assignment_sha256_lf": "52306576d4bd90624e4f61e6bff3d69db0dc555218b52d4fb7286b0039e2f3c9",
+    "context": "section-5-statements-evaluation/contexts/evaluation-01-general-writing/context.json",
+    "context_sha256_lf": "dd0751f715e40d37a4994aaa837032b7e8945f8d2f2b3864df7bfea385624350",
+    "review": "section-5-statements-evaluation/outputs/evaluators/general-writing/section-5-statements-shared-statements-e01-review.json",
+    "launch_message": "Act as evaluator. Read D:/WORK/Salvador/repo/writing/tests/runs/source-reading-live/workspace/section-5-statements-evaluation/contexts/evaluation-01-general-writing/assignment.md and use D:/WORK/Salvador/repo/writing/tests/runs/source-reading-live/workspace for file operations. Assess the assigned text under the selected profile. Read only the permitted sources and passages. Write the review to the assigned file. Request more context through main agent. Your evaluator ID follows separately."
+  },
+  "profile_ref": {
+    "profile_id": "general-writing",
+    "version": "0.7",
+    "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/general-writing.json",
+    "content_sha256_lf": "770524780dc1a9ef14674fef97d1af2c95510d111cc8e3f9ba4317dae0804a6f"
+  },
+  "candidate": "section-5-statements-evaluation/candidate.json"
+}
