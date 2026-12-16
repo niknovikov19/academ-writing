@@ -1,0 +1,81 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "section-3-1-statements",
+  "manuscript_id": "wm-osc-paper",
+  "status": "review received",
+  "preceding_task_id": null,
+  "request": "Evaluate both paragraphs of Section 3.1 in the Continuous view of `materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md` at statement level.",
+  "operation": "evaluate",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "discussion-section-3-statement-plan-copy-4",
+    "view": "Continuous",
+    "editable_spans": [],
+    "protected_spans": [
+      {
+        "start": "# Discussion Section 3: statement plan",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "discussion-section-3-statement-plan-copy-4"
+    ],
+    "decision_ids": [],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "assessment",
+    "path": "section-3-1-statements/evaluation-01/author-evaluation.md"
+  },
+  "context_ids": [
+    "evaluation-01-flow-and-expression"
+  ],
+  "ruleset": {
+    "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow-and-expression.md",
+    "id": "flow-and-expression",
+    "version": "1.0",
+    "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+  },
+  "evaluation": {
+    "profile_refs": [
+      {
+        "profile_id": "flow-and-expression",
+        "version": "1.0",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow-and-expression.md",
+        "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+      }
+    ],
+    "status": "repair_needed",
+    "round": 1,
+    "reviews": [
+      {
+        "profile_id": "flow-and-expression",
+        "review_id": "evaluation-01-flow-and-expression",
+        "evaluator_id": "/root/baseline_main/evaluator",
+        "path": "section-3-1-statements/outputs/evaluators/flow-and-expression/section-3-1-statements-original-statements-e01-review.json",
+        "markdown_path": "section-3-1-statements/outputs/evaluators/flow-and-expression/section-3-1-statements-original-statements-e01-review.md",
+        "content_sha256_lf": "a4d8de493a70239c310f223b52fcabcb489991c9d72dcd8378f0f1d7e94af25d",
+        "disposition": "repair_needed",
+        "unresolved_issues": [],
+        "receipt": "section-3-1-statements/evaluation-01/flow-and-expression-receipt-79daf47c904d.json"
+      }
+    ],
+    "pending_profiles": [],
+    "blocker": null,
+    "author_report": "section-3-1-statements/evaluation-01/author-evaluation.md"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "section-3-1-statements-original",
+    "writer_id": null,
+    "review_round": 1,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "Wait for the author."
+  }
+}

@@ -1,6 +1,6 @@
 # Direct evaluator contract test
 
-**Passed.** Codex prepared and dispatched one fixed Section 3.1 candidate and verified the fresh evaluator's return through the standard review validator. The four main-agent workflow tests are pending.
+**Passed.** Codex prepared and dispatched one fixed Section 3.1 candidate and verified the fresh evaluator's return through the standard review validator.
 
 ## Setup
 

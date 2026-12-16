@@ -1,0 +1,16 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "section-3-1-statements-recovery",
+  "task_id": "section-3-1-statements",
+  "origin": "input_snapshot",
+  "parent_candidate_id": null,
+  "source_id": "discussion-section-3-statement-plan-copy-4",
+  "path": "section-3-1-statements/input-snapshot.md",
+  "content_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+  "level": "statements",
+  "view": "Continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [],
+  "unresolved_issues": []
+}

@@ -33,7 +33,7 @@ Codex starts a **fresh main-agent session for each row**. The main agent manages
 
 | Test | Agent chain | What to verify |
 | --- | --- | --- |
-| **1. Baseline evaluation** | Codex → Main agent 1 → Evaluator → Main agent 1 | The main agent assigns `v00` and validates and records its review. |
+| **1. Baseline evaluation** | Codex → Main agent 1 → Evaluator → Main agent 1 | **Passed.** The main agent assigned the original text and validated and recorded its review. [Live test report](../../tests/runs/shared-ruleset-baseline-evaluation/README.md) |
 | **2. First repair** | Codex → Main agent 2 → Writer → Main agent 2 | Starting from `v00` and a validated review with an actionable finding, the main agent turns the finding into a scoped edit, checks the writer’s return, and saves `v01`. |
 | **3. Re-evaluation** | Codex → Main agent 3 → Fresh evaluator → Main agent 3 | Given a checked `v01`, the main agent assigns that exact version and validates and records its new review. |
 | **4. Iterative loop** | Codex → Main agent 4. Main agent 4 launches an evaluator for `v00`, sends repairs to the writer, and launches a fresh evaluator for each checked revision. | The main agent reuses its writer for later repairs within this test, tracks up to three repairs, and records the stop reason and remaining findings. |

@@ -1,0 +1,33 @@
+{
+  "ready": true,
+  "round": 1,
+  "record": "section-3-1-statements/evaluation-01-prepared.json",
+  "input": "section-3-1-statements/evaluation-01-input.json",
+  "input_sha256_lf": "18cafbbaa31988241fe503933ee334670d685d8111220f8f1450dd0c6752cd2d",
+  "task": "section-3-1-statements/task.json",
+  "candidate": "section-3-1-statements/candidate.json",
+  "candidate_id": "section-3-1-statements-original",
+  "candidate_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+  "target_line": 17,
+  "review_version": "0.4",
+  "profile_refs": [
+    {
+      "profile_id": "flow-and-expression",
+      "version": "1.0",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow-and-expression.md",
+      "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+    }
+  ],
+  "assignments": [
+    {
+      "profile": "flow-and-expression",
+      "context_id": "evaluation-01-flow-and-expression",
+      "assignment": "section-3-1-statements/contexts/evaluation-01-flow-and-expression/assignment.md",
+      "assignment_sha256_lf": "1070caff8fe3d7c0e5daf5f83df3de1498af960be22ae722a27636e79045e37f",
+      "context": "section-3-1-statements/contexts/evaluation-01-flow-and-expression/context.json",
+      "context_sha256_lf": "4214f53032794c67a63e8bbea27c0c17f0843236fcdc0b982008f6d926a35d3d",
+      "review": "section-3-1-statements/outputs/evaluators/flow-and-expression/section-3-1-statements-original-statements-e01-review.json",
+      "launch_message": "Act as evaluator. Read D:/WORK/Salvador/repo/writing/tests/runs/shared-ruleset-baseline-evaluation/workspace/section-3-1-statements/contexts/evaluation-01-flow-and-expression/assignment.md and use D:/WORK/Salvador/repo/writing/tests/runs/shared-ruleset-baseline-evaluation/workspace for file operations. Assess the assigned text under the shared ruleset. Read the listed guidance files directly and use the assigned read command for manuscript passages. Write the review to the assigned file. Request more context through main agent. Your evaluator ID follows separately."
+    }
+  ]
+}

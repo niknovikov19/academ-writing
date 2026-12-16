@@ -1,0 +1,274 @@
+{
+  "main_agent": {
+    "trace": "C:/Users/aleks/.codex/sessions/2026/12/15/rollout-2026-12-15T20-48-38-01a27c89-8879-7443-b9d1-a4bc123496d7.jsonl",
+    "session_id": "01a27c89-8879-7443-b9d1-a4bc123496d7",
+    "agent_path": "/root/baseline_main",
+    "parent_thread_id": "01a27bd9-fbd5-7a51-b5d7-c5691dcb0f6c",
+    "effective_settings": [
+      {
+        "trace_line": 9,
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "medium"
+      }
+    ],
+    "evaluator_launch_trace_line": 127,
+    "evaluator_launch_message": "Main agent reported using the generated message verbatim. The trace obscures the launch text. The evaluator opened the assigned path."
+  },
+  "evaluator": {
+    "trace": "C:/Users/aleks/.codex/sessions/2026/12/15/rollout-2026-12-15T20-51-03-01a27c8b-bc93-7c53-8ede-a3d73be78b39.jsonl",
+    "session_id": "01a27c8b-bc93-7c53-8ede-a3d73be78b39",
+    "agent_path": "/root/baseline_main/evaluator",
+    "parent_thread_id": "01a27c89-8879-7443-b9d1-a4bc123496d7",
+    "effective_settings": [
+      {
+        "trace_line": 9,
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "medium"
+      }
+    ]
+  },
+  "main_agent_statuses": [
+    {
+      "trace_line": 39,
+      "text": "0 | WRITING_MODE_ENTERED | — | Materials: materials/wm-osc-paper/project, session folder: tests/runs/shared-ruleset-baseline-evaluation/workspace"
+    },
+    {
+      "trace_line": 70,
+      "text": "0 | REQUEST_RESOLVED | 3.1:P1–P2 | evaluation of the Continuous view at statement level"
+    },
+    {
+      "trace_line": 121,
+      "text": "1 | EVALUATOR_ASSIGNMENTS_PREPARED | 3.1:P1–P2 | flow-and-expression"
+    },
+    {
+      "trace_line": 144,
+      "text": "1 | EVALUATION_STARTED | 3.1:P1–P2 | flow-and-expression"
+    },
+    {
+      "trace_line": 217,
+      "text": "1 | REVIEW_RECORDED | 3.1:P1–P2 | flow-and-expression, repair_needed"
+    },
+    {
+      "trace_line": 224,
+      "text": "1 | EVALUATION_COMPLETED | 3.1:P1–P2 | repair_needed"
+    },
+    {
+      "trace_line": 231,
+      "text": "1 | RETURNED_TO_AUTHOR | 3.1:P1–P2 | repair_needed"
+    }
+  ],
+  "main_agent_return_matches_generated_report": true,
+  "fixed_candidate": {
+    "id": "section-3-1-statements-original",
+    "target_lines": [
+      17,
+      34
+    ],
+    "sha256": "5bab6ee4f69c30e96bdfc8f962ea153e18475944d5fc9f39734c99b1c6609327",
+    "content_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996"
+  },
+  "ruleset": {
+    "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow-and-expression.md",
+    "id": "flow-and-expression",
+    "version": "1.0",
+    "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+  },
+  "task_check": {
+    "task_id": "section-3-1-statements",
+    "task_markers_valid": true,
+    "spans_checked": 1,
+    "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+  },
+  "review_check": {
+    "receipt_valid": true,
+    "review_id": "evaluation-01-flow-and-expression",
+    "disposition": "repair_needed",
+    "review_sha256_lf": "a4d8de493a70239c310f223b52fcabcb489991c9d72dcd8378f0f1d7e94af25d",
+    "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit"
+  },
+  "direct_guidance_read_trace": {
+    "instructions/writing/flow-and-expression.md": {
+      "call_trace_line": 25,
+      "output_trace_line": 35
+    },
+    "instructions/workflow/development-levels.md": {
+      "call_trace_line": 25,
+      "output_trace_line": 35
+    },
+    "instructions/workflow/assignment-boundary.md": {
+      "call_trace_line": 25,
+      "output_trace_line": 35
+    },
+    "templates/review.json": {
+      "call_trace_line": 25,
+      "output_trace_line": 35
+    },
+    "instructions/evaluation/scoring.json": {
+      "call_trace_line": 25,
+      "output_trace_line": 35
+    },
+    "instructions/workflow/evaluator.md": {
+      "call_trace_line": 25,
+      "output_trace_line": 35
+    },
+    "templates/README.md": {
+      "call_trace_line": 25,
+      "output_trace_line": 35
+    },
+    "instructions/workflow/evaluator-sources.md": {
+      "call_trace_line": 25,
+      "output_trace_line": 35
+    }
+  },
+  "bounded_manuscript_read_trace": {
+    "section-3-1-statements-original": {
+      "call_trace_line": 39,
+      "output_trace_line": 42,
+      "line_ranges": [
+        [
+          17,
+          34
+        ]
+      ]
+    },
+    "p1-annotations": {
+      "call_trace_line": 46,
+      "output_trace_line": 49,
+      "line_ranges": [
+        [
+          79,
+          81
+        ],
+        [
+          84,
+          84
+        ],
+        [
+          86,
+          86
+        ],
+        [
+          88,
+          88
+        ],
+        [
+          90,
+          90
+        ],
+        [
+          92,
+          92
+        ]
+      ]
+    },
+    "p2-annotations": {
+      "call_trace_line": 53,
+      "output_trace_line": 56,
+      "line_ranges": [
+        [
+          96,
+          98
+        ],
+        [
+          101,
+          101
+        ],
+        [
+          103,
+          103
+        ],
+        [
+          105,
+          105
+        ],
+        [
+          107,
+          107
+        ],
+        [
+          109,
+          109
+        ]
+      ]
+    },
+    "loading-results": {
+      "call_trace_line": 60,
+      "output_trace_line": 63,
+      "line_ranges": [
+        [
+          197,
+          207
+        ],
+        [
+          222,
+          233
+        ]
+      ]
+    },
+    "following-topic": {
+      "call_trace_line": 65,
+      "output_trace_line": 73,
+      "line_ranges": [
+        [
+          35,
+          39
+        ]
+      ]
+    },
+    "preceding-framework": {
+      "call_trace_line": 65,
+      "output_trace_line": 73,
+      "line_ranges": [
+        [
+          13,
+          40
+        ]
+      ]
+    },
+    "terms": {
+      "call_trace_line": 65,
+      "output_trace_line": 73,
+      "line_ranges": [
+        [
+          7,
+          45
+        ],
+        [
+          75,
+          89
+        ]
+      ]
+    },
+    "section-purpose": {
+      "call_trace_line": 65,
+      "output_trace_line": 73,
+      "line_ranges": [
+        [
+          13,
+          13
+        ]
+      ]
+    },
+    "literature-support": {
+      "call_trace_line": 65,
+      "output_trace_line": 73,
+      "line_ranges": [
+        [
+          255,
+          261
+        ]
+      ]
+    },
+    "competitive-evidence": {
+      "call_trace_line": 65,
+      "output_trace_line": 73,
+      "line_ranges": [
+        [
+          131,
+          136
+        ]
+      ]
+    }
+  },
+  "reported_source_ids_match_observed_reads": true
+}

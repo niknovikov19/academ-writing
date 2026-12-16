@@ -1,0 +1,15 @@
+{
+  "round": 1,
+  "prepared": "section-3-1-statements/evaluation-01-prepared.json",
+  "prepared_sha256_lf": "e2cf46dcdf9533bb0fcc417e86c5c0aed924f7a166287c2be638994683e59531",
+  "requested_settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "medium"
+  },
+  "evaluators": {
+    "flow-and-expression": {
+      "id": "/root/baseline_main/evaluator",
+      "identity_message": "evaluator_id: /root/baseline_main/evaluator"
+    }
+  }
+}
