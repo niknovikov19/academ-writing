@@ -3,11 +3,16 @@ import argparse
 import json
 from pathlib import Path
 
-from assignment import AssignmentError, fields, local, nonempty, parse_json, require, text_digest
+from assignment import AssignmentError, fields, load_ruleset, local, nonempty, parse_json, require, text_digest
 from records import read_json, save_once
 
 
 REVIEW_VERSION = "0.4"
+
+
+def load_profile(path):
+    path = Path(path)
+    return load_ruleset(path) if path.suffix == ".md" else read_json(path)
 
 
 def _render_review(review, profile, manuscript_path, spans):
@@ -69,7 +74,10 @@ def check_review(review_path, candidate_path, profile_path, context_path, worksp
     require(root in review_path.parents, "Review must be inside the working workspace")
     review_text = review_path.read_text(encoding="utf-8")
     review = parse_json(review_text)
-    candidate, profile, context = map(read_json, (candidate_path, profile_path, context_path))
+    profile_path = Path(profile_path).resolve()
+    direct_ruleset = profile_path.suffix == ".md"
+    profile = load_profile(profile_path)
+    candidate, context = map(read_json, (candidate_path, context_path))
     version = review["record_version"]
     require(review["record_type"] == "review" and version in ("0.2", "0.3", REVIEW_VERSION),
             f"Expected review version 0.2, 0.3 or {REVIEW_VERSION}")
@@ -83,6 +91,8 @@ def check_review(review_path, candidate_path, profile_path, context_path, worksp
     require(nonempty(review["review_id"]) and nonempty(evaluator_id)
             and review["evaluator_id"] == evaluator_id, "Missing or wrong review/evaluator identity")
     require(review["context_id"] == context["context_id"], "Review context mismatch")
+    if direct_ruleset:
+        require(version == REVIEW_VERSION and review["review_id"] == context["context_id"], "Review ID or format mismatch")
     require(review["profile"] == {"id": profile["id"], "version": profile["version"]}, "Review profile mismatch")
     require(nonempty(candidate["path"]), "Expected a candidate path")
     manuscript = Path(candidate["path"])
@@ -101,15 +111,25 @@ def check_review(review_path, candidate_path, profile_path, context_path, worksp
             require(text_digest(path.read_text(encoding="utf-8")) == entry["content_sha256_lf"],
                     "Context source changed: " + sid)
             sources[sid] = path
-    scoring_path = local(Path(profile_path).resolve().parent, profile["scoring_ref"])
+    scoring_path = (profile_path.parent.parent / "evaluation/scoring.json" if direct_ruleset
+                    else local(profile_path.parent, profile["scoring_ref"]))
     scoring = read_json(scoring_path)
     require(set(scoring["scores"]) == {"0", "1", "2"} and scoring["satisfactory_score"] == 2
             and scoring["aggregation"] == "all_applicable_criteria_must_be_satisfactory",
             "Receipt checker requires the shared 0–2 scale")
-    for sid, expected_path in ((profile["id"], Path(profile_path).resolve()), (scoring["id"], scoring_path)):
+    for sid, expected_path in ((profile["id"], profile_path), (scoring["id"], scoring_path)):
         require(sources.get(sid) == expected_path, "Profile/scoring must be pinned in evaluator context: " + sid)
+    direct = context["reading"].get("direct_sources", [])
+    guidance = {entry["module_id"]: entry for entry in context["guidance_refs"]}
+    require(len(direct) == len(set(direct)) and set(direct) <= guidance.keys(),
+            "Direct source IDs must identify distinct guidance files")
+    if direct_ruleset:
+        ref = guidance.get(profile["id"], {})
+        require(profile["id"] in direct and ref.get("version") == profile["version"]
+                and ref.get("content_sha256_lf") == profile["content_sha256_lf"],
+                "Writing ruleset must be pinned for direct reading")
     permitted = set()
-    permitted_ids = set()
+    permitted_ids = set(direct)
     for entry in context["reading"]["allowed_sources"]:
         require(entry["source_id"] in sources and nonempty(entry["span"]), "Unknown or missing allowed source/span")
         if version != "0.2":
@@ -132,6 +152,8 @@ def check_review(review_path, candidate_path, profile_path, context_path, worksp
         used.add(identity)
     require(bool(used), "Review must report consulted sources")
     used_ids = {sid for sid, span in used} if version == "0.2" else used
+    if direct_ruleset:
+        require(profile["id"] in used_ids, "Writing ruleset must be reported as consulted")
     require(sources.get(candidate["candidate_id"]) == manuscript
             and candidate["candidate_id"] in used_ids,
             "Fixed candidate must be listed and reported as consulted under its candidate ID")

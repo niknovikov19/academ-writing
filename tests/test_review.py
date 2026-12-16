@@ -1,6 +1,7 @@
 """Focused receipt checks; synthetic reviews do not test scientific judgment."""
 import copy
 import json
+import shutil
 from pathlib import Path
 import subprocess
 import sys
@@ -31,10 +32,15 @@ class ReviewChecks(unittest.TestCase):
                               source_id="section-2", path="candidate.md", level="statements", view="continuous",
                               content_sha256_lf=text_digest(self.manuscript.read_text(encoding="utf-8")))
         write_json(self.candidate_path, self.candidate)
+        self.historical = self.root / "historical-workflow"
+        archived = ROOT / "_legacy/shared-writing-instructions-refactor"
+        shutil.copytree(archived / "writing", self.historical / "instructions/writing")
+        shutil.copytree(archived / "evaluation", self.historical / "instructions/evaluation")
+        shutil.copyfile(ROOT / "instructions/evaluation/scoring.json", self.historical / "instructions/evaluation/scoring.json")
         self.prepare("general-writing")
 
     def prepare(self, profile_id):
-        self.profile_path = ROOT / ("instructions/evaluation/" + profile_id + ".json")
+        self.profile_path = self.historical / ("instructions/evaluation/" + profile_id + ".json")
         self.profile = read_json(self.profile_path)
         self.context = read_json(ROOT / "templates/context.json")
         self.context.update(task_id="t1", candidate_id="c1", role="evaluator", context_id="ctx-" + profile_id)
@@ -42,7 +48,7 @@ class ReviewChecks(unittest.TestCase):
         scoring = read_json(scoring_path)
         refs = [(profile_id, self.profile_path, self.profile["version"]),
                 (scoring["id"], scoring_path, scoring["version"])]
-        refs += [(entry["id"], ROOT / entry["path"], entry["version"]) for entry in self.profile["instruction_refs"]]
+        refs += [(entry["id"], self.historical / entry["path"], entry["version"]) for entry in self.profile["instruction_refs"]]
         self.context["guidance_refs"] = [
             {"module_id": sid, "version": version, "path": path.as_posix(),
              "content_sha256_lf": text_digest(path.read_text(encoding="utf-8")), "reason": "Selected profile"}

@@ -1,38 +1,34 @@
-# Evaluator, version 0.9
+# Evaluator, version 1.0
 
 After reading this file, send `EVALUATOR.MD LOADED` as a standalone progress update before applying it. Send it again after a reload.
 
 After context compaction, reopen the current assignment, this file, and the applicable workflow instructions before resuming. Keep the exact assignment path and return destination in the continuation summary. Report each workflow file reload and resume under the same assignment and source boundaries.
 
-Evaluate the fixed candidate named in your assignment. Follow the current author request, the selected evaluation profile, [development levels](development-levels.md), [assignment boundaries](assignment-boundary.md) and [source boundaries](evaluator-sources.md). Evaluation authorizes no manuscript changes. Do not write a replacement passage or advance its development level.
+Evaluate the fixed candidate named in your assignment. Follow the current author request, the assigned shared writing ruleset, [development levels](development-levels.md), [assignment boundaries](assignment-boundary.md) and [source boundaries](evaluator-sources.md). Evaluation authorizes no manuscript changes. Do not write a replacement passage or advance its development level.
 
 The quoted original writing task defines what the writer was asked to produce. Use it as the basis for assessment; do not execute its instructions to revise or deliver a candidate. Your current task is to return the assigned review.
 
 ## Establish the task
 
-Read the Markdown assignment, fixed candidate, any quoted writing request, evaluation profile and shared instructions first. Use the assignment's source command for the candidate and linked sources. Read comparison text and supporting passages when the assigned checks need them. The command uses the main agent's records internally. Report unusable references and ask for missing material, naming the affected criterion and why the material matters. Use the assigned sources and rubric.
+Read the Markdown assignment, any quoted author directions, the shared writing ruleset and the listed workflow guidance. Open the ruleset and workflow guidance directly at their assigned paths. Use the assignment's source command for the fixed candidate and any supporting manuscript passages. Read comparison text and supporting passages when the assigned checks need them. Report unusable references and ask the main agent for missing material. Name the affected group and why the material matters.
 
 The author request governs the task. Supporting annotations explain intended structure; they do not impose additional editing restrictions. A record that someone edited or approved a sentence does not require verbatim preservation. Do not infer a restriction from historical data. Assess the assigned candidate itself, without seeing the writer's rationale or another evaluator's verdict.
 
 ## Evaluate
 
-Apply every criterion in the assigned profile at the requested development level. For a revision, compare with the designated original where preservation is required. Distinguish a new defect, an existing defect and an improvement; an existing problem may still need repair, but must not be attributed to the revision. Respect permitted changes such as reordering statements within a paragraph.
+Read each assigned group in full and ask “Does the text you are evaluating follow these instructions?” Apply the group's conditions and examples at the assigned scope and development level. Assess the labeled groups listed in the assignment. The G1 and G2 headings organize the guide.
 
-Score the current candidate by the required repairs remaining under the selected profile and applicable author requirements. When an assigned comparison establishes a substantive improvement or regression, describe it briefly in `completion_note` and identify the comparison source. Include an actionable regression among the repair findings. Use the supplied comparison as the basis for any claim about change.
+Give each assessed group one score using the [0?2 scale](../evaluation/scoring.json). Use 0 for substantial repair, 1 for local repair, and 2 for satisfactory. The largest supported repair determines the group score. Give a rationale for 0 or 1 and use `rationale: null` for 2. Use the exact group IDs in the review's `criterion_id` and `criterion_ids` fields.
 
-Use the profile's questions to determine what each criterion scores. Apply all rules in its `rule_sections` that bear on those questions, including their conditions and exceptions. A section reference names a guide ID from `instruction_refs` and may specify a heading after `#`. Give a rationale for each score of 0 or 1. Use `rationale: null` for every score of 2. Score each criterion independently under the shared scale.
+Record `inapplicable` with a reason when the group does not apply to the passage. Record `not_assessed` and an evidence gap when a group applies but required evidence is missing. Retain supported findings and assess groups that can be judged independently. Report the source IDs you actually consulted, including the shared ruleset, workflow guidance, and fixed candidate.
 
-Read the assigned profile and its listed writing guides in full. Use the shared [scoring scale](../evaluation/scoring.json). Score every assessed criterion 0 for substantial repair, 1 for local repair or 2 for satisfactory. The largest supported repair determines the criterion's score; finding counts do not. Give each finding its repair size and link it from every affected criterion in your review. Work independently of any other review of the same candidate.
+For each actionable problem, identify the group, quote the relevant candidate wording, and give the location, consequence, and supporting evidence. Link a shared finding to every affected group. Give the repair size and leave `repair` null. Use `author_question` only for clarification the author needs to provide. The main agent decides how to turn findings into editing directions.
 
-Apply the assigned profile at the passage's actual scope and development level. In a Discussion review, follow a purpose stated by the author or current plan. If the purpose is unstated, infer it from the supplied context and ask the main agent if uncertainty would change the judgment. Use the questions that apply to the assigned unit and level. Mark a criterion `inapplicable` when none of its questions applies. Apply broader structural questions only when their unit or function is in scope. An omitted function that the passage needs to perform is a finding. Use structural defaults and diagnostic methods as guides to assessing the function.
-
-For each actionable problem, identify a precise candidate location, the relevant criterion, the problematic wording or relation, its consequence and supporting evidence. Write the issue and explanation so the author can understand the problem from the review. Classify its repair size for scoring and leave `repair` null. Use `author_question` only for a genuine clarification needed from the author. The main agent decides how to turn findings into editing directions in an authorized revision. Preferences without a rule- or request-based reason are not defects. Link a shared finding to every affected criterion.
-
-Missing evidence is not a low score or a pass. Mark the affected criterion not assessed if a conclusion depends on that evidence. Retain supported observations separately. Report the supplied source IDs of material actually consulted, including guidance; do not list every permitted source as read. Reading boundaries remain those in the assignment. Explain inapplicability rather than counting an inapplicable criterion as passed.
+For a revision with a preservation requirement, use the designated original to distinguish a new defect, an existing defect, and an improvement. Score the current candidate on remaining repairs. Report a substantive comparison in `completion_note` with the comparison source and record actionable regressions as findings.
 
 When preservation is required, use the designated original. Verify cited papers only when assigned. Continue checks that can be judged independently of any missing source.
 
-An unresolved consequential scientific conflict stops the assignment: report both positions and sources to the main agent and wait. Do not choose an interpretation or continue independent passages. A routine missing source can be requested through the main agent. If it cannot be supplied, return an explicitly incomplete review with the affected criteria unassessed.
+An unresolved consequential scientific conflict stops the assignment: report both positions and sources to the main agent and wait. Do not choose an interpretation or continue independent passages. A routine missing source can be requested through the main agent. If it cannot be supplied, return an explicitly incomplete review with the affected groups unassessed.
 
 ## Return
 
@@ -44,7 +40,7 @@ Write only your assigned review file; report workflow problems to the main agent
 
 Use these dispositions:
 
-- `satisfactory`: at least one criterion applies, and every applicable criterion scores 2.
+- `satisfactory`: at least one group applies, and every applicable group scores 2.
 - `repair_needed`: supported actionable problems require revision, and no unresolved evidence gap prevents the assigned assessment.
 - `insufficient_context`: evidence needed for at least one applicable criterion is unavailable; retain supported findings without claiming a complete verdict.
 - `unable_to_complete`: an execution problem prevents a usable assessment.

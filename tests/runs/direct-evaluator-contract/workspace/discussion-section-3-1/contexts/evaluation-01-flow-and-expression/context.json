@@ -1,0 +1,162 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "evaluation-01-flow-and-expression",
+  "task_id": "discussion-section-3-1",
+  "role": "evaluator",
+  "candidate_id": "discussion-section-3-1-v00",
+  "operation": "evaluate",
+  "output_level": "statements",
+  "scope_ref": "discussion-section-3-1/evaluation-01-input.json#/target",
+  "assignment_ref": "discussion-section-3-1/contexts/evaluation-01-flow-and-expression/assignment.md",
+  "guidance_refs": [
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/evaluator.md",
+      "content_sha256_lf": "891cd65d7b64c27f558ff94106310389d38c09ec6911737e5a456f213c075c67",
+      "reason": "Evaluator procedure",
+      "module_id": "evaluator-procedure",
+      "version": null
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/evaluator-sources.md",
+      "content_sha256_lf": "40175da811eea413b054d3fc2ea728de08650b2f57d3662d2eb6de2719988180",
+      "reason": "Evaluator source boundaries",
+      "module_id": "evaluator-sources",
+      "version": null
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/development-levels.md",
+      "content_sha256_lf": "9b1e85d77448c323a4d332a9a413614f9c5bd228d1af9e541ac7f7d5d4630c25",
+      "reason": "Development levels",
+      "module_id": "development-levels",
+      "version": null
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/assignment-boundary.md",
+      "content_sha256_lf": "44cf5bc1cdb496b0c9e946dc5dffe0973ac33bf4f5152963e6ac8e91fcd45126",
+      "reason": "Assignment boundaries",
+      "module_id": "assignment-boundary",
+      "version": null
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/templates/review.json",
+      "content_sha256_lf": "53b3b350ad9f5630bbff3df8f6246d7d805c37ea827efb1418721f295f414b87",
+      "reason": "Review skeleton",
+      "module_id": "review-skeleton",
+      "version": null
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/templates/README.md",
+      "content_sha256_lf": "fc069cf835b808e32b63acfbf73c0bee8381fa9ab7525a108b73dd7c8af78084",
+      "reason": "Review field contract",
+      "module_id": "review-contract",
+      "version": null
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow-and-expression.md",
+      "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e",
+      "reason": "Flow and expression",
+      "module_id": "flow-and-expression",
+      "version": "1.0"
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/instructions/evaluation/scoring.json",
+      "content_sha256_lf": "e5a3d47fc05458065839997921914ba0d6a6ef1bdd50441d87ab085211635c70",
+      "reason": "Scoring rules",
+      "module_id": "writing-review-scoring",
+      "version": "0.2"
+    }
+  ],
+  "entries": [
+    {
+      "path": "discussion-section-3-1/original.md",
+      "content_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+      "reason": "Discussion Section 3.1, Continuous statements",
+      "source_id": "discussion-section-3-1-v00",
+      "location": "Read only these lines (inclusive): 17–33."
+    },
+    {
+      "path": "discussion-section-3-1/original.md",
+      "content_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+      "reason": "Section 3 contract and statement-plan form",
+      "source_id": "section-purpose",
+      "location": "Read only these lines (inclusive): 11–13."
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "content_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "reason": "Results Section 2.6 on WM loading",
+      "source_id": "loading-results",
+      "location": "Include “#### 2.6 Effects of alpha and gamma oscillations on loading of information into WM” and stop before “#### 2.7 Tradeoff between retention fidelity and robustness to loading”."
+    },
+    {
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_sources.md",
+      "content_sha256_lf": "02f7920f902ceeb2a008f38f8b772868087a659b2bb50e221a0d9cea987c7427",
+      "reason": "Evidence and source mapping for Section 3.1",
+      "source_id": "section-3-1-support",
+      "location": "Include “## 3.1:P1” and stop before “## 3.2:P1”."
+    }
+  ],
+  "decision_ids": [],
+  "reading": {
+    "mode": "listed",
+    "direct_sources": [
+      "evaluator-procedure",
+      "evaluator-sources",
+      "development-levels",
+      "assignment-boundary",
+      "review-skeleton",
+      "review-contract",
+      "flow-and-expression",
+      "writing-review-scoring"
+    ],
+    "allowed_sources": [
+      {
+        "source_id": "discussion-section-3-1-v00",
+        "span": "Read only these lines (inclusive): 17–33.",
+        "lines": [
+          [
+            17,
+            33
+          ]
+        ]
+      },
+      {
+        "source_id": "section-purpose",
+        "span": "Read only these lines (inclusive): 11–13.",
+        "lines": [
+          [
+            11,
+            13
+          ]
+        ]
+      },
+      {
+        "source_id": "loading-results",
+        "span": "Include “#### 2.6 Effects of alpha and gamma oscillations on loading of information into WM” and stop before “#### 2.7 Tradeoff between retention fidelity and robustness to loading”.",
+        "lines": [
+          [
+            197,
+            234
+          ]
+        ]
+      },
+      {
+        "source_id": "section-3-1-support",
+        "span": "Include “## 3.1:P1” and stop before “## 3.2:P1”.",
+        "lines": [
+          [
+            22,
+            137
+          ]
+        ]
+      }
+    ]
+  },
+  "exclusions": [],
+  "size": {
+    "method": "not_measured",
+    "value": null,
+    "policy": "undecided"
+  }
+}

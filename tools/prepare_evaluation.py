@@ -6,7 +6,8 @@ from dataclasses import dataclass
 from pathlib import Path
 from string import Template
 
-from assignment import fields, local, nonempty, require, text_digest
+from assignment import (WRITING_RULESET, fields, load_ruleset, local, nonempty, require,
+                        ruleset_binding, text_digest)
 from read_evaluation_source import checked_ranges, command_arg, source_lines
 from records import check_task, json_bytes, read_json, save_once, write_json
 from review import REVIEW_VERSION
@@ -95,21 +96,19 @@ def _source(source_id, title, path, boundary):
     return Source(source_id, title, path, span, lines, text_digest(text))
 
 
-def _guidance(workflow, profile_path, profile):
+def _guidance(workflow, guide_path, ruleset):
     whole = {"whole_file": True}
-    scoring_path = local(profile_path.parent, profile["scoring_ref"])
+    scoring_path = workflow / "instructions/evaluation/scoring.json"
     scoring = read_json(scoring_path)
     guidance = [
         (_source(sid, title, local(workflow, path),
                  {"start": "## Review", "before": None} if sid == "review-contract" else whole), None)
         for sid, title, path in SHARED
     ]
-    guidance += [
-        (_source(profile["id"], profile["title"], profile_path, whole), profile["version"]),
-        (_source(scoring["id"], "Scoring rules", scoring_path, whole), scoring["version"]),
-    ]
-    for ref in profile["instruction_refs"]:
-        guidance.append((_source(ref["id"], None, local(workflow, ref["path"]), whole), ref["version"]))
+    guide = _source(ruleset["id"], ruleset["title"], guide_path, whole)
+    require(guide.digest == ruleset["content_sha256_lf"], "Writing ruleset changed during preparation")
+    guidance += [(guide, ruleset["version"]),
+                 (_source(scoring["id"], "Scoring rules", scoring_path, whole), scoring["version"])]
     return guidance
 
 
@@ -131,12 +130,12 @@ def prepare_evaluation(input_path, workspace, workflow, *, check=False):
     require(workspace in input_path.parents, "Round input must be inside the workspace")
     input_digest = text_digest(input_path.read_text(encoding="utf-8"))
     spec = read_json(input_path)
-    required = {"task", "candidate", "round", "profiles", "target", "sources"}
+    required = {"task", "candidate", "round", "target", "sources"}
     optional = {"materials", "comparison", "current_section", "directions"}
     require(not isinstance(spec, dict) or "evidence" not in spec,
             "Round input no longer accepts evidence. List permitted passages in sources and quote author requirements in directions.")
     require(isinstance(spec, dict) and required <= spec.keys() <= required | optional,
-            "Round input needs task, candidate, round, profiles, target, and sources; see the round-input contract")
+            "Round input needs task, candidate, round, target, and sources; see the round-input contract")
     task_path, candidate_path = (local(workspace, spec[key]) for key in ("task", "candidate"))
     work = task_path.parent
     require(candidate_path != task_path and work in candidate_path.parents and input_path.parent == work,
@@ -178,32 +177,24 @@ def prepare_evaluation(input_path, workspace, workflow, *, check=False):
                      spec["target"]["boundary"])
     require(target.digest == candidate["content_sha256_lf"], "Selected candidate identity has changed")
 
-    profile_paths = spec["profiles"]
-    require(isinstance(profile_paths, list) and profile_paths, "Select at least one evaluation profile")
-    profile_paths = [local(workflow, path) for path in profile_paths]
-    profiles = [(path, read_json(path)) for path in profile_paths]
-    profile_ids = {profile["id"] for _, profile in profiles}
-    require(len(profiles) == len(profile_ids) and all(
-        nonempty(pid) and re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", pid) for pid in profile_ids),
-        "Use a distinct, valid ID for every profile")
+    guide_path = local(workflow, WRITING_RULESET)
+    ruleset = load_ruleset(guide_path)
+    binding = ruleset_binding(guide_path, ruleset)
+    require(task.get("ruleset") == binding or (not check and task.get("ruleset") is None),
+            "Writing ruleset differs from the pinned task ruleset")
 
     require(isinstance(spec["sources"], list), "Sources must be a list")
     sources = []
     for entry in spec["sources"]:
-        require(isinstance(entry, dict), "Each source must be an object")
-        fields(entry, ["id", "title", "file", "boundary"] + (["profiles"] if "profiles" in entry else []), "Source")
-        applies = entry.get("profiles", list(profile_ids))
-        require(isinstance(applies, list) and applies and all(pid in profile_ids for pid in applies),
-                "Source profiles must be selected for this round")
+        fields(entry, ["id", "title", "file", "boundary"], "Source")
         require(nonempty(entry["title"]), "Each source needs a title")
-        sources.append((applies, _source(entry["id"], entry["title"], _path(workspace, entry["file"]),
-                                        entry["boundary"])))
+        sources.append(_source(entry["id"], entry["title"], _path(workspace, entry["file"]), entry["boundary"]))
 
     current = spec.get("current_section")
     if current is not None:
         fields(current, ["file", "boundary"], "Current section")
-        sources.append((profile_ids, _source("current-section", "Current section. Assess the target passage in place.",
-                                            _path(workspace, current["file"]), current["boundary"])))
+        sources.append(_source("current-section", "Current section. Assess the target passage in place.",
+                               _path(workspace, current["file"]), current["boundary"]))
     comparison = spec.get("comparison")
     if comparison is not None:
         fields(comparison, ["file", "boundary", "purpose", "preservation"], "Comparison")
@@ -213,80 +204,74 @@ def prepare_evaluation(input_path, workspace, workflow, *, check=False):
                            _path(workspace, comparison["file"]), comparison["boundary"])
         require((original.path, original.span) != (target.path, target.span),
                 "The target cannot be its own comparison")
-        sources.append((profile_ids, original))
+        sources.append(original)
     preservation = ("Assess against the original for comparison." if comparison and comparison["preservation"]
                     else "No preservation comparison is required.")
     template = Template((workflow / "templates/evaluator-assignment.md").read_text(encoding="utf-8"))
     author_section = _author_section(spec.get("directions", []))
     candidate_label = re.sub(r"[^a-z0-9]+", "-", target.id.lower()).strip("-") or "candidate"
-    artifacts, assignments, profile_refs = {}, [], []
-    for profile_path, profile in profiles:
-        pid = profile["id"]
-        context_id = f"evaluation-{number:02d}-{pid}"
-        context_folder = work / "contexts" / context_id
-        assignment_path, context_path = (context_folder / name for name in ("assignment.md", "context.json"))
-        review_name = f"outputs/evaluators/{pid}/{candidate_label}-{level}-e{number:02d}-review.json"
-        review_path = work / review_name
-        guidance = _guidance(workflow, profile_path, profile)
-        profile_source = next(item for item, _ in guidance if item.path == profile_path)
-        profile_ref = {"profile_id": pid, "version": profile["version"], "path": _stored_path(workspace, profile_path),
-                       "content_sha256_lf": profile_source.digest}
-        profile_refs.append(profile_ref)
-        context_sources = [source for applicable, source in sources if pid in applicable]
-        readable = [source for source, _ in guidance] + [target] + context_sources
-        require(len({source.id for source in readable}) == len(readable), f"{pid}: duplicate source ID")
+    pid = ruleset["id"]
+    context_id = f"evaluation-{number:02d}-{pid}"
+    context_folder = work / "contexts" / context_id
+    assignment_path, context_path = (context_folder / name for name in ("assignment.md", "context.json"))
+    review_name = f"outputs/evaluators/{pid}/{candidate_label}-{level}-e{number:02d}-review.json"
+    review_path = work / review_name
+    guidance = _guidance(workflow, guide_path, ruleset)
+    profile_ref = {"profile_id": pid, "version": ruleset["version"], "path": _stored_path(workspace, guide_path),
+                   "content_sha256_lf": binding["content_sha256_lf"]}
+    readable = [target, *sources]
+    all_sources = [source for source, _ in guidance] + readable
+    require(len({source.id for source in all_sources}) == len(all_sources), f"{pid}: duplicate source ID")
 
-        context = read_json(workflow / "templates/context.json")
-        context.update(context_id=context_id, task_id=task["task_id"], role="evaluator",
-                       candidate_id=target.id, operation="evaluate", output_level=level,
-                       scope_ref=_stored_path(workspace, input_path) + "#/target",
-                       assignment_ref=_stored_path(workspace, assignment_path),
-                       guidance_refs=[source.entry(workspace, guidance=True, version=version) for source, version in guidance],
-                       entries=[source.entry(workspace) for source in [target] + context_sources],
-                       decision_ids=task["authority"]["decision_ids"],
-                       reading={"mode": "listed", "allowed_sources": [
-                           {"source_id": source.id, "span": source.span, "lines": source.lines} for source in readable]})
-        reader = command_arg((workflow / "tools/read_evaluation_source.py").as_posix())
-        brief = template.substitute(
-            materials=materials.as_posix(), workflow=workflow.as_posix(), work=_stored_path(workspace, work),
-            title=target.title, file=_named_path(target.path, roots), span=target.span,
-            level=level_label,
-            author_section=author_section, profile=f"{profile['title']} ({pid})", preservation=preservation,
-            review=review_name, review_version=REVIEW_VERSION,
-            reader=f"python -B {reader} {command_arg(assignment_path.as_posix())} '<source-id>' "
-                   f"--workspace {command_arg(workspace.as_posix())}",
-            guidance="\n".join(source.display((("Workflow", workflow),)) for source, _ in guidance),
-            sources="\n".join([f"- {target.id} | Use the file and passage under **Text to assess**."] +
-                              [source.display(roots) for source in context_sources]),
-            review_id=context_id, task_id=task["task_id"], candidate_id=target.id, digest=target.digest,
-            profile_id=pid, profile_version=profile["version"])
-        context_bytes = json_bytes(context)
-        artifacts.update({assignment_path: brief.encode("utf-8"), context_path: context_bytes})
-        for path in (review_path, review_path.with_suffix(".md"), assignment_path, context_path):
-            require(path.resolve() == path and not path.is_symlink(), "Unexpected output path: " + str(path))
-        require(not review_path.exists() and not review_path.with_suffix(".md").exists(),
-                "Review destination already exists: " + str(review_path))
-        assignments.append({"profile": pid, "context_id": context_id,
-                            "assignment": _stored_path(workspace, assignment_path),
-                            "assignment_sha256_lf": text_digest(brief),
-                            "context": _stored_path(workspace, context_path),
-                            "context_sha256_lf": text_digest(context_bytes.decode("utf-8")),
-                            "review": _stored_path(workspace, review_path),
-                            "launch_message": (f"Act as evaluator. Read {assignment_path.as_posix()} and use "
-                                               f"{workspace.as_posix()} for file operations. Assess the assigned text "
-                                               "under the selected profile. Read only the permitted sources and passages. "
-                                               "Write the review to the assigned file. Request more context through main agent. "
-                                               "Your evaluator ID follows separately.")})
+    context = read_json(workflow / "templates/context.json")
+    context.update(context_id=context_id, task_id=task["task_id"], role="evaluator",
+                   candidate_id=target.id, operation="evaluate", output_level=level,
+                   scope_ref=_stored_path(workspace, input_path) + "#/target",
+                   assignment_ref=_stored_path(workspace, assignment_path),
+                   guidance_refs=[source.entry(workspace, guidance=True, version=version) for source, version in guidance],
+                   entries=[source.entry(workspace) for source in readable],
+                   decision_ids=task["authority"]["decision_ids"],
+                   reading={"mode": "listed", "direct_sources": [source.id for source, _ in guidance],
+                            "allowed_sources": [
+                                {"source_id": source.id, "span": source.span, "lines": source.lines}
+                                for source in readable]})
+    reader = command_arg((workflow / "tools/read_evaluation_source.py").as_posix())
+    brief = template.substitute(
+        materials=materials.as_posix(), workflow=workflow.as_posix(), work=work.as_posix(),
+        title=target.title, file=_named_path(target.path, roots), span=target.span, level=level_label,
+        author_section=author_section, guide_path=guide_path.as_posix(), guide_title=ruleset["title"],
+        group_ids=", ".join(group["id"] for group in ruleset["criteria"]), preservation=preservation,
+        review=review_name, review_version=REVIEW_VERSION,
+        reader=f"python -B {reader} {command_arg(assignment_path.as_posix())} '<source-id>' "
+               f"--workspace {command_arg(workspace.as_posix())}",
+        guidance="\n".join(f"- {source.id} | [{source.title}](<{source.path.as_posix()}>) | {source.span}"
+                           for source, _ in guidance if source.id != pid),
+        sources="\n".join([f"- {target.id} | Use the file and passage under **Text to assess**."] +
+                          [source.display(roots) for source in sources]),
+        review_id=context_id, task_id=task["task_id"], candidate_id=target.id, digest=target.digest,
+        profile_id=pid, profile_version=ruleset["version"])
+    context_bytes = json_bytes(context)
+    artifacts = {assignment_path: brief.encode("utf-8"), context_path: context_bytes}
+    for path in (review_path, review_path.with_suffix(".md"), assignment_path, context_path):
+        require(path.resolve() == path and not path.is_symlink(), "Unexpected output path: " + str(path))
+    require(not review_path.exists() and not review_path.with_suffix(".md").exists(),
+            "Review destination already exists: " + str(review_path))
+    assignment = {"profile": pid, "context_id": context_id, "assignment": _stored_path(workspace, assignment_path),
+                  "assignment_sha256_lf": text_digest(brief), "context": _stored_path(workspace, context_path),
+                  "context_sha256_lf": text_digest(context_bytes.decode("utf-8")),
+                  "review": _stored_path(workspace, review_path),
+                  "launch_message": (f"Act as evaluator. Read {assignment_path.as_posix()} and use "
+                                     f"{workspace.as_posix()} for file operations. Assess the assigned text "
+                                     "under the shared ruleset. Read the listed guidance files directly and use the "
+                                     "assigned read command for manuscript passages. Write the review to the assigned "
+                                     "file. Request more context through main agent. Your evaluator ID follows separately.")}
 
-    saved_profiles = task["evaluation"]["profile_refs"]
-    require(not saved_profiles or {p["profile_id"]: p for p in saved_profiles} == {p["profile_id"]: p for p in profile_refs},
-            "Selected profiles differ from the pinned task profiles")
     round_record = work / f"evaluation-{number:02d}-prepared.json"
     prepared = {"ready": True, "round": number, "record": _stored_path(workspace, round_record),
                 "input": _stored_path(workspace, input_path), "input_sha256_lf": input_digest,
                 "task": spec["task"], "candidate": spec["candidate"], "candidate_id": target.id,
                 "candidate_sha256_lf": target.digest, "target_line": target.lines[0][0],
-                "review_version": REVIEW_VERSION, "profile_refs": profile_refs, "assignments": assignments}
+                "review_version": REVIEW_VERSION, "profile_refs": [profile_ref], "assignments": [assignment]}
     artifacts[round_record] = json_bytes(prepared)
     for path, data in artifacts.items():
         if check or path.exists():
@@ -295,11 +280,11 @@ def prepare_evaluation(input_path, workspace, workflow, *, check=False):
         for path, data in artifacts.items():
             path.parent.mkdir(parents=True, exist_ok=True)
             save_once(path, data)
-        for assignment in assignments:
-            local(workspace, assignment["review"]).parent.mkdir(parents=True, exist_ok=True)
+        review_path.parent.mkdir(parents=True, exist_ok=True)
         if task["evaluation"].get("round") != number:
-            task["evaluation"]["profile_refs"] = profile_refs
-            task["context_ids"] = [entry["context_id"] for entry in assignments]
+            task["ruleset"] = binding
+            task["evaluation"]["profile_refs"] = [profile_ref]
+            task["context_ids"] = [context_id]
             task["status"] = "preparing"
             task["progress"]["next_action"] = "Check the prepared round and launch the evaluators."
             write_json(task_path, task, atomic=True)

@@ -1,0 +1,50 @@
+{
+  "task": "discussion-section-3-1/task.json",
+  "candidate": "discussion-section-3-1/candidate.json",
+  "round": 1,
+  "materials": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project",
+  "target": {
+    "title": "Discussion Section 3.1, Continuous statements",
+    "boundary": {
+      "lines": [
+        [
+          17,
+          33
+        ]
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "section-purpose",
+      "title": "Section 3 contract and statement-plan form",
+      "file": "discussion-section-3-1/original.md",
+      "boundary": {
+        "lines": [
+          [
+            11,
+            13
+          ]
+        ]
+      }
+    },
+    {
+      "id": "loading-results",
+      "title": "Results Section 2.6 on WM loading",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "boundary": {
+        "start": "#### 2.6 Effects of alpha and gamma oscillations on loading of information into WM",
+        "before": "#### 2.7 Tradeoff between retention fidelity and robustness to loading"
+      }
+    },
+    {
+      "id": "section-3-1-support",
+      "title": "Evidence and source mapping for Section 3.1",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_sources.md",
+      "boundary": {
+        "start": "## 3.1:P1",
+        "before": "## 3.2:P1"
+      }
+    }
+  ]
+}

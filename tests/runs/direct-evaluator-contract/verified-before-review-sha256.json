@@ -1,0 +1,21 @@
+{
+  "instructions/evaluation/scoring.json": "e5a3d47fc05458065839997921914ba0d6a6ef1bdd50441d87ab085211635c70",
+  "instructions/workflow/assignment-boundary.md": "44cf5bc1cdb496b0c9e946dc5dffe0973ac33bf4f5152963e6ac8e91fcd45126",
+  "instructions/workflow/development-levels.md": "9b6b7e4c8adc06da3490905c471535e375a03cf42c92ca44dbde8efaf565f6fa",
+  "instructions/workflow/evaluator-sources.md": "40175da811eea413b054d3fc2ea728de08650b2f57d3662d2eb6de2719988180",
+  "instructions/workflow/evaluator.md": "710e63f4e96dfc2db2fd3b35e9b7ad904bcf35a19d4cc8661a35c3d297963e1a",
+  "instructions/writing/flow-and-expression.md": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e",
+  "materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_sources.md": "8f9de4cccb8f5e3acc692111126b55eb8ef843e98b3097882d1205386a08a57f",
+  "materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+  "templates/README.md": "b95397ddff0a5737c5361bf166e75890d13b033a1991ad6ab44bc3bb4819dba8",
+  "templates/review.json": "53b3b350ad9f5630bbff3df8f6246d7d805c37ea827efb1418721f295f414b87",
+  "tests/runs/direct-evaluator-contract/verified-workspace/discussion-section-3-1/candidate.json": "18f6fc77289796214bb38ad6aa5452de58383d188f7d29b8af4cc99f3afaa867",
+  "tests/runs/direct-evaluator-contract/verified-workspace/discussion-section-3-1/contexts/evaluation-01-flow-and-expression/assignment.md": "09722ac36cd598b40e43b5404450bc3e33b644d2548c406961d677c30145a553",
+  "tests/runs/direct-evaluator-contract/verified-workspace/discussion-section-3-1/contexts/evaluation-01-flow-and-expression/context.json": "408aaa395480407f16b73dda8ee020db5fb7f6bb83d5156f8c477f4858bf3409",
+  "tests/runs/direct-evaluator-contract/verified-workspace/discussion-section-3-1/evaluation-01-input.json": "3414994017885ac2b2c358147cf30c669f456e1843a7299d46126471de60aae9",
+  "tests/runs/direct-evaluator-contract/verified-workspace/discussion-section-3-1/evaluation-01-prepared.json": "e02e2c68391ad0cf58ee4a203d22d1706bf82a82858fd92c6a9f023c0c496ecd",
+  "tests/runs/direct-evaluator-contract/verified-workspace/discussion-section-3-1/input-candidate.json": "9344d8fb0908c7c9a5fb0c0accfd450012e54564f4ecc28ed8c173b5d6d8f7c0",
+  "tests/runs/direct-evaluator-contract/verified-workspace/discussion-section-3-1/original.md": "5bab6ee4f69c30e96bdfc8f962ea153e18475944d5fc9f39734c99b1c6609327",
+  "tests/runs/direct-evaluator-contract/verified-workspace/discussion-section-3-1/task.json": "6691437d92c9ee085fdd94f1c6467a7fb0e67e37045ec74ddd6c4b628cf0f2e8",
+  "tests/runs/direct-evaluator-contract/verified-workspace/discussion-section-3-1/evaluation-01/dispatch.json": "903e2dea65d6e22f5eb2e09b61912fb9ac6e07d646bab03bf5b7ea03e46e1d92"
+}

@@ -31,9 +31,9 @@ When a continuation summary replaces the conversation history, reopen this file 
 - **Author** requests work, resolves scientific questions, and decides whether to accept revised text.
 - **Main agent** identifies the requested operation, sends assignments, verifies delivery, and reports results to author.
 - **Writer** edits assigned text and returns a separate manuscript file and source report.
-- **Evaluator** assesses one fixed version of text under one profile and returns scores and findings.
+- **Evaluator** assesses one fixed version of text under the shared writing ruleset and returns scores and findings.
 
-Main agent records a writer's revised version as a **candidate** after verifying delivery and editing scope. Evaluators assess the text when the request calls for evaluation. An **evaluation round** collects one review per selected profile for the same version.
+Main agent records a writer's revised version as a **candidate** after verifying delivery and editing scope. Evaluators assess the text when the request calls for evaluation. An **evaluation round** collects one review of the fixed version against the shared ruleset.
 
 ## Request routes
 
@@ -55,7 +55,7 @@ For iterative revision, ask and wait for a repair limit if author did not give o
 
 ## Run the selected operation
 
-- **Evaluate.** Read [instructions/workflow/main-agent/evaluation.md](main-agent/evaluation.md) when preparing the round. Main agent gives each evaluator the same version under a separate profile. After reviews arrive, use **Decide after evaluation**.
+- **Evaluate.** Read [instructions/workflow/main-agent/evaluation.md](main-agent/evaluation.md) when preparing the round. Main agent assigns the fixed version to a fresh evaluator. After the review arrives, use **Decide after evaluation**.
 - **Make a specific edit.** Read [instructions/workflow/main-agent/writer.md](main-agent/writer.md) when preparing the assignment. Use the author's requested change as the direction. After processing the writer's return, report the result to author.
 
 ### Decide after evaluation
@@ -63,7 +63,7 @@ For iterative revision, ask and wait for a repair limit if author did not give o
 For an evaluation request, return reviews and findings. For iterative revision, decide in this order.
 
 1. **Pause** when required evidence, a valid review, or an author decision is missing.
-2. **Return** the reviewed version when all profiles are satisfactory or the repair limit is reached. Report any findings that remain.
+2. **Return** the reviewed version when the review is satisfactory or the repair limit is reached. Report any findings that remain.
 3. **Repair** when reviews support changes within scope and the limit allows another pass. Read [instructions/workflow/main-agent/revision.md](main-agent/revision.md) to produce editing directions from the findings. Then use the writer procedure. After a changed result passes delivery and scope checks, start a fresh evaluation round on that candidate. A failed or unchanged writer result stops automatic repair.
 
 Save and check any resulting task update, then send `REVISION_DECIDED` in chat with the evaluation number, passage scope, decision, reason, and repairs remaining.

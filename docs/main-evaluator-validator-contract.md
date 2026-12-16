@@ -1,59 +1,32 @@
-# Main agent, evaluator and validation script
+# Evaluation handoff and validation
 
-Documentation of the current contract. The operative rules are in the [main-agent evaluation procedure](../instructions/workflow/main-agent/evaluation.md), [evaluator instructions](../instructions/workflow/evaluator.md), and [Review field contract](../templates/README.md#review).
+## Prepare the handoff
 
-## Files and responsibilities
+The main agent binds a fixed candidate and the [shared Flow and expression ruleset](../instructions/writing/flow-and-expression.md). The writer and evaluator use the same guide path, version, and digest throughout the task.
 
-An **evaluation profile** is a reusable set of criteria in a shared file, such as [general-writing.json](../instructions/evaluation/general-writing.json) or [discussion-structure.json](../instructions/evaluation/discussion-structure.json). It contains an ID/version, criterion names and IDs, evaluation questions, writing-rule references and a scoring-rule reference. The main agent uses the profiles configured for the task. A profile remains fixed during a review and can be revised separately for later assignments.
+The main agent saves a [round input](../templates/README.md#evaluation-round-input) with the candidate record, target boundary, and permitted evidence. The preparation tool creates one Markdown assignment and its sibling `context.json`. The assignment gives the evaluator these items.
 
-The main agent writes one [round input](../templates/README.md#evaluation-round-input) with the target, profiles and permitted sources. The preparation script writes an **assignment** and `context.json` for each evaluator. The assignment contains the following items.
-
-| Item | Meaning |
+| Item | What the evaluator receives |
 | --- | --- |
-| Task | Passage, development level, and any quoted author directions that affect the review. |
-| Target | Existing manuscript text or a writer return, identified by file, passage, candidate ID, and content hash. |
-| Comparison source | Original manuscript file and passage, when preservation must be assessed. |
-| Current section | For a paragraph-only return, the Continuous view assembled by main agent. Both evaluators read it in order. Reviews remain bound to the writer's paragraph. |
-| Manuscript context | Relevant text, plans and evidence, with annotations identified separately. For Discussion, main points to the passage's purpose when the author or current plan states it. |
-| Evaluation profile | Selected profile title and source ID. Shared instructions give its path. Review identifiers supply its ID and version. |
-| Shared instructions | Workflow-relative paths for evaluator instructions, reading boundaries, writing rules, scoring rules, review skeleton and Review field contract. |
-| Return | Exact JSON review destination and identifiers required in the review. |
+| Target | Candidate, exact passage, development level, and view when relevant |
+| Writing rules | Direct link to the pinned Markdown guide, its source ID and version, and the group IDs to assess |
+| Workflow | Direct links to the evaluator procedure, source boundaries, scoring scale, review skeleton, and contract |
+| Manuscript sources | Source IDs, exact reading boundaries, and the command that returns one permitted passage per call |
+| Additional requirements | Relevant author directions and any assigned preservation comparison |
+| Return | Unused review path, format version, and review identifiers |
 
-Each readable passage has a source ID, named-root path and permitted reading boundary in the assignment. The script binds those definitions, resolved line ranges and hashes in `context.json`. Evaluator uses the printed command with one source ID at a time and requests supporting passages as needed. The command reads the management record internally. Main agent uses `context.json` for dispatch and receipt checks.
+The saved context binds guidance and manuscript source digests. `reading.direct_sources` lists guidance IDs. `reading.allowed_sources` lists manuscript IDs and inclusive line ranges. The manuscript reader resolves the ID in the assigned context, checks the source digest, and returns only the permitted numbered lines with a continuation when needed.
 
-## Launch and reading
+## Launch and assess
 
-Main launches a fresh evaluator without the main conversation. The following example assumes main created an assignment for `task-1` in a working directory named `D:/writing-workspace`; these are illustrative generated-file paths.
+The main agent runs the preparation check, launches a fresh evaluator with the printed message, and sends the runtime evaluator ID. The evaluator opens the assignment and reads the guide and workflow files directly. It retrieves the candidate and any needed manuscript evidence through the assigned source command.
 
-> Act as the evaluator. Read this Markdown assignment:
-> `D:/writing-workspace/work/task-1/contexts/general-writing/assignment.md`
->
-> Use `D:/writing-workspace` as the working directory for your file tools. Read the target, comparison source, context, evaluation profile and instructions listed in the assignment, within their permitted reading boundaries. Write the JSON review to the destination in the assignment's Return section, using its linked review skeleton and Review field contract. Request missing material through the main agent. Do not edit manuscript files or workflow records.
+For each group, the evaluator asks “Does the text you are evaluating follow these instructions?” It applies the group's conditions at the requested level and scope. The largest supported repair determines the score. Evidence gaps and inapplicability have separate outcomes. See the [evaluator procedure](../instructions/workflow/evaluator.md) and [review format](../templates/README.md#review).
 
-The working directory is the base directory for file operations, not manuscript context. The assignment declares absolute source roots and its Work folder; the Return section identifies the output file inside Work. For parallel profiles, each evaluator receives its own assignment against the same target, without writer rationale, prior verdicts or the other evaluator's work.
+The evaluator saves the JSON review and returns its path, disposition, and any blocker. It reports the source IDs of the material it used. The review uses the existing `profile` field for the ruleset identity and the existing `criterion_id` fields for group IDs.
 
-Information passes through the launch message, the Markdown assignment and linked files. The profile supplies criteria; the evaluator's JSON review supplies results.
+## Verify and record
 
-## Review and validation
+The main agent saves the completion message and runs `evaluation_round.py receive`. The validator checks the candidate, evaluator, context and ruleset identities, required consulted source IDs, one coverage result per group, score and finding consistency, and evidence-gap status. It verifies the bound file digests. Source usage in JSON is the evaluator's report. A test that needs proof of actual reads checks the evaluator's tool trace against the assigned file paths and bounds.
 
-The evaluator applies the profile to the assigned unit and development level. In a Discussion review it infers an unstated purpose from the supplied context and asks main when uncertainty would change the judgment. The evaluator marks a criterion inapplicable if none of its questions applies. If required context remains unavailable, it marks the affected criterion unassessed.
-
-Criterion scores describe repairs still needed in the current text. Main names each comparison source and its purpose. The evaluator records a substantive comparison observation in `completion_note` and adds any actionable regression as a finding. A score of 2 has a null rationale. Keep assessment prose for scores of 0 and 1.
-
-The evaluator uses the UTF-8 file editor to save a JSON review with coverage, scores, actionable findings, and any missing evidence. Review format 0.4 retains the consulted source IDs:
-
-```json
-{"sources_used": [{"source_id": "review-contract"}]}
-```
-
-The target may be a file inside the working directory or an explicitly bound absolute path to a shared manuscript file. The main agent records the same file and digest in the candidate and evaluator context. Evaluation does not require another content copy or a link. Review output files remain inside the working directory.
-
-Main records actual evaluator IDs with `evaluation_round.py dispatch`. The round tool uses the prepared record, dispatch and actual completion message to find the review and validate the bindings. The underlying validator checks structure, identifiers, target identity, permitted source IDs, coverage and score/finding consistency.
-
-`receive` saves the validated receipt and full Markdown review. `finish` updates the task and writes `author-evaluation.md`. Main copies the whole file into chat. It contains links to the reviewed text, full reviews and assignments, plus criterion titles, scores, and verbatim 0/1 rationales. Detailed findings, gaps, and completion notes stay in the full reviews.
-
-Main handles missing information and validation failures. It may request clarification or evidence-based reconsideration. Corrected returns use new files and preserve the originals. The round tool updates evaluation status and counts valid review rounds. Main decides what to do with the result.
-
-An evaluator reports a consequential scientific conflict and waits. Main agent presents unresolved consequential scientific disagreements to the author. The [main-agent procedure](../instructions/workflow/main-agent.md#decide-after-evaluation) decides whether to start a repair. Fresh evaluators assess each revised candidate using the applicable comparison and relevant context.
-
-For revision, main reads the reviews, groups duplicate findings and formulates a self-contained writer task within the author's request. Main retains the mapping to review/finding IDs in management records. The writer receives the affected passages, problems and intended repairs; a report link is supplementary when its reasoning or evidence is needed. Main does not send scores as writing goals or ask the writer to decide between unresolved scientific positions.
+The round tool saves a receipt and renders the Markdown review with the group titles from the guide. `finish` records the disposition and produces the author report with links and verbatim rationales for scores of 0 or 1. The main agent uses validated findings to prepare a scoped writer repair when authorized. A fresh evaluator assesses the next checked candidate.

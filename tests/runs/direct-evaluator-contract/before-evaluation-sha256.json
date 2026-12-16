@@ -1,0 +1,12 @@
+{
+  "tests/runs/direct-evaluator-contract/workspace/discussion-section-3-1/candidate.json": "18f6fc77289796214bb38ad6aa5452de58383d188f7d29b8af4cc99f3afaa867",
+  "tests/runs/direct-evaluator-contract/workspace/discussion-section-3-1/contexts/evaluation-01-flow-and-expression/assignment.md": "42eeffd4f7a30f19526c0def340e0a8f26293111f15c27fe609ad88065c2d9f2",
+  "tests/runs/direct-evaluator-contract/workspace/discussion-section-3-1/contexts/evaluation-01-flow-and-expression/context.json": "ed9b5790858093af12a3a8708af0c3ca24ebf22a13c9bc0ec9cf0a8c2cc39213",
+  "tests/runs/direct-evaluator-contract/workspace/discussion-section-3-1/evaluation-01/dispatch.json": "16986048857972a96f6d53aa1a0720da53beaf77b60a2854a6feca09df820b77",
+  "tests/runs/direct-evaluator-contract/workspace/discussion-section-3-1/evaluation-01-input.json": "3414994017885ac2b2c358147cf30c669f456e1843a7299d46126471de60aae9",
+  "tests/runs/direct-evaluator-contract/workspace/discussion-section-3-1/evaluation-01-prepared.json": "c58b1e186f1f9edd95ab26e7fc247f850eca3cbfc66e45cc98605a027ee14803",
+  "tests/runs/direct-evaluator-contract/workspace/discussion-section-3-1/input-candidate.json": "9344d8fb0908c7c9a5fb0c0accfd450012e54564f4ecc28ed8c173b5d6d8f7c0",
+  "tests/runs/direct-evaluator-contract/workspace/discussion-section-3-1/original.md": "5bab6ee4f69c30e96bdfc8f962ea153e18475944d5fc9f39734c99b1c6609327",
+  "tests/runs/direct-evaluator-contract/workspace/discussion-section-3-1/task.json": "fccc11b79359f5c7490bfafd8c013523878d042d8cfeba7de0f030ca26faad9a",
+  "instructions/writing/flow-and-expression.md": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+}

@@ -1,6 +1,6 @@
 # Ruleset decisions
 
-The four groups selected for the Section 3.1 test form the only active writing ruleset for now. Archive the old writing guides and question-based evaluation profiles in `_legacy/` as part of the refactor.
+The four groups selected for the Section 3.1 test form the only active writing ruleset for now. The previous guides and question-based profiles are in the [archive](../../_legacy/shared-writing-instructions-refactor/README.md).
 
 ## Groups
 

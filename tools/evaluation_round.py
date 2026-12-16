@@ -5,7 +5,7 @@ from pathlib import Path
 
 from assignment import fields, local, nonempty, require, text_digest
 from records import check_task, json_bytes, read_json, save_once, write_json
-from review import check_review, render_chat
+from review import check_review, load_profile, render_chat
 
 
 def digest(path):
@@ -37,6 +37,8 @@ def dispatch(args, workspace, prepared, folder, task):
     for binding in prepared["assignments"]:
         for key in ("assignment", "context"):
             checked_file(workspace, binding[key], binding[key + "_sha256_lf"])
+    for ref in prepared["profile_refs"]:
+        checked_file(workspace, ref["path"], ref["content_sha256_lf"])
     record = {"round": prepared["round"], "prepared": prepared["record"],
               "prepared_sha256_lf": digest(local(workspace, prepared["record"])),
               "requested_settings": settings,
@@ -134,7 +136,7 @@ def author_report(workspace, prepared, reviews):
     for ref in prepared["profile_refs"]:
         pid = ref["profile_id"]
         entry = reviews.get(pid)
-        profile = read_json(checked_file(workspace, ref["path"], ref["content_sha256_lf"]))
+        profile = load_profile(checked_file(workspace, ref["path"], ref["content_sha256_lf"]))
         title = profile["title"]
         if entry is None:
             sections.append(artifact_link(workspace, assignments[pid], f"{title} assignment"))
@@ -207,6 +209,14 @@ def main():
         original = task_path.parent / "input-candidate.json"
         check_task(task_path, original, workspace)
         task = read_json(task_path)
+        for ref in prepared["profile_refs"]:
+            if Path(ref["path"]).suffix == ".md":
+                pin = task.get("ruleset") or {}
+                guide_path = Path(ref["path"])
+                guide_path = guide_path.resolve() if guide_path.is_absolute() else local(workspace, ref["path"])
+                require(pin == {"id": ref["profile_id"], "version": ref["version"],
+                                "content_sha256_lf": ref["content_sha256_lf"], "path": guide_path.as_posix()},
+                        "Prepared ruleset differs from the pinned task ruleset")
         candidate = read_json(local(workspace, prepared["candidate"]))
         require(candidate["candidate_id"] == prepared["candidate_id"] == task["progress"]["candidate_id"]
                 and candidate["content_sha256_lf"] == prepared["candidate_sha256_lf"], "The selected candidate changed")

@@ -1,5 +1,5 @@
 {
-  "version": "0.7",
+  "version": "0.8",
   "required_parts": [
     "work",
     "target",
@@ -25,6 +25,6 @@
     "instructions/workflow/development-levels.md",
     "instructions/workflow/assignment-boundary.md",
     "instructions/workflow/writer-receipt.md",
-    "instructions/writing/priorities.md"
+    "instructions/writing/flow-and-expression.md"
   ]
 }

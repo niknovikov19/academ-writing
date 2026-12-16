@@ -1,6 +1,7 @@
 """Exercise round inputs through assignment preparation and review receipts."""
 from pathlib import Path
 import json
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -8,11 +9,11 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
-from assignment import AssignmentError, text_digest
+from assignment import AssignmentError, WRITING_RULESET, process, text_digest
 from prepare_evaluation import prepare_evaluation
 from read_evaluation_source import read_chunk
 from records import read_json, write_json
-from review import check_review
+from review import check_review, load_profile
 
 
 class EvaluationPreparationTests(unittest.TestCase):
@@ -35,13 +36,12 @@ class EvaluationPreparationTests(unittest.TestCase):
             "task": "work/session-01/task-1/task.json",
             "candidate": "work/session-01/task-1/candidate.json",
             "round": 1,
-            "profiles": ["instructions/evaluation/general-writing.json", "instructions/evaluation/discussion-structure.json"],
             "target": {"title": "Author’s §5.1", "boundary": {"start": "## 5.1", "before": "## 5.2"}},
             "sources": [
                 {"id": "results", "title": "Results", "file": "materials/paper/results.md",
                  "boundary": {"lines": [[1, 1], [3, 3]]}},
                 {"id": "annotations", "title": "Purpose notes", "file": "materials/paper/section-5.md",
-                 "boundary": {"start": "## Annotated view", "before": None}, "profiles": ["discussion-structure"]},
+                 "boundary": {"start": "## Annotated view", "before": None}},
             ],
         }
         self.bind("## Continuous view\n## 5.1\nSelected statement.\n## 5.2\nOther text.\n## Annotated view\nPurpose.\n",
@@ -69,20 +69,20 @@ class EvaluationPreparationTests(unittest.TestCase):
 
     def evaluator_return(self, binding, ref, evaluator_id):
         context = read_json(self.workspace / binding["context"])
-        profile = read_json(ref["path"])
+        profile = load_profile(Path(ref["path"]))
         candidate = read_json(self.workspace / self.input["candidate"])
         review = read_json(ROOT / "templates/review.json")
         review.update(review_id=context["context_id"], task_id=context["task_id"], candidate_id=candidate["candidate_id"],
                       candidate_sha256_lf=candidate["content_sha256_lf"], context_id=context["context_id"],
                       evaluator_id=evaluator_id, profile={"id": profile["id"], "version": profile["version"]},
-                      disposition="satisfactory", sources_used=[{"source_id": candidate["candidate_id"]}])
+                      disposition="satisfactory", sources_used=[{"source_id": candidate["candidate_id"]}, {"source_id": profile["id"]}])
         for criterion in profile["criteria"]:
             review["coverage"]["assessed"].append(criterion["id"])
             review["scores"].append({"criterion_id": criterion["id"], "value": 2,
                                      "rationale": None, "finding_ids": []})
         return review
 
-    def test_cli_prepares_two_profiles_and_review_validator_accepts_generated_context(self):
+    def test_cli_prepares_one_ruleset_and_review_validator_accepts_generated_context(self):
         for name in ("task.json", "candidate.json", "input-candidate.json"):
             path = self.work / name
             record = read_json(path)
@@ -94,8 +94,8 @@ class EvaluationPreparationTests(unittest.TestCase):
         result = subprocess.run(command, cwd=self.workspace, capture_output=True, check=True)
         cli_output = json.loads(result.stdout)
         prepared = read_json(self.workspace / cli_output["record"])
-        self.assertEqual(len(prepared["assignments"]), 2)
-        self.assertEqual(list(cli_output["launches"]), ["general-writing", "discussion-structure"])
+        self.assertEqual(len(prepared["assignments"]), 1)
+        self.assertEqual(list(cli_output["launches"]), ["flow-and-expression"])
         self.assertEqual(self.prepare(), prepared)
         self.assertEqual(prepare_evaluation(self.input_path, self.workspace, ROOT, check=True), prepared)
         check = subprocess.run(command + ["--check"], cwd=self.workspace, capture_output=True, check=True)
@@ -113,16 +113,79 @@ class EvaluationPreparationTests(unittest.TestCase):
             self.assertEqual(brief.count("Materials: results.md"), 1)
             self.assertIn("Read only these lines (inclusive): 1, 3.", brief)
             self.assertIn("read_evaluation_source.py", brief)
-            self.assertEqual("Purpose notes" in brief, summary["profile"] == "discussion-structure")
+            self.assertIn("Purpose notes", brief)
+            self.assertIn("G1a, G1b, G2a, G2b", brief)
+            self.assertIn("Does the text you are evaluating follow these instructions?", brief)
+            self.assertIn(WRITING_RULESET, brief)
+            self.assertEqual(profile_ref["content_sha256_lf"], text_digest((ROOT / WRITING_RULESET).read_text(encoding="utf-8")))
+            self.assertIn("flow-and-expression", context["reading"]["direct_sources"])
+            self.assertNotIn("flow-and-expression", [entry["source_id"] for entry in context["reading"]["allowed_sources"]])
+            with self.assertRaisesRegex(AssignmentError, "not uniquely permitted"):
+                read_chunk(self.workspace / summary["assignment"], self.workspace, "flow-and-expression")
             self.assertIn("Include “## Review” and continue to the end of the file.", brief)
             self.assertEqual(summary["assignment_sha256_lf"], text_digest(brief))
             self.assertFalse((self.workspace / summary["review"]).exists())
 
             path = self.workspace / summary["review"]
-            write_json(path, self.evaluator_return(summary, profile_ref, "test-evaluator"))
-            receipt = check_review(path, self.workspace / self.input["candidate"], profile_ref["path"],
-                                   self.workspace / summary["context"], self.workspace, "test-evaluator")
+            review = self.evaluator_return(summary, profile_ref, "test-evaluator")
+            review_sources = review["sources_used"]
+            review["sources_used"] = review_sources[:1]
+            write_json(path, review)
+            args = (path, self.workspace / self.input["candidate"], profile_ref["path"],
+                    self.workspace / summary["context"], self.workspace, "test-evaluator")
+            with self.assertRaisesRegex(AssignmentError, "Writing ruleset must be reported as consulted"):
+                check_review(*args)
+            review["sources_used"] = review_sources
+            review["coverage"]["assessed"].append("G1")
+            write_json(path, review)
+            with self.assertRaisesRegex(AssignmentError, "exactly once in coverage"):
+                check_review(*args)
+            review["coverage"]["assessed"].pop()
+            write_json(path, review)
+            receipt = check_review(*args)
             self.assertTrue(receipt["receipt_valid"])
+
+    def test_writer_and_evaluator_share_a_pinned_ruleset(self):
+        workflow = self.workspace / "workflow"
+        shutil.copytree(ROOT / "instructions", workflow / "instructions")
+        shutil.copytree(ROOT / "templates", workflow / "templates")
+        work = self.work.relative_to(self.workspace).as_posix()
+        path = self.work / "contexts/writing-01/writer-assignment.json"
+        path.parent.mkdir(parents=True)
+        writer = read_json(ROOT / "templates/writer-assignment.json")
+        writer["folders"] = dict(work=work, materials="materials/paper", workflow="workflow")
+        writer["target"].update(title="Section 5", path="section-5.md")
+        writer["work"].update(request="Clarify the passage.", development_level="statements")
+        writer["boundaries"]["may_change"] = ["Wording."]
+        writer["output"].update(deliverable="Revised passage", destination="candidate.md")
+        required = read_json(ROOT / "tools/assignment-requirements.json")["mandatory_instructions"]
+        writer["materials"]["common_instructions"] = [
+            {"title": source, "path": source, "location": None} for source in required]
+        write_json(path, writer)
+        process("build", path, self.workspace)
+        process("check", path, self.workspace)
+        (self.work / "candidate.md").write_bytes(b"Revised passage.\n")
+        self.assertEqual(process("check-return", path, self.workspace)["return_file"], f"{work}/candidate.md")
+        pin = read_json(path)["ruleset"]
+        self.assertEqual(read_json(self.work / "task.json")["ruleset"], pin)
+        self.assertIn(f"<{pin['path']}>", path.with_name("assignment.md").read_text(encoding="utf-8"))
+
+        write_json(self.input_path, self.input)
+        prepared = prepare_evaluation(self.input_path, self.workspace, workflow)
+        ref, = prepared["profile_refs"]
+        self.assertEqual(pin["path"], (self.workspace / ref["path"]).as_posix())
+        self.assertEqual(pin["content_sha256_lf"], ref["content_sha256_lf"])
+        with (workflow / WRITING_RULESET).open("a", encoding="utf-8") as guide:
+            guide.write("\nChanged rules.\n")
+        with self.assertRaisesRegex(AssignmentError, "pinned task ruleset"):
+            process("check", path, self.workspace)
+        with self.assertRaisesRegex(AssignmentError, "pinned task ruleset"):
+            prepare_evaluation(self.input_path, self.workspace, workflow, check=True)
+
+    def test_legacy_profile_selection_is_rejected(self):
+        self.input["profiles"] = ["instructions/evaluation/general-writing.json"]
+        with self.assertRaisesRegex(AssignmentError, "Round input needs"):
+            self.prepare()
 
     def test_removed_evidence_field_is_rejected(self):
         self.input["evidence"] = "Check the reported comparison against the Results."
@@ -148,7 +211,7 @@ class EvaluationPreparationTests(unittest.TestCase):
         self.assertIsNone(offset)
         self.assertEqual(second[3:] + third[3:], long_line + "\n")
         with self.assertRaisesRegex(AssignmentError, "not uniquely permitted"):
-            read_chunk(assignment, self.workspace, "annotations")
+            read_chunk(assignment, self.workspace, "unlisted")
         self.source.write_bytes(b"Changed since preparation.\n")
         with self.assertRaisesRegex(AssignmentError, "Assigned source changed"):
             read_chunk(assignment, self.workspace, "results")
@@ -166,14 +229,12 @@ class EvaluationPreparationTests(unittest.TestCase):
             self.assertIs(response["ok"], ok, response)
             return response
 
-        evaluator_ids = ("worker-1", "worker-2")
-        general, discussion = prepared["assignments"]
-        run("dispatch", "--evaluator", f"general-writing={evaluator_ids[0]}",
-            "--evaluator", f"discussion-structure={evaluator_ids[1]}")
+        binding, = prepared["assignments"]
+        run("dispatch", "--evaluator", "flow-and-expression=worker-1")
         self.assertEqual(read_json(task_path)["evaluation"]["status"], "in_progress")
-        self.assertIn("discussion-structure", read_json(self.work / "evaluation-01/dispatch.json")["evaluators"])
+        self.assertIn("flow-and-expression", read_json(self.work / "evaluation-01/dispatch.json")["evaluators"])
 
-        review = self.evaluator_return(general, prepared["profile_refs"][0], evaluator_ids[0])
+        review = self.evaluator_return(binding, prepared["profile_refs"][0], "worker-1")
         rationale = "The claim’s scope is reversed.\n\nThe qualifier governs both bands — see the opening."
         criterion = review["scores"][0]["criterion_id"]
         review["scores"][0].update(value=0, rationale=rationale, finding_ids=["F1"])
@@ -183,16 +244,29 @@ class EvaluationPreparationTests(unittest.TestCase):
                                "author_question": None,
                                "evidence": [{"source_id": review["candidate_id"], "location": "Opening line",
                                              "support": "Both bands are named there."}]}]
-        review["disposition"] = "repair_needed"
-        review_path = self.workspace / general["review"]
-        reply = self.work / "general-writing-completion.md"
+        unassessed = review["scores"].pop()["criterion_id"]
+        review["coverage"]["assessed"].remove(unassessed)
+        review["coverage"]["not_assessed"] = [{"criterion_id": unassessed, "reason": "The source omits both conditions."}]
+        needed, reason = "The author’s comparison.", "The source excerpt omits both conditions."
+        review["unavailable_evidence"] = [{"criterion_ids": [unassessed], "needed": needed, "reason": reason}]
+        review["disposition"] = "insufficient_context"
+        review_path = self.workspace / binding["review"]
+        reply = self.work / "flow-and-expression-completion.md"
         completion = "Review saved — full findings are in the JSON.\n"
         reply.write_bytes(completion.encode("utf-8"))
-        receive_args = ("receive", "--profile", "general-writing", "--completion-file",
+        receive_args = ("receive", "--profile", "flow-and-expression", "--completion-file",
                         reply.relative_to(self.workspace).as_posix())
+        run("finish", ok=False)
+
+        blocker = self.work / "blocker.md"
+        blocker.write_bytes(b"Discussion evaluator has not returned yet.\n")
+        partial = run("finish", "--blocker-file", blocker.relative_to(self.workspace).as_posix())
+        self.assertEqual(partial["pending_profiles"], ["flow-and-expression"])
+        self.assertEqual(read_json(task_path)["progress"]["review_round"], 0)
+
         review_path.write_bytes(b"invalid JSON")
         run(*receive_args, ok=False)
-        self.assertTrue(list((self.work / "evaluation-01").glob("failed-general-writing-*.json")))
+        self.assertTrue(list((self.work / "evaluation-01").glob("failed-flow-and-expression-*.json")))
         self.assertEqual(read_json(task_path)["evaluation"]["reviews"], [])
         corrected = review_path.with_name("corrected.json")
         review["record_version"] = "0.3"
@@ -206,26 +280,6 @@ class EvaluationPreparationTests(unittest.TestCase):
         self.assertEqual(run(*receive_args)["receipt"], receipt["receipt"])
         self.assertEqual(len(read_json(task_path)["evaluation"]["reviews"]), 1)
         self.assertEqual(review_path.read_bytes(), b"invalid JSON")
-        run("finish", ok=False)
-
-        blocker = self.work / "blocker.md"
-        blocker.write_bytes(b"Discussion evaluator has not returned yet.\n")
-        partial = run("finish", "--blocker-file", blocker.relative_to(self.workspace).as_posix())
-        self.assertEqual(partial["pending_profiles"], ["discussion-structure"])
-        self.assertEqual(read_json(task_path)["progress"]["review_round"], 0)
-
-        review = self.evaluator_return(discussion, prepared["profile_refs"][1], evaluator_ids[1])
-        criterion = review["scores"].pop()["criterion_id"]
-        review["coverage"]["assessed"].remove(criterion)
-        needed, reason = "The author’s comparison.", "The source excerpt omits both conditions."
-        review["coverage"]["not_assessed"] = [{"criterion_id": criterion, "reason": reason}]
-        review["unavailable_evidence"] = [{"criterion_ids": [criterion], "needed": needed, "reason": reason}]
-        review["disposition"] = "insufficient_context"
-        write_json(self.workspace / discussion["review"], review)
-        reply = self.work / "discussion-completion.md"
-        reply.write_bytes(b"Review saved with an evidence gap.\n")
-        run("receive", "--profile", "discussion-structure", "--completion-file",
-            reply.relative_to(self.workspace).as_posix())
         final = run("finish")
         self.assertEqual(final["outcome"], "incomplete")
         self.assertEqual(final["pending_profiles"], [])
@@ -242,7 +296,6 @@ class EvaluationPreparationTests(unittest.TestCase):
         self.assertNotIn("2/2", report)
 
     def test_single_view_uses_prose_lines_or_whole_bullets(self):
-        self.input["profiles"] = self.input["profiles"][:1]
         self.input["sources"] = []
         cases = [
             ("prose", "Opening.\n\nAssess this paragraph.\n\nClosing.\n", {"lines": [[3, 3]]}, "Read only these lines (inclusive): 3."),

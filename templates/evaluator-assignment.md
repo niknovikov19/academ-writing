@@ -18,7 +18,9 @@ Development level: $level
 
 ${author_section}## Evaluation
 
-Profile: $profile
+Read [$guide_title](<$guide_path>) directly. Its source ID is `$profile_id` and its assigned version is `$profile_version`.
+
+Assess these groups once each: $group_ids. Ask the same question for each group: “Does the text you are evaluating follow these instructions?”
 
 Preservation: $preservation
 
@@ -28,19 +30,19 @@ Review file: Work: $review
 
 Use review format $review_version. Save the JSON with the UTF-8 file editor. Give main agent the path, disposition, and any blocker that requires action.
 
-## Instructions and permitted sources
+## Workflow guidance
 
-Read one source per tool call. Replace `<source-id>` with its ID from the lists below. Use the continuation command only when you need more of that source.
+Open these files directly. Report each consulted file by its source ID.
+
+$guidance
+
+## Manuscript and local context
+
+Use the command for one manuscript source per tool call. Replace `<source-id>` with an ID from the list below. Use the continuation command only when you need more of that source.
 
 ```powershell
 $reader
 ```
-
-### Shared instructions
-
-$guidance
-
-### Manuscript and local context
 
 $sources
 

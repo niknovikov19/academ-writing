@@ -7,6 +7,10 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 REQUIREMENTS = Path(__file__).with_name("assignment-requirements.json")
+WRITING_RULESET = "instructions/writing/flow-and-expression.md"
+WRITER_VERSION = "0.8"
+WORKFLOW_VERSIONS = ("0.5", "0.6", "0.7", WRITER_VERSION)
+RETURN_VERSIONS = ("0.6", "0.7", WRITER_VERSION)
 
 
 class AssignmentError(ValueError):
@@ -35,6 +39,24 @@ def parse_json(text):
 def text_digest(text):
     canonical = text.replace("\r\n", "\n").replace("\r", "\n")
     return hashlib.sha256(canonical.encode("utf-8")).hexdigest()
+
+
+def load_ruleset(path):
+    """Derive review IDs and titles from the Markdown the agents read."""
+    text = path.read_text(encoding="utf-8")
+    titles = re.findall(r"^# (.+)$", text, re.MULTILINE)
+    ids = re.findall(r"^Ruleset: ([a-z0-9]+(?:-[a-z0-9]+)*)$", text, re.MULTILINE)
+    versions = re.findall(r"^Version: ([0-9]+(?:\.[0-9]+)+)$", text, re.MULTILINE)
+    headings = re.findall(r"^### (G[0-9]+[a-z]+)\. (.+)$", text, re.MULTILINE)
+    require(len(titles) == len(ids) == len(versions) == 1, "Ruleset needs one title, ID, and version")
+    require(headings and len(headings) == len({cid for cid, _ in headings}),
+            "Ruleset needs unique labeled groups")
+    return {"title": titles[0], "id": ids[0], "version": versions[0], "content_sha256_lf": text_digest(text),
+            "criteria": [{"id": cid, "title": name} for cid, name in headings]}
+
+
+def ruleset_binding(path, ruleset):
+    return {"path": path.as_posix(), **{key: ruleset[key] for key in ("id", "version", "content_sha256_lf")}}
 
 
 def nonempty(value):
@@ -68,10 +90,10 @@ def folder(root, value):
 
 
 def roots(record, workspace):
-    keys = ["materials", "work", "workflow"] if record["record_version"] in ("0.5", "0.6", "0.7") else ["materials", "work"]
+    keys = ["materials", "work", "workflow"] if record["record_version"] in WORKFLOW_VERSIONS else ["materials", "work"]
     fields(record["folders"], keys, "Folders")
     value = record["folders"]["materials"]
-    if record["record_version"] in ("0.5", "0.6", "0.7") and Path(value).is_absolute():
+    if record["record_version"] in WORKFLOW_VERSIONS and Path(value).is_absolute():
         materials = Path(value).resolve()
         require(materials.is_dir(), "Materials folder is missing")
     else:
@@ -80,7 +102,7 @@ def roots(record, workspace):
 
 
 def workflow_root(record, workspace):
-    if record["record_version"] in ("0.5", "0.6", "0.7"):
+    if record["record_version"] in WORKFLOW_VERSIONS:
         value = record["folders"]["workflow"]
         require(nonempty(value), "Declare the Workflow folder")
         if Path(value).is_absolute():
@@ -138,8 +160,10 @@ def validate(record, root, returned=False):
     """Structural/file checks, independent of manager-declared completeness."""
     root = Path(root).resolve()
     rules = load(REQUIREMENTS)
-    fields(record, ["record_version", "folders"] + rules["required_parts"], "Assignment")
-    require(record["record_version"] in ("0.4", "0.5", "0.6", "0.7"), "Unsupported assignment version")
+    version = record.get("record_version") if isinstance(record, dict) else None
+    shared_rules = version == WRITER_VERSION
+    fields(record, ["record_version", "folders"] + rules["required_parts"] + (["ruleset"] if shared_rules else []), "Assignment")
+    require(version == "0.4" or version in WORKFLOW_VERSIONS, "Unsupported assignment version")
     workspace = root
     workflow = workflow_root(record, root)
     root, work_root = roots(record, root)
@@ -147,7 +171,7 @@ def validate(record, root, returned=False):
     require(nonempty(record["work"]["request"]), "Requested work is missing")
     require(record["work"]["development_level"] in rules["levels"], "Invalid development level")
     fields(record["target"], ["title", "path", "location"] +
-           (["folder"] if record["record_version"] == "0.7" else []), "Target")
+           (["folder"] if version in ("0.7", WRITER_VERSION) else []), "Target")
     target_base = target_root(record, workspace)
     reference(target_base, record["target"])
     fields(record["boundaries"], ["may_change", "must_stay"], "Boundaries")
@@ -176,16 +200,25 @@ def validate(record, root, returned=False):
             inputs.add(local(reference_root, item["path"]))
         if origin == "common instructions" and item["location"] is None:
             core.add(item["path"])
+        if shared_rules and origin == "common instructions" and item["path"].startswith("instructions/writing/"):
+            require(item["path"] == WRITING_RULESET, "Use the shared ruleset as the writing guide")
     notes = materials["local_conversation"]["notes"]
     require(isinstance(notes, list), "Conversation notes must be a list")
     for note in notes:
         fields(note, ["text", "provenance", "at"], "Targeted conversation note")
         require(nonempty(note["text"]) and nonempty(note["provenance"]), "Conversation note needs text and provenance")
         require(note["at"] in ("target", "work", "boundaries", "output"), "Unknown conversation-note placement")
-    missing = set(rules["mandatory_instructions"]) - core
+    mandatory = set(rules["mandatory_instructions"])
+    if shared_rules:
+        guide = local(workflow, WRITING_RULESET)
+        require(record["ruleset"] == ruleset_binding(guide, load_ruleset(guide)), "Writer ruleset binding changed")
+    else:
+        mandatory.remove(WRITING_RULESET)
+        mandatory.add("instructions/writing/priorities.md")
+    missing = mandatory - core
     require(not missing, "Missing mandatory instruction links: " + ", ".join(sorted(missing)))
-    current = record["record_version"] in ("0.6", "0.7")
-    require(not returned or current, "Return checking requires assignment format 0.6 or 0.7")
+    current = version in RETURN_VERSIONS
+    require(not returned or current, "Return checking requires assignment format 0.6 or later")
     fields(record["output"], ["deliverable", "destination", "report"] + ([] if current else ["mode"]), "Output")
     output = record["output"]
     require(nonempty(output["deliverable"]), "Describe the expected output")
@@ -245,17 +278,23 @@ def render(record, root):
     lines += ["- " + v for v in record["boundaries"]["must_stay"]] or ["None specified."]
     lines += notes("boundaries")
     lines += ["", "## Expected output", "", record["output"]["deliverable"], "",
-              ("Return file: revised manuscript text only." if record["record_version"] in ("0.6", "0.7")
+              ("Return file: revised manuscript text only." if record["record_version"] in RETURN_VERSIONS
                else "Candidate file: revised manuscript text only."), "",
               "Destination: `Work: " + record["output"]["destination"] + "`.", "",
               "Return the consulted-source list and notes on consequential additions or unresolved gaps separately to the main agent."]
     lines += notes("output")
     shared = record["materials"]
     lines += ["", "## Instructions and context", "", "### Common instructions", ""]
-    if record["record_version"] in ("0.5", "0.6", "0.7"):
+    if record["record_version"] in WORKFLOW_VERSIONS:
         lines += ["Workflow folder: `" + workflow.as_posix() + "`. Common instruction paths are relative to this folder.", ""]
-    lines += links(shared["common_instructions"], pointers=False,
-                   base="Workflow" if record["record_version"] in ("0.5", "0.6", "0.7") else "Materials")
+    common = shared["common_instructions"]
+    if record["record_version"] == WRITER_VERSION:
+        guide = record["ruleset"]
+        label = next(item["title"] for item in common if item["path"] == WRITING_RULESET)
+        lines += [f"- [{label}](<{guide['path']}>) — {guide['id']} v{guide['version']}."]
+        common = [item for item in common if item["path"] != WRITING_RULESET]
+    lines += links(common, pointers=False,
+                   base="Workflow" if record["record_version"] in WORKFLOW_VERSIONS else "Materials")
     lines += ["", "### Manuscript context", "",
               "The two groups guide reading; they do not restrict access to other material."]
     for key, title in (("start_here", "Start here"), ("consult_as_needed", "Consult as needed")):
@@ -275,7 +314,25 @@ def process(command, record_path, root):
     brief = record_path.with_name("assignment.md")
     require(record_path != brief, "Input record cannot be assignment.md")
     require(not brief.is_symlink(), "Generated brief cannot be a symbolic link")
-    record = validate(load(record_path), root, returned=command == "check-return")
+    record = load(record_path)
+    if isinstance(record, dict) and record.get("record_version") == WRITER_VERSION:
+        from records import check_task, read_json, write_json
+
+        _, work = roots(record, root)
+        require(work in record_path.parents and record_path.name == "writer-assignment.json",
+                "Keep writer-assignment.json inside its task folder")
+        task_path = work / "task.json"
+        original = work / "input-candidate.json"
+        check_task(task_path, original, root)
+        task = read_json(task_path)
+        guide = local(workflow_root(record, root), WRITING_RULESET)
+        binding = ruleset_binding(guide, load_ruleset(guide))
+        require(task.get("ruleset") == binding or (command == "build" and task.get("ruleset") is None),
+                "Writer ruleset differs from the pinned task ruleset")
+        needs_binding = command == "build" and "ruleset" in record and record["ruleset"] is None
+        if needs_binding:
+            record["ruleset"] = binding
+    validate(record, root, returned=command == "check-return")
     materials, work_root = roots(record, root)
     # Never overwrite a referenced source through the generated presentation.
     refs = [(target_root(record, root), record["target"]["path"])] + [
@@ -285,6 +342,13 @@ def process(command, record_path, root):
     require(local(work_root, record["output"]["destination"]) not in (brief, record_path), "Output collides with assignment files")
     expected = render(record, root)
     if command == "build":
+        if record["record_version"] == WRITER_VERSION:
+            if task.get("ruleset") is None:
+                task["ruleset"] = binding
+                write_json(task_path, task, atomic=True)
+                check_task(task_path, original, root)
+            if needs_binding:
+                write_json(record_path, record, atomic=True)
         brief.write_bytes(expected.encode("utf-8"))
     else:
         require(brief.is_file() and brief.read_text(encoding="utf-8") == expected,

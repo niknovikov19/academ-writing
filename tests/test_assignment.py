@@ -21,13 +21,16 @@ class AssignmentChecks(unittest.TestCase):
         self.addCleanup(temporary.cleanup)
         self.root = Path(temporary.name)
         shutil.copytree(ROOT / "instructions", self.root / "instructions")
+        archived = ROOT / "_legacy/shared-writing-instructions-refactor/writing"
+        for name in ("priorities.md", "flow.md", "meaning.md"):
+            shutil.copyfile(archived / name, self.root / "instructions/writing" / name)
         (self.root / "text.md").write_text("# Section 2\n\nTarget text.\n", encoding="utf-8")
         self.record = {"record_version": "0.4", "folders": {"materials": ".", "work": "task"}, "work": {"request": "Clarify Section 2.", "development_level": "statements"},
                        "target": {"title": "Section 2 statements", "path": "text.md", "location": "# Section 2"},
                        "boundaries": {"may_change": ["Wording in Section 2."], "must_stay": ["Scientific content."]},
                        "materials": {
                            "common_instructions": [
-                               {"title": "Shared instruction " + str(i), "path": p, "location": None}
+                               {"title": "Shared instruction " + str(i), "path": p.replace("flow-and-expression.md", "priorities.md"), "location": None}
                                for i, p in enumerate(assignment.load(assignment.REQUIREMENTS)["mandatory_instructions"])],
                            "manuscript_context": {"start_here": [
                                {"title": "Section 2 context", "path": "text.md", "location": "# Section 2", "pointer": "Opening passage."}],

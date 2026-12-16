@@ -15,7 +15,7 @@ Write `combined-review.md` for the first run, including a run that stops with th
 
 ### Evaluator findings
 
-- Group findings under evaluator profile names. Copy each finding's issue and explanation verbatim. Omit scores, rule names, criterion names, and review metadata.
+- Use the shared ruleset title for the findings. Copy each finding's issue and explanation verbatim. Omit scores, rule names, criterion names, and review metadata.
 - Start each finding with a compact location in inline code, such as `3.3:P2.S4`. Use a range or list if it covers several statements. When a revision follows, link the location to the corresponding revised statement or label. Link a range to its first revised statement. Leave the location unlinked when no revision follows or the corresponding text cannot be identified.
 - Immediately after the location, quote the flagged wording verbatim in italics from the version assessed. Include the relevant statements in order when a finding spans several. Use the heading or label when it is the subject of the finding. Put the evaluator's issue and explanation below the excerpt.
 

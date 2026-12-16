@@ -13,6 +13,7 @@
   "authority": {"source_ids": [], "decision_ids": [], "unresolved_conflicts": []},
   "output": {"mode": "separate_candidate", "path": null},
   "context_ids": [],
+  "ruleset": null,
   "evaluation": {"profile_refs": [], "status": "not_configured"},
   "configuration_ref": null,
   "progress": {"candidate_id": null, "writer_id": null, "review_round": 0, "revisions": 0, "writer_resets": 0, "unresolved_issues": [], "next_action": null}

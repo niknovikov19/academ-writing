@@ -4,9 +4,9 @@ After reading this file, send `REVISION.MD LOADED` as a standalone chat update b
 
 ## Turn findings into an editing direction
 
-**Input.** Use the reviewed version and validated reviews from one evaluation round. Entry point checks the repair limit and selects this operation. Use only findings supported by the review, assigned sources, and current author scope.
+**Input.** Use the reviewed version and the validated review from the evaluation round. Entry point checks the repair limit and selects this operation. Use only findings supported by the review, assigned sources, and current author scope.
 
-1. Main agent identifies repairs supported by those findings. Group duplicate findings while preserving separate reports. If a finding appears unsupported, ask its evaluator for clarification using [instructions/workflow/main-agent/evaluation.md](evaluation.md#receive-evaluator-results). Ask author about a consequential conflict or choice and wait before continuing dependent work.
+1. Main agent identifies repairs supported by those findings. If a finding appears unsupported, ask its evaluator for clarification using [instructions/workflow/main-agent/evaluation.md](evaluation.md#receive-evaluator-results). Ask author about a consequential conflict or choice and wait before continuing dependent work.
 2. Main agent names the exact statements or passages that need repair and describes the problem and intended change in plain language. Use this list as the writer's permissions for this pass. Keep other text in the input version fixed. Keep author scope, development level, and scientific constraints. Preserve the reasoning needed to carry out each repair. Treat suggested wording as optional unless author requested it.
 3. Main agent records the exact reviewed version and maps each repair to its review and finding in `execution.md` or a linked management note. Preserve the author request. Keep review IDs, grades, and earlier rounds in task records.
 

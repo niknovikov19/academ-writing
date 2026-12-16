@@ -1,0 +1,82 @@
+{
+  "record_version": "0.4",
+  "record_type": "review",
+  "review_id": "evaluation-01-flow-and-expression",
+  "task_id": "discussion-section-3-1",
+  "candidate_id": "discussion-section-3-1-v00",
+  "candidate_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+  "context_id": "evaluation-01-flow-and-expression",
+  "profile": {"id": "flow-and-expression", "version": "1.0"},
+  "evaluator_id": "/root/direct_evaluator",
+  "coverage": {"assessed": ["G1a", "G1b", "G2a", "G2b"], "inapplicable": [], "not_assessed": []},
+  "scores": [
+    {"criterion_id": "G1a", "value": 1, "rationale": "The brief-stimulus check begins with a new method as its subject while the reader is following the threshold-based loading prediction.", "finding_ids": ["F1"]},
+    {"criterion_id": "G1b", "value": 2, "rationale": null, "finding_ids": []},
+    {"criterion_id": "G2a", "value": 1, "rationale": "The ordered statements need to connect the limits of the stationary calculation to the proxy and explain why it is tested with brief stimuli.", "finding_ids": ["F1"]},
+    {"criterion_id": "G2b", "value": 1, "rationale": "The argument leaves the post-offset retention premise implicit and overstates the evidence for distractor filtering in its final inference.", "finding_ids": ["F2", "F3"]}
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": ["G1a", "G2a"],
+      "location": "3.1:P1, statements 2–4 (lines 22–24)",
+      "issue": "After introducing the tonic offset as a ‘loading-threshold proxy,’ the next statement opens with ‘Simulations with brief stimuli confirmed’ and leaves the reason for the change of method implicit.",
+      "explanation": "The reasoning moves from a stationary calculation to a long-input proxy and then to a transient test. The new subject foregrounds the simulations before identifying what the proxy predicted for a brief stimulus. Without the stationarity constraint and its consequence for the transient question, the reader has to infer why both steps are needed.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {"source_id": "discussion-section-3-1-v00", "location": "3.1:P1, lines 22–24", "support": "The threshold and proxy are established before the new simulation subject appears."},
+        {"source_id": "loading-results", "location": "Section 2.6, lines 201 and 233", "support": "Harmonic balance assumes stationarity, so tonic offsets estimate loading ease and numerical simulations test the predicted effects at a realistic stimulus duration."}
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F2",
+      "criterion_ids": ["G2b"],
+      "location": "3.1:P1, statement 3 (line 23)",
+      "issue": "‘A sufficiently long pulse above that offset could initiate persistent activity’ leaves unstated when the activity must persist for the offset to count as a loading proxy.",
+      "explanation": "Eliminating the background regime under a tonic offset accounts for switching while the offset is present. Using that offset to infer successful loading depends on the circuit being able to stay active when the pulse is withdrawn and bistability returns.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {"source_id": "discussion-section-3-1-v00", "location": "3.1:P1, line 23", "support": "The sentence states that the pulse can initiate persistent activity without anchoring persistence to pulse withdrawal."},
+        {"source_id": "loading-results", "location": "Section 2.6, line 201", "support": "The derivation explicitly explains that once the offset is removed, bistability returns and the model can stay in the active regime."}
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F3",
+      "criterion_ids": ["G2b"],
+      "location": "3.1:P2, statement 5 (line 33), following statements 3–4 (lines 31–32)",
+      "issue": "‘We demonstrated a common mean-rate mechanism for the proposed roles of gamma in WM encoding and AB in filtering incoming information’ extends the demonstrated mechanism to the filtering inference.",
+      "explanation": "The model establishes the opposite shifts in loading, and the preceding statement about a competitive circuit supplies a conditional interpretation for protection. The theta comparison provides a functional precedent in a different model. Neither supplies a demonstration that the mean-rate shift prevents a distractor from recruiting another population while preserving the stored item in the proposed competitive circuit.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {"source_id": "discussion-section-3-1-v00", "location": "3.1:P2, lines 31–33", "support": "The protection claim shifts from ‘could protect’ and a functional comparison to the scope implied by ‘we demonstrated.’"},
+        {"source_id": "section-3-1-support", "location": "Section 3.1:P2, lines 131–136", "support": "The support mapping identifies the evidence as single-module loading effects, describes the proposed competitive circuit as hypothetical, and treats the theta model as a functional comparison."}
+      ],
+      "repair": null,
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {"source_id": "flow-and-expression"},
+    {"source_id": "evaluator-procedure"},
+    {"source_id": "evaluator-sources"},
+    {"source_id": "development-levels"},
+    {"source_id": "assignment-boundary"},
+    {"source_id": "review-skeleton"},
+    {"source_id": "review-contract"},
+    {"source_id": "writing-review-scoring"},
+    {"source_id": "discussion-section-3-1-v00"},
+    {"source_id": "section-purpose"},
+    {"source_id": "loading-results"},
+    {"source_id": "section-3-1-support"}
+  ],
+  "unavailable_evidence": [],
+  "completion_note": null
+}

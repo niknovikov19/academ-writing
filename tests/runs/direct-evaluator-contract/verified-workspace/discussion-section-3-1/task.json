@@ -1,0 +1,79 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "discussion-section-3-1",
+  "manuscript_id": "wm-osc-paper",
+  "status": "review received",
+  "preceding_task_id": null,
+  "request": "Check the shared ruleset contract on Section 3.1, Continuous statements.",
+  "operation": "evaluate",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "section-3-statements-4",
+    "view": "Continuous",
+    "editable_spans": [],
+    "protected_spans": [
+      {
+        "start": "## Continuous view\n\n### 3.1. Frequency-dependent modulation of the WM loading threshold",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [],
+    "decision_ids": [],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "assessment",
+    "path": null
+  },
+  "context_ids": [
+    "evaluation-01-flow-and-expression"
+  ],
+  "ruleset": {
+    "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow-and-expression.md",
+    "id": "flow-and-expression",
+    "version": "1.0",
+    "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+  },
+  "evaluation": {
+    "profile_refs": [
+      {
+        "profile_id": "flow-and-expression",
+        "version": "1.0",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow-and-expression.md",
+        "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+      }
+    ],
+    "status": "repair_needed",
+    "round": 1,
+    "reviews": [
+      {
+        "profile_id": "flow-and-expression",
+        "review_id": "evaluation-01-flow-and-expression",
+        "evaluator_id": "01a27c70-aab0-73a0-a788-0ff87777252a",
+        "path": "discussion-section-3-1/outputs/evaluators/flow-and-expression/discussion-section-3-1-v00-statements-e01-review.json",
+        "markdown_path": "discussion-section-3-1/outputs/evaluators/flow-and-expression/discussion-section-3-1-v00-statements-e01-review.md",
+        "content_sha256_lf": "501cc5a6db509b2c0364bcdfb50fe619597fd702d0d6b60a3038d44e269440b1",
+        "disposition": "repair_needed",
+        "unresolved_issues": [],
+        "receipt": "discussion-section-3-1/evaluation-01/flow-and-expression-receipt-323366c58415.json"
+      }
+    ],
+    "pending_profiles": [],
+    "blocker": null,
+    "author_report": "discussion-section-3-1/evaluation-01/author-evaluation.md"
+  },
+  "configuration_ref": null,
+  "progress": {
+    "candidate_id": "discussion-section-3-1-v00",
+    "writer_id": null,
+    "review_round": 1,
+    "revisions": 0,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "Wait for the author."
+  }
+}

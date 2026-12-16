@@ -1,0 +1,15 @@
+{
+  "round": 1,
+  "prepared": "discussion-section-3-1/evaluation-01-prepared.json",
+  "prepared_sha256_lf": "c58b1e186f1f9edd95ab26e7fc247f850eca3cbfc66e45cc98605a027ee14803",
+  "requested_settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "medium"
+  },
+  "evaluators": {
+    "flow-and-expression": {
+      "id": "/root/direct_evaluator",
+      "identity_message": "evaluator_id: /root/direct_evaluator"
+    }
+  }
+}

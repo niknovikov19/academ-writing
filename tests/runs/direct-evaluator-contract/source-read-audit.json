@@ -1,0 +1,123 @@
+{
+  "trace": "C:/Users/aleks/.codex/sessions/2026/12/15/rollout-2026-12-15T20-21-28-01a27c70-aab0-73a0-a788-0ff87777252a.jsonl",
+  "evaluator_id": "01a27c70-aab0-73a0-a788-0ff87777252a",
+  "allowed_manuscript_lines": {
+    "discussion-section-3-1-v00": [
+      [
+        17,
+        33
+      ]
+    ],
+    "section-purpose": [
+      [
+        11,
+        13
+      ]
+    ],
+    "loading-results": [
+      [
+        197,
+        234
+      ]
+    ],
+    "section-3-1-support": [
+      [
+        22,
+        137
+      ]
+    ]
+  },
+  "effective_settings": {
+    "trace_line": 9,
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "medium"
+  },
+  "direct_guidance": {
+    "call_trace_line": 23,
+    "output_trace_line": 33,
+    "source_ids": [
+      "assignment-boundary",
+      "development-levels",
+      "evaluator-procedure",
+      "evaluator-sources",
+      "flow-and-expression",
+      "review-contract",
+      "review-skeleton",
+      "writing-review-scoring"
+    ]
+  },
+  "manuscript_reads": {
+    "discussion-section-3-1-v00": [
+      {
+        "call_trace_line": 39,
+        "output_trace_line": 42,
+        "offset": 0,
+        "next_offset": null,
+        "lines": [
+          17,
+          33
+        ]
+      }
+    ],
+    "section-purpose": [
+      {
+        "call_trace_line": 46,
+        "output_trace_line": 49,
+        "offset": 0,
+        "next_offset": null,
+        "lines": [
+          11,
+          13
+        ]
+      }
+    ],
+    "loading-results": [
+      {
+        "call_trace_line": 53,
+        "output_trace_line": 56,
+        "offset": 0,
+        "next_offset": 7459,
+        "lines": [
+          197,
+          232
+        ]
+      },
+      {
+        "call_trace_line": 70,
+        "output_trace_line": 73,
+        "offset": 7459,
+        "next_offset": null,
+        "lines": [
+          233,
+          234
+        ]
+      }
+    ],
+    "section-3-1-support": [
+      {
+        "call_trace_line": 60,
+        "output_trace_line": 63,
+        "offset": 0,
+        "next_offset": 7655,
+        "lines": [
+          22,
+          75
+        ]
+      },
+      {
+        "call_trace_line": 65,
+        "output_trace_line": 68,
+        "offset": 7655,
+        "next_offset": 15507,
+        "lines": [
+          76,
+          124
+        ]
+      }
+    ]
+  },
+  "reported_source_ids_match_observed_reads": true,
+  "candidate_and_workflow_hashes_match": true,
+  "unchanged_files": 19,
+  "only_evaluator_output": "discussion-section-3-1/outputs/evaluators/flow-and-expression/discussion-section-3-1-v00-statements-e01-review.json"
+}

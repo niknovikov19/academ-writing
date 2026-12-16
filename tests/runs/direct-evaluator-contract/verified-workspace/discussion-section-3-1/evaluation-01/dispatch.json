@@ -1,0 +1,15 @@
+{
+  "round": 1,
+  "prepared": "discussion-section-3-1/evaluation-01-prepared.json",
+  "prepared_sha256_lf": "e02e2c68391ad0cf58ee4a203d22d1706bf82a82858fd92c6a9f023c0c496ecd",
+  "requested_settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "medium"
+  },
+  "evaluators": {
+    "flow-and-expression": {
+      "id": "01a27c70-aab0-73a0-a788-0ff87777252a",
+      "identity_message": "evaluator_id: 01a27c70-aab0-73a0-a788-0ff87777252a"
+    }
+  }
+}

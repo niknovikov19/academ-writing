@@ -1,0 +1,178 @@
+{
+  "record_version": "0.4",
+  "record_type": "review",
+  "review_id": "evaluation-01-flow-and-expression",
+  "task_id": "discussion-section-3-1",
+  "candidate_id": "discussion-section-3-1-v00",
+  "candidate_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+  "context_id": "evaluation-01-flow-and-expression",
+  "profile": {
+    "id": "flow-and-expression",
+    "version": "1.0"
+  },
+  "evaluator_id": "01a27c70-aab0-73a0-a788-0ff87777252a",
+  "coverage": {
+    "assessed": [
+      "G1a",
+      "G1b",
+      "G2a",
+      "G2b"
+    ],
+    "inapplicable": [],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "G1a",
+      "value": 1,
+      "rationale": "The shift from additional excitation to the threshold proxy starts with a new subject and obscures the continuity between the steps.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "G1b",
+      "value": 2,
+      "rationale": null,
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2a",
+      "value": 1,
+      "rationale": "The choice of proxy and the turn from empirical associations to a model-based protection hypothesis each need an explicit link to the argument already underway.",
+      "finding_ids": [
+        "F1",
+        "F3"
+      ]
+    },
+    {
+      "criterion_id": "G2b",
+      "value": 1,
+      "rationale": "The proxy needs its post-pulse persistence premise, and the final claim needs to preserve the inferential step from the demonstrated loading effect to the proposed filtering function.",
+      "finding_ids": [
+        "F2",
+        "F3"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": [
+        "G1a",
+        "G2a"
+      ],
+      "location": "3.1:P1 steps 2–3, lines 22–23",
+      "issue": "“We used the tonic offset needed to eliminate the background regime as a loading-threshold proxy” shifts abruptly from the modeled change in “additional excitation required for activation” to the method of estimating it.",
+      "explanation": "The new subject foregrounds the investigators and leaves the reader to infer how the offset operationalizes the preceding excitation requirement and why a stationary estimate is needed for transient loading.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "discussion-section-3-1-v00",
+          "location": "Lines 22–24",
+          "support": "The curve shift is framed as a change in the excitation needed, followed by the proxy and then by the brief-stimulus tests."
+        },
+        {
+          "source_id": "loading-results",
+          "location": "Section 2.6, line 201",
+          "support": "The harmonic-balance method assumes a stationary regime, motivating the use of a critical tonic offset to estimate how readily a transient stimulus loads."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F2",
+      "criterion_ids": [
+        "G2b"
+      ],
+      "location": "3.1:P1 step 3, line 23",
+      "issue": "“A sufficiently long pulse above that offset could initiate persistent activity” compresses the distinction between activation under drive and maintenance after the pulse.",
+      "explanation": "The logic of the proxy depends on activity remaining after offset removal restores bistability. Without that step, the reader has to supply why eliminating the background during stimulation measures loading into memory.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "loading-results",
+          "location": "Section 2.6, line 201",
+          "support": "The above-threshold offset switches the circuit to the active regime, and it can remain there when the offset is removed and bistability returns."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F3",
+      "criterion_ids": [
+        "G2a",
+        "G2b"
+      ],
+      "location": "3.1:P2 steps 2–5, lines 30–33",
+      "issue": "The turn to “The higher loading threshold produced by AB in our model could protect stored content” leaves its relationship to the preceding human findings implicit. The final claim that “we demonstrated a common mean-rate mechanism for the proposed roles” then blurs the boundary between the loading result and its proposed filtering function.",
+      "explanation": "The prior studies motivate asking whether a harder-to-cross loading threshold could keep an incoming distractor from recruiting a competing memory population. The candidate states that hypothesis at step 3. The concluding claim needs to carry that inferential status through the comparison with the theta model, because the loading tests establish opposing effects on recruitment in the modeled circuit.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "discussion-section-3-1-v00",
+          "location": "Lines 29–33",
+          "support": "The paragraph proceeds from encoding and distraction associations to a conditional competitive-circuit implication, a functional precedent, and a concluding claim of demonstration."
+        },
+        {
+          "source_id": "loading-results",
+          "location": "Section 2.6, line 233",
+          "support": "The simulations test a weak or strong stimulus against activation in the modeled circuit under specific timing conditions."
+        },
+        {
+          "source_id": "section-3-1-support",
+          "location": "3.1:P2, lines 54–68 and 78–80",
+          "support": "The source mapping frames the empirical rhythm findings as putative gating roles and the theta model as a functional analogue."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "flow-and-expression"
+    },
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "discussion-section-3-1-v00"
+    },
+    {
+      "source_id": "section-purpose"
+    },
+    {
+      "source_id": "loading-results"
+    },
+    {
+      "source_id": "section-3-1-support"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": null
+}

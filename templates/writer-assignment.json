@@ -1,5 +1,6 @@
 {
-  "record_version": "0.7",
+  "record_version": "0.8",
+  "ruleset": null,
   "folders": {
     "materials": "materials",
     "work": null,

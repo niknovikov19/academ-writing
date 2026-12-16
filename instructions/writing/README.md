@@ -1,11 +1,5 @@
-# Academic writing guides
+# Shared writing ruleset
 
-These guides apply to revision and evaluation according to the work assigned. Use [writing priorities](priorities.md) whenever writing or judging manuscript text.
+Read [Flow and expression](flow-and-expression.md) for all writing and evaluation assignments. The rule groups G1a, G1b, G2a, and G2b apply within the assigned passage and development level. The heading labels G1 and G2 organize the groups.
 
-| Guide | Use when the work involves |
-| --- | --- |
-| [Scientific meaning](meaning.md) | Framing, preserving, or checking claims, qualifications, comparisons, and attribution. |
-| [Argument and information flow](flow.md) | Connecting ideas, ordering argument steps, or making references and transitions clear. |
-| [Academic expression](expression.md) | Grammar, emphasis, parallelism, terminology, concision, or rhythm. |
-| [Paper architecture](paper-architecture.md) | The purpose, development, or arrangement of manuscript units, including paragraphs, sections, figures, and tables. |
-| [Discussion](paper-architecture-discussion.md) | How a Discussion interprets results, uses prior work, considers limits or alternatives, or draws implications. Use with paper architecture. |
+The workflow binds the same ruleset version and digest for both roles within a task. [Workflow instructions](../README.md) define editing scope, source access, and delivery.
