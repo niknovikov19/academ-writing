@@ -35,7 +35,7 @@ Codex starts a **fresh main-agent session for each row**. The main agent manages
 | --- | --- | --- |
 | **1. Baseline evaluation** | Codex → Main agent 1 → Evaluator → Main agent 1 | **Passed.** The main agent assigned the original text and validated and recorded its review. [Live test report](../../tests/runs/shared-ruleset-baseline-evaluation/README.md) |
 | **2. First repair** | Codex → Main agent 2 → Writer → Main agent 2 | **Passed.** The main agent scoped baseline finding F3 to one statement and checked the writer’s `v01`. [Live test report](../../tests/runs/shared-ruleset-first-repair/README.md) |
-| **3. Re-evaluation** | Codex → Main agent 3 → Fresh evaluator → Main agent 3 | Given a checked `v01`, the main agent assigns that exact version and validates and records its new review. |
+| **3. Re-evaluation** | Codex → Main agent 3 → Fresh evaluator → Main agent 3 | **Passed.** The main agent assigned the checked `v01` and validated and recorded its new review. [Live test report](../../tests/runs/shared-ruleset-re-evaluation/README.md) |
 | **4. Iterative loop** | Codex → Main agent 4. Main agent 4 launches an evaluator for `v00`, sends repairs to the writer, and launches a fresh evaluator for each checked revision. | The main agent reuses its writer for later repairs within this test, tracks up to three repairs, and records the stop reason and remaining findings. |
 
 Codex runs the automated checks and audits the four workflow tests. Verify the common ruleset link in both assignment types and trace each repair to its finding and subsequent review. For the iterative test, compare the first and last reviewed drafts for missed rules and changes to scientific meaning.

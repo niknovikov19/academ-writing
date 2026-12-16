@@ -1,0 +1,15 @@
+{
+  "round": 1,
+  "prepared": "section-3-1-re-evaluation/evaluation-01-prepared.json",
+  "prepared_sha256_lf": "e32881bcb4e95767d51773a4916c52e53f8035b3c593ba1b05f187d64f57310e",
+  "requested_settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "medium"
+  },
+  "evaluators": {
+    "flow-and-expression": {
+      "id": "/root/reevaluation_main/evaluator",
+      "identity_message": "evaluator_id: /root/reevaluation_main/evaluator"
+    }
+  }
+}

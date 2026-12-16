@@ -1,0 +1,20 @@
+{
+  "source_commit": "297d43d",
+  "source_task_id": "section-3-1-first-repair",
+  "candidate_id": "section-3-1-first-repair-v01",
+  "candidate_sha256_lf": "3986ba4b412baa2b9804d7fe0d399abfff4b294aacea9681caef8e73f8df21a4",
+  "files": {
+    "v01.md": {
+      "source": "tests/runs/shared-ruleset-first-repair/workspace/section-3-1-first-repair/outputs/writer/section-3-1-statements-v01.md",
+      "sha256": "2f85b8a8813fbedba62378eb28cfe7a17e326fe38e6d47464a24eb79b62e0ec2"
+    },
+    "v01-candidate.json": {
+      "source": "tests/runs/shared-ruleset-first-repair/workspace/section-3-1-first-repair/v01-candidate.json",
+      "sha256": "39cad6dc3b095ba722a2627332a6da2be658ef61c58f70d90135cb2f62328e5e"
+    },
+    "writer-receipt.json": {
+      "source": "tests/runs/shared-ruleset-first-repair/workspace/section-3-1-first-repair/writer-receipt.json",
+      "sha256": "159378d007cd3b62fca3e75eefdb4fccfd8a77d0e9b4d75fa6afa363dd430506"
+    }
+  }
+}

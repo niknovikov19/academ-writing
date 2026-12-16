@@ -1,0 +1,36 @@
+{
+  "writer_id": "/root/first_repair_main/writer",
+  "completion": "Writer candidate saved and verified at Work: outputs/writer/section-3-1-statements-v01.md. It contains source lines 17–34 with only 3.1:P1 statement 3 replaced. Consulted assignment.md, instructions/writing/flow-and-expression.md, instructions/workflow/development-levels.md, assignment-boundary.md, writer-receipt.md, Materials work_notes/plan_4_4_section_3_statements_4.md (both views of 3.1), and work_notes/source_extracts/Results_clean_text.md (2.6, especially pp. 19 and 23). No additional sources or unresolved gaps. The revised statement makes the pulse mechanism explicit and retains 'can' for post-pulse persistence.\n",
+  "return_check": {
+    "brief": "D:\\WORK\\Salvador\\repo\\writing\\tests\\runs\\shared-ruleset-first-repair\\workspace\\section-3-1-first-repair\\contexts\\writing-01\\assignment.md",
+    "mechanically_complete": true,
+    "assignment_sha256_lf": "a53e12ee02025fa083127b3dbdeb1417b2ae4077e56afc8c26bbfd3de6106099",
+    "brief_sha256_lf": "dbac58400c3c76f76aa4023927b6772eea34b4388647c82eb7cce2e5d5a80221",
+    "handoff_blocked": false,
+    "scientific_sufficiency": "not assessed",
+    "remote_source_availability": "not checked",
+    "return_file": "section-3-1-first-repair/outputs/writer/section-3-1-statements-v01.md",
+    "content_sha256_lf": "3986ba4b412baa2b9804d7fe0d399abfff4b294aacea9681caef8e73f8df21a4",
+    "return_checks": "file and assignment structure only; not source identity, scope or writing quality"
+  },
+  "task_check_before_binding": {
+    "task_id": "section-3-1-first-repair",
+    "task_markers_valid": true,
+    "spans_checked": 3,
+    "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+  },
+  "task_check_after_binding": {
+    "task_id": "section-3-1-first-repair",
+    "task_markers_valid": true,
+    "spans_checked": 3,
+    "checks": "input snapshot identity and saved span markers only; not scientific meaning or writing quality"
+  },
+  "assignment_and_brief_match_dispatch": true,
+  "source_identities_verified": true,
+  "protected_text_verified_lf": true,
+  "protected_text_raw_bytes_equal": true,
+  "changed_source_line": 23,
+  "manuscript_and_report_separate": true,
+  "candidate": "section-3-1-first-repair/v01-candidate.json",
+  "remaining_local_evaluations": 0
+}

@@ -1,0 +1,40 @@
+{
+  "chain": [
+    "Codex",
+    "fresh main agent",
+    "fresh evaluator",
+    "main agent"
+  ],
+  "requested": {
+    "main_agent": {
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    },
+    "evaluator": {
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  },
+  "materials": "materials/wm-osc-paper/project",
+  "workspace": "tests/runs/shared-ruleset-re-evaluation/workspace",
+  "operation": "evaluate",
+  "scope": "Both Continuous-view paragraphs of Discussion Section 3.1 at statement level.",
+  "input": "tests/runs/shared-ruleset-re-evaluation/inputs/v01.md",
+  "target_lines": [
+    1,
+    18
+  ],
+  "ruleset": {
+    "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow-and-expression.md",
+    "id": "flow-and-expression",
+    "version": "1.0",
+    "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+  },
+  "supporting_files_sha256": {
+    "materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md": "5bab6ee4f69c30e96bdfc8f962ea153e18475944d5fc9f39734c99b1c6609327",
+    "materials/wm-osc-paper/project/work_notes/plan_4_4_section_2_statements.md": "4c055dcff6583c406f4f725fd73cd1d6446b6940936642c6499712ad0c370880",
+    "materials/wm-osc-paper/project/work_notes/main_terminology.md": "196f2ac75a211f4cd1e8e105057911cbe487ea65601a139566550bdd3239668d",
+    "materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+    "materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_sources.md": "8f9de4cccb8f5e3acc692111126b55eb8ef843e98b3097882d1205386a08a57f"
+  }
+}

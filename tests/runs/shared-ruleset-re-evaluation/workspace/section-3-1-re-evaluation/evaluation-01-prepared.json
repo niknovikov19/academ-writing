@@ -1,0 +1,33 @@
+{
+  "ready": true,
+  "round": 1,
+  "record": "section-3-1-re-evaluation/evaluation-01-prepared.json",
+  "input": "section-3-1-re-evaluation/evaluation-01-input.json",
+  "input_sha256_lf": "3a56eb4c2b3a1be98a1b7acb2051e346808209473d923bbbd03f6d95298a8906",
+  "task": "section-3-1-re-evaluation/task.json",
+  "candidate": "section-3-1-re-evaluation/candidate.json",
+  "candidate_id": "section-3-1-first-repair-v01",
+  "candidate_sha256_lf": "3986ba4b412baa2b9804d7fe0d399abfff4b294aacea9681caef8e73f8df21a4",
+  "target_line": 1,
+  "review_version": "0.4",
+  "profile_refs": [
+    {
+      "profile_id": "flow-and-expression",
+      "version": "1.0",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow-and-expression.md",
+      "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+    }
+  ],
+  "assignments": [
+    {
+      "profile": "flow-and-expression",
+      "context_id": "evaluation-01-flow-and-expression",
+      "assignment": "section-3-1-re-evaluation/contexts/evaluation-01-flow-and-expression/assignment.md",
+      "assignment_sha256_lf": "6b0ae28d770d8ee1c5ede075e79ec64943e441e3059893493f4796ff8a2aba99",
+      "context": "section-3-1-re-evaluation/contexts/evaluation-01-flow-and-expression/context.json",
+      "context_sha256_lf": "42408cd6966c4e6d23c07de9f96d5c7e7a31690677a8d4b30b1f18cf2c146b84",
+      "review": "section-3-1-re-evaluation/outputs/evaluators/flow-and-expression/section-3-1-first-repair-v01-statements-e01-review.json",
+      "launch_message": "Act as evaluator. Read D:/WORK/Salvador/repo/writing/tests/runs/shared-ruleset-re-evaluation/workspace/section-3-1-re-evaluation/contexts/evaluation-01-flow-and-expression/assignment.md and use D:/WORK/Salvador/repo/writing/tests/runs/shared-ruleset-re-evaluation/workspace for file operations. Assess the assigned text under the shared ruleset. Read the listed guidance files directly and use the assigned read command for manuscript passages. Write the review to the assigned file. Request more context through main agent. Your evaluator ID follows separately."
+    }
+  ]
+}

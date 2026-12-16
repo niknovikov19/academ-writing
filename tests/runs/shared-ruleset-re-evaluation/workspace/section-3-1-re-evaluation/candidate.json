@@ -1,0 +1,16 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "section-3-1-first-repair-v01",
+  "task_id": "section-3-1-re-evaluation",
+  "origin": "input_snapshot",
+  "parent_candidate_id": "section-3-1-re-evaluation-v01-input-snapshot",
+  "source_id": "discussion-section-3-statement-plan-copy-4",
+  "path": "D:/WORK/Salvador/repo/writing/tests/runs/shared-ruleset-re-evaluation/inputs/v01.md",
+  "content_sha256_lf": "3986ba4b412baa2b9804d7fe0d399abfff4b294aacea9681caef8e73f8df21a4",
+  "level": "statements",
+  "view": "Continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [],
+  "unresolved_issues": []
+}
