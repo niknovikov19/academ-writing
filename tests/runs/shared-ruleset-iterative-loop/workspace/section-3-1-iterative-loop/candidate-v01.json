@@ -1,0 +1,21 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "v01",
+  "task_id": "section-3-1-iterative-loop",
+  "origin": "writer_output",
+  "parent_candidate_id": "v00",
+  "source_id": "discussion-section-3-statement-plan-copy-4",
+  "path": "section-3-1-iterative-loop/outputs/writer/section-3-1-statements-v01.md",
+  "content_sha256_lf": "0dc82e8bf0ba6a86e51e76fb31a71926485ba43644cacadb30a03faa9171e305",
+  "level": "statements",
+  "view": "Continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [
+    "P1.S3",
+    "P1.S4",
+    "P2.S3",
+    "P2.S5"
+  ],
+  "unresolved_issues": []
+}

@@ -1,0 +1,29 @@
+{
+  "profile_id": "flow-and-expression",
+  "review_id": "evaluation-01-flow-and-expression",
+  "evaluator_id": "/root/evaluator1",
+  "path": "section-3-1-iterative-loop/outputs/evaluators/flow-and-expression/v00-statements-e01-review.json",
+  "markdown_path": "section-3-1-iterative-loop/outputs/evaluators/flow-and-expression/v00-statements-e01-review.md",
+  "content_sha256_lf": "1c4999e487695ed3c51f91bb4d6a5ba0c8af44038c886488d1614971e901aff3",
+  "disposition": "repair_needed",
+  "unresolved_issues": [],
+  "completion": "Review saved and parsed successfully at D:/WORK/Salvador/repo/writing/tests/runs/shared-ruleset-iterative-loop/workspace/section-3-1-iterative-loop/outputs/evaluators/flow-and-expression/v00-statements-e01-review.json. Disposition repair_needed. No blocker.\n",
+  "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit",
+  "binding": {
+    "profile": "flow-and-expression",
+    "context_id": "evaluation-01-flow-and-expression",
+    "assignment": "section-3-1-iterative-loop/contexts/evaluation-01-flow-and-expression/assignment.md",
+    "assignment_sha256_lf": "d5ce86aec02fbc1b7dddf1af5dfbe16814eb294a87b23d293a1736be24729ef3",
+    "context": "section-3-1-iterative-loop/contexts/evaluation-01-flow-and-expression/context.json",
+    "context_sha256_lf": "8a76c144c81622eeb3e7d28b10715c7decec1229ead44abe2cbd3f618d0d2acb",
+    "review": "section-3-1-iterative-loop/outputs/evaluators/flow-and-expression/v00-statements-e01-review.json",
+    "launch_message": "Act as evaluator. Read D:/WORK/Salvador/repo/writing/tests/runs/shared-ruleset-iterative-loop/workspace/section-3-1-iterative-loop/contexts/evaluation-01-flow-and-expression/assignment.md and use D:/WORK/Salvador/repo/writing/tests/runs/shared-ruleset-iterative-loop/workspace for file operations. Assess the assigned text under the shared ruleset. Read the listed guidance files directly and use the assigned read command for manuscript passages. Write the review to the assigned file. Request more context through main agent. Your evaluator ID follows separately."
+  },
+  "profile_ref": {
+    "profile_id": "flow-and-expression",
+    "version": "1.0",
+    "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow-and-expression.md",
+    "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+  },
+  "candidate": "section-3-1-iterative-loop/candidate.json"
+}

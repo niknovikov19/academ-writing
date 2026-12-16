@@ -1,0 +1,118 @@
+{
+  "record_version": "0.2",
+  "record_type": "context",
+  "context_id": "writer-01",
+  "task_id": "section-3-1-iterative-loop",
+  "role": "writer",
+  "candidate_id": "v00",
+  "operation": "revise",
+  "output_level": "statements",
+  "scope_ref": "section-3-1-iterative-loop/task.json",
+  "assignment_ref": "section-3-1-iterative-loop/contexts/writer-01/writer-assignment.json",
+  "guidance_refs": [
+    {
+      "module_id": "development-levels",
+      "version": null,
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/development-levels.md",
+      "content_sha256_lf": "9b1e85d77448c323a4d332a9a413614f9c5bd228d1af9e541ac7f7d5d4630c25",
+      "reason": "Development levels, version 0.2"
+    },
+    {
+      "module_id": "assignment-boundary",
+      "version": null,
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/assignment-boundary.md",
+      "content_sha256_lf": "44cf5bc1cdb496b0c9e946dc5dffe0973ac33bf4f5152963e6ac8e91fcd45126",
+      "reason": "Assignment boundaries, version 0.2"
+    },
+    {
+      "module_id": "writer-receipt",
+      "version": null,
+      "path": "D:/WORK/Salvador/repo/writing/instructions/workflow/writer-receipt.md",
+      "content_sha256_lf": "d3aa360acac91c50e3006981706ed4fdb668d637cee5840576542cab4ccb7ab8",
+      "reason": "Writer assignment checks and source report, version 0.4"
+    },
+    {
+      "module_id": "flow-and-expression",
+      "version": "1.0",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow-and-expression.md",
+      "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e",
+      "reason": "Flow and expression"
+    }
+  ],
+  "entries": [
+    {
+      "source_id": "section-purpose",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "location": "Lines 13",
+      "content_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+      "reason": "Section 3 contract"
+    },
+    {
+      "source_id": "preceding-framework",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_2_statements.md",
+      "location": "Lines 13–40",
+      "content_sha256_lf": "4c055dcff6583c406f4f725fd73cd1d6446b6940936642c6499712ad0c370880",
+      "reason": "Section 2 Continuous view"
+    },
+    {
+      "source_id": "following-topic",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "location": "Lines 35–39",
+      "content_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+      "reason": "Section 3.2 opening topic in Continuous view"
+    },
+    {
+      "source_id": "p1-annotations",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "location": "Lines 79–81, 84, 86, 88, 90, 92",
+      "content_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+      "reason": "Section 3.1 P1 purpose and annotations"
+    },
+    {
+      "source_id": "p2-annotations",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "location": "Lines 96–98, 101, 103, 105, 107, 109",
+      "content_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+      "reason": "Section 3.1 P2 purpose and annotations"
+    },
+    {
+      "source_id": "terms",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/main_terminology.md",
+      "location": "Lines 7–45, 75–89",
+      "content_sha256_lf": "58fb54773d60089256fe6e22d11b4b90a160d9329ba2bb99dfbd41eaccc2a6ae",
+      "reason": "Terminology for regimes, mean-rate shifts and loading threshold"
+    },
+    {
+      "source_id": "loading-results",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "location": "Lines 197–207, 222–233",
+      "content_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "reason": "Results 2.6 loading estimate, Figure 7 comparisons and Figure 8 simulations"
+    },
+    {
+      "source_id": "competitive-evidence",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_sources.md",
+      "location": "Lines 131–136",
+      "content_sha256_lf": "02f7920f902ceeb2a008f38f8b772868087a659b2bb50e221a0d9cea987c7427",
+      "reason": "Local support for competitive protection hypothesis"
+    },
+    {
+      "source_id": "literature-support",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_sources.md",
+      "location": "Lines 255–261",
+      "content_sha256_lf": "02f7920f902ceeb2a008f38f8b772868087a659b2bb50e221a0d9cea987c7427",
+      "reason": "Local checked source summaries for encoding, filtering and selective gating"
+    }
+  ],
+  "decision_ids": [],
+  "reading": {
+    "mode": "guided",
+    "allowed_sources": null
+  },
+  "exclusions": [],
+  "size": {
+    "method": "not_measured",
+    "value": null,
+    "policy": "undecided"
+  }
+}

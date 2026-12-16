@@ -1,0 +1,87 @@
+{
+  "record_version": "0.4",
+  "record_type": "review",
+  "review_id": "evaluation-02-flow-and-expression",
+  "task_id": "section-3-1-iterative-loop",
+  "candidate_id": "v01",
+  "candidate_sha256_lf": "0dc82e8bf0ba6a86e51e76fb31a71926485ba43644cacadb30a03faa9171e305",
+  "context_id": "evaluation-02-flow-and-expression",
+  "profile": {"id": "flow-and-expression", "version": "1.0"},
+  "evaluator_id": "/root/evaluator2",
+  "coverage": {"assessed": ["G1a", "G1b", "G2a", "G2b"], "inapplicable": [], "not_assessed": []},
+  "scores": [
+    {
+      "criterion_id": "G1a",
+      "value": 1,
+      "rationale": "Two evidence statements use newly introduced evidentiary sources as subjects where the established loading effects or predictions provide a direct point of departure.",
+      "finding_ids": ["F1", "F2"]
+    },
+    {"criterion_id": "G1b", "value": 2, "rationale": null, "finding_ids": []},
+    {"criterion_id": "G2a", "value": 2, "rationale": null, "finding_ids": []},
+    {
+      "criterion_id": "G2b",
+      "value": 1,
+      "rationale": "The brief-stimulus evidence is asserted through a verdict on the predictions without stating the directional loading outcomes relative to the unforced controls.",
+      "finding_ids": ["F1"]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": ["G1a", "G2b"],
+      "location": "3.1:P1, statement 4, second sentence (line 8)",
+      "issue": "“Simulations with brief stimuli tested and supported both predictions under the protocols shown in Fig. 8.”",
+      "explanation": "The newly introduced simulations occupy the subject position immediately after the two predictions. The sentence then reports aggregate support. The reader has to turn to the figure to see what happened in the brief-stimulus comparison that supports each prediction, even though the preceding steps already establish what the geometry predicts. The matched-control outcomes are the empirical premise for treating both predicted directions as demonstrated in statement 5.",
+      "repair_size": "local",
+      "origin": "preexisting",
+      "evidence": [
+        {"source_id": "flow-and-expression", "location": "G1a and G2b", "support": "Connect a claim to the established point and state an evidence-supported premise that a conclusion needs."},
+        {"source_id": "v01", "location": "3.1:P1, statements 4–5 (lines 8–9)", "support": "The first sentence predicts effects of opposite signs and the synthesis treats those effects as explained. The intervening sentence only reports support for the predictions."},
+        {"source_id": "loading-results", "location": "Results 2.6, Fig. 8 discussion (line 233)", "support": "Gamma enabled loading with a weak stimulus that failed on its own. Alpha blocked loading with a strong stimulus that loaded on its own."},
+        {"source_id": "original-for-comparison", "location": "3.1:P1, statement 4 (line 24)", "support": "The original also starts with the newly introduced simulations and confirms the loading directions in summary form without stating the matched-control outcomes."}
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F2",
+      "criterion_ids": ["G1a"],
+      "location": "3.1:P2, statement 1 (line 13)",
+      "issue": "“Consistent with the modeled frequency dependence of loading, primate prefrontal recordings showed increased gamma and reduced beta during encoding.”",
+      "explanation": "The opening modifier signals why the evidence belongs here, but the main clause makes the newly introduced recordings its subject. The immediately preceding synthesis has established the opposing gamma and AB effects on loading, so the comparison can carry the reader from those effects into the encoding evidence more directly. The empirical finding remains an association.",
+      "repair_size": "local",
+      "origin": "preexisting",
+      "evidence": [
+        {"source_id": "flow-and-expression", "location": "G1a", "support": "The established point should normally anchor the sentence, with the newly introduced entity elsewhere in the claim."},
+        {"source_id": "v01", "location": "3.1:P1, statement 5 and 3.1:P2, statement 1 (lines 9 and 13)", "support": "The synthesis establishes the gamma/AB loading opposition before the passage introduces the primate recordings."},
+        {"source_id": "original-for-comparison", "location": "3.1:P2, statement 1 (line 29)", "support": "The original uses the same introductory comparison and grammatical subject."}
+      ],
+      "repair": null,
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {"source_id": "flow-and-expression"},
+    {"source_id": "evaluator-procedure"},
+    {"source_id": "evaluator-sources"},
+    {"source_id": "development-levels"},
+    {"source_id": "assignment-boundary"},
+    {"source_id": "review-skeleton"},
+    {"source_id": "review-contract"},
+    {"source_id": "writing-review-scoring"},
+    {"source_id": "v01"},
+    {"source_id": "section-purpose"},
+    {"source_id": "preceding-framework"},
+    {"source_id": "following-topic"},
+    {"source_id": "p1-annotations"},
+    {"source_id": "p2-annotations"},
+    {"source_id": "terms"},
+    {"source_id": "loading-results"},
+    {"source_id": "competitive-evidence"},
+    {"source_id": "literature-support"},
+    {"source_id": "original-for-comparison"}
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Compared with original-for-comparison lines 21–33, the revision preserves the two-paragraph scope and the directions of the modeled and literature comparisons. P1 statements 3–4 now make the settled-regime rationale for the tonic-offset proxy and the transition from estimate to test explicit. P2 states how recruitment of a competing population could disrupt an existing memory, frames AB protection conditionally, and distinguishes demonstrated effects on loading from proposed encoding and filtering roles. The remaining flow and evidence gaps predate the revision."
+}

@@ -1,0 +1,51 @@
+{
+  "workspace": "tests/runs/shared-ruleset-iterative-loop/workspace",
+  "materials": "materials/wm-osc-paper/project",
+  "task_id": "section-3-1-iterative-loop",
+  "operation": "revise",
+  "requested": {
+    "main_agent": {
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    },
+    "writer": {
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    },
+    "evaluator": {
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  },
+  "subagent_settings": "instructions/workflow/main-agent/subagent-settings.json",
+  "iteration_policy_fixture": "tests/runs/shared-ruleset-iterative-loop/inputs/iteration-policy.json",
+  "ruleset": {
+    "path": "instructions/writing/flow-and-expression.md",
+    "id": "flow-and-expression",
+    "version": "1.0",
+    "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+  },
+  "baseline": {
+    "version": "v00",
+    "source_id": "discussion-section-3-statement-plan-copy-4",
+    "source": "materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+    "source_lines": [
+      17,
+      34
+    ],
+    "source_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+    "excerpt": "tests/runs/shared-ruleset-iterative-loop/inputs/v00.md",
+    "excerpt_sha256_lf": "dad22be07c5113e4c4c28996b214de7fbc607daf41e4c9d0ed5a785ff8ed4265",
+    "view": "Continuous",
+    "level": "statements",
+    "writer_location": "### 3.1. Frequency-dependent modulation of the WM loading threshold"
+  },
+  "evidence_scope_fixture": "tests/runs/shared-ruleset-iterative-loop/inputs/evidence-scope.json",
+  "supporting_files_sha256_lf": {
+    "materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+    "materials/wm-osc-paper/project/work_notes/plan_4_4_section_2_statements.md": "4c055dcff6583c406f4f725fd73cd1d6446b6940936642c6499712ad0c370880",
+    "materials/wm-osc-paper/project/work_notes/main_terminology.md": "58fb54773d60089256fe6e22d11b4b90a160d9329ba2bb99dfbd41eaccc2a6ae",
+    "materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+    "materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_sources.md": "02f7920f902ceeb2a008f38f8b772868087a659b2bb50e221a0d9cea987c7427"
+  }
+}

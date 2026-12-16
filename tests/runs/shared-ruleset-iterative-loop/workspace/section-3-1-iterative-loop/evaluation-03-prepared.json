@@ -1,0 +1,33 @@
+{
+  "ready": true,
+  "round": 3,
+  "record": "section-3-1-iterative-loop/evaluation-03-prepared.json",
+  "input": "section-3-1-iterative-loop/evaluation-03-input.json",
+  "input_sha256_lf": "4cd4c74764f07e53838c9f4badee05ef7b39c0a2a7c4aca9cc8810c21dcaeb39",
+  "task": "section-3-1-iterative-loop/task.json",
+  "candidate": "section-3-1-iterative-loop/candidate-v02.json",
+  "candidate_id": "v02",
+  "candidate_sha256_lf": "189b4485e516ae0886da0633d23406e0d872e42e190e298ca0fbe7b46815f854",
+  "target_line": 1,
+  "review_version": "0.4",
+  "profile_refs": [
+    {
+      "profile_id": "flow-and-expression",
+      "version": "1.0",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow-and-expression.md",
+      "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+    }
+  ],
+  "assignments": [
+    {
+      "profile": "flow-and-expression",
+      "context_id": "evaluation-03-flow-and-expression",
+      "assignment": "section-3-1-iterative-loop/contexts/evaluation-03-flow-and-expression/assignment.md",
+      "assignment_sha256_lf": "474e29edead2e27369b96940549fea2f89a0520adf96dfebff1467b454017817",
+      "context": "section-3-1-iterative-loop/contexts/evaluation-03-flow-and-expression/context.json",
+      "context_sha256_lf": "09d9d5a17b311c33eb3442c0ba84d84e3822292db86c657b825e68163023c831",
+      "review": "section-3-1-iterative-loop/outputs/evaluators/flow-and-expression/v02-statements-e03-review.json",
+      "launch_message": "Act as evaluator. Read D:/WORK/Salvador/repo/writing/tests/runs/shared-ruleset-iterative-loop/workspace/section-3-1-iterative-loop/contexts/evaluation-03-flow-and-expression/assignment.md and use D:/WORK/Salvador/repo/writing/tests/runs/shared-ruleset-iterative-loop/workspace for file operations. Assess the assigned text under the shared ruleset. Read the listed guidance files directly and use the assigned read command for manuscript passages. Write the review to the assigned file. Request more context through main agent. Your evaluator ID follows separately."
+    }
+  ]
+}

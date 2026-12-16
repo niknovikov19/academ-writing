@@ -1,0 +1,192 @@
+{
+  "task": "section-3-1-iterative-loop/task.json",
+  "candidate": "section-3-1-iterative-loop/candidate-v02.json",
+  "materials": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project",
+  "round": 3,
+  "target": {
+    "title": "Discussion 3.1, Continuous-view paragraphs 1 and 2",
+    "boundary": {
+      "whole_file": true
+    }
+  },
+  "sources": [
+    {
+      "id": "section-purpose",
+      "title": "Section 3 contract",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "boundary": {
+        "lines": [
+          [
+            13,
+            13
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preceding-framework",
+      "title": "Section 2 Continuous view",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_2_statements.md",
+      "boundary": {
+        "lines": [
+          [
+            13,
+            40
+          ]
+        ]
+      }
+    },
+    {
+      "id": "following-topic",
+      "title": "Section 3.2 opening topic in Continuous view",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "boundary": {
+        "lines": [
+          [
+            35,
+            39
+          ]
+        ]
+      }
+    },
+    {
+      "id": "p1-annotations",
+      "title": "Section 3.1 P1 purpose and annotations",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "boundary": {
+        "lines": [
+          [
+            79,
+            81
+          ],
+          [
+            84,
+            84
+          ],
+          [
+            86,
+            86
+          ],
+          [
+            88,
+            88
+          ],
+          [
+            90,
+            90
+          ],
+          [
+            92,
+            92
+          ]
+        ]
+      }
+    },
+    {
+      "id": "p2-annotations",
+      "title": "Section 3.1 P2 purpose and annotations",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "boundary": {
+        "lines": [
+          [
+            96,
+            98
+          ],
+          [
+            101,
+            101
+          ],
+          [
+            103,
+            103
+          ],
+          [
+            105,
+            105
+          ],
+          [
+            107,
+            107
+          ],
+          [
+            109,
+            109
+          ]
+        ]
+      }
+    },
+    {
+      "id": "terms",
+      "title": "Terminology for regimes, mean-rate shifts and loading threshold",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/main_terminology.md",
+      "boundary": {
+        "lines": [
+          [
+            7,
+            45
+          ],
+          [
+            75,
+            89
+          ]
+        ]
+      }
+    },
+    {
+      "id": "loading-results",
+      "title": "Results 2.6 loading estimate, Figure 7 comparisons and Figure 8 simulations",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "boundary": {
+        "lines": [
+          [
+            197,
+            207
+          ],
+          [
+            222,
+            233
+          ]
+        ]
+      }
+    },
+    {
+      "id": "competitive-evidence",
+      "title": "Local support for competitive protection hypothesis",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_sources.md",
+      "boundary": {
+        "lines": [
+          [
+            131,
+            136
+          ]
+        ]
+      }
+    },
+    {
+      "id": "literature-support",
+      "title": "Local checked source summaries for encoding, filtering and selective gating",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_sources.md",
+      "boundary": {
+        "lines": [
+          [
+            255,
+            261
+          ]
+        ]
+      }
+    }
+  ],
+  "comparison": {
+    "file": "D:\\WORK\\Salvador\\repo\\writing\\materials\\wm-osc-paper\\project\\work_notes\\plan_4_4_section_3_statements_4.md",
+    "boundary": {
+      "lines": [
+        [
+          17,
+          34
+        ]
+      ]
+    },
+    "purpose": "Check fidelity of the revision to the original scope and claims, and identify introduced issues.",
+    "preservation": true
+  }
+}

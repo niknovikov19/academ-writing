@@ -1,0 +1,134 @@
+{
+  "record_version": "0.8",
+  "ruleset": {
+    "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow-and-expression.md",
+    "id": "flow-and-expression",
+    "version": "1.0",
+    "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+  },
+  "folders": {
+    "materials": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project",
+    "workflow": "D:/WORK/Salvador/repo/writing",
+    "work": "section-3-1-iterative-loop"
+  },
+  "target": {
+    "folder": "Work",
+    "title": "Discussion 3.1:P1–P2 (v02), Continuous view",
+    "path": "outputs/writer/section-3-1-statements-v02.md",
+    "location": "### 3.1. Frequency-dependent modulation of the WM loading threshold"
+  },
+  "work": {
+    "request": "In P1 S2, make clear that the mean-rate shifts change the time-averaged E/I curves and thereby change proximity to loss of the background regime. Preserve the comparison with the unforced condition and both effects on the excitation required for activation. In P1 S4, state explicitly that the tonic-offset proxy predicts the direction of modulation for brief stimuli, then retain both Fig. 8 outcomes and their unforced controls. In P2 S1, use the modeled loading contrast to lead into the primate encoding association without restating the two directions already given at the end of P1.",
+    "development_level": "statements"
+  },
+  "boundaries": {
+    "may_change": [
+      "P1 S2 and S4, and P2 S1."
+    ],
+    "must_stay": [
+      "Keep the section heading and paragraph labels, the two paragraph groupings, and statement level. Preserve the wording of statements outside the listed passages. Work only in the Continuous view."
+    ]
+  },
+  "output": {
+    "deliverable": "Section 3.1 heading, both Continuous-view paragraph labels and their numbered statements, as Markdown manuscript text only.",
+    "destination": "outputs/writer/section-3-1-statements-v03.md",
+    "report": {
+      "delivery": "return_to_main_agent",
+      "contents": [
+        "consulted_sources",
+        "consequential_notes"
+      ]
+    }
+  },
+  "materials": {
+    "common_instructions": [
+      {
+        "title": "Development levels, version 0.2",
+        "path": "instructions/workflow/development-levels.md",
+        "location": null
+      },
+      {
+        "title": "Assignment boundaries, version 0.2",
+        "path": "instructions/workflow/assignment-boundary.md",
+        "location": null
+      },
+      {
+        "title": "Writer assignment checks and source report, version 0.4",
+        "path": "instructions/workflow/writer-receipt.md",
+        "location": null
+      },
+      {
+        "title": "Flow and expression",
+        "path": "instructions/writing/flow-and-expression.md",
+        "location": null
+      }
+    ],
+    "manuscript_context": {
+      "start_here": [
+        {
+          "title": "Section 3.1 P1 purpose and annotations",
+          "path": "work_notes/plan_4_4_section_3_statements_4.md",
+          "location": null,
+          "pointer": "Lines 79–81, 84, 86, 88, 90, 92. Read annotation comments for context."
+        },
+        {
+          "title": "Section 3.1 P2 purpose and annotations",
+          "path": "work_notes/plan_4_4_section_3_statements_4.md",
+          "location": null,
+          "pointer": "Lines 96–98, 101, 103, 105, 107, 109. Read annotation comments for context."
+        },
+        {
+          "title": "Terminology for regimes, mean-rate shifts and loading threshold",
+          "path": "work_notes/main_terminology.md",
+          "location": null,
+          "pointer": "Lines 7–45, 75–89."
+        },
+        {
+          "title": "Results 2.6 loading estimate, Figure 7 comparisons and Figure 8 simulations",
+          "path": "work_notes/source_extracts/Results_clean_text.md",
+          "location": null,
+          "pointer": "Lines 197–207, 222–233."
+        },
+        {
+          "title": "Local support for competitive protection hypothesis",
+          "path": "work_notes/plan_4_4_section_3_sources.md",
+          "location": null,
+          "pointer": "Lines 131–136."
+        },
+        {
+          "title": "Local checked source summaries for encoding, filtering and selective gating",
+          "path": "work_notes/plan_4_4_section_3_sources.md",
+          "location": null,
+          "pointer": "Lines 255–261."
+        }
+      ],
+      "consult_as_needed": [
+        {
+          "title": "Section 3 contract",
+          "path": "work_notes/plan_4_4_section_3_statements_4.md",
+          "location": null,
+          "pointer": "Lines 13."
+        },
+        {
+          "title": "Section 2 Continuous view",
+          "path": "work_notes/plan_4_4_section_2_statements.md",
+          "location": null,
+          "pointer": "Lines 13–40."
+        },
+        {
+          "title": "Section 3.2 opening topic in Continuous view",
+          "path": "work_notes/plan_4_4_section_3_statements_4.md",
+          "location": null,
+          "pointer": "Lines 35–39."
+        }
+      ]
+    },
+    "local_conversation": {
+      "links": [],
+      "notes": []
+    }
+  },
+  "management": {
+    "issues": []
+  }
+}

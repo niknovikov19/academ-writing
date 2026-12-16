@@ -1,0 +1,108 @@
+{
+  "record_version": "0.4",
+  "record_type": "review",
+  "review_id": "evaluation-01-flow-and-expression",
+  "task_id": "section-3-1-iterative-loop",
+  "candidate_id": "v00",
+  "candidate_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+  "context_id": "evaluation-01-flow-and-expression",
+  "profile": {"id": "flow-and-expression", "version": "1.0"},
+  "evaluator_id": "/root/evaluator1",
+  "coverage": {
+    "assessed": ["G1a", "G1b", "G2a", "G2b"],
+    "inapplicable": [],
+    "not_assessed": []
+  },
+  "scores": [
+    {"criterion_id": "G1a", "value": 1, "rationale": "The brief-stimulus test introduces a new subject where the preceding threshold argument supplies the point of departure.", "finding_ids": ["F02"]},
+    {"criterion_id": "G1b", "value": 2, "rationale": null, "finding_ids": []},
+    {"criterion_id": "G2a", "value": 1, "rationale": "The move from the long-pulse proxy to the brief-stimulus test compresses the change in what is being assessed, and the final contrast shifts from selective loading to the broader functional interpretation.", "finding_ids": ["F02", "F04"]},
+    {"criterion_id": "G2b", "value": 1, "rationale": "The proxy rationale leaves persistence after stimulus offset implicit, and the competitive interpretation and closing synthesis omit steps that delimit what the model result supports.", "finding_ids": ["F01", "F03", "F04"]}
+  ],
+  "findings": [
+    {
+      "id": "F01",
+      "criterion_ids": ["G2b"],
+      "location": "3.1:P1 statement 3, line 23",
+      "issue": "The proxy justification ends at “a sufficiently long pulse above that offset could initiate persistent activity.”",
+      "explanation": "Eliminating the background regime can explain activation during the pulse. The rationale for treating this offset as a loading proxy also depends on reaching the active regime during the pulse and on activity being able to persist when the pulse ends and bistability returns.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {"source_id": "loading-results", "location": "Results 2.6, line 201", "support": "The estimate is motivated by a pulse long enough for transients to settle, followed by offset removal and possible continued activity in the restored bistable circuit."},
+        {"source_id": "p1-annotations", "location": "3.1:P1 statement 3 role and support, line 88", "support": "The intended loading interpretation depends on settling into the active regime and possible continued activity after the pulse."}
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F02",
+      "criterion_ids": ["G1a", "G2a"],
+      "location": "3.1:P1 statements 3–4, lines 23–24",
+      "issue": "“Simulations with brief stimuli confirmed” makes the newly introduced test the subject and leaves its relation to the long-pulse estimate implicit.",
+      "explanation": "The preceding statement explains a proxy based on settled responses to sustained input. The next step asks whether the predicted directions of loading modulation carry over to brief stimuli. The current order and wording leave the reader to supply that link and distinguish the test of effect direction from a test of the estimated threshold.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {"source_id": "loading-results", "location": "Results 2.6, lines 201 and 233", "support": "The proxy comes from settled periodic responses. Brief-stimulus simulations test facilitation and impediment using weak and strong stimuli with unforced controls."},
+        {"source_id": "p1-annotations", "location": "3.1:P1 statement 4 role and support, line 90", "support": "The transient-stimulus result supports the predicted directions of the effects for the tested protocols."}
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F03",
+      "criterion_ids": ["G2b"],
+      "location": "3.1:P2 statement 3, line 31",
+      "issue": "“Could protect stored content from distractor interference in a competitive circuit by preventing distractors from activating another memory population” leaves the effect of activating that competing population implicit.",
+      "explanation": "The higher threshold addresses distractor recruitment. The protection inference also depends on the conditional premise that, in the proposed competitive circuit, recruitment of a distractor population could disrupt the population carrying the existing memory.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {"source_id": "p2-annotations", "location": "3.1:P2 statement 3 role and support, line 105", "support": "The hypothetical competitive extension links reducing distractor recruitment to reducing interference with maintained content."},
+        {"source_id": "competitive-evidence", "location": "Protection support mapping, lines 133 and 136", "support": "The competitive scenario is an interpretation of a hypothetical circuit illustration. The loading evidence comes from the single-module model."}
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F04",
+      "criterion_ids": ["G2a", "G2b"],
+      "location": "3.1:P2 statements 4–5, lines 32–33",
+      "issue": "“By contrast, we demonstrated a common mean-rate mechanism for the proposed roles of gamma in WM encoding and AB in filtering incoming information” jumps from the earlier model's selective blockade to the broader encoding and filtering roles.",
+      "explanation": "The comparison turns on the earlier model leaving the theta blockade mechanism unresolved and the present model explaining opposite loading effects through mean-rate shifts. The sentence attaches the demonstration directly to encoding and filtering, leaving the directional loading effects implicit as the link to those proposed functions.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {"source_id": "p2-annotations", "location": "3.1:P2 statements 4–5 role and support, lines 107 and 109", "support": "The contrast concerns explained versus unexplained loading modulation. Encoding and filtering remain functional interpretations of the modeled effects."},
+        {"source_id": "literature-support", "location": "Dipoppa–Gutkin summary, line 261", "support": "The prior model supplies a functional precedent for selective loading blockade under theta and leaves the mechanism of the theta effect unresolved."},
+        {"source_id": "loading-results", "location": "Results 2.6, lines 203–207 and 233", "support": "The geometric comparison and brief-stimulus tests support modulation of loading in the present model."}
+      ],
+      "repair": null,
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {"source_id": "flow-and-expression"},
+    {"source_id": "evaluator-procedure"},
+    {"source_id": "evaluator-sources"},
+    {"source_id": "development-levels"},
+    {"source_id": "assignment-boundary"},
+    {"source_id": "review-skeleton"},
+    {"source_id": "review-contract"},
+    {"source_id": "writing-review-scoring"},
+    {"source_id": "v00"},
+    {"source_id": "section-purpose"},
+    {"source_id": "preceding-framework"},
+    {"source_id": "following-topic"},
+    {"source_id": "p1-annotations"},
+    {"source_id": "p2-annotations"},
+    {"source_id": "terms"},
+    {"source_id": "loading-results"},
+    {"source_id": "competitive-evidence"},
+    {"source_id": "literature-support"}
+  ],
+  "unavailable_evidence": [],
+  "completion_note": null
+}

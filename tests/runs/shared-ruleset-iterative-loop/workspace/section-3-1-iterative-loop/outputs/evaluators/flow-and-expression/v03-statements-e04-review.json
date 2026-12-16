@@ -1,0 +1,43 @@
+{
+  "record_version": "0.4",
+  "record_type": "review",
+  "review_id": "evaluation-04-flow-and-expression",
+  "task_id": "section-3-1-iterative-loop",
+  "candidate_id": "v03",
+  "candidate_sha256_lf": "067eaedfe47a2c89ba0b7ab62c87fb8ac7deb59c27078fa6dba8cf79c70721f4",
+  "context_id": "evaluation-04-flow-and-expression",
+  "profile": {"id": "flow-and-expression", "version": "1.0"},
+  "evaluator_id": "/root/evaluator4",
+  "coverage": {"assessed": ["G1a", "G1b", "G2a", "G2b"], "inapplicable": [], "not_assessed": []},
+  "scores": [
+    {"criterion_id": "G1a", "value": 2, "rationale": null, "finding_ids": []},
+    {"criterion_id": "G1b", "value": 2, "rationale": null, "finding_ids": []},
+    {"criterion_id": "G2a", "value": 2, "rationale": null, "finding_ids": []},
+    {"criterion_id": "G2b", "value": 2, "rationale": null, "finding_ids": []}
+  ],
+  "findings": [],
+  "disposition": "satisfactory",
+  "sources_used": [
+    {"source_id": "flow-and-expression"},
+    {"source_id": "evaluator-procedure"},
+    {"source_id": "evaluator-sources"},
+    {"source_id": "development-levels"},
+    {"source_id": "assignment-boundary"},
+    {"source_id": "review-skeleton"},
+    {"source_id": "review-contract"},
+    {"source_id": "writing-review-scoring"},
+    {"source_id": "v03"},
+    {"source_id": "section-purpose"},
+    {"source_id": "preceding-framework"},
+    {"source_id": "following-topic"},
+    {"source_id": "p1-annotations"},
+    {"source_id": "p2-annotations"},
+    {"source_id": "terms"},
+    {"source_id": "loading-results"},
+    {"source_id": "competitive-evidence"},
+    {"source_id": "literature-support"},
+    {"source_id": "original-for-comparison"}
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Compared with original-for-comparison (lines 21–25 and 29–33), P1 now follows the mean-rate shifts through the change in tonic excitation required to eliminate the background regime. It explains how a sustained pulse can initiate activity that persists after pulse offset, then gives the brief-stimulus simulation controls and identifies alpha as the tested AB forcing there. P2 makes explicit how recruitment of a competing population could disrupt a stored memory and frames encoding and filtering as possible functional implications of the demonstrated loading modulation. The empirical associations and the earlier theta model retain their roles in the comparison. No actionable regression was identified."
+}

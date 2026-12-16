@@ -1,0 +1,15 @@
+{
+  "round": 2,
+  "prepared": "section-3-1-iterative-loop/evaluation-02-prepared.json",
+  "prepared_sha256_lf": "561fae3ab3fb83a879a895b4d2f835185f87a3087a3d67ae573ee88afb3381ab",
+  "requested_settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "medium"
+  },
+  "evaluators": {
+    "flow-and-expression": {
+      "id": "/root/evaluator2",
+      "identity_message": "evaluator_id: /root/evaluator2"
+    }
+  }
+}

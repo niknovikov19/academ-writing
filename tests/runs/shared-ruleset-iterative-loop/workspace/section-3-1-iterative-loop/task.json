@@ -1,0 +1,94 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "section-3-1-iterative-loop",
+  "manuscript_id": "wm-osc-paper",
+  "status": "awaiting author review",
+  "preceding_task_id": null,
+  "request": "Start a writing session for a live test of the shared-ruleset revision loop. Follow instructions/workflow/main-agent.md and use the prepared test setup in tests/runs/shared-ruleset-iterative-loop/setup.json.\n\nRevise both Continuous-view paragraphs of Discussion Section 3.1 at statement level. Start from the original v00 and allow up to three repairs.",
+  "operation": "revise",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "discussion-section-3-statement-plan-copy-4",
+    "view": "Continuous",
+    "editable_spans": [
+      {
+        "start": "1. In our circuit, oscillation-induced mean-rate shifts provided a mechanism for frequency-dependent control of WM loading.",
+        "end": "**3.1:P2 – Loading-threshold modulation as a possible mechanism for WM gating and protection**"
+      },
+      {
+        "start": "1. Consistent with the modeled frequency dependence of loading, primate prefrontal recordings showed increased gamma and reduced beta during encoding ([Lundqvist et al., 2016](https://doi.org/10.1016/j.neuron.2016.02.028)).",
+        "end": null
+      }
+    ],
+    "protected_spans": [
+      {
+        "start": "### 3.1. Frequency-dependent modulation of the WM loading threshold",
+        "end": "1. In our circuit, oscillation-induced mean-rate shifts provided a mechanism for frequency-dependent control of WM loading."
+      },
+      {
+        "start": "**3.1:P2 – Loading-threshold modulation as a possible mechanism for WM gating and protection**",
+        "end": "1. Consistent with the modeled frequency dependence of loading, primate prefrontal recordings showed increased gamma and reduced beta during encoding ([Lundqvist et al., 2016](https://doi.org/10.1016/j.neuron.2016.02.028))."
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "discussion-section-3-statement-plan-copy-4"
+    ],
+    "decision_ids": [],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "separate_candidate",
+    "path": "section-3-1-iterative-loop/outputs/writer/section-3-1-statements-v03.md"
+  },
+  "context_ids": [
+    "evaluation-04-flow-and-expression"
+  ],
+  "ruleset": {
+    "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow-and-expression.md",
+    "id": "flow-and-expression",
+    "version": "1.0",
+    "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+  },
+  "evaluation": {
+    "profile_refs": [
+      {
+        "profile_id": "flow-and-expression",
+        "version": "1.0",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow-and-expression.md",
+        "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+      }
+    ],
+    "status": "satisfactory",
+    "round": 4,
+    "reviews": [
+      {
+        "profile_id": "flow-and-expression",
+        "review_id": "evaluation-04-flow-and-expression",
+        "evaluator_id": "/root/evaluator4",
+        "path": "section-3-1-iterative-loop/outputs/evaluators/flow-and-expression/v03-statements-e04-review.json",
+        "markdown_path": "section-3-1-iterative-loop/outputs/evaluators/flow-and-expression/v03-statements-e04-review.md",
+        "content_sha256_lf": "2fa22ce5ed04614f913ecdef7989d2f31447546413417c0f511c1a231558d685",
+        "disposition": "satisfactory",
+        "unresolved_issues": [],
+        "receipt": "section-3-1-iterative-loop/evaluation-04/flow-and-expression-receipt-790cbe64ab1e.json"
+      }
+    ],
+    "pending_profiles": [],
+    "blocker": null,
+    "author_report": "section-3-1-iterative-loop/evaluation-04/author-evaluation.md"
+  },
+  "configuration_ref": "section-3-1-iterative-loop/iteration-policy.json",
+  "progress": {
+    "candidate_id": "v03",
+    "writer_id": "/root/writer",
+    "review_round": 4,
+    "revisions": 3,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "Await author review"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "sources": [
+    {
+      "id": "section-purpose",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "content_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+      "role": "manuscript context",
+      "authority_limit": "Lines 13"
+    },
+    {
+      "id": "preceding-framework",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_2_statements.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_2_statements.md",
+      "content_sha256_lf": "4c055dcff6583c406f4f725fd73cd1d6446b6940936642c6499712ad0c370880",
+      "role": "manuscript context",
+      "authority_limit": "Lines 13–40"
+    },
+    {
+      "id": "following-topic",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "content_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+      "role": "manuscript context",
+      "authority_limit": "Lines 35–39"
+    },
+    {
+      "id": "p1-annotations",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "content_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+      "role": "manuscript context",
+      "authority_limit": "Lines 79–81, 84, 86, 88, 90, 92"
+    },
+    {
+      "id": "p2-annotations",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "content_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+      "role": "manuscript context",
+      "authority_limit": "Lines 96–98, 101, 103, 105, 107, 109"
+    },
+    {
+      "id": "terms",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/main_terminology.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/main_terminology.md",
+      "content_sha256_lf": "58fb54773d60089256fe6e22d11b4b90a160d9329ba2bb99dfbd41eaccc2a6ae",
+      "role": "manuscript context",
+      "authority_limit": "Lines 7–45, 75–89"
+    },
+    {
+      "id": "loading-results",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "content_sha256_lf": "15bb32258249b3c016ab3db05aa6487f4e002f9e3789e14bd4d5d8066a8c61a9",
+      "role": "manuscript context",
+      "authority_limit": "Lines 197–207, 222–233"
+    },
+    {
+      "id": "competitive-evidence",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_sources.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_sources.md",
+      "content_sha256_lf": "02f7920f902ceeb2a008f38f8b772868087a659b2bb50e221a0d9cea987c7427",
+      "role": "manuscript context",
+      "authority_limit": "Lines 131–136"
+    },
+    {
+      "id": "literature-support",
+      "path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_sources.md",
+      "origin_path": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_sources.md",
+      "content_sha256_lf": "02f7920f902ceeb2a008f38f8b772868087a659b2bb50e221a0d9cea987c7427",
+      "role": "manuscript context",
+      "authority_limit": "Lines 255–261"
+    }
+  ]
+}

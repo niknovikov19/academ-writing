@@ -1,0 +1,228 @@
+{
+  "record_version": "0.4",
+  "record_type": "review",
+  "review_id": "evaluation-03-flow-and-expression",
+  "task_id": "section-3-1-iterative-loop",
+  "candidate_id": "v02",
+  "candidate_sha256_lf": "189b4485e516ae0886da0633d23406e0d872e42e190e298ca0fbe7b46815f854",
+  "context_id": "evaluation-03-flow-and-expression",
+  "profile": {
+    "id": "flow-and-expression",
+    "version": "1.0"
+  },
+  "evaluator_id": "/root/evaluator3",
+  "coverage": {
+    "assessed": [
+      "G1a",
+      "G1b",
+      "G2a",
+      "G2b"
+    ],
+    "inapplicable": [],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "G1a",
+      "value": 1,
+      "rationale": "The geometry claim uses a demonstrative with an ambiguous antecedent.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "G1b",
+      "value": 1,
+      "rationale": "The first statement of P2 repeats the direction of both loading effects immediately after P1 establishes them.",
+      "finding_ids": [
+        "F2"
+      ]
+    },
+    {
+      "criterion_id": "G2a",
+      "value": 1,
+      "rationale": "The move from a settled-response proxy to brief-stimulus evidence compresses the relationship between two different protocols.",
+      "finding_ids": [
+        "F3"
+      ]
+    },
+    {
+      "criterion_id": "G2b",
+      "value": 1,
+      "rationale": "The argument needs the premise that the direction of loading modulation is expected to carry over from the tonic-offset proxy to brief stimuli.",
+      "finding_ids": [
+        "F3"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": [
+        "G1a"
+      ],
+      "location": "P1 statement 2, line 6, second sentence",
+      "issue": "“These shifts in the time-averaged E/I curves” refers back to a sentence about shifts in proximity to a bifurcation.",
+      "explanation": "The preceding sentence describes the circuit as closer to or farther from regime loss. The demonstrative presents the underlying movements of the curves as if they had just been described. This makes the change in curve geometry and the resulting change in proximity harder to distinguish.",
+      "repair_size": "local",
+      "origin": "preexisting",
+      "evidence": [
+        {
+          "source_id": "v02",
+          "location": "P1 statement 2, line 6",
+          "support": "The first sentence establishes proximity to background-regime loss, while the second introduces the movements of the curves as its subject."
+        },
+        {
+          "source_id": "loading-results",
+          "location": "Lines 222–226",
+          "support": "The time-averaged curve configurations show how alpha and gamma affect the existence of the background intersection."
+        },
+        {
+          "source_id": "preceding-framework",
+          "location": "Lines 25–28",
+          "support": "Changes in distances among states and changes in the tonic-input locations of bifurcations are established as different quantities."
+        },
+        {
+          "source_id": "original-for-comparison",
+          "location": "Line 22",
+          "support": "The two sentences and their reference are unchanged."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F2",
+      "criterion_ids": [
+        "G1b"
+      ],
+      "location": "P2 statement 1, line 13",
+      "issue": "“With gamma facilitating loading and AB impeding it” repeats the immediately preceding result.",
+      "explanation": "The opening already names the opposite model effects and P1 closes by identifying their directions. Repeating them delays the new primate evidence without resolving ambiguity about the comparison.",
+      "repair_size": "local",
+      "origin": "introduced",
+      "evidence": [
+        {
+          "source_id": "v02",
+          "location": "Lines 9 and 13",
+          "support": "The model directions occur in the last P1 statement and again in the first P2 statement."
+        },
+        {
+          "source_id": "original-for-comparison",
+          "location": "Lines 25 and 29",
+          "support": "The original refers to modeled frequency dependence without restating the model directions in the comparison."
+        },
+        {
+          "source_id": "p2-annotations",
+          "location": "Line 101",
+          "support": "The first step carries forward modeled frequency dependence to introduce the joint gamma and beta encoding observation."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F3",
+      "criterion_ids": [
+        "G2a",
+        "G2b"
+      ],
+      "location": "P1 statements 3–4, lines 7–8",
+      "issue": "“As predicted from the lower threshold” and “as predicted from the higher threshold” omit the premise connecting the tonic-offset proxy to the brief-stimulus predictions.",
+      "explanation": "The rationale establishes how a sufficiently long pulse can load the circuit. The next step requires the expectation that the qualitative effects observed through that proxy also apply to brief loading stimuli. Calling the predictor a threshold without naming that relationship leaves the reader to infer whether the proxy gives a finite-stimulus threshold or only its expected direction of modulation.",
+      "repair_size": "local",
+      "origin": "preexisting",
+      "evidence": [
+        {
+          "source_id": "v02",
+          "location": "Lines 7–8",
+          "support": "The proxy's long-pulse rationale is explicit, and the brief trials have matched unforced controls. The intervening qualitative extrapolation is implicit."
+        },
+        {
+          "source_id": "loading-results",
+          "location": "Lines 199–201 and 233",
+          "support": "The Results explicitly distinguish settled-response analysis from transient simulations and state the expectation of similar effects on longer and shorter loading stimuli."
+        },
+        {
+          "source_id": "terms",
+          "location": "Lines 75–83",
+          "support": "The operational loading threshold depends on the protocol."
+        },
+        {
+          "source_id": "p1-annotations",
+          "location": "Lines 88–90",
+          "support": "The proxy and brief-stimulus evidence are distinct, and the latter supports the direction of modulation."
+        },
+        {
+          "source_id": "original-for-comparison",
+          "location": "Lines 23–24",
+          "support": "The original uses ‘confirmed’ to move from a long-pulse proxy to brief-stimulus evidence without stating the expectation behind that move."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "flow-and-expression"
+    },
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "v02"
+    },
+    {
+      "source_id": "original-for-comparison"
+    },
+    {
+      "source_id": "p1-annotations"
+    },
+    {
+      "source_id": "p2-annotations"
+    },
+    {
+      "source_id": "preceding-framework"
+    },
+    {
+      "source_id": "section-purpose"
+    },
+    {
+      "source_id": "following-topic"
+    },
+    {
+      "source_id": "terms"
+    },
+    {
+      "source_id": "loading-results"
+    },
+    {
+      "source_id": "competitive-evidence"
+    },
+    {
+      "source_id": "literature-support"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Compared with ‘original-for-comparison’, lines 17–34, v02 preserves the two-paragraph argument and improves the rationale for the long-pulse proxy, makes the matched controls and the tested alpha input explicit, and supplies the competitive-interference premise. P2’s closing statement keeps the demonstrated mechanism in the model and states the functional implications as proposals. P2’s opening now adds immediate repetition of the modeled directions (F2)."
+}

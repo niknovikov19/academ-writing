@@ -29,14 +29,14 @@ Launch every **main agent and evaluator** on **Sol 6.2 (`gpt-6.2-sol`) with medi
 
 ### Four workflow tests
 
-Codex starts a **fresh main-agent session for each row**. The main agent manages only that test’s handoffs and returns. The tests use the normal writer and evaluator entry points and keep the passage at statement level. [Writer handoff](../../instructions/workflow/main-agent/writer.md) · [Evaluation rounds](../../tools/evaluation_round.py)
+Each row uses a **fresh main-agent session**. The main agent manages that test’s handoffs and returns. The tests use the normal writer and evaluator entry points and keep the passage at statement level. [Writer handoff](../../instructions/workflow/main-agent/writer.md) · [Evaluation rounds](../../tools/evaluation_round.py)
 
 | Test | Agent chain | What to verify |
 | --- | --- | --- |
 | **1. Baseline evaluation** | Codex → Main agent 1 → Evaluator → Main agent 1 | **Passed.** The main agent assigned the original text and validated and recorded its review. [Live test report](../../tests/runs/shared-ruleset-baseline-evaluation/README.md) |
 | **2. First repair** | Codex → Main agent 2 → Writer → Main agent 2 | **Passed.** The main agent scoped baseline finding F3 to one statement and checked the writer’s `v01`. [Live test report](../../tests/runs/shared-ruleset-first-repair/README.md) |
 | **3. Re-evaluation** | Codex → Main agent 3 → Fresh evaluator → Main agent 3 | **Passed.** The main agent assigned the checked `v01` and validated and recorded its new review. [Live test report](../../tests/runs/shared-ruleset-re-evaluation/README.md) |
-| **4. Iterative loop** | Codex → Main agent 4. Main agent 4 launches an evaluator for `v00`, sends repairs to the writer, and launches a fresh evaluator for each checked revision. | The main agent reuses its writer for later repairs within this test, tracks up to three repairs, and records the stop reason and remaining findings. |
+| **4. Iterative loop** | Author → fresh Main agent 4. Main agent 4 launches an evaluator for `v00`, sends repairs to the writer, and launches a fresh evaluator for each checked revision. | **Ready for the author to launch.** The main agent reuses its writer for later repairs, tracks up to three repairs, and records the stop reason and remaining findings. [Setup and launch prompt](../../tests/runs/shared-ruleset-iterative-loop/README.md) |
 
 Codex runs the automated checks and audits the four workflow tests. Verify the common ruleset link in both assignment types and trace each repair to its finding and subsequent review. For the iterative test, compare the first and last reviewed drafts for missed rules and changes to scientific meaning.
 
