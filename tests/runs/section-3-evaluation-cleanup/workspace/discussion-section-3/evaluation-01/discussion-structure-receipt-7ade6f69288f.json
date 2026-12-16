@@ -1,0 +1,29 @@
+{
+  "profile_id": "discussion-structure",
+  "review_id": "evaluation-01-discussion-structure",
+  "evaluator_id": "/root/cleanup_discussion_01",
+  "path": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/outputs/evaluators/discussion-structure/discussion-section-3-v00-statements-e01-review.json",
+  "markdown_path": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/outputs/evaluators/discussion-structure/discussion-section-3-v00-statements-e01-review.md",
+  "content_sha256_lf": "67b9f9d5b0256385521d24b8529bf050443583d0f1f661e0417a3dddf41e79af",
+  "disposition": "repair_needed",
+  "unresolved_issues": [],
+  "completion": "Saved and verified `tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/outputs/evaluators/discussion-structure/discussion-section-3-v00-statements-e01-review.json`. Disposition `repair_needed`. Six criteria assessed, five local findings, no blocker.\n",
+  "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit",
+  "binding": {
+    "profile": "discussion-structure",
+    "context_id": "evaluation-01-discussion-structure",
+    "assignment": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/contexts/evaluation-01-discussion-structure/assignment.md",
+    "assignment_sha256_lf": "88564d81a11862a0a258ac5fed06d180b3cbc92dba4ba583196d6bdd3a156796",
+    "context": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/contexts/evaluation-01-discussion-structure/context.json",
+    "context_sha256_lf": "2e917bbb7c57e19b59e2782fa494165ba31606f4f4d9b57047be13e77e312f11",
+    "review": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/outputs/evaluators/discussion-structure/discussion-section-3-v00-statements-e01-review.json",
+    "launch_message": "Act as evaluator. Read D:/WORK/Salvador/repo/writing/tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/contexts/evaluation-01-discussion-structure/assignment.md and use D:/WORK/Salvador/repo/writing for file operations. Assess the assigned text under the selected profile. Read only the permitted sources and passages. Write the review to the assigned file. Request more context through main agent. Your evaluator ID follows separately."
+  },
+  "profile_ref": {
+    "profile_id": "discussion-structure",
+    "version": "0.4",
+    "path": "instructions/evaluation/discussion-structure.json",
+    "content_sha256_lf": "cca90029b5ffb6a0cd94d387f1346eebba9805885e8a9e6a9920db2e8e6235ef"
+  },
+  "candidate": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/candidate.json"
+}

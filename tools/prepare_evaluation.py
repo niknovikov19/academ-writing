@@ -132,7 +132,9 @@ def prepare_evaluation(input_path, workspace, workflow, *, check=False):
     input_digest = text_digest(input_path.read_text(encoding="utf-8"))
     spec = read_json(input_path)
     required = {"task", "candidate", "round", "profiles", "target", "sources"}
-    optional = {"materials", "evidence", "comparison", "current_section", "directions"}
+    optional = {"materials", "comparison", "current_section", "directions"}
+    require(not isinstance(spec, dict) or "evidence" not in spec,
+            "Round input no longer accepts evidence. List permitted passages in sources and quote author requirements in directions.")
     require(isinstance(spec, dict) and required <= spec.keys() <= required | optional,
             "Round input needs task, candidate, round, profiles, target, and sources; see the round-input contract")
     task_path, candidate_path = (local(workspace, spec[key]) for key in ("task", "candidate"))
@@ -197,9 +199,6 @@ def prepare_evaluation(input_path, workspace, workflow, *, check=False):
         sources.append((applies, _source(entry["id"], entry["title"], _path(workspace, entry["file"]),
                                         entry["boundary"])))
 
-    evidence = spec.get("evidence")
-    require(evidence is None or nonempty(evidence), "Describe the required evidence check or omit it")
-    assessment = ["Evidence support: " + (evidence if evidence else "No separate manuscript-evidence check is assigned.")]
     current = spec.get("current_section")
     if current is not None:
         fields(current, ["file", "boundary"], "Current section")
@@ -217,8 +216,6 @@ def prepare_evaluation(input_path, workspace, workflow, *, check=False):
         sources.append((profile_ids, original))
     preservation = ("Assess against the original for comparison." if comparison and comparison["preservation"]
                     else "No preservation comparison is required.")
-    assessment.append("Preservation: " + preservation)
-
     template = Template((workflow / "templates/evaluator-assignment.md").read_text(encoding="utf-8"))
     author_section = _author_section(spec.get("directions", []))
     candidate_label = re.sub(r"[^a-z0-9]+", "-", target.id.lower()).strip("-") or "candidate"
@@ -254,7 +251,7 @@ def prepare_evaluation(input_path, workspace, workflow, *, check=False):
             materials=materials.as_posix(), workflow=workflow.as_posix(), work=_stored_path(workspace, work),
             title=target.title, file=_named_path(target.path, roots), span=target.span,
             level=level_label,
-            author_section=author_section, profile=f"{profile['title']} ({pid})", assessment="\n\n".join(assessment),
+            author_section=author_section, profile=f"{profile['title']} ({pid})", preservation=preservation,
             review=review_name, review_version=REVIEW_VERSION,
             reader=f"python -B {reader} {command_arg(assignment_path.as_posix())} '<source-id>' "
                    f"--workspace {command_arg(workspace.as_posix())}",

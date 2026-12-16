@@ -1,0 +1,49 @@
+{
+  "ready": true,
+  "round": 1,
+  "record": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/evaluation-01-prepared.json",
+  "input": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/evaluation-01-input.json",
+  "input_sha256_lf": "c591650dbb992a6a54a66baf9e13b20ac486787257198317de8fa30b99000195",
+  "task": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/task.json",
+  "candidate": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/candidate.json",
+  "candidate_id": "discussion-section-3-v00",
+  "candidate_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+  "target_line": 15,
+  "review_version": "0.4",
+  "profile_refs": [
+    {
+      "profile_id": "general-writing",
+      "version": "0.8",
+      "path": "instructions/evaluation/general-writing.json",
+      "content_sha256_lf": "5e2e7f6bd4df2b70b1e3217220efbee8255fc063362be0789491d16c7699deb6"
+    },
+    {
+      "profile_id": "discussion-structure",
+      "version": "0.4",
+      "path": "instructions/evaluation/discussion-structure.json",
+      "content_sha256_lf": "cca90029b5ffb6a0cd94d387f1346eebba9805885e8a9e6a9920db2e8e6235ef"
+    }
+  ],
+  "assignments": [
+    {
+      "profile": "general-writing",
+      "context_id": "evaluation-01-general-writing",
+      "assignment": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/contexts/evaluation-01-general-writing/assignment.md",
+      "assignment_sha256_lf": "97937018a6abb6fb1a3fbdcec624e638dcde5762222becd4bb6817ab28a9381c",
+      "context": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/contexts/evaluation-01-general-writing/context.json",
+      "context_sha256_lf": "79fc2116fdb44c489c7704ff859ba1fbb28e407fec26e3b17ba330be8cfdee70",
+      "review": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/outputs/evaluators/general-writing/discussion-section-3-v00-statements-e01-review.json",
+      "launch_message": "Act as evaluator. Read D:/WORK/Salvador/repo/writing/tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/contexts/evaluation-01-general-writing/assignment.md and use D:/WORK/Salvador/repo/writing for file operations. Assess the assigned text under the selected profile. Read only the permitted sources and passages. Write the review to the assigned file. Request more context through main agent. Your evaluator ID follows separately."
+    },
+    {
+      "profile": "discussion-structure",
+      "context_id": "evaluation-01-discussion-structure",
+      "assignment": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/contexts/evaluation-01-discussion-structure/assignment.md",
+      "assignment_sha256_lf": "88564d81a11862a0a258ac5fed06d180b3cbc92dba4ba583196d6bdd3a156796",
+      "context": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/contexts/evaluation-01-discussion-structure/context.json",
+      "context_sha256_lf": "2e917bbb7c57e19b59e2782fa494165ba31606f4f4d9b57047be13e77e312f11",
+      "review": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/outputs/evaluators/discussion-structure/discussion-section-3-v00-statements-e01-review.json",
+      "launch_message": "Act as evaluator. Read D:/WORK/Salvador/repo/writing/tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/contexts/evaluation-01-discussion-structure/assignment.md and use D:/WORK/Salvador/repo/writing for file operations. Assess the assigned text under the selected profile. Read only the permitted sources and passages. Write the review to the assigned file. Request more context through main agent. Your evaluator ID follows separately."
+    }
+  ]
+}

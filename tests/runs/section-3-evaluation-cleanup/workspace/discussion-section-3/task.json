@@ -1,0 +1,109 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "discussion-section-3",
+  "manuscript_id": "wm-osc-paper",
+  "status": "awaiting author review",
+  "preceding_task_id": null,
+  "request": "revise plan_4_4_section_3_statements_4.md, continuous mode, 2 iterations max",
+  "operation": "revise",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "section-3-statements-4",
+    "view": "Continuous",
+    "editable_spans": [
+      {
+        "start": "## Continuous view\n\n",
+        "end": "## Annotated view"
+      }
+    ],
+    "protected_spans": [
+      {
+        "start": "# Discussion Section 3: statement plan",
+        "end": "## Continuous view\n\n"
+      },
+      {
+        "start": "## Annotated view",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "section-3-statements-4"
+    ],
+    "decision_ids": [],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "separate_candidate",
+    "path": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/outputs/writer/section-3-statements-v01.md"
+  },
+  "context_ids": [
+    "evaluation-02-general-writing",
+    "evaluation-02-discussion-structure"
+  ],
+  "evaluation": {
+    "profile_refs": [
+      {
+        "profile_id": "general-writing",
+        "version": "0.8",
+        "path": "instructions/evaluation/general-writing.json",
+        "content_sha256_lf": "5e2e7f6bd4df2b70b1e3217220efbee8255fc063362be0789491d16c7699deb6"
+      },
+      {
+        "profile_id": "discussion-structure",
+        "version": "0.4",
+        "path": "instructions/evaluation/discussion-structure.json",
+        "content_sha256_lf": "cca90029b5ffb6a0cd94d387f1346eebba9805885e8a9e6a9920db2e8e6235ef"
+      }
+    ],
+    "status": "repair_needed",
+    "round": 2,
+    "reviews": [
+      {
+        "profile_id": "general-writing",
+        "review_id": "evaluation-02-general-writing",
+        "evaluator_id": "/root/cleanup_general_02",
+        "path": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/outputs/evaluators/general-writing/discussion-section-3-v01-statements-e02-review.json",
+        "markdown_path": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/outputs/evaluators/general-writing/discussion-section-3-v01-statements-e02-review.md",
+        "content_sha256_lf": "5af192d418571207b1654f6b1766cb0264945664943c6f8c54116d2abe34bab9",
+        "disposition": "repair_needed",
+        "unresolved_issues": [],
+        "receipt": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/evaluation-02/general-writing-receipt-920d540b1b9f.json"
+      },
+      {
+        "profile_id": "discussion-structure",
+        "review_id": "evaluation-02-discussion-structure",
+        "evaluator_id": "/root/cleanup_discussion_02",
+        "path": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/outputs/evaluators/discussion-structure/discussion-section-3-v01-statements-e02-review.json",
+        "markdown_path": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/outputs/evaluators/discussion-structure/discussion-section-3-v01-statements-e02-review.md",
+        "content_sha256_lf": "7539e1dcada6b841bdf09d52f493ea3bbc57b35119d3cb33a636392ab0101cd5",
+        "disposition": "repair_needed",
+        "unresolved_issues": [],
+        "receipt": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/evaluation-02/discussion-structure-receipt-816d46ec4974.json"
+      }
+    ],
+    "pending_profiles": [],
+    "blocker": null,
+    "author_report": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/evaluation-02/author-evaluation.md"
+  },
+  "configuration_ref": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/iteration-policy.json",
+  "progress": {
+    "candidate_id": "discussion-section-3-v01",
+    "writer_id": "/root/cleanup_writer",
+    "review_round": 2,
+    "revisions": 1,
+    "writer_resets": 0,
+    "unresolved_issues": [
+      "general-writing F1 (3.1:P1, statement 4 (line 10)): The brief-stimulus results omit when the oscillatory input was applied.",
+      "general-writing F2 (3.2:P2, statement 3 (line 35), “beta protects stored contents” and the ensuing parallel to weaker AB): The physiological hypothesis loses its qualification that beta protects against interference.",
+      "general-writing F3 (3.3:P2, statement 5 (line 55), “apply the same gamma input after stimulus offset while activity is still elevated and from background without a preceding stimulus”): The two test conditions use different constructions, leaving the second starting condition awkwardly attached to the input application.",
+      "discussion-structure F1 (3.1:P1, statements 4–5 (lines 10–11)): The brief-stimulus result does not identify when the oscillatory input was present relative to the loading stimulus.",
+      "discussion-structure F2 (3.2:P1, statements 2–4 (lines 26–28), and 3.2:P2, statements 3 and 5 (lines 35 and 37)): The reported strong-AB simulation does not identify the specific AB-band input illustrated in the cited panels.",
+      "discussion-structure F3 (3.2:P2, statements 1–3 (lines 33–35), especially the two human studies in statement 2): The human evidence is listed under the erasure comparison without explaining what part of the comparison it supports."
+    ],
+    "next_action": "Return the reviewed candidate. The one-repair limit is reached."
+  }
+}

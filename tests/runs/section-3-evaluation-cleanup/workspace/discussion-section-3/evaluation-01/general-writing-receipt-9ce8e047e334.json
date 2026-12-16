@@ -1,0 +1,29 @@
+{
+  "profile_id": "general-writing",
+  "review_id": "evaluation-01-general-writing",
+  "evaluator_id": "/root/cleanup_general_01",
+  "path": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/outputs/evaluators/general-writing/discussion-section-3-v00-statements-e01-review.json",
+  "markdown_path": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/outputs/evaluators/general-writing/discussion-section-3-v00-statements-e01-review.md",
+  "content_sha256_lf": "ccfa1ab83ee390f00b9548510b88511765c4fef99635804e998cbf4195283d07",
+  "disposition": "repair_needed",
+  "unresolved_issues": [],
+  "completion": "General academic writing review saved and JSON parsed successfully at tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/outputs/evaluators/general-writing/discussion-section-3-v00-statements-e01-review.json. Disposition repair_needed, 8 assessed criteria, 7 local findings, G1b inapplicable. No blocker or missing evidence.\n",
+  "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit",
+  "binding": {
+    "profile": "general-writing",
+    "context_id": "evaluation-01-general-writing",
+    "assignment": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/contexts/evaluation-01-general-writing/assignment.md",
+    "assignment_sha256_lf": "97937018a6abb6fb1a3fbdcec624e638dcde5762222becd4bb6817ab28a9381c",
+    "context": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/contexts/evaluation-01-general-writing/context.json",
+    "context_sha256_lf": "79fc2116fdb44c489c7704ff859ba1fbb28e407fec26e3b17ba330be8cfdee70",
+    "review": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/outputs/evaluators/general-writing/discussion-section-3-v00-statements-e01-review.json",
+    "launch_message": "Act as evaluator. Read D:/WORK/Salvador/repo/writing/tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/contexts/evaluation-01-general-writing/assignment.md and use D:/WORK/Salvador/repo/writing for file operations. Assess the assigned text under the selected profile. Read only the permitted sources and passages. Write the review to the assigned file. Request more context through main agent. Your evaluator ID follows separately."
+  },
+  "profile_ref": {
+    "profile_id": "general-writing",
+    "version": "0.8",
+    "path": "instructions/evaluation/general-writing.json",
+    "content_sha256_lf": "5e2e7f6bd4df2b70b1e3217220efbee8255fc063362be0789491d16c7699deb6"
+  },
+  "candidate": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/candidate.json"
+}

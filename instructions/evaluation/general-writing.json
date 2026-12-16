@@ -1,6 +1,6 @@
 {
   "id": "general-writing",
-  "version": "0.7",
+  "version": "0.8",
   "title": "General academic writing",
   "scoring_ref": "scoring.json",
   "instruction_refs": [
@@ -67,7 +67,7 @@
         "writing-meaning#literature-comparisons"
       ],
       "questions": [
-        "When evidence support is assigned, do the named sources support every claim in scope, including unchanged claims?",
+        "Do the supplied manuscript sources support the scientific claims covered by the review?",
         "Does claim strength match the evidence?",
         "Does the evidence warrant the causal claims, comparisons, and any claim of proof?",
         "Do the supplied sources support literature comparisons and the stated extent of verification?"
@@ -82,7 +82,7 @@
         "writing-expression#preserve-emphasis-and-grammatical-relations"
       ],
       "questions": [
-        "Do subjects, verbs, and voice express the intended relationships? Use G1c for evidence support of verb strength when assigned.",
+        "Do subjects, verbs, and voice express the intended relationships?",
         "Does each condition or modifier plainly qualify the right entity, action, or claim?",
         "Is each heading's grammar clear on its own?"
       ]

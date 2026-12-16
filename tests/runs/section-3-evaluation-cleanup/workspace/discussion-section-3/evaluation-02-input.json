@@ -1,0 +1,114 @@
+{
+  "task": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/task.json",
+  "candidate": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/candidate.json",
+  "round": 2,
+  "profiles": [
+    "instructions/evaluation/general-writing.json",
+    "instructions/evaluation/discussion-structure.json"
+  ],
+  "target": {
+    "title": "Discussion Section 3, Continuous statements",
+    "boundary": {
+      "whole_file": true
+    }
+  },
+  "sources": [
+    {
+      "id": "section-3-purpose",
+      "title": "Role and limits of Discussion Section 3",
+      "file": "materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "boundary": {
+        "lines": [
+          [
+            11,
+            13
+          ]
+        ]
+      },
+      "profiles": [
+        "discussion-structure"
+      ]
+    },
+    {
+      "id": "section-3-annotations",
+      "title": "Original paragraph roles, evidential qualifications and support",
+      "file": "materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "boundary": {
+        "lines": [
+          [
+            75,
+            181
+          ]
+        ]
+      }
+    },
+    {
+      "id": "section-2",
+      "title": "Preceding Discussion statement plan",
+      "file": "materials/wm-osc-paper/project/work_notes/plan_4_4_section_2_statements.md",
+      "boundary": {
+        "start": "## Continuous view",
+        "before": "## Annotated view"
+      },
+      "profiles": [
+        "discussion-structure"
+      ]
+    },
+    {
+      "id": "model-results",
+      "title": "Erasure, activation, conditional retention and loading results",
+      "file": "materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "boundary": {
+        "lines": [
+          [
+            137,
+            234
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prior-work",
+      "title": "Local Discussion evidence and prior-model comparisons",
+      "file": "materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_sources.md",
+      "boundary": {
+        "lines": [
+          [
+            22,
+            225
+          ]
+        ]
+      }
+    },
+    {
+      "id": "terminology",
+      "title": "Mean-rate and loading terminology",
+      "file": "materials/wm-osc-paper/project/work_notes/main_terminology.md",
+      "boundary": {
+        "lines": [
+          [
+            7,
+            46
+          ],
+          [
+            75,
+            90
+          ],
+          [
+            121,
+            135
+          ]
+        ]
+      }
+    }
+  ],
+  "comparison": {
+    "file": "materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+    "boundary": {
+      "start": "## Continuous view",
+      "before": "## Annotated view"
+    },
+    "purpose": "Check preservation of the original scientific content, qualifications, and paragraph roles alongside improvements to clarity and scope.",
+    "preservation": true
+  }
+}

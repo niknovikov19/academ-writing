@@ -1,0 +1,362 @@
+{
+  "record_version": "0.4",
+  "record_type": "review",
+  "review_id": "evaluation-01-general-writing",
+  "task_id": "discussion-section-3",
+  "candidate_id": "discussion-section-3-v00",
+  "candidate_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+  "context_id": "evaluation-01-general-writing",
+  "profile": {
+    "id": "general-writing",
+    "version": "0.8"
+  },
+  "evaluator_id": "/root/cleanup_general_01",
+  "coverage": {
+    "assessed": [
+      "G1a",
+      "G1c",
+      "G2a",
+      "G2b",
+      "G2c",
+      "G3a",
+      "G3b",
+      "G4"
+    ],
+    "inapplicable": [
+      {
+        "criterion_id": "G1b",
+        "reason": "The assignment requires no preservation comparison."
+      }
+    ],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "G1a",
+      "value": 1,
+      "rationale": "Several model and comparison claims leave a necessary scope distinction implicit, including the tonic-offset comparison, the demonstrated loading effect and its physiological interpretation, and the timing and conditions of the retention test.",
+      "finding_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F05",
+        "F06",
+        "F07"
+      ]
+    },
+    {
+      "criterion_id": "G1c",
+      "value": 1,
+      "rationale": "The loading synthesis extends the demonstrated mechanism to proposed functions, and the weak-forcing coexistence premise needs its figure support identified.",
+      "finding_ids": [
+        "F03",
+        "F04"
+      ]
+    },
+    {
+      "criterion_id": "G2a",
+      "value": 1,
+      "rationale": "The retention statements leave a timing modifier open to overlap with stimulation and attach the background starting condition to activity.",
+      "finding_ids": [
+        "F06",
+        "F07"
+      ]
+    },
+    {
+      "criterion_id": "G2b",
+      "value": 2,
+      "rationale": null,
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2c",
+      "value": 2,
+      "rationale": null,
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G3a",
+      "value": 1,
+      "rationale": "The loading comparison requires a control quantity named only in the next statement, and the proposed test relies on the reader to reconstruct its background condition from the earlier model result.",
+      "finding_ids": [
+        "F01",
+        "F07"
+      ]
+    },
+    {
+      "criterion_id": "G3b",
+      "value": 1,
+      "rationale": "The rationale leaves out persistence after pulse offset, and the literature comparisons need clearer connections between model results, functional implications, and the different quantities varied.",
+      "finding_ids": [
+        "F02",
+        "F03",
+        "F05"
+      ]
+    },
+    {
+      "criterion_id": "G4",
+      "value": 1,
+      "rationale": "The loading comparison calls the control quantity additional excitation before identifying it as a tonic offset.",
+      "finding_ids": [
+        "F01"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F01",
+      "criterion_ids": [
+        "G1a",
+        "G3a",
+        "G4"
+      ],
+      "location": "3.1:P1, statement 2 (line 22)",
+      "issue": "The comparison leaves the dimension of “closer” and “farther away” implicit, then calls the relevant quantity “additional excitation.”",
+      "explanation": "The figure establishes the added tonic input needed to reach background-regime loss. The geometry wording also makes a distance in the firing-rate plane plausible. Readers get the name of the control parameter only in the following statement, where they have to infer that it is the same quantity.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "discussion-section-3-v00",
+          "location": "3.1:P1, statements 2–3 (lines 22–23)",
+          "support": "The distance comparison and the tonic-offset description appear as separate steps."
+        },
+        {
+          "source_id": "model-results",
+          "location": "Section 2.6 and Fig. 7 (lines 203–207, 222–226)",
+          "support": "The vertical axis is tonic offset from baseline and the comparison concerns the background-loss boundary along that axis."
+        },
+        {
+          "source_id": "section-3-annotations",
+          "location": "3.1:P1, statement 2, support (line 86)",
+          "support": "The intended comparison is along the tonic-offset dimension."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F02",
+      "criterion_ids": [
+        "G1a",
+        "G3b"
+      ],
+      "location": "3.1:P1, statement 3 (line 23)",
+      "issue": "The rationale for the loading-threshold proxy leaves the end of the pulse implicit.",
+      "explanation": "The statement explains why a large, long pulse can start elevated activity. Its argument also depends on activity remaining active once the pulse ends and the background option returns. Without that step, the explanation leaves the difference between transient forcing and successful WM loading implicit.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "discussion-section-3-v00",
+          "location": "3.1:P1, statement 3 (line 23)",
+          "support": "The stated rationale says the pulse can initiate persistent activity and leaves the post-pulse condition unstated."
+        },
+        {
+          "source_id": "model-results",
+          "location": "Section 2.6 (lines 199–201)",
+          "support": "The proxy argument depends on the circuit settling in the active regime during the pulse and possibly remaining active when offset removal restores bistability."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F03",
+      "criterion_ids": [
+        "G1a",
+        "G1c",
+        "G3b"
+      ],
+      "location": "3.1:P2, statement 5 (line 33)",
+      "issue": "“Demonstrated a common mean-rate mechanism for the proposed roles” blurs the result and its functional interpretation.",
+      "explanation": "The main clause attributes a demonstrated mechanism to encoding and filtering. The model demonstrates opposite changes in loading under gamma and AB. The preceding material supports a physiological analogy and a competitive-circuit hypothesis. The same wording also leaves the basis of “by contrast” unclear because the preceding study established selective loading blockade under theta.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "discussion-section-3-v00",
+          "location": "3.1:P2, statements 1–5 (lines 29–33)",
+          "support": "The paragraph moves from physiological associations and a conditional protection proposal to the stronger wording in the conclusion."
+        },
+        {
+          "source_id": "model-results",
+          "location": "Section 2.6 (lines 199–205, 222–233)",
+          "support": "The analysis and simulations establish the loading effects in the model."
+        },
+        {
+          "source_id": "section-3-annotations",
+          "location": "3.1:P2, statements 3–5, support (lines 105, 107, 109)",
+          "support": "Competitive protection is hypothetical. The earlier model is a functional precedent for selective blockade, and the mean-rate mechanism concerns the modeled loading modulation."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F04",
+      "criterion_ids": [
+        "G1c"
+      ],
+      "location": "3.2:P1, statement 2 (line 40)",
+      "issue": "The figure citation follows a weak-versus-strong comparison and identifies only the strong-input panels.",
+      "explanation": "The cited panels document the loss of one regime under strong forcing. The weaker-input coexistence premise has separate figure support and is needed for the paragraph’s distinction between threshold modulation and transitions induced by forcing alone.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "discussion-section-3-v00",
+          "location": "3.2:P1, statement 2 (line 40)",
+          "support": "Figure 4D–F closes the sentence containing both input conditions."
+        },
+        {
+          "source_id": "model-results",
+          "location": "Section 2.4 and Fig. 4 (lines 143–149, 163–167, 186)",
+          "support": "Panel A and the accompanying phase planes establish bistability under weaker forcing. Panels D–F establish regime loss under stronger forcing."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F05",
+      "criterion_ids": [
+        "G1a",
+        "G3b"
+      ],
+      "location": "3.2:P2, statements 3–5 (lines 49–51)",
+      "issue": "The paragraph introduces a distinction between high and low physiological beta-burst rates without explaining how it bears on the weaker-versus-stronger model result.",
+      "explanation": "The intended connection is a functional analogy across two different control quantities. In the cited proposal, the quantity is how often beta bursts occur. In the model, the quantity is the amplitude of oscillatory input. Readers must supply both the correspondence between the proposed functions and the model effects and its quantitative limit.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "discussion-section-3-v00",
+          "location": "3.2:P2, statements 3–5 (lines 49–51)",
+          "support": "The burst-rate proposal is followed by prior erasure models and then the model's amplitude-dependent synthesis."
+        },
+        {
+          "source_id": "section-3-annotations",
+          "location": "3.2:P2, paragraph job and statement 3, support (lines 132, 141)",
+          "support": "The proposal positions the modeled result while using a different control quantity."
+        },
+        {
+          "source_id": "model-results",
+          "location": "Section 2.4 and Fig. 4 (lines 143–149, 163–167, 186)",
+          "support": "The model varies forcing amplitude while showing whether regimes coexist."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F06",
+      "criterion_ids": [
+        "G1a",
+        "G2a"
+      ],
+      "location": "3.3:P1, statement 4 (line 60)",
+      "issue": "“While stimulus-induced activity remained elevated” gives the activation condition and leaves the timing relative to stimulus offset open.",
+      "explanation": "The clause can be read as permitting gamma during stimulation. The demonstration tests whether gamma can sustain already elevated activity after the loading stimulus ends. This distinction matters in a section that has just discussed gamma facilitation during loading.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "discussion-section-3-v00",
+          "location": "3.3:P1, statements 2 and 4 (lines 58, 60)",
+          "support": "The unforced decay is timed from stimulus offset in statement 2. The timing of gamma in the forced condition is left implicit in statement 4."
+        },
+        {
+          "source_id": "model-results",
+          "location": "Section 2.5 (lines 193–195)",
+          "support": "Gamma starts after stimulus termination in the conditional-retention simulation."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F07",
+      "criterion_ids": [
+        "G1a",
+        "G2a",
+        "G3a"
+      ],
+      "location": "3.3:P2, statement 5 (line 69)",
+      "issue": "“Activity starting from background” attaches the starting condition to activity and obscures what is held constant in the proposed test.",
+      "explanation": "Both arms apply the same gamma input. The preceding result contrasts a circuit with residual stimulus-induced elevation and a circuit starting at background without a preceding stimulus. Defining the two starting conditions explicitly makes the predicted outcome in each arm recoverable from the test statement itself.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "discussion-section-3-v00",
+          "location": "3.3:P1, statement 4, and 3.3:P2, statement 5 (lines 60, 69)",
+          "support": "The model result specifies the stimulus history in the background condition. The proposed test compresses that distinction into a modifier of activity."
+        },
+        {
+          "source_id": "model-results",
+          "location": "Section 2.5 and Fig. 6 (lines 193–195, 217)",
+          "support": "The simulations use the same gamma input with and without a prior stimulus."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "general-writing"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "writing-priorities"
+    },
+    {
+      "source_id": "writing-meaning"
+    },
+    {
+      "source_id": "writing-flow"
+    },
+    {
+      "source_id": "writing-expression"
+    },
+    {
+      "source_id": "discussion-section-3-v00"
+    },
+    {
+      "source_id": "section-3-annotations"
+    },
+    {
+      "source_id": "model-results"
+    },
+    {
+      "source_id": "prior-work"
+    },
+    {
+      "source_id": "terminology"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": null
+}

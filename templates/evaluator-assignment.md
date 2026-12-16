@@ -20,7 +20,7 @@ ${author_section}## Evaluation
 
 Profile: $profile
 
-$assessment
+Preservation: $preservation
 
 ## Return
 

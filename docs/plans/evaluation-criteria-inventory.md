@@ -20,7 +20,7 @@ The general-writing review has three separate scientific-meaning scores.
 | --- | --- | --- |
 | **G1a. Clarity** | Can the reader tell who makes the claim, what it covers, and whether it is a result, an interpretation, or a possibility? | The candidate and the surrounding text needed to interpret it. |
 | **G1b. Preservation** | Where the author requires preservation, does the revision keep the original claim and its qualifications? | The author request, the original passage, and the revision. |
-| **G1c. Evidence support** | When this check is assigned, does the supplied evidence support each claim in scope, including unchanged claims? | The candidate and the relevant manuscript evidence, such as the Results. |
+| **G1c. Support in supplied manuscript evidence** | Do the supplied manuscript sources support the scientific claims covered by the review? | The candidate and the relevant manuscript evidence, such as the Results. |
 
 Suppose both drafts say the model reproduced an effect at two input levels, and the Results show it at only one. The claim is clear and the revision preserves it. The evidence check still finds a problem. Comparing with the original can establish whether the issue was already present. Independent verification of cited papers remains a separate evaluation.
 

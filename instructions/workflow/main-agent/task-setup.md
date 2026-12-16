@@ -52,7 +52,7 @@ Record a failed check and send `TASK_CHECK_FAILED` in chat. Preserve the failed 
 
 ### Record the repair limit
 
-For iterative revision, save a nonnegative integer limit before dispatching the first evaluation. Write an iteration policy record and link it from `task.configuration_ref`. Record its path and digest in the execution records. For a new task, `max_revisions` equals the authorized number of repairs. For a new loop on an existing task, record the starting `progress.revisions` count and set `max_revisions` to that count plus the new authorization. Keep prior configurations with their request. Only a changed repair that passes writer checks increments this counter. Direct edits, evaluations, and clarifications use no repair allowance. A later request needs its own authorization.
+For iterative revision, save a nonnegative integer limit before dispatching the first evaluation. Write an iteration policy record and link it from `task.configuration_ref`. Record its path and digest, the starting candidate ID and digest, and the first evaluation round number in the execution records. For a new task, `max_revisions` equals the authorized number of repairs. For a new loop on an existing task, record the starting `progress.revisions` count and set `max_revisions` to that count plus the new authorization. Keep prior configurations with their request. Only a changed repair that passes writer checks increments this counter. Direct edits, evaluations, and clarifications use no repair allowance. A later request needs its own authorization.
 
 ## Send operation status in chat
 

@@ -1,0 +1,19 @@
+{
+  "round": 1,
+  "prepared": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/evaluation-01-prepared.json",
+  "prepared_sha256_lf": "eb2234c6867ca632ecb81ed0b7c4b0e06d64ea5d392533cbce75933a50fe4ab2",
+  "requested_settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "medium"
+  },
+  "evaluators": {
+    "general-writing": {
+      "id": "/root/cleanup_general_01",
+      "identity_message": "evaluator_id: /root/cleanup_general_01"
+    },
+    "discussion-structure": {
+      "id": "/root/cleanup_discussion_01",
+      "identity_message": "evaluator_id: /root/cleanup_discussion_01"
+    }
+  }
+}

@@ -12,4 +12,6 @@ This list records follow-ups identified during test review. The current writing 
 
 - **Guard the observed record omissions.** Check that task records contain evaluation-profile IDs, versions, paths and hashes. Save the exact sent launch text instead of regenerating it for the log. The existing task-marker check does not enforce either requirement.
 
+- **Move the evaluator’s review contract out of the template README.** Assignment preparation uses the `## Review` heading in [templates/README.md](../../templates/README.md#review) to locate the contract, and the source reader checks the hash of the entire README. An unrelated documentation edit can invalidate a prepared assignment. Put the contract in a dedicated workflow file, point evaluator assignments to it, and link to it from the README.
+
 Useful older plans and specifications belong in `_postpone/`. They retain other design work without creating a second active task list.

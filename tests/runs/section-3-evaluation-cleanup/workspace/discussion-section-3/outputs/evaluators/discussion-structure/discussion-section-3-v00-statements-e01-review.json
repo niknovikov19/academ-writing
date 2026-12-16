@@ -1,0 +1,301 @@
+{
+  "record_version": "0.4",
+  "record_type": "review",
+  "review_id": "evaluation-01-discussion-structure",
+  "task_id": "discussion-section-3",
+  "candidate_id": "discussion-section-3-v00",
+  "candidate_sha256_lf": "35c10f1fe2208fb8f0ca3aca3cf1aef15477cf217307697e71a93e1feb114996",
+  "context_id": "evaluation-01-discussion-structure",
+  "profile": {
+    "id": "discussion-structure",
+    "version": "0.4"
+  },
+  "evaluator_id": "/root/cleanup_discussion_01",
+  "coverage": {
+    "assessed": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "inapplicable": [],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "D1",
+      "value": 1,
+      "rationale": "The gating and erasure comparison paragraphs need clearer links from their precedents and evidence to their respective conclusions.",
+      "finding_ids": [
+        "F2",
+        "F3"
+      ]
+    },
+    {
+      "criterion_id": "D2",
+      "value": 1,
+      "rationale": "The progression from loading to erasure is present, but the comparison paragraphs leave links between modeled loading, conditional protection and the physiological clearance proposal implicit.",
+      "finding_ids": [
+        "F2",
+        "F3"
+      ]
+    },
+    {
+      "criterion_id": "D3",
+      "value": 1,
+      "rationale": "The current text blurs the limits of the loading analysis and competitive-protection claim and leaves the mechanistic significance of the erasure precedent implicit.",
+      "finding_ids": [
+        "F1",
+        "F2",
+        "F4"
+      ]
+    },
+    {
+      "criterion_id": "D4",
+      "value": 1,
+      "rationale": "The functional theta comparison, the burst-rate hypothesis and the earlier erasure mechanisms need more explicit links to the model results they help interpret.",
+      "finding_ids": [
+        "F2",
+        "F3",
+        "F4"
+      ]
+    },
+    {
+      "criterion_id": "D5",
+      "value": 1,
+      "rationale": "The analytical scope, evidence for protection, limits of the burst-rate analogy and baseline for the retention test need local qualification.",
+      "finding_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F5"
+      ]
+    },
+    {
+      "criterion_id": "D6",
+      "value": 1,
+      "rationale": "The competitive-protection implication and proposed physiological retention test are stated more broadly than the model result or the specified comparison supports.",
+      "finding_ids": [
+        "F2",
+        "F5"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": [
+        "D3",
+        "D5"
+      ],
+      "location": "3.1:P1, statements 2–5 (lines 22–25)",
+      "issue": "The tonic-offset estimate and the brief-stimulus evidence are named, but the conclusion leaves the limit of the analytical explanation implicit.",
+      "explanation": "Calling the offset a proxy helps, yet the paragraph does not say that harmonic balance describes settled responses. The brief-stimulus trials support the direction of the change for the tested protocols. They do not identify a protocol-independent threshold or let the method explain the transient dynamics.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "discussion-section-3-v00",
+          "location": "3.1:P1, statements 2–5",
+          "support": "The synthesis credits the method with explaining the same brief-stimulus loading effects the previous statement says simulations confirmed."
+        },
+        {
+          "source_id": "model-results",
+          "location": "Results §2.6, lines 197–207 and 231–233",
+          "support": "The tonic offset is a steady-regime estimate. Separate simulations test facilitation and impediment with timed weak and strong stimuli."
+        },
+        {
+          "source_id": "terminology",
+          "location": "Loading threshold, lines 75–83",
+          "support": "The operational threshold is defined under a specified stimulus protocol."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F2",
+      "criterion_ids": [
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6"
+      ],
+      "location": "3.1:P2, statements 3–5 (lines 31–33)",
+      "issue": "The paragraph moves from a competitive-protection hypothesis to a prior theta result and closes by claiming a demonstrated mechanism for encoding and filtering.",
+      "explanation": "The prior model supplies a functional precedent for blocking new loading while existing activity persists. The present circuit demonstrates opposite effects on loading, and its threshold result motivates the competitive-protection hypothesis. Treating the theta result as a precedent for that hypothesis and then naming filtering as a demonstrated mechanistic target obscures the basis of the comparison and collapses the paragraph's progression from result to possible function.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "discussion-section-3-v00",
+          "location": "3.1:P2, statements 3–5",
+          "support": "The competition claim is conditional in statement 3. The final statement credits the present circuit with a demonstrated mechanism for the proposed functional roles."
+        },
+        {
+          "source_id": "prior-work",
+          "location": "3.1:P2, §7.3:P1 and restored protection support, lines 78–80 and 131–136",
+          "support": "Theta spared established activity while blocking new loading. The present competitive circuit is a hypothetical illustration."
+        },
+        {
+          "source_id": "section-3-annotations",
+          "location": "3.1:P2, lines 104–109",
+          "support": "The demonstrated result is loading modulation. Physiological roles and resistance to competitive replacement remain proposed."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F3",
+      "criterion_ids": [
+        "D1",
+        "D2",
+        "D4",
+        "D5"
+      ],
+      "location": "3.2:P2, statements 1–5, especially the transition from statement 3 to statement 4 (lines 47–51)",
+      "issue": "The physiological comparison leaves its link to the model's amplitude dependence unstated.",
+      "explanation": "The paragraph gives three different kinds of evidence before moving to computational precedents. The post-trial observations and stimulation effect motivate the erasure comparison, while the burst-rate proposal motivates the analogy to weaker AB impeding loading and stronger AB erasing activity. The proposal varies burst occurrence across task phases and the simulations vary forcing amplitude. Without stating the functional analogy and its limit, the paragraph leaves readers to infer which evidence supports which step and whether the two measures are being equated.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "discussion-section-3-v00",
+          "location": "3.2:P2, statements 1–5",
+          "support": "The paragraph places the occurrence-rate hypothesis next to two prior erasure models and later names the amplitude-dependent finding. It does not connect the hypothesis to that finding."
+        },
+        {
+          "source_id": "section-3-annotations",
+          "location": "3.2:P2, lines 136–145",
+          "support": "The stimulation study measured capacity impairment. The proposal concerns burst rates, and the present model varies sinusoidal amplitude."
+        },
+        {
+          "source_id": "model-results",
+          "location": "Results §2.4, lines 163–173",
+          "support": "The direct erasure result is tied to strong forcing and loss of the active regime."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F4",
+      "criterion_ids": [
+        "D3",
+        "D4"
+      ],
+      "location": "3.2:P2, statements 4–5 (lines 50–51)",
+      "issue": "The mechanistic comparison is left implicit at the close of the paragraph.",
+      "explanation": "The heading promises that similar erasure effects can arise through different mechanisms. The paragraph names synchronization in an earlier model and then names the common mean-rate mechanism in the present circuit. Its conclusion links the two present AB findings, but leaves the mechanistic comparison resting on juxtaposition. The point of comparison is the different explanation for loss of persistent activity. The network types alone do not supply the distinction.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "discussion-section-3-v00",
+          "location": "3.2:P2, label and statements 4–5",
+          "support": "The label names the different-mechanisms argument and the conclusion names present-model unification without connecting the two."
+        },
+        {
+          "source_id": "prior-work",
+          "location": "3.2:P2, §§8.3:P2–P3, lines 166–172",
+          "support": "The earlier mean-field account captures synchrony effects. The present model explains erasure through a mean-rate shift and loss of the active regime."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F5",
+      "criterion_ids": [
+        "D5",
+        "D6"
+      ],
+      "location": "3.3:P2, statement 5 (line 69)",
+      "issue": "The proposed physiological comparison omits the baseline needed to judge whether gamma sustains stimulus-induced activity.",
+      "explanation": "Comparing the same gamma input with and without a preceding stimulus could show that the response depends on the starting condition. A stimulus-only comparison is needed to show that gamma prolongs the activity beyond its normal decay. The model makes use of this baseline. The omission narrows what the proposed physiological test could establish.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "discussion-section-3-v00",
+          "location": "3.3:P2, statement 5",
+          "support": "Both conditions described in the proposed test receive gamma."
+        },
+        {
+          "source_id": "model-results",
+          "location": "Results §2.5, lines 191–195 and Fig. 6 caption at line 217",
+          "support": "The model distinguishes transient activity after the stimulus alone from sustained activity with gamma by comparing Fig. 6D with Fig. 6F. Fig. 6E supplies the gamma-alone comparison."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "discussion-structure"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "writing-priorities"
+    },
+    {
+      "source_id": "writing-meaning"
+    },
+    {
+      "source_id": "paper-architecture"
+    },
+    {
+      "source_id": "paper-architecture-discussion"
+    },
+    {
+      "source_id": "discussion-section-3-v00"
+    },
+    {
+      "source_id": "section-3-purpose"
+    },
+    {
+      "source_id": "section-3-annotations"
+    },
+    {
+      "source_id": "section-2"
+    },
+    {
+      "source_id": "model-results"
+    },
+    {
+      "source_id": "prior-work"
+    },
+    {
+      "source_id": "terminology"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": null
+}

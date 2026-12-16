@@ -30,7 +30,7 @@ For each actionable problem, identify a precise candidate location, the relevant
 
 Missing evidence is not a low score or a pass. Mark the affected criterion not assessed if a conclusion depends on that evidence. Retain supported observations separately. Report the supplied source IDs of material actually consulted, including guidance; do not list every permitted source as read. Reading boundaries remain those in the assignment. Explain inapplicability rather than counting an inapplicable criterion as passed.
 
-Use the assignment's explicit scientific evidence scope. Apply preservation and evidence support checks when assigned. Use the designated original for preservation and the named evidence to check support for every claim in scope, including those carried over unchanged. Verify cited papers only when assigned. Continue checks that can be judged independently of any missing source.
+When preservation is required, use the designated original. Verify cited papers only when assigned. Continue checks that can be judged independently of any missing source.
 
 An unresolved consequential scientific conflict stops the assignment: report both positions and sources to the main agent and wait. Do not choose an interpretation or continue independent passages. A routine missing source can be requested through the main agent. If it cannot be supplied, return an explicitly incomplete review with the affected criteria unassessed.
 

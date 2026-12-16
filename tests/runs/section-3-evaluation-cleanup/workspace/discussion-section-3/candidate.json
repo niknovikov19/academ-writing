@@ -1,0 +1,30 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "discussion-section-3-v01",
+  "task_id": "discussion-section-3",
+  "origin": "writer_output",
+  "parent_candidate_id": "discussion-section-3-v00",
+  "source_id": "section-3-statements-4",
+  "path": "tests/runs/section-3-evaluation-cleanup/workspace/discussion-section-3/outputs/writer/section-3-statements-v01.md",
+  "content_sha256_lf": "179119e3dc60b83aae8eefddcbc625ab5c386f811ddb2f7bddf097246ef99066",
+  "level": "statements",
+  "view": "Continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [
+    "3.1:P1 S2",
+    "3.1:P1 S3",
+    "3.1:P1 S4",
+    "3.1:P1 S5",
+    "3.1:P2 S3",
+    "3.1:P2 S4",
+    "3.1:P2 S5",
+    "3.2:P1 S2",
+    "3.2:P2 S3",
+    "3.2:P2 S4",
+    "3.2:P2 S5",
+    "3.3:P1 S4",
+    "3.3:P2 S5"
+  ],
+  "unresolved_issues": []
+}

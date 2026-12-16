@@ -10,7 +10,7 @@ The main agent writes one [round input](../templates/README.md#evaluation-round-
 
 | Item | Meaning |
 | --- | --- |
-| Task | Evaluation purpose, development level, evidence scope, and any earlier writing request that supplies an assessment requirement. |
+| Task | Passage, development level, and any quoted author directions that affect the review. |
 | Target | Existing manuscript text or a writer return, identified by file, passage, candidate ID, and content hash. |
 | Comparison source | Original manuscript file and passage, when preservation must be assessed. |
 | Current section | For a paragraph-only return, the Continuous view assembled by main agent. Both evaluators read it in order. Reviews remain bound to the writer's paragraph. |

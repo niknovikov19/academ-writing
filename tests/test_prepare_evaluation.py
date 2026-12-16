@@ -43,7 +43,6 @@ class EvaluationPreparationTests(unittest.TestCase):
                 {"id": "annotations", "title": "Purpose notes", "file": "materials/paper/section-5.md",
                  "boundary": {"start": "## Annotated view", "before": None}, "profiles": ["discussion-structure"]},
             ],
-            "evidence": "Check the reported comparison against the Results.",
         }
         self.bind("## Continuous view\n## 5.1\nSelected statement.\n## 5.2\nOther text.\n## Annotated view\nPurpose.\n",
                   "statements", "Continuous")
@@ -108,6 +107,9 @@ class EvaluationPreparationTests(unittest.TestCase):
             self.assertIn("Include “## 5.1” and stop before “## 5.2”.", brief)
             self.assertIn("Author’s §5.1", brief)
             self.assertIn("> Keep the comparison’s scope.", brief)
+            self.assertIn("Origin: Author message", brief)
+            self.assertIn("Preservation: No preservation comparison is required.", brief)
+            self.assertNotIn("Evidence support", brief)
             self.assertEqual(brief.count("Materials: results.md"), 1)
             self.assertIn("Read only these lines (inclusive): 1, 3.", brief)
             self.assertIn("read_evaluation_source.py", brief)
@@ -121,6 +123,12 @@ class EvaluationPreparationTests(unittest.TestCase):
             receipt = check_review(path, self.workspace / self.input["candidate"], profile_ref["path"],
                                    self.workspace / summary["context"], self.workspace, "test-evaluator")
             self.assertTrue(receipt["receipt_valid"])
+
+    def test_removed_evidence_field_is_rejected(self):
+        self.input["evidence"] = "Check the reported comparison against the Results."
+        with self.assertRaisesRegex(AssignmentError, "no longer accepts evidence.*sources.*directions"):
+            self.prepare()
+        self.assertFalse((self.work / "evaluation-01-prepared.json").exists())
 
     def test_source_reader_checks_permissions_and_continues_a_long_line(self):
         long_line = "α" * 9000

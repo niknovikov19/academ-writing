@@ -131,15 +131,14 @@ Save one UTF-8 `evaluation-NN-input.json` beside the task record. The preparatio
       "file": "materials/paper/results/stimulus-loading.md",
       "boundary": {"whole_file": true}
     }
-  ],
-  "evidence": "Check model claims against the listed Results extracts."
+  ]
 }
 ```
 
 - **Paths.** Task, candidate record and local source paths are relative to the working workspace. Profile paths are relative to Workflow. An explicitly bound shared source can use an absolute path. Materials comes from the session record. Supply `materials` in the input for a prepared workspace without a session record.
 - **Passages.** Use `{"start": "exact first line", "before": "exact stop line"}` to include the first line and stop before the second. Both must be unique in the file. Use `null` for `before` to continue to the end. Use `{"lines": [[21, 26], [31, 31]]}` for inclusive line ranges, or `{"whole_file": true}`. A file can have a single view.
 - **Sources.** Each entry applies to all selected profiles. Add `"profiles": ["discussion-structure"]` to limit an entry to that profile. Use separate IDs for separate passages in one file, including annotations.
-- **Optional assessment fields.** `evidence` names claims or evidence to check. `comparison` contains `file`, `boundary`, `purpose` and a Boolean `preservation`. `current_section` contains `file` and `boundary` for an assembled passage in context. `directions` contains objects with `text` and `origin` for author directions that affect assessment.
+- **Optional assessment fields.** `comparison` contains `file`, `boundary`, `purpose` and a Boolean `preservation`. `current_section` contains `file` and `boundary` for an assembled passage in context. `directions` contains objects with `text` and `origin` for author directions that affect assessment.
 
 Run from the working workspace.
 
