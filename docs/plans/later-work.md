@@ -12,6 +12,8 @@ This list records follow-ups identified during test review. The current writing 
 
 - **Guard the observed record omissions.** Check that task records contain evaluation-profile IDs, versions, paths and hashes. Save the exact sent launch text instead of regenerating it for the log. The existing task-marker check does not enforce either requirement.
 
+- **Prevent the two First Repair setup retries.** Update [task setup](../../instructions/workflow/main-agent/task-setup.md) to retain the full original and bind edit markers to a verified Continuous-view excerpt before the first check when the same wording appears in both views. Update the [writer assignment procedure](../../instructions/workflow/main-agent/writer.md) to use a verbatim manuscript heading in `location` and put the view, paragraphs, and line range in the assignment title. Keep both validation checks. [First Repair run](../../tests/runs/shared-ruleset-first-repair/README.md)
+
 - **Move the evaluator’s review contract out of the template README.** Assignment preparation uses the `## Review` heading in [templates/README.md](../../templates/README.md#review) to locate the contract, and the source reader checks the hash of the entire README. An unrelated documentation edit can invalidate a prepared assignment. Put the contract in a dedicated workflow file, point evaluator assignments to it, and link to it from the README.
 
 Useful older plans and specifications belong in `_postpone/`. They retain other design work without creating a second active task list.

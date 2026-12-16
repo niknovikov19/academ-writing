@@ -1,0 +1,98 @@
+{
+  "record_version": "0.8",
+  "ruleset": {
+    "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow-and-expression.md",
+    "id": "flow-and-expression",
+    "version": "1.0",
+    "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+  },
+  "folders": {
+    "materials": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project",
+    "work": "section-3-1-first-repair",
+    "workflow": "D:/WORK/Salvador/repo/writing"
+  },
+  "target": {
+    "folder": "Materials",
+    "title": "Discussion Section 3 statement plan, fourth copy (Continuous view, both paragraphs, lines 17-34)",
+    "path": "work_notes/plan_4_4_section_3_statements_4.md",
+    "location": "3.1. Frequency-dependent modulation of the WM loading threshold"
+  },
+  "work": {
+    "request": "In 3.1:P1 statement 3, clarify why the tonic offset estimates the loading threshold. Make the sequence explicit: an above-offset pulse eliminates the background regime, a sufficiently long pulse lets activity settle into the active regime, and activity can persist there when the pulse ends and bistability returns. Keep this as the rationale for the tonic-offset proxy and preserve the distinction from the brief-stimulus simulations.",
+    "development_level": "statements"
+  },
+  "boundaries": {
+    "may_change": [
+      "Only statement 3 in 3.1:P1."
+    ],
+    "must_stay": [
+      "Preserve the section heading, both paragraph labels, all other text inside the assigned unit, and the numbered statement structure exactly as in the input."
+    ]
+  },
+  "output": {
+    "deliverable": "The full Continuous-view Section 3.1 unit as v01, including the section heading and both labeled paragraphs with numbered statements. Keep the existing line and blank-line layout.",
+    "destination": "outputs/writer/section-3-1-statements-v01.md",
+    "report": {
+      "delivery": "return_to_main_agent",
+      "contents": [
+        "consulted_sources",
+        "consequential_notes"
+      ]
+    }
+  },
+  "materials": {
+    "common_instructions": [
+      {
+        "title": "Development levels",
+        "path": "instructions/workflow/development-levels.md",
+        "location": null
+      },
+      {
+        "title": "Assignment boundaries",
+        "path": "instructions/workflow/assignment-boundary.md",
+        "location": null
+      },
+      {
+        "title": "Writer assignment checks and source report",
+        "path": "instructions/workflow/writer-receipt.md",
+        "location": null
+      },
+      {
+        "title": "Flow and expression",
+        "path": "instructions/writing/flow-and-expression.md",
+        "location": null
+      }
+    ],
+    "manuscript_context": {
+      "start_here": [
+        {
+          "title": "Results extract",
+          "path": "work_notes/source_extracts/Results_clean_text.md",
+          "location": "2.6 Effects of alpha and gamma oscillations on loading of information into WM",
+          "pointer": null
+        },
+        {
+          "title": "Discussion Section 3 statement plan, fourth copy",
+          "path": "work_notes/plan_4_4_section_3_statements_4.md",
+          "location": "Annotated view",
+          "pointer": "Read 3.1:P1 statement 3 for the rationale and qualification. Use the Continuous view for manuscript wording."
+        }
+      ],
+      "consult_as_needed": [
+        {
+          "title": "Main terminology",
+          "path": "work_notes/main_terminology.md",
+          "location": null,
+          "pointer": null
+        }
+      ]
+    },
+    "local_conversation": {
+      "links": [],
+      "notes": []
+    }
+  },
+  "management": {
+    "issues": []
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "source": "materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+  "source_lines": [
+    17,
+    34
+  ],
+  "ruleset": {
+    "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow-and-expression.md",
+    "id": "flow-and-expression",
+    "version": "1.0",
+    "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+  },
+  "copies": {
+    "v00.md": {
+      "source": "tests/runs/shared-ruleset-baseline-evaluation/workspace/section-3-1-statements/input-snapshot.md",
+      "sha256": "5bab6ee4f69c30e96bdfc8f962ea153e18475944d5fc9f39734c99b1c6609327"
+    },
+    "v00-candidate.json": {
+      "source": "tests/runs/shared-ruleset-baseline-evaluation/workspace/section-3-1-statements/candidate.json",
+      "sha256": "8fbdf6848bb8adf944f4587ca79ef71e4a94b730673a4c216b900714dd520c6a"
+    },
+    "review.json": {
+      "source": "tests/runs/shared-ruleset-baseline-evaluation/workspace/section-3-1-statements/outputs/evaluators/flow-and-expression/section-3-1-statements-original-statements-e01-review.json",
+      "sha256": "a4d8de493a70239c310f223b52fcabcb489991c9d72dcd8378f0f1d7e94af25d"
+    },
+    "receipt.json": {
+      "source": "tests/runs/shared-ruleset-baseline-evaluation/workspace/section-3-1-statements/evaluation-01/flow-and-expression-receipt-79daf47c904d.json",
+      "sha256": "79daf47c904df0774dc56faba66078c9318b911278aa8a2a84f1972ae6f59845"
+    }
+  },
+  "baseline_validation_workspace": "tests/runs/shared-ruleset-baseline-evaluation/workspace",
+  "repair_limit": 1,
+  "main_agent": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "medium"
+  },
+  "writer": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "medium"
+  },
+  "request": "Using the validated baseline review of both Continuous-view paragraphs of Section 3.1, make one targeted repair at statement level. Choose one actionable finding supported by the evidence. Keep the wording outside that repair unchanged. Return the full two-paragraph candidate as v01."
+}

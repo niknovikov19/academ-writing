@@ -1,0 +1,73 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "section-3-1-first-repair",
+  "manuscript_id": "wm-osc-paper",
+  "status": "awaiting evaluation",
+  "preceding_task_id": null,
+  "request": "Using the validated baseline review of both Continuous-view paragraphs of Section 3.1, make one targeted repair at statement level. Choose one actionable finding supported by the evidence. Keep the wording outside that repair unchanged. Return the full two-paragraph candidate as v01.",
+  "operation": "revise",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "discussion-section-3-statement-plan-copy-4",
+    "view": "Continuous",
+    "editable_spans": [
+      {
+        "start": "3. We used the tonic offset needed to eliminate the background regime as a loading-threshold proxy, since a sufficiently long pulse above that offset could initiate persistent activity.",
+        "end": "4. Simulations with brief stimuli confirmed that gamma facilitated loading and AB impeded it (Fig. 8)."
+      }
+    ],
+    "protected_spans": [
+      {
+        "start": "### 3.1. Frequency-dependent modulation of the WM loading threshold",
+        "end": "3. We used the tonic offset needed to eliminate the background regime as a loading-threshold proxy, since a sufficiently long pulse above that offset could initiate persistent activity."
+      },
+      {
+        "start": "4. Simulations with brief stimuli confirmed that gamma facilitated loading and AB impeded it (Fig. 8).",
+        "end": null
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "discussion-section-3-statement-plan-copy-4"
+    ],
+    "decision_ids": [],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "separate_candidate",
+    "path": "section-3-1-first-repair/outputs/writer/section-3-1-statements-v01.md"
+  },
+  "context_ids": [
+    "writing-01"
+  ],
+  "ruleset": {
+    "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow-and-expression.md",
+    "id": "flow-and-expression",
+    "version": "1.0",
+    "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+  },
+  "evaluation": {
+    "profile_refs": [
+      {
+        "profile_id": "flow-and-expression",
+        "version": "1.0",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow-and-expression.md",
+        "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+      }
+    ],
+    "status": "pending"
+  },
+  "configuration_ref": "section-3-1-first-repair/iteration-policy.json",
+  "progress": {
+    "candidate_id": "section-3-1-first-repair-v01",
+    "writer_id": "/root/first_repair_main/writer",
+    "review_round": 0,
+    "revisions": 1,
+    "writer_resets": 0,
+    "unresolved_issues": [],
+    "next_action": "Await the separately authorized live re-evaluation of v01. This first-repair test is complete."
+  }
+}

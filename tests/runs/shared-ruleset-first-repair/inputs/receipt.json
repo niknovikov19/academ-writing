@@ -1,0 +1,29 @@
+{
+  "profile_id": "flow-and-expression",
+  "review_id": "evaluation-01-flow-and-expression",
+  "evaluator_id": "/root/baseline_main/evaluator",
+  "path": "section-3-1-statements/outputs/evaluators/flow-and-expression/section-3-1-statements-original-statements-e01-review.json",
+  "markdown_path": "section-3-1-statements/outputs/evaluators/flow-and-expression/section-3-1-statements-original-statements-e01-review.md",
+  "content_sha256_lf": "a4d8de493a70239c310f223b52fcabcb489991c9d72dcd8378f0f1d7e94af25d",
+  "disposition": "repair_needed",
+  "unresolved_issues": [],
+  "completion": "Evaluator review saved and verified at D:/WORK/Salvador/repo/writing/tests/runs/shared-ruleset-baseline-evaluation/workspace/section-3-1-statements/outputs/evaluators/flow-and-expression/section-3-1-statements-original-statements-e01-review.json. Disposition repair_needed. All four groups assessed, five local findings. No blockers.\n",
+  "checks": "identity, coverage and score consistency only; not scientific/writing quality or an access audit",
+  "binding": {
+    "profile": "flow-and-expression",
+    "context_id": "evaluation-01-flow-and-expression",
+    "assignment": "section-3-1-statements/contexts/evaluation-01-flow-and-expression/assignment.md",
+    "assignment_sha256_lf": "1070caff8fe3d7c0e5daf5f83df3de1498af960be22ae722a27636e79045e37f",
+    "context": "section-3-1-statements/contexts/evaluation-01-flow-and-expression/context.json",
+    "context_sha256_lf": "4214f53032794c67a63e8bbea27c0c17f0843236fcdc0b982008f6d926a35d3d",
+    "review": "section-3-1-statements/outputs/evaluators/flow-and-expression/section-3-1-statements-original-statements-e01-review.json",
+    "launch_message": "Act as evaluator. Read D:/WORK/Salvador/repo/writing/tests/runs/shared-ruleset-baseline-evaluation/workspace/section-3-1-statements/contexts/evaluation-01-flow-and-expression/assignment.md and use D:/WORK/Salvador/repo/writing/tests/runs/shared-ruleset-baseline-evaluation/workspace for file operations. Assess the assigned text under the shared ruleset. Read the listed guidance files directly and use the assigned read command for manuscript passages. Write the review to the assigned file. Request more context through main agent. Your evaluator ID follows separately."
+  },
+  "profile_ref": {
+    "profile_id": "flow-and-expression",
+    "version": "1.0",
+    "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow-and-expression.md",
+    "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+  },
+  "candidate": "section-3-1-statements/candidate.json"
+}
