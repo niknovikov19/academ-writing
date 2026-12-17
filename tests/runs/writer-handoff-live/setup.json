@@ -1,0 +1,34 @@
+{
+  "workspace": "tests/runs/writer-handoff-live/workspace",
+  "materials": "materials/wm-osc-paper/project",
+  "task_id": "section-3-1",
+  "operation": "revise",
+  "max_revisions": 1,
+  "requested": {
+    "main_agent": {
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    },
+    "writer": {
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    },
+    "evaluator": {
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  },
+  "ruleset": {
+    "path": "instructions/writing/flow-and-expression.md",
+    "id": "flow-and-expression",
+    "version": "1.0",
+    "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+  },
+  "baseline": {
+    "path": "tests/runs/writer-handoff-live/workspace/section-3-1/inputs/section-3-1-statements-v02.md",
+    "copied_from": "tests/runs/shared-ruleset-iterative-loop/workspace/section-3-1-iterative-loop/outputs/writer/section-3-1-statements-v02.md",
+    "content_sha256_lf": "189b4485e516ae0886da0633d23406e0d872e42e190e298ca0fbe7b46815f854",
+    "level": "statements",
+    "view": "Continuous"
+  }
+}

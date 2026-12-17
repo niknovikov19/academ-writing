@@ -1,0 +1,16 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "input-snapshot",
+  "task_id": "section-3-1",
+  "origin": "input_snapshot",
+  "parent_candidate_id": null,
+  "source_id": "section-3-1-statements-v02",
+  "path": "section-3-1/recovery/section-3-1-statements-v02.md",
+  "content_sha256_lf": "189b4485e516ae0886da0633d23406e0d872e42e190e298ca0fbe7b46815f854",
+  "level": "statements",
+  "view": "Continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [],
+  "unresolved_issues": []
+}

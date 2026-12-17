@@ -1,0 +1,134 @@
+{
+  "record_version": "0.9",
+  "ruleset": {
+    "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow-and-expression.md",
+    "id": "flow-and-expression",
+    "version": "1.0",
+    "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+  },
+  "folders": {
+    "materials": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project",
+    "work": "section-3-1",
+    "workflow": "D:/WORK/Salvador/repo/writing"
+  },
+  "target": {
+    "folder": "Work",
+    "title": "Discussion Section 3.1, both Continuous-view paragraphs",
+    "path": "inputs/section-3-1-statements-v02.md",
+    "location": "3.1. Frequency-dependent modulation of the WM loading threshold"
+  },
+  "work": {
+    "request": null,
+    "development_level": "statements",
+    "review": {
+      "round": 1,
+      "receipt": "section-3-1/evaluation-01/flow-and-expression-receipt-2fb8b3dfdc64.json",
+      "receipt_sha256_lf": "2fb8b3dfdc6472930d271839cda6a31b661a69380c0133ab31046989ce821046",
+      "review_sha256_lf": "845f639cb59e1814ca7aed7cffb05ff9107658a78e474b95cb6ce283be6d19ee"
+    }
+  },
+  "boundaries": {
+    "may_change": [
+      "3.1:P1 statements 2 through 4 and 3.1:P2 statements 1 and 3."
+    ],
+    "must_stay": [
+      "Preserve the subsection heading, paragraph labels, two-paragraph grouping, and wording of all other statements."
+    ]
+  },
+  "output": {
+    "deliverable": "The subsection heading and the two paragraph labels with their numbered statements, as one Continuous-view Markdown file.",
+    "destination": "outputs/writer/section-3-1-statements-v03.md",
+    "report": {
+      "delivery": "return_to_main_agent",
+      "contents": [
+        "consulted_sources",
+        "consequential_notes"
+      ]
+    }
+  },
+  "materials": {
+    "common_instructions": [
+      {
+        "title": "Development levels",
+        "path": "instructions/workflow/development-levels.md",
+        "location": null
+      },
+      {
+        "title": "Assignment boundaries",
+        "path": "instructions/workflow/assignment-boundary.md",
+        "location": null
+      },
+      {
+        "title": "Writer assignment checks and source report",
+        "path": "instructions/workflow/writer-receipt.md",
+        "location": null
+      },
+      {
+        "title": "Flow and expression",
+        "path": "instructions/writing/flow-and-expression.md",
+        "location": null
+      }
+    ],
+    "manuscript_context": {
+      "start_here": [
+        {
+          "title": "Preceding Discussion section",
+          "path": "work_notes/discussion_sections_1_2_prose.md",
+          "location": "State-dependent mean-rate shifts in a working-memory model",
+          "pointer": null
+        },
+        {
+          "title": "Section 3 paragraph bullets",
+          "path": "work_notes/plan_4_4_section_3_bullets.md",
+          "location": "Frequency-dependent modulation of the WM loading threshold",
+          "pointer": "Read the section role and the two Section 3.1 paragraph entries."
+        },
+        {
+          "title": "Section 3.1 paragraph and statement roles",
+          "path": "work_notes/plan_4_4_section_3_statements_4.md",
+          "location": "Annotated view",
+          "pointer": "Read the Section 3.1 annotations. Some accompanying sentences are older wording."
+        },
+        {
+          "title": "Results extract: loading model and numerical trials",
+          "path": "work_notes/source_extracts/Results_clean_text.md",
+          "location": "Effects of alpha and gamma oscillations on loading of information into WM",
+          "pointer": "See Figs. 7 and 8 and the Fig. 9C competitive sketch in Section 2.7. The Fig. 8 caption and body use different panel labels."
+        },
+        {
+          "title": "Loading-proxy rationale and paragraph division",
+          "path": "work_notes/plan_4_4_section_3_sources.md",
+          "location": "Loading-proxy rationale and paragraph division",
+          "pointer": null
+        }
+      ],
+      "consult_as_needed": [
+        {
+          "title": "Discussion terminology",
+          "path": "work_notes/main_terminology.md",
+          "location": "Loading threshold",
+          "pointer": null
+        },
+        {
+          "title": "Following subsection in the statement plan",
+          "path": "work_notes/plan_4_4_section_3_statements_4.md",
+          "location": "Oscillation-induced WM erasure and activation",
+          "pointer": "Use the Continuous view."
+        },
+        {
+          "title": "Section 3 literature support and provenance",
+          "path": "work_notes/plan_4_4_section_3_sources.md",
+          "location": "Primary passages and access",
+          "pointer": "Use the 3.1:P2 entries for the existing comparisons."
+        }
+      ]
+    },
+    "local_conversation": {
+      "links": [],
+      "notes": []
+    }
+  },
+  "management": {
+    "issues": []
+  }
+}

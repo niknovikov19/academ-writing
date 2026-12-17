@@ -1,0 +1,258 @@
+{
+  "record_version": "0.4",
+  "record_type": "review",
+  "review_id": "evaluation-01-flow-and-expression-evidence",
+  "task_id": "section-3-1",
+  "candidate_id": "section-3-1-statements-v02",
+  "candidate_sha256_lf": "189b4485e516ae0886da0633d23406e0d872e42e190e298ca0fbe7b46815f854",
+  "context_id": "evaluation-01-flow-and-expression-evidence",
+  "profile": {
+    "id": "flow-and-expression",
+    "version": "1.0"
+  },
+  "evaluator_id": "/root/live_main/eval1",
+  "coverage": {
+    "assessed": [
+      "G1a",
+      "G1b",
+      "G2a",
+      "G2b"
+    ],
+    "inapplicable": [],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "G1a",
+      "value": 1,
+      "rationale": "The reference to curve shifts needs a clearer antecedent at the geometric explanation.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "G1b",
+      "value": 1,
+      "rationale": "The empirical comparison repeats an immediately adjacent qualification of the modeled loading effects.",
+      "finding_ids": [
+        "F2"
+      ]
+    },
+    {
+      "criterion_id": "G2a",
+      "value": 1,
+      "rationale": "The brief-stimulus step needs an explicit connection to the scope of the tonic-offset proxy.",
+      "finding_ids": [
+        "F3"
+      ]
+    },
+    {
+      "criterion_id": "G2b",
+      "value": 1,
+      "rationale": "The proxy-to-simulation inference and the proposed selective protection each leave a necessary premise implicit.",
+      "finding_ids": [
+        "F3",
+        "F4"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": [
+        "G1a"
+      ],
+      "location": "P1, statement 2, second sentence (line 6)",
+      "issue": "“These shifts in the time-averaged E/I curves” has no clear local antecedent.",
+      "explanation": "The preceding sentence states how close the circuit is to the bifurcation under gamma and AB. It has yet to state how forcing shifts the curves. The demonstrative makes the reader infer the geometric cause while also tracking the change in proximity that it produces.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "section-3-1-statements-v02",
+          "location": "P1, statements 1–2 (lines 5–6)",
+          "support": "The opening establishes mean-rate shifts generally, then states the direction of the change in bifurcation proximity before referring to shifts in the curves."
+        },
+        {
+          "source_id": "results-loading",
+          "location": "Fig. 7 phase-plane discussion (lines 222–226)",
+          "support": "The intersection changes provide the geometric explanation for background-regime loss or preservation under forcing."
+        },
+        {
+          "source_id": "flow-and-expression",
+          "location": "G1a",
+          "support": "A new claim should connect to the point the reader is already following."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F2",
+      "criterion_ids": [
+        "G1b"
+      ],
+      "location": "P2, statement 1 (line 13)",
+      "issue": "“with gamma facilitating loading and AB impeding it” repeats the loading directions from the immediately preceding statement.",
+      "explanation": "P1 ends with “gamma-facilitated and AB-impeded loading,” and P2 already refers back to those opposite effects. Repeating the two directions in the intervening qualification delays the comparison with the recording results without narrowing its scope.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "section-3-1-statements-v02",
+          "location": "P1, statement 5 and P2, statement 1 (lines 9 and 13)",
+          "support": "The closing synthesis names both directions, and the opening of the next paragraph repeats both as a qualification of the immediately available model result."
+        },
+        {
+          "source_id": "flow-and-expression",
+          "location": "G1b",
+          "support": "Repeat qualifications only when the reader needs them to understand the claim or determine its scope."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F3",
+      "criterion_ids": [
+        "G2a",
+        "G2b"
+      ],
+      "location": "P1, transition from statement 3 to statement 4 (lines 7–8)",
+      "issue": "“as predicted from the lower threshold” and “as predicted from the higher threshold” skip the inference from a long-pulse proxy to brief-stimulus loading.",
+      "explanation": "Statement 3 explains why the fixed tonic offset is informative for a pulse held long enough for the circuit to settle. Statement 4 treats the threshold as a prediction for brief pulses without stating that the simulations check whether the same direction of modulation carries over to transient loading. That step matters because the operating threshold depends on the protocol.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "section-3-1-statements-v02",
+          "location": "P1, statements 3–4 (lines 7–8)",
+          "support": "The rationale explicitly depends on settling during a long pulse, followed by brief-pulse comparisons attributed directly to the lower or higher threshold."
+        },
+        {
+          "source_id": "loading-rationale",
+          "location": "Loading-proxy rationale (lines 361–364)",
+          "support": "The brief-stimulus comparisons test whether the tonic-offset analysis captures the direction of loading modulation under transient conditions. The thresholds remain distinct."
+        },
+        {
+          "source_id": "results-loading",
+          "location": "Results 2.6, rationale and simulation results (lines 201 and 233)",
+          "support": "Results states the assumption that the two protocols would show similar oscillatory effects and describes the brief-stimulus simulations used to test it."
+        },
+        {
+          "source_id": "terminology",
+          "location": "Operational definition (lines 75–81)",
+          "support": "The loading threshold is defined under a specified stimulus protocol."
+        },
+        {
+          "source_id": "flow-and-expression",
+          "location": "G2a and G2b",
+          "support": "Connect a new question to the previous step and supply the premise that makes the inference follow."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    },
+    {
+      "id": "F4",
+      "criterion_ids": [
+        "G2b"
+      ],
+      "location": "P2, statement 3 (line 15)",
+      "issue": "“the higher loading threshold under AB could protect stored content” omits the condition that the AB input must allow existing activity to persist.",
+      "explanation": "The statement explains how a higher threshold could stop a distractor from recruiting a competitor. For that selective blockade to protect the stored content, the forcing must also preserve the active memory population. The following theta precedent states both sides of the effect, but the proposed AB extension leaves the maintenance condition implicit.",
+      "repair_size": "local",
+      "origin": "uncertain",
+      "evidence": [
+        {
+          "source_id": "section-3-1-statements-v02",
+          "location": "P2, statements 3–4 (lines 15–16)",
+          "support": "The AB hypothesis describes suppression of competitor recruitment. The theta precedent explicitly couples loading blockade with preservation of existing activity."
+        },
+        {
+          "source_id": "section-3-2",
+          "location": "P1, statements 1–4 (lines 39–42)",
+          "support": "The weaker loading-modulation input preserved both regimes in the current circuit, whereas stronger AB caused erasure. The maintenance condition is consequential for the proposed extension."
+        },
+        {
+          "source_id": "results-loading",
+          "location": "Results 2.6, brief-stimulus simulations (line 233)",
+          "support": "In the tested single circuit, the alpha input used to block loading left the active regime intact when presented after successful loading."
+        },
+        {
+          "source_id": "results-competition",
+          "location": "Results 2.7, Fig. 9C sketch (lines 255–259)",
+          "support": "The competitive extension treats an already active population as the representation to be protected when a distractor targets an idle population."
+        },
+        {
+          "source_id": "literature-context",
+          "location": "Support mapping (lines 133–136)",
+          "support": "The existing circuit establishes loading effects. Preservation against competition remains a proposed extension, while the earlier model supplies a functional precedent for selective gating."
+        },
+        {
+          "source_id": "flow-and-expression",
+          "location": "G2b",
+          "support": "State premises necessary to draw the conclusion."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "flow-and-expression"
+    },
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "section-3-1-statements-v02"
+    },
+    {
+      "source_id": "section-2"
+    },
+    {
+      "source_id": "section-3-2"
+    },
+    {
+      "source_id": "paragraph-roles"
+    },
+    {
+      "source_id": "results-loading"
+    },
+    {
+      "source_id": "results-competition"
+    },
+    {
+      "source_id": "loading-rationale"
+    },
+    {
+      "source_id": "literature-context"
+    },
+    {
+      "source_id": "terminology"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": null
+}

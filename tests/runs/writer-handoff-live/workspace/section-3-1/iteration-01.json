@@ -1,0 +1,9 @@
+{
+  "record_version": "0.1",
+  "record_type": "iteration_policy",
+  "max_revisions": 1,
+  "starting_revisions": 0,
+  "starting_candidate_id": "section-3-1-statements-v02",
+  "starting_candidate_sha256_lf": "189b4485e516ae0886da0633d23406e0d872e42e190e298ca0fbe7b46815f854",
+  "first_evaluation_round": 1
+}

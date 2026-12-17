@@ -1,0 +1,92 @@
+{
+  "record_version": "0.1",
+  "record_type": "task",
+  "task_id": "section-3-1",
+  "manuscript_id": "wm-osc-paper",
+  "status": "awaiting author review",
+  "preceding_task_id": null,
+  "request": "Start a writing session. Use materials/wm-osc-paper/project as Materials and tests/runs/writer-handoff-live/workspace as the prepared test workspace.\n\nRevise both Continuous-view paragraphs of Discussion Section 3.1 at statement level in tests/runs/writer-handoff-live/workspace/section-3-1/inputs/section-3-1-statements-v02.md. Allow one repair.\n",
+  "operation": "revise",
+  "input_level": "statements",
+  "output_level": "statements",
+  "target": {
+    "source_id": "section-3-1-statements-v02",
+    "view": "Continuous",
+    "editable_spans": [
+      {
+        "start": "**3.1:P1",
+        "end": null
+      }
+    ],
+    "protected_spans": [
+      {
+        "start": "### 3.1. Frequency-dependent modulation of the WM loading threshold",
+        "end": "**3.1:P1"
+      }
+    ]
+  },
+  "authority": {
+    "source_ids": [
+      "section-3-1-statements-v02"
+    ],
+    "decision_ids": [],
+    "unresolved_conflicts": []
+  },
+  "output": {
+    "mode": "separate_candidate",
+    "path": "section-3-1/outputs/writer/section-3-1-statements-v03.md"
+  },
+  "context_ids": [
+    "evaluation-02-flow-and-expression"
+  ],
+  "ruleset": {
+    "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow-and-expression.md",
+    "id": "flow-and-expression",
+    "version": "1.0",
+    "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+  },
+  "evaluation": {
+    "profile_refs": [
+      {
+        "profile_id": "flow-and-expression",
+        "version": "1.0",
+        "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow-and-expression.md",
+        "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+      }
+    ],
+    "status": "repair_needed",
+    "round": 2,
+    "reviews": [
+      {
+        "profile_id": "flow-and-expression",
+        "review_id": "evaluation-02-flow-and-expression",
+        "evaluator_id": "/root/live_main/eval2",
+        "path": "section-3-1/outputs/evaluators/flow-and-expression/section-3-1-statements-v03-statements-e02-review.json",
+        "markdown_path": "section-3-1/outputs/evaluators/flow-and-expression/section-3-1-statements-v03-statements-e02-review.md",
+        "content_sha256_lf": "8067f73c3003b426ba9ffc510d7f9047f59508b929ddec083702290b88fe46a5",
+        "disposition": "repair_needed",
+        "unresolved_issues": [],
+        "receipt": "section-3-1/evaluation-02/flow-and-expression-receipt-59d2d549385e.json"
+      }
+    ],
+    "pending_profiles": [],
+    "blocker": null,
+    "author_report": "section-3-1/evaluation-02/author-evaluation.md"
+  },
+  "configuration_ref": "section-3-1/iteration-01.json",
+  "progress": {
+    "candidate_id": "section-3-1-statements-v03",
+    "writer_id": "/root/live_main/writer1",
+    "review_round": 2,
+    "revisions": 1,
+    "writer_resets": 0,
+    "unresolved_issues": [
+      {
+        "review_id": "evaluation-02-flow-and-expression",
+        "finding_id": "F1",
+        "description": "3.1:P1.S2 leaves implicit that proximity to background-regime loss means the additional tonic offset needed to reach the bifurcation. The reference to the bifurcation also has an unclear antecedent."
+      }
+    ],
+    "next_action": "Wait for author review of candidate v03. The one authorized repair has been used."
+  }
+}

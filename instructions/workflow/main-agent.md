@@ -64,7 +64,7 @@ For an evaluation request, return reviews and findings. For iterative revision, 
 
 1. **Pause** when required evidence, a valid review, or an author decision is missing.
 2. **Return** the reviewed version when the review is satisfactory or the repair limit is reached. Report any findings that remain.
-3. **Repair** when reviews support changes within scope and the limit allows another pass. Read [instructions/workflow/main-agent/revision.md](main-agent/revision.md) to produce editing directions from the findings. Then use the writer procedure. After a changed result passes delivery and scope checks, start a fresh evaluation round on that candidate. A failed or unchanged writer result stops automatic repair.
+3. **Repair** when the completed review identifies problems within scope and the limit allows another pass. Follow the [repair procedure](main-agent/revision.md) and send the writer the findings through the generated assignment. After a changed result passes delivery and scope checks, start a fresh evaluation round on that candidate. A failed or unchanged writer result stops automatic repair.
 
 Save and check any resulting task update, then send `REVISION_DECIDED` in chat with the evaluation number, passage scope, decision, reason, and repairs remaining.
 

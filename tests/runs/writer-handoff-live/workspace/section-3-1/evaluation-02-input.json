@@ -1,0 +1,141 @@
+{
+  "task": "section-3-1/task.json",
+  "candidate": "section-3-1/candidate-v03.json",
+  "round": 2,
+  "target": {
+    "title": "Discussion Section 3.1, Continuous view, both paragraphs",
+    "boundary": {
+      "whole_file": true
+    }
+  },
+  "sources": [
+    {
+      "id": "section-2",
+      "title": "Preceding Discussion section",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/discussion_sections_1_2_prose.md",
+      "boundary": {
+        "lines": [
+          [
+            13,
+            19
+          ]
+        ]
+      }
+    },
+    {
+      "id": "section-3-2",
+      "title": "Following Discussion subsection",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "boundary": {
+        "lines": [
+          [
+            35,
+            52
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paragraph-roles",
+      "title": "Section 3.1 paragraph roles and annotations",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_statements_4.md",
+      "boundary": {
+        "lines": [
+          [
+            75,
+            110
+          ]
+        ]
+      }
+    },
+    {
+      "id": "results-loading",
+      "title": "Results 2.6 and Figs. 7 and 8 (local extract)",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "boundary": {
+        "lines": [
+          [
+            197,
+            209
+          ],
+          [
+            220,
+            233
+          ],
+          [
+            248,
+            248
+          ]
+        ]
+      }
+    },
+    {
+      "id": "loading-rationale",
+      "title": "Loading proxy and paragraph division (manuscript notes)",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_sources.md",
+      "boundary": {
+        "lines": [
+          [
+            355,
+            367
+          ]
+        ]
+      }
+    },
+    {
+      "id": "literature-context",
+      "title": "Literature support and access notes for Section 3.1",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/plan_4_4_section_3_sources.md",
+      "boundary": {
+        "lines": [
+          [
+            131,
+            137
+          ],
+          [
+            255,
+            261
+          ]
+        ]
+      }
+    },
+    {
+      "id": "terminology",
+      "title": "Mean-rate shifts and loading-threshold terminology",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/main_terminology.md",
+      "boundary": {
+        "lines": [
+          [
+            7,
+            46
+          ],
+          [
+            75,
+            90
+          ]
+        ]
+      }
+    },
+    {
+      "id": "results-competition",
+      "title": "Results 2.7 and Fig. 9C hypothetical competitive extension",
+      "file": "D:/WORK/Salvador/repo/writing/materials/wm-osc-paper/project/work_notes/source_extracts/Results_clean_text.md",
+      "boundary": {
+        "lines": [
+          [
+            255,
+            259
+          ]
+        ]
+      }
+    }
+  ],
+  "comparison": {
+    "file": "section-3-1/inputs/section-3-1-statements-v02.md",
+    "boundary": {
+      "whole_file": true
+    },
+    "purpose": "Check that the revision preserves the established scientific meaning and qualifications.",
+    "preservation": true
+  }
+}

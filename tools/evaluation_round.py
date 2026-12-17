@@ -160,11 +160,19 @@ def finish(args, workspace, prepared, folder, task):
         blocker = local(workspace, args.blocker_file).read_text(encoding="utf-8")
         require(nonempty(blocker), "Blocker file must explain what the round needs")
     require(not args.author_decision or blocker, "Record the author decision needed in a blocker file")
+    author_questions = []
+    if task["operation"] == "revise" and not pending:
+        for entry in reviews.values():
+            review = read_json(checked_file(workspace, entry["path"], entry["content_sha256_lf"]))
+            author_questions.extend(f"{review['review_id']} {finding['id']} — {finding['author_question']}"
+                                    for finding in review["findings"] if finding["author_question"])
+    if author_questions:
+        blocker = "\n\n".join(([blocker] if blocker else []) + author_questions)
     require(not pending or blocker, "Wait for reviews from " + ", ".join(pending) + " or record the blocker")
     incomplete = any(r["disposition"] in ("insufficient_context", "unable_to_complete") for r in reviews.values())
     if pending or incomplete or blocker:
         status = "incomplete"
-        task["status"] = "waiting for author" if args.author_decision else "waiting for context"
+        task["status"] = "waiting for author" if args.author_decision or author_questions else "waiting for context"
         next_action = "Resolve the recorded blocker before continuing."
     else:
         status = "repair_needed" if any(r["disposition"] == "repair_needed" for r in reviews.values()) else "satisfactory"

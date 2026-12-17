@@ -295,6 +295,136 @@ class EvaluationPreparationTests(unittest.TestCase):
         self.assertNotIn("Detailed finding", report)
         self.assertNotIn("2/2", report)
 
+    def prepare_repair(self, *, author_question=None, finish=True):
+        task_path = self.work / "task.json"
+        task = read_json(task_path)
+        task["operation"] = "revise"
+        task["target"]["editable_spans"] = [{"start": "Selected statement.", "end": "## 5.2"}]
+        write_json(task_path, task)
+        self.input["directions"] = [{"text": "Keep the model’s scope.\nRetain its qualifier.",
+                                     "origin": "Author message"}]
+        prepared = self.prepare()
+        binding, = prepared["assignments"]
+        command = [sys.executable, "-B", str(ROOT / "tools/evaluation_round.py"), prepared["record"]]
+
+        def run(*args):
+            return subprocess.run(command + list(args), cwd=self.workspace, capture_output=True, check=True)
+
+        run("dispatch", "--evaluator", "flow-and-expression=worker-1")
+        review = self.evaluator_return(binding, prepared["profile_refs"][0], "worker-1")
+        criterion = review["scores"][0]["criterion_id"]
+        review["findings"] = [
+            {"id": fid, "criterion_ids": [criterion], "location": f"Statement {number} — selected passage",
+             "issue": f"{fid} repeats an earlier phrase.", "explanation": f"{fid} explanation.\n\nSecond paragraph.",
+             "repair_size": "local", "origin": "uncertain", "repair": None,
+             "author_question": author_question if fid == "F2" else None,
+             "evidence": [{"source_id": review["candidate_id"], "location": "Opening", "support": "Repeated here."}]}
+            for number, fid in enumerate(("F2", "F1"), 1)
+        ]
+        review["scores"][0].update(value=1, rationale="Two repetitions.", finding_ids=["F2", "F1"])
+        review["disposition"] = "repair_needed"
+        review_path = self.workspace / binding["review"]
+        write_json(review_path, review)
+        reply = self.work / "completion.md"
+        reply.write_text("Review saved.\n", encoding="utf-8")
+        run("receive", "--profile", "flow-and-expression", "--completion-file",
+            reply.relative_to(self.workspace).as_posix())
+        if finish:
+            run("finish")
+
+        writer = read_json(ROOT / "templates/writer-assignment.json")
+        writer["folders"] = dict(work=self.work.relative_to(self.workspace).as_posix(),
+                                 materials="materials/paper", workflow=ROOT.as_posix())
+        writer["work"]["development_level"] = "statements"
+        writer["target"].update(title="Section 5.1", path="section-5.md", location="## 5.1")
+        writer["boundaries"]["may_change"] = ["Selected statement."]
+        writer["output"].update(deliverable="Revised statement", destination="writer-result.md")
+        writer["materials"]["common_instructions"] = [
+            {"title": source, "path": source, "location": None}
+            for source in read_json(ROOT / "tools/assignment-requirements.json")["mandatory_instructions"]
+        ]
+        path = self.work / "contexts/writer-01/writer-assignment.json"
+        path.parent.mkdir(parents=True)
+        write_json(path, writer)
+        return path, review_path, review
+
+    def test_writer_repair_copies_all_findings_and_checks_saved_review(self):
+        path, review_path, review = self.prepare_repair()
+        process("build", path, self.workspace)
+        dispatched = process("check", path, self.workspace)
+        record = read_json(path)
+        review_bytes = review_path.read_bytes()
+        self.assertEqual(record["work"]["review"]["review_sha256_lf"], text_digest(review_bytes.decode("utf-8")))
+        brief = path.with_name("assignment.md")
+        expected = brief.read_text(encoding="utf-8")
+        requested = expected.split("## Requested work\n", 1)[1].split("## What may change", 1)[0]
+        first, second = review["findings"]
+        self.assertLess(requested.index("### F2"), requested.index("### F1"))
+        for finding in (first, second):
+            passage = "\n\n".join(finding[key] for key in ("location", "issue", "explanation"))
+            self.assertIn(f"### {finding['id']}\n\n{passage}", requested)
+        self.assertIn("### Author directions\n\n> Keep the model’s scope.\n> Retain its qualifier.", requested)
+        self.assertIn("Source: Author message", requested)
+
+        for edited in (expected.replace(f"### F1\n\n{second['location']}\n\n{second['issue']}\n\n{second['explanation']}\n\n", ""),
+                       expected.replace(first["issue"], "Rewrite the whole passage.")):
+            brief.write_bytes(edited.encode("utf-8"))
+            with self.assertRaisesRegex(AssignmentError, "missing or stale"):
+                process("check", path, self.workspace)
+        brief.write_bytes(expected.encode("utf-8"))
+
+        review_path.write_bytes(review_bytes + b"\n")
+        with self.assertRaisesRegex(AssignmentError, "validated review file has changed"):
+            process("check", path, self.workspace)
+        review_path.write_bytes(review_bytes)
+
+        task_path = self.work / "task.json"
+        task = read_json(task_path)
+        task["progress"].update(candidate_id="v01", review_round=2)
+        write_json(task_path, task)
+        with self.assertRaisesRegex(AssignmentError, "current completed evaluation"):
+            process("check", path, self.workspace)
+        (self.work / record["output"]["destination"]).write_bytes(b"Revised manuscript.\n")
+        returned = process("check-return", path, self.workspace)
+        self.assertEqual(returned["brief_sha256_lf"], dispatched["brief_sha256_lf"])
+
+    def test_writer_repair_rejects_added_instructions_and_a_different_draft(self):
+        path, _, _ = self.prepare_repair()
+        record = read_json(path)
+        record["work"]["request"] = "Rewrite the entire paragraph."
+        write_json(path, record)
+        with self.assertRaisesRegex(AssignmentError, "instead of a free-text request"):
+            process("build", path, self.workspace)
+
+        record["work"]["request"] = None
+        record["materials"]["local_conversation"]["notes"] = [
+            {"text": "Rewrite the whole paragraph.", "provenance": "Main agent", "at": "work"}]
+        write_json(path, record)
+        with self.assertRaisesRegex(AssignmentError, "recorded author directions"):
+            process("build", path, self.workspace)
+
+        record["materials"]["local_conversation"]["notes"] = []
+        shutil.copyfile(self.target_path, self.materials / "alternative.md")
+        record["target"]["path"] = "alternative.md"
+        write_json(path, record)
+        with self.assertRaisesRegex(AssignmentError, "exact draft"):
+            process("build", path, self.workspace)
+        self.assertFalse(path.with_name("assignment.md").exists())
+
+    def test_writer_repair_requires_a_finished_review(self):
+        path, _, _ = self.prepare_repair(finish=False)
+        with self.assertRaisesRegex(AssignmentError, "current completed evaluation"):
+            process("build", path, self.workspace)
+
+    def test_author_question_stays_in_task_and_blocks_the_writer_repair(self):
+        question = "Which comparison should the revision preserve?"
+        path, _, review = self.prepare_repair(author_question=question)
+        task = read_json(self.work / "task.json")
+        self.assertEqual(task["status"], "waiting for author")
+        self.assertIn(f"{review['review_id']} F2 — {question}", task["evaluation"]["blocker"])
+        with self.assertRaisesRegex(AssignmentError, "current completed evaluation"):
+            process("build", path, self.workspace)
+
     def test_single_view_uses_prose_lines_or_whole_bullets(self):
         self.input["sources"] = []
         cases = [

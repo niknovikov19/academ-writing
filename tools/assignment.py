@@ -8,9 +8,10 @@ from urllib.parse import urlsplit
 
 REQUIREMENTS = Path(__file__).with_name("assignment-requirements.json")
 WRITING_RULESET = "instructions/writing/flow-and-expression.md"
-WRITER_VERSION = "0.8"
-WORKFLOW_VERSIONS = ("0.5", "0.6", "0.7", WRITER_VERSION)
-RETURN_VERSIONS = ("0.6", "0.7", WRITER_VERSION)
+WRITER_VERSION = "0.9"
+SHARED_RULESET_VERSIONS = ("0.8", WRITER_VERSION)
+WORKFLOW_VERSIONS = ("0.5", "0.6", "0.7", *SHARED_RULESET_VERSIONS)
+RETURN_VERSIONS = ("0.6", "0.7", *SHARED_RULESET_VERSIONS)
 
 
 class AssignmentError(ValueError):
@@ -161,17 +162,22 @@ def validate(record, root, returned=False):
     root = Path(root).resolve()
     rules = load(REQUIREMENTS)
     version = record.get("record_version") if isinstance(record, dict) else None
-    shared_rules = version == WRITER_VERSION
+    shared_rules = version in SHARED_RULESET_VERSIONS
     fields(record, ["record_version", "folders"] + rules["required_parts"] + (["ruleset"] if shared_rules else []), "Assignment")
     require(version == "0.4" or version in WORKFLOW_VERSIONS, "Unsupported assignment version")
     workspace = root
     workflow = workflow_root(record, root)
     root, work_root = roots(record, root)
-    fields(record["work"], ["request", "development_level"], "Work")
-    require(nonempty(record["work"]["request"]), "Requested work is missing")
+    work_fields = ["request", "development_level"] + (["review"] if version == WRITER_VERSION else [])
+    fields(record["work"], work_fields, "Work")
+    request = record["work"]["request"]
+    repair = version == WRITER_VERSION and request is None
+    if not repair:
+        require(nonempty(request), "Requested work is missing")
+        require(record["work"].get("review") is None, "An author request cannot include a repair review binding")
     require(record["work"]["development_level"] in rules["levels"], "Invalid development level")
     fields(record["target"], ["title", "path", "location"] +
-           (["folder"] if version in ("0.7", WRITER_VERSION) else []), "Target")
+           (["folder"] if version in ("0.7", *SHARED_RULESET_VERSIONS) else []), "Target")
     target_base = target_root(record, workspace)
     reference(target_base, record["target"])
     fields(record["boundaries"], ["may_change", "must_stay"], "Boundaries")
@@ -182,6 +188,9 @@ def validate(record, root, returned=False):
     fields(materials, ["common_instructions", "manuscript_context", "local_conversation"], "Materials")
     fields(materials["manuscript_context"], ["start_here", "consult_as_needed"], "Manuscript reading groups")
     fields(materials["local_conversation"], ["links", "notes"], "Local conversation")
+    if repair:
+        require(materials["local_conversation"] == {"links": [], "notes": []},
+                "Use the recorded author directions from the evaluation round for a repair")
     link_lists = [materials["common_instructions"], materials["local_conversation"]["links"]]
     link_lists += list(materials["manuscript_context"].values())
     require(all(isinstance(items, list) for items in link_lists), "Reference groups must be lists")
@@ -244,7 +253,93 @@ def validate(record, root, returned=False):
     return record
 
 
-def render(record, root):
+def repair_review(record, root, work, task, command):
+    """Read the completed review or recheck the binding saved at dispatch."""
+    saved = record["work"]["review"]
+    if saved is not None or command != "build":
+        fields(saved, ["round", "receipt", "receipt_sha256_lf", "review_sha256_lf"], "Repair review binding")
+
+    returning = command == "check-return"
+    if returning:
+        number, receipt_ref = saved["round"], saved["receipt"]
+    else:
+        state = task["evaluation"]
+        number = state.get("round")
+        require(state["status"] == "repair_needed" and number == task["progress"]["review_round"]
+                and not state.get("pending_profiles") and not state.get("blocker"),
+                "A repair requires the current completed evaluation with findings")
+        require(task["status"] not in ("waiting for author", "waiting for context"),
+                "Resolve the recorded task blocker before dispatching a repair")
+        require(task["operation"] != "evaluate" and task["target"]["editable_spans"],
+                "The task needs author-authorized editing scope for a repair")
+        reviews = state["reviews"]
+        require(len(reviews) == 1 and reviews[0]["disposition"] == "repair_needed",
+                "Use the single validated review of the completed evaluation")
+        receipt_ref = reviews[0]["receipt"]
+
+    require(type(number) is int and number > 0, "Invalid repair evaluation round")
+    round_folder = work / f"evaluation-{number:02d}"
+    receipt_path = local(root, receipt_ref)
+    require(receipt_path.parent == round_folder, "Use the review receipt from the repair evaluation round")
+    receipt_text = receipt_path.read_text(encoding="utf-8")
+    receipt_digest = text_digest(receipt_text)
+    receipt = parse_json(receipt_text)
+    binding = {"round": number, "receipt": receipt_ref, "receipt_sha256_lf": receipt_digest,
+               "review_sha256_lf": receipt["content_sha256_lf"]}
+    require((command == "build" and saved is None) or saved == binding,
+            "The saved repair review binding differs from the required review receipt")
+    require(receipt_path.name == f"{receipt['profile_id']}-receipt-{receipt_digest[:12]}.json",
+            "The review receipt file has changed")
+    if not returning:
+        entry = reviews[0]
+        require(all(receipt[key] == entry[key] for key in
+                    ("path", "content_sha256_lf", "disposition", "review_id", "evaluator_id", "profile_id")),
+                "The review receipt differs from the completed evaluation record")
+
+    dispatch = load(round_folder / "dispatch.json")
+    prepared_path = local(root, dispatch["prepared"])
+    require(prepared_path == work / f"evaluation-{number:02d}-prepared.json" and dispatch["round"] == number,
+            "Use the recorded evaluation dispatch for this round")
+    prepared_text = prepared_path.read_text(encoding="utf-8")
+    require(text_digest(prepared_text) == dispatch["prepared_sha256_lf"],
+            "The evaluation preparation record has changed since dispatch")
+    prepared = parse_json(prepared_text)
+    require(local(root, prepared["task"]) == work / "task.json" and prepared["round"] == number
+            and receipt["candidate"] == prepared["candidate"]
+            and receipt["evaluator_id"] == dispatch["evaluators"][receipt["profile_id"]]["id"],
+            "The repair review differs from the recorded evaluator dispatch")
+
+    candidate = load(local(root, receipt["candidate"]))
+    candidate_path = Path(candidate["path"])
+    candidate_path = candidate_path.resolve() if candidate_path.is_absolute() else local(root, candidate["path"])
+    target = local(target_root(record, root), record["target"]["path"])
+    require(candidate_path == target and candidate["candidate_id"] == prepared["candidate_id"]
+            and (returning or candidate["candidate_id"] == task["progress"]["candidate_id"])
+            and candidate["task_id"] == task["task_id"] and candidate["source_id"] == task["target"]["source_id"]
+            and candidate["view"] == task["target"]["view"]
+            and candidate["content_sha256_lf"] == prepared["candidate_sha256_lf"]
+            and text_digest(target.read_text(encoding="utf-8")) == candidate["content_sha256_lf"]
+            and candidate["level"] == record["work"]["development_level"],
+            "The writer must revise the exact draft covered by the completed evaluation")
+
+    review_text = local(root, receipt["path"]).read_text(encoding="utf-8")
+    require(text_digest(review_text) == receipt["content_sha256_lf"], "The validated review file has changed")
+    review = parse_json(review_text)
+    require(review["task_id"] == task["task_id"] and review["candidate_id"] == candidate["candidate_id"]
+            and review["candidate_sha256_lf"] == candidate["content_sha256_lf"]
+            and review["review_id"] == receipt["review_id"] and review["evaluator_id"] == receipt["evaluator_id"]
+            and review["disposition"] == receipt["disposition"] == "repair_needed"
+            and review["findings"] and not review["unavailable_evidence"],
+            "The validated review must contain findings for the assigned draft")
+    for finding in review["findings"]:
+        require(not finding["author_question"], f"Finding {finding['id']} requires an author decision")
+
+    round_input = local(root, prepared["input"]).read_text(encoding="utf-8")
+    require(text_digest(round_input) == prepared["input_sha256_lf"], "The evaluation round input has changed")
+    return binding, review["findings"], parse_json(round_input).get("directions", [])
+
+
+def render(record, root, *, findings=(), author_directions=()):
     root = Path(root).resolve()
     materials, work_root = roots(record, root)
     workflow = workflow_root(record, root)
@@ -269,8 +364,20 @@ def render(record, root):
              "Location in file: " + (re.sub(r"^#{1,6}\s+", "", record["target"]["location"])
                                      if record["target"]["location"] else "whole file") + "."]
     lines += notes("target")
-    lines += ["", "## Requested work", "", record["work"]["request"], "",
-              "Development level: " + record["work"]["development_level"] + "."]
+    lines += ["", "## Requested work", ""]
+    if findings:
+        lines += ["Address the evaluator’s findings below. Make the smallest changes that resolve them within the editing boundaries.", ""]
+        for finding in findings:
+            lines += [f"### {finding['id']}", "", finding["location"], "", finding["issue"], "",
+                      finding["explanation"], ""]
+        if author_directions:
+            lines += ["### Author directions", ""]
+            for direction in author_directions:
+                lines += [*(f"> {line}" for line in direction["text"].split("\n")),
+                          "", f"Source: {direction['origin']}", ""]
+    else:
+        lines += [record["work"]["request"], ""]
+    lines += ["Development level: " + record["work"]["development_level"] + "."]
     lines += notes("work")
     lines += ["", "## What may change / what must stay", "", "May change:", ""]
     lines += ["- " + v for v in record["boundaries"]["may_change"]]
@@ -288,7 +395,7 @@ def render(record, root):
     if record["record_version"] in WORKFLOW_VERSIONS:
         lines += ["Workflow folder: `" + workflow.as_posix() + "`. Common instruction paths are relative to this folder.", ""]
     common = shared["common_instructions"]
-    if record["record_version"] == WRITER_VERSION:
+    if record["record_version"] in SHARED_RULESET_VERSIONS:
         guide = record["ruleset"]
         label = next(item["title"] for item in common if item["path"] == WRITING_RULESET)
         lines += [f"- [{label}](<{guide['path']}>) — {guide['id']} v{guide['version']}."]
@@ -315,7 +422,8 @@ def process(command, record_path, root):
     require(record_path != brief, "Input record cannot be assignment.md")
     require(not brief.is_symlink(), "Generated brief cannot be a symbolic link")
     record = load(record_path)
-    if isinstance(record, dict) and record.get("record_version") == WRITER_VERSION:
+    version = record.get("record_version") if isinstance(record, dict) else None
+    if version in SHARED_RULESET_VERSIONS:
         from records import check_task, read_json, write_json
 
         _, work = roots(record, root)
@@ -333,6 +441,17 @@ def process(command, record_path, root):
         if needs_binding:
             record["ruleset"] = binding
     validate(record, root, returned=command == "check-return")
+    findings, author_directions = (), ()
+    needs_review_binding = False
+    if version in SHARED_RULESET_VERSIONS:
+        repair = version == WRITER_VERSION and record["work"]["request"] is None
+        if repair:
+            review_binding, findings, author_directions = repair_review(record, root, work, task, command)
+            needs_review_binding = record["work"]["review"] is None
+            record["work"]["review"] = review_binding
+        elif command != "check-return" and task["operation"] == "revise":
+            require(not task.get("configuration_ref") and task["evaluation"]["status"] != "repair_needed",
+                    "An iterative repair must use the completed evaluation instead of a free-text request")
     materials, work_root = roots(record, root)
     # Never overwrite a referenced source through the generated presentation.
     refs = [(target_root(record, root), record["target"]["path"])] + [
@@ -340,14 +459,14 @@ def process(command, record_path, root):
         for origin, i in material_links(record)]
     require(all(local(base, p) != brief for base, p in refs if not p.startswith("https://")), "Brief path collides with a source")
     require(local(work_root, record["output"]["destination"]) not in (brief, record_path), "Output collides with assignment files")
-    expected = render(record, root)
+    expected = render(record, root, findings=findings, author_directions=author_directions)
     if command == "build":
-        if record["record_version"] == WRITER_VERSION:
+        if version in SHARED_RULESET_VERSIONS:
             if task.get("ruleset") is None:
                 task["ruleset"] = binding
                 write_json(task_path, task, atomic=True)
                 check_task(task_path, original, root)
-            if needs_binding:
+            if needs_binding or needs_review_binding:
                 write_json(record_path, record, atomic=True)
         brief.write_bytes(expected.encode("utf-8"))
     else:

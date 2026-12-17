@@ -21,12 +21,12 @@ Write `combined-review.md` for the first run, including a run that stops with th
 
 ### Writer instructions
 
-Copy the substantive directions actually sent, in order. Include the requested changes, editing boundaries, and any later clarification that affected the revision. Omit common instructions, setup and delivery boilerplate, and management metadata.
+For a repair, link **Requested work** in the writer assignment to show which findings the writer received. The findings already appear verbatim in the evaluation portion of the report. Include the editing boundaries and any author clarification that affected the revision. For a specific edit, quote the requested change as sent.
 
 ### Revised text
 
 - Keep the paragraph labels and statement numbers. Compare each revision with its immediate predecessor. Bold each changed numbered statement and put its full previous wording in italics on the line directly below. Use the same treatment for changed labels and, in prose, for changed paragraphs.
-- Link the changed statement number or passage label back to one directly related finding using the recorded repair-to-finding mapping. Use exact excerpts and verified anchors. Identify any change for which the records do not establish a link.
+- Link the changed statement number or passage label to the related finding in the review named by the writer assignment. Use exact excerpts and verified anchors. Identify any change for which the records do not establish a link.
 
 ## Statement progression
 

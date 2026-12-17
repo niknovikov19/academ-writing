@@ -1,0 +1,156 @@
+{
+  "record_version": "0.4",
+  "record_type": "review",
+  "review_id": "evaluation-02-flow-and-expression",
+  "task_id": "section-3-1",
+  "candidate_id": "section-3-1-statements-v03",
+  "candidate_sha256_lf": "9fefcaa2989e3a69393d16e653714d1a1e493c23cfaa67c90c9e2fa10da7d975",
+  "context_id": "evaluation-02-flow-and-expression",
+  "profile": {
+    "id": "flow-and-expression",
+    "version": "1.0"
+  },
+  "evaluator_id": "/root/live_main/eval2",
+  "coverage": {
+    "assessed": [
+      "G1a",
+      "G1b",
+      "G2a",
+      "G2b"
+    ],
+    "inapplicable": [],
+    "not_assessed": []
+  },
+  "scores": [
+    {
+      "criterion_id": "G1a",
+      "value": 1,
+      "rationale": "The demonstrative in the second sentence refers to a bifurcation that the first sentence has described only as loss of a regime.",
+      "finding_ids": [
+        "F1"
+      ]
+    },
+    {
+      "criterion_id": "G1b",
+      "value": 2,
+      "rationale": null,
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2a",
+      "value": 2,
+      "rationale": null,
+      "finding_ids": []
+    },
+    {
+      "criterion_id": "G2b",
+      "value": 1,
+      "rationale": "The inference from proximity to less or more required tonic excitation leaves the dimension of proximity implicit.",
+      "finding_ids": [
+        "F1"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "criterion_ids": [
+        "G1a",
+        "G2b"
+      ],
+      "location": "3.1:P1, statement 2, line 6",
+      "issue": "“Brought the circuit closer to loss of the background regime” leaves the control variable implicit, and “to reach that bifurcation” refers back to a bifurcation the statement has yet to name.",
+      "explanation": "The first sentence describes proximity just after introducing the geometry of the time-averaged E/I curves. The second then treats the tonic offset needed to reach the bifurcation as a consequence of that proximity. This requires the reader to infer that proximity means the additional tonic excitation needed for the background regime to disappear. Section 2 discusses distances between states in the rate plane as well as tonic-input values at which states disappear, so specifying the latter distinction matters here. The comparison explicitly identified the bifurcation with background-regime loss before describing the excitation requirement.",
+      "repair_size": "local",
+      "origin": "introduced",
+      "evidence": [
+        {
+          "source_id": "section-3-1-statements-v03",
+          "location": "3.1:P1 statement 2, line 6",
+          "support": "The first sentence describes proximity to regime loss, while the second first names the bifurcation and cites proximity as the reason for differing tonic excitation requirements."
+        },
+        {
+          "source_id": "original-for-comparison",
+          "location": "3.1:P1 statement 2, line 6",
+          "support": "The opening sentence explicitly names the bifurcation and identifies it as the point at which the background regime is lost."
+        },
+        {
+          "source_id": "section-2",
+          "location": "Line 17",
+          "support": "The preceding discussion distinguishes distances between states in the rate plane from the tonic-input values at which states disappear."
+        },
+        {
+          "source_id": "paragraph-roles",
+          "location": "Lines 85–86",
+          "support": "Proximity is to background loss as tonic offset is varied."
+        },
+        {
+          "source_id": "results-loading",
+          "location": "Lines 201–207 and 222–226",
+          "support": "The analysis compares fixed tonic offsets and determines which offset is enough to eliminate the background regime under each forcing condition."
+        }
+      ],
+      "repair": null,
+      "author_question": null
+    }
+  ],
+  "disposition": "repair_needed",
+  "sources_used": [
+    {
+      "source_id": "flow-and-expression"
+    },
+    {
+      "source_id": "evaluator-procedure"
+    },
+    {
+      "source_id": "evaluator-sources"
+    },
+    {
+      "source_id": "development-levels"
+    },
+    {
+      "source_id": "assignment-boundary"
+    },
+    {
+      "source_id": "review-skeleton"
+    },
+    {
+      "source_id": "review-contract"
+    },
+    {
+      "source_id": "writing-review-scoring"
+    },
+    {
+      "source_id": "section-3-1-statements-v03"
+    },
+    {
+      "source_id": "original-for-comparison"
+    },
+    {
+      "source_id": "section-2"
+    },
+    {
+      "source_id": "section-3-2"
+    },
+    {
+      "source_id": "paragraph-roles"
+    },
+    {
+      "source_id": "results-loading"
+    },
+    {
+      "source_id": "loading-rationale"
+    },
+    {
+      "source_id": "literature-context"
+    },
+    {
+      "source_id": "terminology"
+    },
+    {
+      "source_id": "results-competition"
+    }
+  ],
+  "unavailable_evidence": [],
+  "completion_note": "Against original-for-comparison, the revision improves the transition to the brief-stimulus tests by stating why the check is needed and limiting it to the direction of the inferred effects. It also makes explicit that the competitive protection hypothesis depends on persistence of the population already maintaining the memory. The scientific directions, empirical associations, and functional status of the earlier theta example are preserved. The new wording in P1 statement 2 weakens the link between background-regime loss and its tonic-input bifurcation (F1)."
+}

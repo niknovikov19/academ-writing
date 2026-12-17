@@ -1,0 +1,15 @@
+{
+  "round": 1,
+  "prepared": "section-3-1/evaluation-01-prepared.json",
+  "prepared_sha256_lf": "599eb25fcb692808991f40412b55bd2cdfe34ec82dbab2119402a278c9c5fc75",
+  "requested_settings": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "medium"
+  },
+  "evaluators": {
+    "flow-and-expression": {
+      "id": "/root/live_main/eval1",
+      "identity_message": "evaluator_id: /root/live_main/eval1"
+    }
+  }
+}

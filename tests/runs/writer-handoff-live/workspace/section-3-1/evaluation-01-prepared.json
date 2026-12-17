@@ -1,0 +1,33 @@
+{
+  "ready": true,
+  "round": 1,
+  "record": "section-3-1/evaluation-01-prepared.json",
+  "input": "section-3-1/evaluation-01-input.json",
+  "input_sha256_lf": "f7cf5238731c012aab5744710c17a0a733da15a32f7a86842a61933a8e77bd31",
+  "task": "section-3-1/task.json",
+  "candidate": "section-3-1/candidate.json",
+  "candidate_id": "section-3-1-statements-v02",
+  "candidate_sha256_lf": "189b4485e516ae0886da0633d23406e0d872e42e190e298ca0fbe7b46815f854",
+  "target_line": 1,
+  "review_version": "0.4",
+  "profile_refs": [
+    {
+      "profile_id": "flow-and-expression",
+      "version": "1.0",
+      "path": "D:/WORK/Salvador/repo/writing/instructions/writing/flow-and-expression.md",
+      "content_sha256_lf": "9fb550076cc4c131d4b1992d822ea0155265756b151252c2b44aab76f2c5b74e"
+    }
+  ],
+  "assignments": [
+    {
+      "profile": "flow-and-expression",
+      "context_id": "evaluation-01-flow-and-expression",
+      "assignment": "section-3-1/contexts/evaluation-01-flow-and-expression/assignment.md",
+      "assignment_sha256_lf": "8799561dc4b1fb307785620f2f831f7b2e06d434acf452f69d73d5e8e4a76b60",
+      "context": "section-3-1/contexts/evaluation-01-flow-and-expression/context.json",
+      "context_sha256_lf": "47b05707212cb7557f2c4d3072b2be5c77bd25773dffd7513158edb74961737f",
+      "review": "section-3-1/outputs/evaluators/flow-and-expression/section-3-1-statements-v02-statements-e01-review.json",
+      "launch_message": "Act as evaluator. Read D:/WORK/Salvador/repo/writing/tests/runs/writer-handoff-live/workspace/section-3-1/contexts/evaluation-01-flow-and-expression/assignment.md and use D:/WORK/Salvador/repo/writing/tests/runs/writer-handoff-live/workspace for file operations. Assess the assigned text under the shared ruleset. Read the listed guidance files directly and use the assigned read command for manuscript passages. Write the review to the assigned file. Request more context through main agent. Your evaluator ID follows separately."
+    }
+  ]
+}

@@ -22,7 +22,7 @@ Give each assessed group one score using the [0?2 scale](../evaluation/scoring.j
 
 Record `inapplicable` with a reason when the group does not apply to the passage. Record `not_assessed` and an evidence gap when a group applies but required evidence is missing. Retain supported findings and assess groups that can be judged independently. Report the source IDs you actually consulted, including the shared ruleset, workflow guidance, and fixed candidate.
 
-For each actionable problem, identify the group, quote the relevant candidate wording, and give the location, consequence, and supporting evidence. Link a shared finding to every affected group. Give the repair size and leave `repair` null. Use `author_question` only for clarification the author needs to provide. The main agent decides how to turn findings into editing directions.
+For each actionable problem, identify the group, quote the relevant candidate wording, and give the location, consequence, and supporting evidence. Link a shared finding to every affected group. Give the repair size and leave `repair` null. Use `author_question` only for clarification the author needs to provide. For a repair, the writer receives each finding's ID, location, issue, and explanation as written.
 
 For a revision with a preservation requirement, use the designated original to distinguish a new defect, an existing defect, and an improvement. Score the current candidate on remaining repairs. Report a substantive comparison in `completion_note` with the comparison source and record actionable regressions as findings.
 

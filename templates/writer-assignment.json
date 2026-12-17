@@ -1,5 +1,5 @@
 {
-  "record_version": "0.8",
+  "record_version": "0.9",
   "ruleset": null,
   "folders": {
     "materials": "materials",
@@ -14,7 +14,8 @@
   },
   "work": {
     "request": null,
-    "development_level": null
+    "development_level": null,
+    "review": null
   },
   "boundaries": {
     "may_change": [],

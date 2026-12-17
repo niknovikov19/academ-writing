@@ -1,0 +1,27 @@
+{
+  "record_version": "0.1",
+  "record_type": "candidate",
+  "candidate_id": "section-3-1-statements-v03",
+  "task_id": "section-3-1",
+  "origin": "writer_output",
+  "parent_candidate_id": "section-3-1-statements-v02",
+  "source_id": "section-3-1-statements-v02",
+  "path": "section-3-1/outputs/writer/section-3-1-statements-v03.md",
+  "content_sha256_lf": "9fefcaa2989e3a69393d16e653714d1a1e493c23cfaa67c90c9e2fa10da7d975",
+  "level": "statements",
+  "view": "Continuous",
+  "author_status": "unreviewed",
+  "substantive_changes": [
+    "P1.S2 explains the E/I curve shifts before describing the tonic excitation needed for background-regime loss.",
+    "P1.S4 connects the tonic-offset proxy to the qualitative transient-stimulus test.",
+    "P2.S1 removes the repeated loading directions from the bridge to primate evidence.",
+    "P2.S3 conditions the protection hypothesis on continued activity in the stored-memory population."
+  ],
+  "unresolved_issues": [
+    {
+      "review_id": "evaluation-02-flow-and-expression",
+      "finding_id": "F1",
+      "description": "3.1:P1.S2 leaves implicit that proximity to background-regime loss means the additional tonic offset needed to reach the bifurcation. The reference to the bifurcation also has an unclear antecedent."
+    }
+  ]
+}
